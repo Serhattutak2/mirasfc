@@ -1,0 +1,7 @@
+{
+  "appId": "com.serhattutak.baskanlikdivani",
+  "appName": "Divan",
+  "webDir": "www",
+  "backgroundColor": "#120b08",
+  "ios": { "contentInset": "never", "backgroundColor": "#120b08", "scrollEnabled": true }
+}

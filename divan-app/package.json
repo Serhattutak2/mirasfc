@@ -1,0 +1,12 @@
+{
+  "name": "baskanlik-divani-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Başkanlık Divanı iOS sarmalayıcı (Capacitor)",
+  "dependencies": {
+    "@capacitor/cli": "8.5.3",
+    "@capacitor/core": "8.5.3",
+    "@capacitor/ios": "8.5.3"
+  },
+  "surum": "1.0"
+}
