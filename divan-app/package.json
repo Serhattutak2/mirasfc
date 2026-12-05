@@ -8,5 +8,5 @@
     "@capacitor/core": "8.5.3",
     "@capacitor/ios": "8.5.3"
   },
-  "surum": "1.2"
+  "surum": "1.3"
 }
