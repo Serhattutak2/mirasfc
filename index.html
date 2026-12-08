@@ -5152,7 +5152,25 @@ const EN_DICT = {
 "GOL ŞANSI YÜKSEK": "HIGH CHANCE",
 "GOL ŞANSI ORTA": "FAIR CHANCE",
 "GOL ŞANSI DÜŞÜK": "LOW CHANCE",
-"DIŞARI GİDER": "OFF TARGET"
+"DIŞARI GİDER": "OFF TARGET",
+"⚽ TOPA VUR!": "⚽ STRIKE THE BALL!",
+"👟 TOPA VUR!": "👟 STRIKE THE BALL!",
+"Ortası = güç · Altı = havalı · Yanı = falso": "Centre = power · Bottom = lift · Side = curl",
+"🎯 Penaltı: topa dokun, GERİYE çek (ok kaleye uzanır), bırak. Sonra topa vur.": "🎯 Penalty: touch the ball, pull BACK (the arrow points at goal), release. Then strike the ball.",
+"🎯 Serbest vuruş: topa dokun, GERİYE çek, bırak. Sonra topa vur: altı havalı, yanı falso.": "🎯 Free kick: touch the ball, pull BACK, release. Then strike: bottom = lift, side = curl.",
+"🏹 Topa dokun ve GERİYE çek, bırak: pas ya da şut · 👆 Kısa dokun: top sür": "🏹 Touch and pull BACK, release: pass or shot · 👆 Quick tap: dribble",
+"🏹 Topa dokun ve parmağını GERİYE çek (sapan gibi): ok topun gideceği yeri gösterir.": "🏹 Touch and pull your finger BACK (like a slingshot): the arrow shows where the ball goes.",
+"📏 Az çek = yumuşak · çok çek = sert. Ok arkadaşta biterse pas, kalede biterse şut.": "📏 Short pull = soft · long pull = hard. Arrow ends on a teammate = pass, on goal = shot.",
+"⚽ Bırakınca top yakından görünür: TOPA VUR. Ortası = güç, altı = havalı, yanı = falso.": "⚽ On release the ball appears close up: STRIKE IT. Centre = power, bottom = lift, side = curl.",
+"👆 Top sürmek için kısa DOKUN.": "👆 Quick TAP to dribble.",
+"Takım gücüne göre": "By team strength",
+"Kolay": "Easy",
+"Zor": "Hard",
+"Sabit zorluk: rakibin gücü fark etmez": "Fixed difficulty: opponent strength doesn't matter",
+"Rakip takım ne kadar güçlüyse maç o kadar zor": "The stronger the opponent, the harder the match",
+"Top yerinde. Acele etme, iyi yerinden vur.": "The ball is still. Take your time and strike it well.",
+"Top yuvarlanıyor, kaçırmadan vur!": "The ball is rolling, strike it before it's gone!",
+"Top zıplıyor, doğru anda vur!": "The ball is bouncing, strike it at the right moment!"
 };
 
 /* ============================================================
@@ -8796,7 +8814,7 @@ function drawScene() {
   /* üst bilgi: hamle sayısı, kombo, rüzgâr */
   x.font = '700 12px "Barlow Condensed",sans-serif'; x.textBaseline = 'top';
   if (false && s.mode === 'atk' && s.phase !== 'done') { const tag = `${EMO.boot} ${s.n}/${s.maxN || V5.maxN}${s.combo > 1 ? `  ${EMO.fire} ${s.combo}` : ''}`; const tw = x.measureText(tag).width + 14; x.fillStyle = 'rgba(0,0,0,.45)'; rr(x, 8, 8, tw, 20, 10); x.fill(); x.fillStyle = '#fff'; x.fillText(tag, 15, 12); }
-  if (false && s.mode === 'atk' && Math.abs(s.wind || 0) > .05 && s.phase !== 'done') { const tag = `🌬️ ${s.wind < 0 ? '←' : '→'} ${Math.abs(s.wind * 10).toFixed(0)}`; x.textAlign = 'right'; x.fillStyle = 'rgba(0,0,0,.45)'; const tw = x.measureText(tag).width + 14; rr(x, W - 8 - tw, 8, tw, 20, 10); x.fill(); x.fillStyle = '#fff'; x.fillText(tag, W - 15, 12); x.textAlign = 'left'; }
+  if (s.mode === 'atk' && Math.abs(s.wind || 0) > .05 && s.phase !== 'done') { const tag = `🌬️ ${s.wind < 0 ? '←' : '→'} ${Math.abs(s.wind * 10).toFixed(0)}`; x.textAlign = 'right'; x.fillStyle = 'rgba(0,0,0,.45)'; const tw = x.measureText(tag).width + 14; rr(x, W - 8 - tw, 8, tw, 20, 10); x.fill(); x.fillStyle = '#fff'; x.fillText(tag, W - 15, 12); x.textAlign = 'left'; }
   if (s.phase === 'draw' && !s.stick && s.n === 0) { const v = P3(s.car.x, s.car.y, 0), a = (performance.now() / 700) % 1; x.globalAlpha = 1 - a; x.font = '22px sans-serif'; x.textAlign = 'center'; x.fillText('👆', v.X + 14, v.Y - 30 - a * 26); x.globalAlpha = 1; x.textAlign = 'left'; }
   if (pt === 'gece') { const gr2 = x.createRadialGradient(W / 2, H * .45, 40, W / 2, H * .45, W); gr2.addColorStop(0, 'rgba(255,250,220,.04)'); gr2.addColorStop(1, 'rgba(0,0,10,.4)'); x.fillStyle = gr2; x.fillRect(0, 0, W, H); }
   weatherFx(x, W, H); drawDist(x, W, H); drawFlash(x, W, H); drawParts(x);
@@ -14272,7 +14290,7 @@ pitchSVG = function (id, form) {
 };
 xiPreview = function (id, form) { return pitchSVG(id, form); };
 
-/* Build: 2026-12-09 v5.4 test — sade NSS maç + şut okunda gol şansı (yüksek/orta/düşük/dışarı), arkadaşların adı ayağının altında; TestFlight YOK */
+/* Build: 2026-12-09 v6.0 test — New Star Soccer kontrolü: geriye çek (sapan), her vuruşta yakın çekim vuruş ekranı (duran/yuvarlanan/zıplayan top), rüzgâr, zorluk ayarı (takım gücüne göre / kolay / normal / zor); TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
@@ -15543,75 +15561,121 @@ const BIGFLASH16 = /GOL|KURTAR|ÇELDİ|YAKALADI|DİREK|AUT|KESİLDİ|BARAJ|OFSAY
 }
 
 /* ============================================================
-   MİRAS FC — SADE MAÇ (v5.2) · New Star Soccer tarzı
-   Kullanıcı isteği: "aşırı basitleştir, grafik New Star Soccer gibi".
-   - Görüntü: yukarıdan 2B saha (3B kapalı; engine17 derlemede yok).
-   - Tek hareket: parmağını çek-bırak → top hemen gider (pas ya da şut).
-     "TOPA BAS" ekranı hiçbir yerde açılmaz; vuruşun kalitesi okun
-     gücünden (sarı/yeşil = iyi, kırmızı = fazla sert) ve yetenekten gelir.
-     Araya rakip giriyorsa ya da pas uzunsa top kendiliğinden havadan gider.
-     Serbest vuruşta top kendiliğinden barajın üstünden falsolu gider.
-   - Arkadaşa koşu verme kalktı, ekrandaki sayaç/rüzgâr/ofsayt çizgisi
-     ve uzun açıklamalar kalktı. Dokun = top sür, çek = pas/şut.
+   MİRAS FC — NEW STAR SOCCER KONTROLÜ (v6.0)
+   Kullanıcı isteği: "New Star Soccer'ın birebir aynısı".
+   NSS'deki gibi:
+   1) Yukarıdan 2B saha. Topa dokun, parmağını GERİYE çek (sapan gibi):
+      ok ters yöne, topun gideceği yere uzar; ne kadar çekersen o kadar sert.
+   2) Bıraktığında VURUŞ EKRANI açılır: top yakından görünür.
+      - Duran top (serbest vuruş, penaltı): top yerinde durur.
+      - Yerden gelen top: top yandan yuvarlanarak geçer.
+      - Havadan gelen top: top zıplar.
+      Topa nereden basarsan: ortası = güç ve isabet, alt = havalı,
+      üst = yerden, sağ/sol = falso. Bu ekran her vuruşta (pas da) açılır.
+   3) Rüzgâr göstergesi geri geldi (NSS'de rüzgâr var).
+   4) Zorluk: Ayarlar'da seçilir — "Takım gücüne göre" (varsayılan,
+      rakip güçlüyse zor) ya da sabit Kolay / Normal / Zor.
+   Akış: pas hedefte top ölü beklemez, alıcıya yuvarlanır; havadan düşen top seker.
    ============================================================ */
 {
-  /* arkadaşa koşu komutu yok */
+  /* arkadaşa koşu komutu yok (NSS'de sadece kendi oyuncunu oynarsın) */
   runCmds = function () { return 0; };
-  const pw18 = () => { const s = S; return (s && s.stickPw) || 1; };
-  /* TOPA BAS yerine anında vuruş */
-  const _dp18 = doPath;
-  doPath = function (P, ev0) {
-    const r = _dp18.apply(this, arguments), s = S;
-    if (!s || s.phase !== 'tap' || !s.pend) return r;
-    const pd = s.pend, ev = pd.ev, pw = pw18(), car = s.car || s.me, me = car === s.me;
-    const fk = s.type === 'fk' && s.dead, pen = s.type === 'pen';
-    let q, oy = 0, ox = 0;
-    if (ev.k === 'shot') {
-      const sk = me ? st(s.head ? 'fiz' : 'sut') : (car.r || 70);
-      const sweet = pw >= .8 && pw <= 1.55 ? .14 : pw < .8 ? -.1 + (pw - .5) * .3 : -(pw - 1.55) * .6;
-      const D18 = Math.hypot(34 - s.ball.x, GY - s.ball.y);
-      q = cl(.56 + (sk - 70) / 110 + sweet + rf(-.12, .12) + (D18 > 16 ? .07 : 0), .2, 1); /* uzaktan sert şut arada bir girsin */
-      if (fk) { oy = .4; ox = (s.ball.x < 34 ? 1 : -1) * rf(.35, .6); }
-      if (pen) q = cl(q + .05, .3, 1);
-    } else {
-      const sk = me ? st('pas') : (car.r || 70), risk = (ev.dang || []).reduce((m, d) => Math.max(m, d.p || 0), 0), L = plen(pd.P);
-      q = cl(.62 + (sk - 65) / 90 + rf(-.08, .08) - Math.max(0, pw - 1.6) * .3, .35, .95);
-      if (risk > .22 || L > 30 || fk) oy = .55;
-    }
-    flash(q > .85 ? '✨ MÜKEMMEL' : q > .62 ? '👍 İYİ VURUŞ' : q > .42 ? '🙂 İDARE EDER' : '😅 KÖTÜ VURUŞ');
-    if (me) M.my.tq = (M.my.tq || 0) + q;
-    s.pend = null; s.tp = null; s.msg = '';
-    return launchPath(pd.P, ev, q, oy, ox);
+  /* her vuruş vuruş ekranına gider (kısa pas dahil) */
+  if (typeof CAM44 !== 'undefined') CAM44.longTap = 0;
+
+  /* ---------- 1) sapan kontrolü: geriye çek, ok ileri uzar ---------- */
+  const GAIN = 1.15; window.NSS_PULL = GAIN;
+  const _mv18 = v5Move;
+  v5Move = function (px, py) {
+    const s = S, sk = s && s.stick; if (!sk || s.phase !== 'draw') return _mv18.apply(this, arguments);
+    const dx = px - sk.p0[0], dy = py - sk.p0[1];
+    sk.real = [px, py];
+    if (Math.hypot(dx, dy) < 12) return _mv18.call(this, sk.p0[0], sk.p0[1]);
+    return _mv18.call(this, sk.p0[0] - dx * GAIN, sk.p0[1] - dy * GAIN);
   };
-  /* tek satır açıklama */
+  const _up18 = v5Up;
+  v5Up = function () {
+    const s = S, sk = s && s.stick;
+    /* gerçek parmak hareketi küçükse dokunma sayılır (top sür) */
+    if (sk && sk.real && Math.hypot(sk.real[0] - sk.p0[0], sk.real[1] - sk.p0[1]) < 12) { sk.cur = sk.p0.slice(); sk.e = null; }
+    return _up18.apply(this, arguments);
+  };
+
+  /* ---------- 2) vuruş ekranı (NSS) ---------- */
+  const tpMode = () => { const s = S, tp = s.tp; if (tp.mode) return tp.mode;
+    tp.mode = s.type === 'pen' || (s.type === 'fk' && s.dead) ? 'still' : (s.head || (s.ball.z || 0) > .6 || Math.random() < .3) ? 'bounce' : 'roll';
+    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4; s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor, kaçırmadan vur!' : 'Top zıplıyor, doğru anda vur!'; try { drawUIControls(); } catch (e) { } return tp.mode; };
+  tpR = function () { return Math.min(CV.W * .17, CV.H * .13); };
+  tpBall = function (t) {
+    const s = S, tp = s.tp, W = CV.W, H = CV.H, R = tpR(), m = tpMode(), u = cl((t - tp.t0) / tp.dur, 0, 1.15), gy = H * .78;
+    if (m === 'still') return { x: W / 2, y: gy - R, u, rot: 0 };
+    if (m === 'roll') { const x0 = tp.dir > 0 ? R * .5 : W - R * .5, x1 = tp.dir > 0 ? W - R * .5 : R * .5; return { x: x0 + (x1 - x0) * Math.min(1, u), y: gy - R, u, rot: u * 9 * tp.dir }; }
+    /* zıplayan top: sönümlenen sekmeler, hafifçe kayar */
+    const k = Math.min(1, u) * 3.2, n = Math.floor(k), f = k - n, hgt = (H * .42) * Math.pow(.55, n) * 4 * f * (1 - f);
+    return { x: W * .5 + (Math.min(1, u) - .5) * W * .3 * tp.dir, y: gy - R - hgt, u, rot: u * 4 };
+  };
+  drawTap = function (x, W, H) {
+    const s = S, tp = s.tp; if (!tp) return; const b = tpBall(s.t), R = tpR(), gy = H * .78;
+    /* yakından çim */
+    const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#2f8f2a'); g.addColorStop(1, '#45b53b'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    for (let i = 0; i < 7; i++) { x.fillStyle = i % 2 ? 'rgba(255,255,255,.05)' : 'rgba(0,0,0,.04)'; x.fillRect(0, H * (i / 7), W, H / 7); }
+    x.fillStyle = 'rgba(255,255,255,.85)'; x.fillRect(0, gy + R * .25, W, 3);
+    /* gölge */
+    const hz = Math.max(0, gy - R - b.y), shs = Math.max(.35, 1 - hz / (H * .5));
+    x.fillStyle = `rgba(0,0,0,${.32 * shs})`; x.beginPath(); x.ellipse(b.x, gy + R * .05, R * .85 * shs, R * .2 * shs, 0, 0, 7); x.fill();
+    drawFancyBall(x, b.x, b.y, R, b.rot);
+    if (!tp.hit) { x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineWidth = 1; x.setLineDash([3, 4]); x.beginPath(); x.moveTo(b.x - R, b.y); x.lineTo(b.x + R, b.y); x.moveTo(b.x, b.y - R); x.lineTo(b.x, b.y + R); x.stroke(); x.setLineDash([]); }
+    if (tp.hit && tp.hit.x > -50) { const k = (s.t - tp.hit.t) / .55; x.fillStyle = '#ffe34d'; star(x, tp.hit.x, tp.hit.y, 9 + k * 24); x.fillStyle = '#fff'; star(x, tp.hit.x, tp.hit.y, 4 + k * 10); }
+    x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'top'; x.font = '800 20px "Barlow Condensed",sans-serif'; x.shadowColor = 'rgba(0,0,0,.45)'; x.shadowBlur = 4;
+    x.fillText(T(tp.k === 'shot' ? '⚽ TOPA VUR!' : '👟 TOPA VUR!'), W / 2, 12); x.shadowBlur = 0;
+    x.font = '600 12px "Barlow",sans-serif'; x.fillText(T('Ortası = güç · Altı = havalı · Yanı = falso'), W / 2, 38);
+    const wd = s.wind || 0; if (Math.abs(wd) > .05) x.fillText(`🌬️ ${wd > 0 ? '→' : '←'} ${Math.round(Math.abs(wd) * 10)}`, W / 2, 56);
+    if (!tp.hit && tpMode() === 'still') { const f = cl(1 - (s.t - tp.t0) / tp.dur, 0, 1); x.fillStyle = 'rgba(0,0,0,.3)'; rr(x, W * .25, H - 18, W * .5, 5, 3); x.fill(); x.fillStyle = '#ffe34d'; rr(x, W * .25, H - 18, W * .5 * f, 5, 3); x.fill(); }
+    x.textAlign = 'left';
+  };
+  const _tt18 = tapTick;
+  tapTick = function (dt) { const s = S, tp = s.tp; if (tp) tpMode(); return _tt18.apply(this, arguments); };
+
+  /* ---------- 3) açıklamalar ---------- */
   drawHint = function () {
     const s = S; if (!s) return '';
-    if (s.type === 'pen') return T('🎯 Penaltı: parmağını çek, okun ucunu kalenin köşesine götür, bırak.');
-    if (s.type === 'fk' && s.dead) return T('🎯 Serbest vuruş: kaleye doğru çek-bırak. Top barajın üstünden falsolu gider.');
-    return T('🏹 Çek-bırak: arkadaşına pas ya da kaleye şut · 👆 Dokun: top sür');
+    if (s.type === 'pen') return T('🎯 Penaltı: topa dokun, GERİYE çek (ok kaleye uzanır), bırak. Sonra topa vur.');
+    if (s.type === 'fk' && s.dead) return T('🎯 Serbest vuruş: topa dokun, GERİYE çek, bırak. Sonra topa vur: altı havalı, yanı falso.');
+    return T('🏹 Topa dokun ve GERİYE çek, bırak: pas ya da şut · 👆 Kısa dokun: top sür');
   };
-  /* alttaki kural çipleri kalkar */
   const _ctl18 = ctlHTML;
   ctlHTML = function () { return String(_ctl18.apply(this, arguments)).replace(/<div class="v5leg">[\s\S]*?<\/div>/, ''); };
-  /* ilk maç ipuçları sadeleşir */
   if (typeof TUTM !== 'undefined' && Array.isArray(TUTM)) TUTM.splice(0, TUTM.length,
-    '🏹 Parmağını sahaya koy, ÇEK ve BIRAK: okun ucu topun gideceği yer.',
-    '👟 Ok arkadaşında biterse pas · ⚽ kaleye uzanırsa şut.',
-    '📏 Az çek = yumuşak · çok çek = sert (ok kırmızıysa fazla sert).',
-    '👆 Top sürmek için boş alana DOKUN.');
+    '🏹 Topa dokun ve parmağını GERİYE çek (sapan gibi): ok topun gideceği yeri gösterir.',
+    '📏 Az çek = yumuşak · çok çek = sert. Ok arkadaşta biterse pas, kalede biterse şut.',
+    '⚽ Bırakınca top yakından görünür: TOPA VUR. Ortası = güç, altı = havalı, yanı = falso.',
+    '👆 Top sürmek için kısa DOKUN.');
 
-  /* ---- akış ve his ---- */
+  /* ---------- 4) zorluk ayarı ---------- */
+  if (typeof SET_DEF !== 'undefined') SET_DEF.dmode = 0;
+  const _mk18 = mkScene;
+  mkScene = function () {
+    const r = _mk18.apply(this, arguments), s = S;
+    try { if (s) { const dm = +setOf('dmode') || 0; if (dm > 0) s.df = dm; else { const diff = (M.T.th.s || 70) - (M.T.us.s || 70); s.df = cl(1 + diff / 24, .78, 1.6); } } } catch (e) { }
+    return r;
+  };
+  const _so18 = setOpen;
+  setOpen = function () {
+    const r = _so18.apply(this, arguments), el = document.getElementById('setp'); if (!el) return r;
+    const row = [...el.querySelectorAll('.setr')].find(n => /Zorluk|Difficulty/.test(n.textContent)); if (!row) return r;
+    const v = +setOf('dmode') || 0, opts = [{ v: 0, l: T('Takım gücüne göre') }, { v: .82, l: T('Kolay') }, { v: 1, l: T('Normal') }, { v: 1.25, l: T('Zor') }];
+    row.style.opacity = 1; row.style.flexWrap = 'wrap';
+    row.innerHTML = `<span class="seti">🎯</span><span class="setn"><b>${T('Zorluk')}</b><small>${T(v ? 'Sabit zorluk: rakibin gücü fark etmez' : 'Rakip takım ne kadar güçlüyse maç o kadar zor')}</small></span><span class="langs" style="flex-wrap:wrap;width:100%;margin-top:6px">${opts.map(o => `<button class="chip ${Math.abs(v - o.v) < .001 ? 'on' : ''}" onclick="setPut('dmode',${o.v});setOpen()">${o.l}</button>`).join('')}</span>`;
+    return r;
+  };
+
+  /* ---------- 5) akış ---------- */
   const _st18 = step;
   step = function (dt) {
-    const s = S;
-    /* şut kaleye yaklaşırken kısa ağır çekim (gol anının heyecanı; sonucu değiştirmez) */
-    if (s && s.phase === 'run' && s.run && s.run.k === 'shot' && !(s.rp && s.rp.t >= 0)) { const dg = GY - s.ball.y; if (dg < 6 && dg > -1.5) dt *= .5; }
-    const zb = s && s.ball ? (s.ball.z || 0) : 0;
+    const s = S, zb = s && s.ball ? (s.ball.z || 0) : 0;
     const r = _st18.call(this, dt), s2 = S;
     if (s2 && s2 === s && s2.ball) {
-      /* havadan gelen top yere değince iki kez seker (görsel) */
       const z = s2.ball.z || 0; if (zb > .9 && z < .05) s2.ball.hop = { t: s2.t, h: Math.min(1.1, zb * .35 + .25) };
-      /* pas hedefte duruyorsa top alıcıya doğru yuvarlanır, yerde ölü beklemez */
       if (s2.phase === 'anim' && s2.run && s2.run.waited && s2.run.to) { const b = s2.ball, to = s2.run.to, dx = to.x - b.x, dy = to.y - b.y, L = Math.hypot(dx, dy); if (L > .7) { const k = Math.min(L - .7, 2.6 * dt); b.x += dx / L * k; b.y += dy / L * k; b.rot = (b.rot || 0) + k * 2; } }
     }
     return r;
@@ -15622,31 +15686,6 @@ const BIGFLASH16 = /GOL|KURTAR|ÇELDİ|YAKALADI|DİREK|AUT|KESİLDİ|BARAJ|OFSAY
     const u = (s.t - h.t) / .7; if (u > 1 || u < 0) { B.hop = null; return _db18.apply(this, arguments); }
     const z0 = B.z; B.z = (z0 || 0) + h.h * (u < .6 ? Math.sin(u / .6 * Math.PI) : .35 * Math.sin((u - .6) / .4 * Math.PI));
     try { return _db18.apply(this, arguments); } finally { B.z = z0; }
-  };
-}
-
-/* şut okunda "gol şansı": mesafe, köşe/orta ve güce göre (yaklaşık; testlerden ölçülen oranlar) */
-function shotChance18(e, pw) {
-  const s = S, c = s.car || s.me, D = Math.hypot(34 - c.x, GY - c.y), ax = Math.abs((e.tip ? e.tip.x : 34) - 34);
-  const tbl = [[8, .82], [12, .74], [16, .42], [20, .22], [26, .15], [34, .06]];
-  let b = .04; for (let i = 0; i < tbl.length; i++) { if (D <= tbl[i][0]) { const p = tbl[i - 1] || [0, .85]; b = p[1] + (tbl[i][1] - p[1]) * (D - p[0]) / (tbl[i][0] - p[0]); break; } }
-  const aim = ax > 3.75 ? .1 : ax > 2.1 ? 1 : ax > 1.4 ? .72 : .42, pwF = pw > 1.55 ? .6 : pw < .7 ? .7 : 1, ang = Math.abs(c.x - 34) > 16 ? .7 : 1;
-  const p = b * aim * pwF * ang;
-  if (ax > 3.75) return ['DIŞARI GİDER', '#ff8a80'];
-  return p > .5 ? ['GOL ŞANSI YÜKSEK', '#7cfc8a'] : p > .22 ? ['GOL ŞANSI ORTA', '#ffe34d'] : ['GOL ŞANSI DÜŞÜK', '#ff8a80'];
-}
-{
-  /* takım arkadaşlarının adı ayaklarının altında (NSS gibi; kime pas vereceğin belli olsun) */
-  const _ds18 = drawScene;
-  drawScene = function () {
-    const r = _ds18.apply(this, arguments), s = S, cv = $('cv'), x = cv && cv.getContext('2d'), W = CV.W, H = CV.H;
-    if (x && s && s.mode === 'atk' && (s.phase === 'draw') && !s.cel && !(s.rp && s.rp.t >= 0)) {
-      x.save(); const dp = CV.dpr || (cv.width / W) || 1; x.setTransform(dp, 0, 0, dp, 0, 0); x.font = '700 10px "Barlow Condensed",sans-serif'; x.textAlign = 'center'; x.textBaseline = 'top';
-      s.P.forEach(p => { if (p.side !== 'us' || p.gk || p === s.car || p.me || !p.n) return; const v = P3(p.x, p.y, 0); if (v.X < -20 || v.X > W + 20 || v.Y < 0 || v.Y > H) return;
-        const t = short(p.n), tw = x.measureText(t).width + 8; x.fillStyle = 'rgba(0,0,0,.45)'; rr(x, v.X - tw / 2, v.Y + 7, tw, 13, 6); x.fill(); x.fillStyle = '#fff'; x.fillText(t, v.X, v.Y + 8.5); });
-      x.restore();
-    }
-    return r;
   };
 }
 

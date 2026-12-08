@@ -29,17 +29,18 @@ DRIVE = """(rnd)=>{ const s=S; if(!s) return {ph:'none'};
    let T=null, Lw=0;
    const head = s.head || s.type==='pen' || (s.type==='fk'&&s.dead);
    const p0=[W/2,H*.6];
+   const mvP=(q)=>{ const g=window.NSS_PULL; if(g) v5Move(p0[0]-(q[0]-p0[0])/g, p0[1]-(q[1]-p0[1])/g); else v5Move(q[0],q[1]); };
    const tip=(T,Lw)=>{ const ux=T.x-car.x, uy=T.y-car.y, L=Math.hypot(ux,uy)||1, Lpx=Lw*sc/2.1; return [p0[0]+ux/L*Lpx, p0[1]-uy/L*Lpx]; };
    const risk=e=>1-(e.dang||[]).reduce((m,d)=>m*(1-d.p),1);
    let best=null;
    if(D<24 || head){ const side = rnd<.5?-1:1; T={x:34+side*(rnd<.8?2.4:0.5), y:GY}; Lw=Math.min(46, D*(0.75+rnd*.4)); r.act='shot'; best={p1:tip(T,Lw)}; }
    else { v5Down(p0[0],p0[1]); const cands=s.P.filter(p=>p.side==='us'&&p!==car&&!p.gk).map(p=>({T:{x:p.x,y:p.y+1.5}, Lw:Math.hypot(p.x-car.x,p.y-car.y)*1.05, prog:p.y-car.y, k:'pass'}));
      for(const a of [-1,0,1]) cands.push({T:{x:car.x+a*5,y:car.y+8}, Lw:9, prog:6, k:'drib'});
-     for(const c of cands){ const p1=tip(c.T,c.Lw); v5Move(p1[0],p1[1]); const e=s.stick&&s.stick.e; if(!e||e.k==='none'||e.off) continue; const rk=risk(e); const sc2=(c.prog+8)*(1-rk)*(1-rk)+(rnd-.5)*3; if(!best||sc2>best.sc){ best={p1, sc:sc2, k:e.k, rk:Math.round(rk*100)}; } }
+     for(const c of cands){ const p1=tip(c.T,c.Lw); mvP(p1); const e=s.stick&&s.stick.e; if(!e||e.k==='none'||e.off) continue; const rk=risk(e); const sc2=(c.prog+8)*(1-rk)*(1-rk)+(rnd-.5)*3; if(!best||sc2>best.sc){ best={p1, sc:sc2, k:e.k, rk:Math.round(rk*100)}; } }
      r.act=best?('pick-'+best.k+'@'+best.rk):'none'; }
    if(!best){ try{ v5Up(); }catch(e){} return r; }
    const p1=best.p1;
-   if(!s.stick) v5Down(p0[0],p0[1]); v5Move(p1[0],p1[1]); const e=s.stick&&s.stick.e; r.eval=e?e.k:null; v5Up(); r.after=S&&S.phase;
+   if(!s.stick) v5Down(p0[0],p0[1]); mvP(p1); const e=s.stick&&s.stick.e; r.eval=e?e.k:null; v5Up(); r.after=S&&S.phase;
  }
  else if(s.phase==='tap' && s.tp && !s.tp.hit){ const b=tpBall(s.t); if(b.u>0.35+rnd*0.3){ const R=tpR(); tapBall(b.x+(rnd-.5)*R*0.9, b.y+(rnd-.5)*R*0.9); r.act='tap'; } }
  else if(s.phase==='icpt' && s.ic){ const ic=s.ic; const tx=ic.to?ic.to.x:s.ball.x, ty=ic.to?ic.to.y:s.ball.y; const fx=ic.from?ic.from.x:s.ball.x, fy=ic.from?ic.from.y:s.ball.y; const mx=fx+(tx-fx)*(0.45+rnd*.3), my=fy+(ty-fy)*(0.45+rnd*.3); const P=P3(mx,my,0); icptAim(P.X, P.Y); r.act='icpt'; }
