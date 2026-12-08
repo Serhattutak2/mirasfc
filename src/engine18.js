@@ -42,11 +42,21 @@
   /* ---------- 2) vuruş ekranı (NSS) ---------- */
   const tpMode = () => { const s = S, tp = s.tp; if (tp.mode) return tp.mode;
     tp.mode = s.type === 'pen' || (s.type === 'fk' && s.dead) ? 'still' : (s.head || (s.ball.z || 0) > .6 || Math.random() < .3) ? 'bounce' : 'roll';
-    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4 * tpSkill() / Math.pow(s.df || 1, .5); s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor, kaçırmadan vur!' : 'Top zıplıyor, doğru anda vur!'; try { drawUIControls(); } catch (e) { } return tp.mode; };
+    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4 * tpSkill() * tpMods().d / Math.pow(s.df || 1, .5); s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor, kaçırmadan vur!' : 'Top zıplıyor, doğru anda vur!'; try { drawUIControls(); } catch (e) { } return tp.mode; };
   /* oyuncunun yeteneği vuruş ekranını etkiler (NSS'deki gibi): iyi şutçuda/pasörde top
      daha büyük görünür ve daha yavaş geçer; zayıf oyuncuda küçük ve hızlı */
-  const tpSkill = () => { const s = S, tp = s && s.tp, me = s && (s.car === s.me || !s.car); if (!tp) return 1; const sk = me ? st(tp.k === 'shot' ? 'sut' : 'pas') : ((s.car && s.car.r) || 70); return cl(1 + (sk - 70) / 110, .78, 1.25); };
-  tpR = function () { return Math.min(CV.W * .17, CV.H * .13) * (.88 + (tpSkill() - 1) * .6 + .12); };
+  const tpSkill = () => { const s = S, tp = s && s.tp, me = s && (s.car === s.me || !s.car); if (!tp) return 1; const sk = me ? st(s.head ? 'fiz' : tp.k === 'shot' ? 'sut' : 'pas') : ((s.car && s.car.r) || 70); return cl(1 + (sk - 70) / 110, .78, 1.25); };
+  /* yorgunluk, form ve zemin de vuruş ekranını etkiler (NSS'deki enerji/özgüven gibi) */
+  const tpMods = () => {
+    const s = S, tp = s && s.tp; if (!tp) return { d: 1, r: 1, tags: [] }; if (tp.mods) return tp.mods;
+    const me = s.car === s.me || !s.car, fat = me && s.fat ? cl(s.fat.us || 0, 0, 1) : 0, md = me && typeof mood === 'function' ? cl(mood(), -.15, .15) : 0, wx = String(s.wx || '');
+    let d = 1 - fat * .35, r = 1 - fat * .15; const tags = [];
+    if (fat > .35) tags.push(T('🔋 Yorgunsun: top hızlı geçer'));
+    d *= 1 + md * 1.6; r *= 1 + md * 1.2; if (md > .05) tags.push(T('💪 Formdasın')); else if (md < -.05) tags.push(T('😟 Özgüvenin düşük'));
+    if (/yagmur/.test(wx)) { d *= .85; tags.push(T('🌧️ Islak zemin: top kayar')); } else if (/kar/.test(wx)) { d *= 1.08; r *= .94; tags.push(T('❄️ Karlı zemin')); }
+    return (tp.mods = { d: cl(d, .6, 1.3), r: cl(r, .8, 1.2), tags });
+  };
+  tpR = function () { return Math.min(CV.W * .17, CV.H * .13) * (.88 + (tpSkill() - 1) * .6 + .12) * tpMods().r; };
   tpBall = function (t) {
     const s = S, tp = s.tp, W = CV.W, H = CV.H, R = tpR(), m = tpMode(), u = cl((t - tp.t0) / tp.dur, 0, 1.15), gy = H * .78;
     if (m === 'still') return { x: W / 2, y: gy - R, u, rot: 0 };
@@ -70,7 +80,7 @@
     x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'top'; x.font = '800 20px "Barlow Condensed",sans-serif'; x.shadowColor = 'rgba(0,0,0,.45)'; x.shadowBlur = 4;
     x.fillText(T(tp.k === 'shot' ? '⚽ TOPA VUR!' : '👟 TOPA VUR!'), W / 2, 12); x.shadowBlur = 0;
     x.font = '600 12px "Barlow",sans-serif'; x.fillText(T('Ortası = güç · Altı = havalı · Yanı = falso'), W / 2, 38);
-    const wd = s.wind || 0; if (Math.abs(wd) > .05) x.fillText(`🌬️ ${wd > 0 ? '→' : '←'} ${Math.round(Math.abs(wd) * 10)}`, W / 2, 56);
+    const wd = s.wind || 0, tg = tpMods().tags.slice(); if (Math.abs(wd) > .05) tg.unshift(`🌬️ ${wd > 0 ? '→' : '←'} ${Math.round(Math.abs(wd) * 10)}`); if (tg.length) { x.font = '700 12px "Barlow Condensed",sans-serif'; x.fillText(tg.join('  ·  '), W / 2, 84); }
     if (!tp.hit && tpMode() === 'still') { const f = cl(1 - (s.t - tp.t0) / tp.dur, 0, 1); x.fillStyle = 'rgba(0,0,0,.3)'; rr(x, W * .25, H - 18, W * .5, 5, 3); x.fill(); x.fillStyle = '#ffe34d'; rr(x, W * .25, H - 18, W * .5 * f, 5, 3); x.fill(); }
     x.textAlign = 'left';
   };

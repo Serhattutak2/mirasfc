@@ -4735,5 +4735,10 @@ const EN_DICT = {
 "Rakip takım ne kadar güçlüyse maç o kadar zor": "The stronger the opponent, the harder the match",
 "Top yerinde. Acele etme, iyi yerinden vur.": "The ball is still. Take your time and strike it well.",
 "Top yuvarlanıyor, kaçırmadan vur!": "The ball is rolling, strike it before it's gone!",
-"Top zıplıyor, doğru anda vur!": "The ball is bouncing, strike it at the right moment!"
+"Top zıplıyor, doğru anda vur!": "The ball is bouncing, strike it at the right moment!",
+"🔋 Yorgunsun: top hızlı geçer": "🔋 You're tired: the ball moves fast",
+"💪 Formdasın": "💪 You're in form",
+"😟 Özgüvenin düşük": "😟 Low confidence",
+"🌧️ Islak zemin: top kayar": "🌧️ Wet pitch: the ball skids",
+"❄️ Karlı zemin": "❄️ Snowy pitch"
 };
