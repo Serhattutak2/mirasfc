@@ -1,4 +1,4 @@
-/* Build: 2026-12-08 v5.0 test — 3B maç görüntüsü (engine17: Three.js stadyum, animasyonlu oyuncular, otomatik kadraj kamera); TestFlight yüklemesi YOK */
+/* Build: 2026-12-08 v5.1 test — 3B: yuvarlak hatlı detaylı oyuncular (yüz, saç stilleri, eldiven, çorap bandı), hakem + yan hakem, köşe bayrakları, yedek kulübesi, çim dokusu, top izi, şutta ağır çekim, pas hedefte top alıcıya yuvarlanır; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla

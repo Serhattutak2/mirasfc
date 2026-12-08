@@ -108,7 +108,7 @@ if (R3.ok) {
 
   function build() {
     REN = new TH.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' });
-    REN.outputEncoding = TH.sRGBEncoding; REN.toneMapping = TH.ACESFilmicToneMapping; REN.toneMappingExposure = 1.05;
+    REN.outputEncoding = TH.sRGBEncoding; REN.toneMapping = TH.NoToneMapping;
     REN.shadowMap.enabled = true; REN.shadowMap.type = TH.PCFSoftShadowMap;
     REN.domElement.id = 'cv3'; REN.domElement.style.cssText = 'position:absolute;left:0;top:0;display:block;pointer-events:none;border-radius:inherit';
     SCN = new TH.Scene(); SCN.fog = new TH.Fog(0xdfeaf2, 95, 210);
@@ -124,6 +124,20 @@ if (R3.ok) {
     const outer = new TH.Mesh(new TH.PlaneGeometry(240, 300), mat('#2c6a26')); outer.rotation.x = -Math.PI / 2; outer.position.set(34, -.02, -52.5); outer.receiveShadow = true; SCN.add(outer);
     PITCHMAT = new TH.MeshLambertMaterial({ map: pitchTexture('klasik') }); pitchKey = 'klasik';
     const pitch = new TH.Mesh(new TH.PlaneGeometry(84, 121), PITCHMAT); pitch.rotation.x = -Math.PI / 2; pitch.position.set(34, 0, -52.5); pitch.receiveShadow = true; SCN.add(pitch);
+    /* çim ayrıntısı: yakından bakınca düz boya gibi görünmesin */
+    { const c = mkCanvas(256, 256), x = c.getContext('2d'); x.fillStyle = '#ffffff'; x.fillRect(0, 0, 256, 256);
+      for (let i = 0; i < 9000; i++) { const v = 200 + Math.random() * 55 | 0; x.fillStyle = `rgb(${v},${v},${v})`; x.fillRect(Math.random() * 256, Math.random() * 256, 1, 2 + Math.random() * 3); }
+      const t = new TH.CanvasTexture(c); t.wrapS = t.wrapT = TH.RepeatWrapping; t.repeat.set(84 / 2.2, 121 / 2.2); t.anisotropy = 8;
+      const dm = new TH.MeshBasicMaterial({ map: t, transparent: true, blending: TH.MultiplyBlending, premultipliedAlpha: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1 });
+      const det = new TH.Mesh(new TH.PlaneGeometry(84, 121), dm); det.rotation.x = -Math.PI / 2; det.position.set(34, .005, -52.5); det.renderOrder = 1; SCN.add(det); }
+    /* köşe bayrakları */
+    MAT.cflag = new TH.MeshLambertMaterial({ color: '#ffd400', side: TH.DoubleSide }); R3.cflags = [];
+    [[0, 0], [68, 0], [0, 105], [68, 105]].forEach(([fx, fy]) => { const g = new TH.Group(); g.position.set(fx, 0, -fy); const pole = new TH.Mesh(new TH.CylinderGeometry(.02, .02, 1.5, 6), mat('#f2f2f2')); pole.position.y = .75; pole.castShadow = true; g.add(pole);
+      const cl2 = new TH.Mesh(new TH.PlaneGeometry(.45, .32, 4, 1), MAT.cflag); cl2.geometry.translate(.225, 0, 0); cl2.position.y = 1.32; g.add(cl2); R3.cflags.push(cl2); SCN.add(g); });
+    /* yedek kulübeleri */
+    [44, 61].forEach(by => { const g = new TH.Group(); const roof = new TH.Mesh(new TH.BoxGeometry(1.6, .08, 5), new TH.MeshLambertMaterial({ color: '#9fc7e6', transparent: true, opacity: .55 })); roof.position.set(0, 2.2, 0); g.add(roof);
+      const back = new TH.Mesh(new TH.BoxGeometry(.1, 2.2, 5), mat('#2b3340')); back.position.set(-.8, 1.1, 0); g.add(back); const bench = new TH.Mesh(new TH.BoxGeometry(.6, .45, 4.6), mat('#c62828')); bench.position.set(-.45, .23, 0); g.add(bench);
+      g.position.set(-6.2, 0, -by); SCN.add(g); });
     /* kaleler */
     const netM = new TH.MeshLambertMaterial({ map: netTexture(), transparent: true, side: TH.DoubleSide, depthWrite: false, alphaTest: .05 });
     const postM = new TH.MeshLambertMaterial({ color: '#ffffff', emissive: '#333333' });
@@ -163,22 +177,51 @@ if (R3.ok) {
     const sh = mkCanvas(64, 64), sx = sh.getContext('2d'), sg = sx.createRadialGradient(32, 32, 0, 32, 32, 32); sg.addColorStop(0, 'rgba(0,0,0,.55)'); sg.addColorStop(1, 'rgba(0,0,0,0)'); sx.fillStyle = sg; sx.fillRect(0, 0, 64, 64);
     MAT.blob = new TH.MeshBasicMaterial({ map: new TH.CanvasTexture(sh), transparent: true, depthWrite: false });
     BALLSH = new TH.Mesh(new TH.PlaneGeometry(1, 1), MAT.blob); BALLSH.rotation.x = -Math.PI / 2; SCN.add(BALLSH);
+    R3.trail = []; for (let i = 0; i < 14; i++) { const m = new TH.Mesh(new TH.SphereGeometry(BALL_R * (1 - i / 18), 8, 6), new TH.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0, depthWrite: false })); SCN.add(m); R3.trail.push(m); }
+    R3.hist = [];
     RINGME = new TH.Mesh(new TH.RingGeometry(.55, .7, 32), new TH.MeshBasicMaterial({ color: '#ffe34d', transparent: true, opacity: .9, depthWrite: false })); RINGME.rotation.x = -Math.PI / 2; SCN.add(RINGME);
     /* oyuncu geometrileri (paylaşılan) */
-    GEO.thigh = new TH.BoxGeometry(.15, .42, .16); GEO.thigh.translate(0, -.21, 0);
-    GEO.shin = new TH.BoxGeometry(.12, .42, .13); GEO.shin.translate(0, -.21, 0);
-    GEO.boot = new TH.BoxGeometry(.13, .09, .27); GEO.boot.translate(0, -.045, .06);
-    GEO.shorts = new TH.BoxGeometry(.4, .25, .25);
-    GEO.torso = new TH.BoxGeometry(.44, .54, .25);
-    GEO.uarm = new TH.BoxGeometry(.12, .3, .13); GEO.uarm.translate(0, -.15, 0);
-    GEO.farm = new TH.BoxGeometry(.095, .29, .1); GEO.farm.translate(0, -.145, 0);
-    GEO.head = new TH.SphereGeometry(.12, 14, 10);
-    GEO.hair = new TH.SphereGeometry(.127, 14, 8, 0, Math.PI * 2, 0, Math.PI * .52);
-    GEO.neck = new TH.CylinderGeometry(.05, .055, .1, 8);
-    GEO.collar = new TH.BoxGeometry(.2, .04, .2);
+    const cap = (r, len, ty, seg) => { const g = new TH.CapsuleGeometry(r, len, 3, seg || 8); g.translate(0, ty, 0); return g; };
+    GEO.thigh = cap(.078, .28, -.2); GEO.knee = new TH.SphereGeometry(.062, 8, 6);
+    GEO.shin = cap(.06, .3, -.2); GEO.sockTop = new TH.CylinderGeometry(.066, .066, .045, 10); GEO.sockTop.translate(0, -.075, 0);
+    GEO.boot = new TH.CapsuleGeometry(.055, .15, 3, 8); GEO.boot.rotateX(Math.PI / 2); GEO.boot.scale(1, .75, 1); GEO.boot.translate(0, -.035, .055);
+    GEO.shorts = new TH.CylinderGeometry(.2, .225, .26, 12); GEO.shorts.scale(1, 1, .68);
+    GEO.torso = new TH.CylinderGeometry(.235, .185, .54, 14); GEO.torso.scale(1, 1, .6);
+    GEO.shoulder = new TH.SphereGeometry(.085, 10, 8);
+    GEO.sleeve = cap(.068, .1, -.07);
+    GEO.uarm = cap(.05, .18, -.18);
+    GEO.farm = cap(.044, .2, -.13);
+    GEO.hand = new TH.SphereGeometry(.05, 8, 6); GEO.glove = new TH.SphereGeometry(.07, 8, 6);
+    GEO.head = new TH.SphereGeometry(.115, 16, 12); GEO.head.scale(1, 1.13, 1.06);
+    GEO.ear = new TH.SphereGeometry(.025, 6, 5); GEO.eye = new TH.SphereGeometry(.014, 6, 5); GEO.nose = new TH.ConeGeometry(.018, .04, 5); GEO.nose.rotateX(Math.PI / 2);
+    GEO.brow = new TH.BoxGeometry(.04, .01, .01);
+    GEO.hairShort = new TH.SphereGeometry(.122, 14, 8, 0, Math.PI * 2, 0, Math.PI * .5); GEO.hairShort.scale(1, 1.15, 1.08);
+    GEO.hairBuzz = new TH.SphereGeometry(.118, 14, 8, 0, Math.PI * 2, 0, Math.PI * .44); GEO.hairBuzz.scale(1, 1.14, 1.07);
+    GEO.hairLong = new TH.BoxGeometry(.2, .16, .07);
+    GEO.curl = new TH.SphereGeometry(.045, 6, 5);
+    GEO.neck = new TH.CylinderGeometry(.052, .058, .12, 10);
+    GEO.collar = new TH.TorusGeometry(.075, .02, 6, 14); GEO.collar.rotateX(Math.PI / 2);
     GEO.num = new TH.PlaneGeometry(.24, .24);
+    GEO.flagPole = new TH.CylinderGeometry(.012, .012, .55, 5); GEO.flagPole.translate(0, .2, 0);
+    GEO.flagCloth = new TH.PlaneGeometry(.28, .2); GEO.flagCloth.translate(.14, .38, 0);
     GEO.blob = new TH.PlaneGeometry(1.1, 1.1);
     R3.ready = true;
+  }
+  /* hakemler: oyunu etkilemez, sahneye gerçekçilik katar */
+  let REF = null, AR1 = null;
+  function refs(s, dt) {
+    if (!REF) { const mk = (c) => { const p = { x: 34, y: 60, c, skin: '#d9a77e', n: 'hakem' + c[1], side: 'ref' }; const m = makePlayer(p); m.p = p; return m; }; REF = mk(['#111111', '#ffd400']); AR1 = mk(['#111111', '#ffd400']);
+      const fl = new TH.Group(); fl.add(new TH.Mesh(GEO.flagPole, mat('#dddddd'))); const cloth = new TH.Mesh(GEO.flagCloth, new TH.MeshLambertMaterial({ color: '#ff3b30', side: TH.DoubleSide })); fl.add(cloth); fl.position.y = -.25; fl.rotation.x = -Math.PI / 2; AR1.AR.el.add(fl); AR1.flag = fl; }
+    const B = s.ball, show = !s.cel && !(s.type === 'pen') && !(s.type === 'fk' && s.dead);
+    REF.root.visible = AR1.root.visible = show; if (!show) return;
+    const mv = (m, tx, ty, vmax) => { const p = m.p, dx = tx - p.x, dy = ty - p.y, L = Math.hypot(dx, dy); if (L > .3) { const st = Math.min(L, vmax * dt); p.x += dx / L * st; p.y += dy / L * st; } };
+    const side = B.x < 34 ? 1 : -1;
+    if (CS.S !== REF.sc) { REF.sc = CS.S; REF.p.x = B.x + side * 11; REF.p.y = B.y - 9; AR1.p.y = B.y; REF.lx = REF.p.x; REF.ly = REF.p.y; }
+    mv(REF, cl(B.x + side * 11, 4, 64), cl(B.y - 9, 4, 101), 6.5);
+    let ol = typeof offLine === 'function' ? offLine() : B.y; if (!(ol < 104)) ol = B.y; AR1.p.x = 68.7; mv(AR1, 68.7, cl(Math.max(ol, B.y * .5 + 26), 53, 104), 7.5);
+    const fake = { ball: B, car: null, mode: 'x', t: s.t, cel: null };
+    animPlayer(REF.p, REF, dt, fake); animPlayer(AR1.p, AR1, dt, fake);
+    if (AR1.flag) { AR1.AR.sh.rotation.x = -.2; AR1.AR.el.rotation.x = -.3; }
   }
 
   /* ---------- oyuncu modeli ---------- */
@@ -188,17 +231,28 @@ if (R3.ok) {
     const hs = hashS((p.n || '') + (p.num || '') + (p.side || '')), hair = HAIR[hs % HAIR.length], boot = BOOT[(hs >> 3) % BOOT.length];
     const mShirt = mat(shirt), mSkin = mat(skin), mSh = mat(shorts), mSock = mat(sock), mBoot = mat(boot), mHair = mat(hair), mTrim = mat(trim), mGlove = mat('#e9f25a');
     const root = new TH.Group(), body = new TH.Group(); root.add(body);
-    const add = (g, geo, m, x, y, z) => { const o = new TH.Mesh(geo, m); o.position.set(x || 0, y || 0, z || 0); o.castShadow = true; g.add(o); return o; };
-    const leg = side => { const hip = new TH.Group(); hip.position.set(side * .1, .9, 0); body.add(hip); add(hip, GEO.thigh, mSkin); const knee = new TH.Group(); knee.position.y = -.42; hip.add(knee); add(knee, GEO.shin, mSock); const foot = add(knee, GEO.boot, mBoot, 0, -.4, 0); return { hip, knee, foot }; };
+    const add = (g, geo, m, x, y, z, noSh) => { const o = new TH.Mesh(geo, m); o.position.set(x || 0, y || 0, z || 0); o.castShadow = !noSh; g.add(o); return o; };
+    const leg = side => { const hip = new TH.Group(); hip.position.set(side * .1, .9, 0); body.add(hip); add(hip, GEO.thigh, mSkin);
+      const knee = new TH.Group(); knee.position.y = -.42; hip.add(knee); add(knee, GEO.knee, mSkin, 0, 0, .01, 1); add(knee, GEO.shin, mSock); add(knee, GEO.sockTop, mTrim, 0, 0, 0, 1); const foot = add(knee, GEO.boot, mBoot, 0, -.4, 0); return { hip, knee, foot }; };
     const L = leg(-1), Rr = leg(1);
     add(body, GEO.shorts, mSh, 0, .9, 0);
     const chest = new TH.Group(); chest.position.y = 1.02; body.add(chest);
-    add(chest, GEO.torso, mShirt, 0, .27, 0); add(chest, GEO.collar, mTrim, 0, .55, 0);
-    add(chest, GEO.neck, mSkin, 0, .6, 0);
-    const head = new TH.Group(); head.position.y = .76; chest.add(head); add(head, GEO.head, mSkin); add(head, GEO.hair, mHair, 0, .015, -.008);
-    const arm = side => { const sh = new TH.Group(); sh.position.set(side * .29, .5, 0); chest.add(sh); add(sh, GEO.uarm, mShirt); const el = new TH.Group(); el.position.y = -.3; sh.add(el); add(el, GEO.farm, gk ? mGlove : mSkin); return { sh, el }; };
+    add(chest, GEO.torso, mShirt, 0, .27, 0); add(chest, GEO.collar, mTrim, 0, .55, 0, 1);
+    add(chest, GEO.neck, mSkin, 0, .6, 0, 1);
+    const head = new TH.Group(); head.position.y = .77; chest.add(head); add(head, GEO.head, mSkin);
+    [-1, 1].forEach(sd => { add(head, GEO.ear, mSkin, sd * .112, 0, 0, 1); add(head, GEO.eye, MAT.eye || (MAT.eye = new TH.MeshBasicMaterial({ color: '#1a1a1a' })), sd * .04, .02, .108, 1); add(head, GEO.brow, mHair, sd * .042, .05, .108, 1); });
+    add(head, GEO.nose, mSkin, 0, -.005, .12, 1);
+    const hst = (hs >> 5) % 6;
+    if (hst === 0 || hst === 4) add(head, GEO.hairShort, mHair, 0, .012, -.006, 1);
+    else if (hst === 1) add(head, GEO.hairBuzz, mHair, 0, .01, -.004, 1);
+    else if (hst === 2) { add(head, GEO.hairShort, mHair, 0, .012, -.006, 1); add(head, GEO.hairLong, mHair, 0, -.06, -.085, 1); }
+    else if (hst === 3) { add(head, GEO.hairShort, mHair, 0, .012, -.006, 1); for (let k = 0; k < 7; k++) { const a = k / 7 * Math.PI * 2; add(head, GEO.curl, mHair, Math.cos(a) * .075, .1 + (k % 2) * .02, Math.sin(a) * .07 - .01, 1); } }
+    /* hst 5: kel */
+    const arm = side => { const sh = new TH.Group(); sh.position.set(side * .27, .47, 0); chest.add(sh); add(sh, GEO.shoulder, mShirt, 0, 0, 0, 1); add(sh, gk ? GEO.uarm : GEO.sleeve, mShirt); if (!gk) add(sh, GEO.uarm, mSkin, 0, -.02, 0);
+      const el = new TH.Group(); el.position.y = -.31; sh.add(el); add(el, GEO.farm, gk ? mShirt : mSkin); add(el, gk ? GEO.glove : GEO.hand, gk ? mGlove : mSkin, 0, -.27, 0, 1); return { sh, el }; };
     const AL = arm(-1), AR = arm(1);
-    if (p.num) { const n = new TH.Mesh(GEO.num, numTexture(p.num, lumC(shirt) > 150 ? '#111111' : '#ffffff')); n.position.set(0, .3, -.128); n.rotation.y = Math.PI; chest.add(n); }
+    if (p.num) { const n = new TH.Mesh(GEO.num, numTexture(p.num, lumC(shirt) > 150 ? '#111111' : '#ffffff')); n.position.set(0, .3, -.134); n.rotation.y = Math.PI; chest.add(n);
+      const n2 = new TH.Mesh(GEO.num, n.material); n2.scale.setScalar(.45); n2.position.set(.1, .4, .128); chest.add(n2); }
     const blob = new TH.Mesh(GEO.blob, MAT.blob); blob.rotation.x = -Math.PI / 2; blob.position.y = .015; root.add(blob);
     root.scale.setScalar(PSCALE);
     SCN.add(root);
@@ -309,7 +363,7 @@ if (R3.ok) {
     const night = kind === 'gece', rain = /yag|yağ|rain/.test(String(s.wx || ''));
     SKYMAT.map = skyTexture(night); SKYMAT.needsUpdate = true;
     SCN.fog.color.set(night ? 0x141c30 : rain ? 0xaab4bd : 0xdfeaf2);
-    HEMI.intensity = night ? .5 : rain ? .62 : .78; SUN.intensity = night ? 1.05 : rain ? .55 : 1.25; SUN.color.set(night ? 0xeef3ff : 0xfff4e0);
+    HEMI.intensity = night ? .45 : rain ? .55 : .62; SUN.intensity = night ? .85 : rain ? .45 : .95; SUN.color.set(night ? 0xeef3ff : 0xfff4e0);
     const us = (typeof M !== 'undefined' && M && M.T && M.T.us && M.T.us.c) || ['#c8102e', '#fff'], th = (typeof M !== 'undefined' && M && M.T && M.T.th && M.T.th.c) || ['#1d4ed8', '#fff'];
     const ck = us.join() + th.join(); if (ck !== crowdKey) { crowdKey = ck; const tx = crowdTexture([us[0], us[0], us[1] || '#fff', th[0]]); CROWD.forEach(c => { const t = tx.clone(); t.needsUpdate = true; t.repeat.set(c.len / 30, 1); c.m.map = t; c.m.needsUpdate = true; }); }
   }
@@ -347,6 +401,13 @@ if (R3.ok) {
     if (netHit) { const a = now - netHit.t, pos = NETB.geometry.attributes.position, base = NETB.userData.base; for (let i = 0; i < pos.count; i++) { const vx = base[i * 3], vy = base[i * 3 + 1], d = Math.hypot(vx - (netHit.x - 34), vy - (netHit.z - 1.22)); pos.array[i * 3 + 2] = base[i * 3 + 2] - Math.max(0, 1 - d / 1.6) * .7 * Math.sin(a * 9) * Math.exp(-a * 2.5); } pos.needsUpdate = true; if (a > 2) { netHit = null; pos.array.set(base); pos.needsUpdate = true; } }
     /* seyirci dalgalanması (gol/sevinçte zıplar) */
     CROWD.forEach((c, i) => { if (c.m.map) c.m.map.offset.y = celOn ? Math.abs(Math.sin(now * 8 + i)) * .004 : Math.sin(now * 1.3 + i) * .0008; });
+    try { refs(s, dt); } catch (e) { }
+    /* köşe bayrakları dalgalanır */
+    R3.cflags.forEach((f, i) => { f.rotation.y = Math.sin(now * 2.2 + i) * .35 + (s.wind || 0) * 2; });
+    /* şut ve sert pasta top izi */
+    const H = R3.hist; H.unshift([B.x, bz, B.y]); if (H.length > 30) H.pop();
+    const fast = s.phase === 'run' && s.run && (s.run.k === 'shot' || bz > .8) && H.length > 3 && Math.hypot(H[0][0] - H[2][0], H[0][2] - H[2][2]) > .45;
+    R3.trail.forEach((m, i) => { const h = H[i * 2 + 1]; if (fast && h) { m.position.set(h[0], BALL_R + h[1], -h[2]); m.material.opacity = .35 * (1 - i / 14); m.visible = true; } else m.visible = false; });
     camUpdate(dt, CS.snap); CS.snap = 0;
     REN.render(SCN, CAM); R3.calls = REN.info.render.calls;
   }
@@ -427,5 +488,16 @@ if (R3.ok) {
     x.fillText(T(tp.k === 'shot' ? '⚽ TOPA BAS!' : '👟 TOPA BAS!'), W / 2, 12); x.shadowBlur = 0;
     x.font = '600 12px "Barlow",sans-serif'; x.textBaseline = 'bottom'; x.fillText(T('Ortası = sert ve isabetli · Kenara gittikçe etki artar'), W / 2, H - 10); x.textAlign = 'left';
     if (!tp.hit) { const f = cl(1 - (S.t - tp.t0) / tp.dur, 0, 1); x.fillStyle = 'rgba(0,0,0,.35)'; rr(x, W * .2, 44, W * .6, 6, 3); x.fill(); x.fillStyle = f > .3 ? '#ffe34d' : '#ff6b5b'; rr(x, W * .2, 44, W * .6 * f, 6, 3); x.fill(); }
+  };
+
+  /* şut kaleye yaklaşırken kısa ağır çekim (heyecan anı) */
+  const _st17 = step;
+  step = function (dt) {
+    const s = S;
+    if (R3.ready && s && s.phase === 'run' && s.run && s.run.k === 'shot' && !(s.rp && s.rp.t >= 0)) { const dg = GY - s.ball.y; if (dg < 6.5 && dg > -1.5) dt *= .5; }
+    const r = _st17.call(this, dt);
+    /* pas hedefte duruyorsa top alıcıya doğru yuvarlanır (top yerde ölü beklemez) */
+    const s2 = S; if (s2 && s2.phase === 'anim' && s2.run && s2.run.waited && s2.run.to && !s2.ball.owner) { const b = s2.ball, to = s2.run.to, dx = to.x - b.x, dy = to.y - b.y, L = Math.hypot(dx, dy); if (L > .7) { const st = Math.min(L - .7, 2.4 * dt); b.x += dx / L * st; b.y += dy / L * st; } }
+    return r;
   };
 }
