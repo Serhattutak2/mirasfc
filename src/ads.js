@@ -1,4 +1,4 @@
-/* Build: 2026-12-08 v5.1 test — 3B: yuvarlak hatlı detaylı oyuncular (yüz, saç stilleri, eldiven, çorap bandı), hakem + yan hakem, köşe bayrakları, yedek kulübesi, çim dokusu, top izi, şutta ağır çekim, pas hedefte top alıcıya yuvarlanır; TestFlight YOK */
+/* Build: 2026-12-08 v5.2 test — SADE MAÇ (NSS tarzı 2B): 3B kapalı, TOPA BAS yok (çek-bırak anında vuruş), koşu komutu/sayaç/rüzgâr/ofsayt çizgisi kalktı, tek satır açıklama, iri oyuncu ve top, parlak çim; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla

@@ -1139,7 +1139,7 @@ function unprojG(px, py) { const sc = PR.sc; return { x: PR.cx + (px - CV.W / 2)
 function unprojY(px, py, Y) { const sc = PR.sc, x = PR.cx + (px - CV.W / 2) / sc, gy = CV.H / 2 - (Y - PR.cy) * sc; return { x, z: (gy - py) / (sc * .45) }; }
 function drawPitch(x, W, H) {
   const pt = typeof acct === 'function' ? acct().pitch : 'klasik', snow = S.wx === 'kar', night = pt === 'gece', retro = pt === 'retro';
-  const c1 = snow ? '#dfe6e2' : retro ? '#6f8a3c' : night ? '#1e6a1e' : '#35a32c', c2 = snow ? '#d3dbd7' : retro ? '#67813a' : night ? '#1c621c' : '#30992a';
+  const c1 = snow ? '#dfe6e2' : retro ? '#6f8a3c' : night ? '#1e6a1e' : '#43b23a', c2 = snow ? '#d3dbd7' : retro ? '#67813a' : night ? '#1c621c' : '#389f30';
   x.fillStyle = c1; x.fillRect(0, 0, W, H);
   for (let k = -2; k < 24; k++) { const a = P3(0, k * 5.25 + 5.25, 0).Y, b = P3(0, k * 5.25, 0).Y; if (b < 0 || a > H) continue; x.fillStyle = k % 2 ? c1 : c2; x.fillRect(0, a, W, b - a); }
   /* saha dışı (kale arkası): reklam panosu + tribün + seyirci */

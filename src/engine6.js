@@ -236,7 +236,7 @@ const _drawScene5 = drawScene;
 drawScene = function () {
   _drawScene5(); const s = S; if (!s || s.mode !== 'atk' || !['draw', 'anim', 'run'].includes(s.phase)) return;
   const cv = $('cv'); if (!cv) return; const x = cv.getContext('2d'); if (!x) return;
-  const ln = offLine(); if (ln > 104) return;
+  const ln = offLine(); if (ln > 104 || true) return; /* v5.2: sade ekran, ofsayt çizgisi gösterilmez */
   const a = P3(0, ln, 0), b = P3(68, ln, 0); if (a.Y < 0 || a.Y > CV.H) return;
   x.save(); x.setTransform(CV.dpr, 0, 0, CV.dpr, 0, 0); x.strokeStyle = 'rgba(255,225,80,.55)'; x.lineWidth = 1.5; x.setLineDash([6, 7]); x.beginPath(); x.moveTo(a.X, a.Y); x.lineTo(b.X, b.Y); x.stroke(); x.setLineDash([]);
   x.font = '11px sans-serif'; x.fillStyle = 'rgba(255,255,255,.85)'; x.fillText('🚩', CV.W - 18, a.Y - 3);

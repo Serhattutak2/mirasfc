@@ -13,7 +13,7 @@
      yeri gösterirsin (uyum ≥ 90: 3 koşu, ≥ 70: 2, ≥ 40: 1).
    ============================================================ */
 const V7 = { drib: 6, maxL: 46, mateV: 7.2 };
-const runCmds = () => { const u = g.uyum == null ? 50 : g.uyum; return u >= 90 ? 3 : u >= 70 ? 2 : u >= 40 ? 1 : 0; };
+let runCmds = () => { const u = g.uyum == null ? 50 : g.uyum; return u >= 90 ? 3 : u >= 70 ? 2 : u >= 40 ? 1 : 0; };
 
 /* ---------- okun yorumu ---------- */
 function bestRec(tip) {
@@ -152,7 +152,7 @@ drawScene = function () {
   const arrow = (a, b, col) => { const p = P3(a.x, a.y, 0), q = P3(b.x, b.y, 0), an = Math.atan2(q.Y - p.Y, q.X - p.X); x.strokeStyle = col; x.lineWidth = 2.5; x.setLineDash([6, 5]); x.beginPath(); x.moveTo(p.X, p.Y); x.lineTo(q.X, q.Y); x.stroke(); x.setLineDash([]); x.fillStyle = col; x.beginPath(); x.moveTo(q.X + Math.cos(an) * 7, q.Y + Math.sin(an) * 7); x.lineTo(q.X + Math.cos(an + 2.5) * 7, q.Y + Math.sin(an + 2.5) * 7); x.lineTo(q.X + Math.cos(an - 2.5) * 7, q.Y + Math.sin(an - 2.5) * 7); x.fill(); };
   if (['draw', 'anim', 'run', 'tap'].includes(s.phase)) s.P.forEach(p => { if (p.cmd) arrow(p, p.cmd, 'rgba(127,178,255,.9)'); });
   if (s.stick && s.stick.cmd && s.stick.mate) arrow(s.stick.mate, s.stick.cmd, '#7fb2ff');
-  if (s.phase === 'draw') { const tag = `🏃 ${s.cmdLeft || 0}`; x.font = '700 12px "Barlow Condensed",sans-serif'; const tw = x.measureText(tag).width + 14; x.fillStyle = 'rgba(0,0,0,.45)'; rr(x, 8, 32, tw, 20, 10); x.fill(); x.fillStyle = (s.cmdLeft || 0) ? '#7fb2ff' : 'rgba(255,255,255,.5)'; x.textBaseline = 'top'; x.fillText(tag, 15, 36); }
+  if (s.phase === 'draw' && s.cmdLeft > 0) { const tag = `🏃 ${s.cmdLeft || 0}`; x.font = '700 12px "Barlow Condensed",sans-serif'; const tw = x.measureText(tag).width + 14; x.fillStyle = 'rgba(0,0,0,.45)'; rr(x, 8, 32, tw, 20, 10); x.fill(); x.fillStyle = (s.cmdLeft || 0) ? '#7fb2ff' : 'rgba(255,255,255,.5)'; x.textBaseline = 'top'; x.fillText(tag, 15, 36); }
   x.restore();
 };
 drawHint = function () {
