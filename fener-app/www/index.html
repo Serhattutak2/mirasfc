@@ -261,6 +261,13 @@
   #reklamDeneme div { display:flex; flex-direction:column; gap:12px; align-items:center; padding:24px; }
   #reklamDeneme span { font-size:48px; font-weight:700; }
   #reklamDeneme small { opacity:.7; max-width:260px; }
+  .go-takvim { display:grid; grid-template-columns:repeat(7,1fr); gap:5px; margin:12px 0; }
+  .go-gun { border:1px solid rgba(255,255,255,.18); border-radius:10px; padding:6px 2px; text-align:center; font-size:11px; display:flex; flex-direction:column; gap:3px; opacity:.7; }
+  .go-gun b { font-size:13px; } .go-gun.alindi { opacity:.45; } .go-gun.bugun { opacity:1; border-color:#F2B45F; background:rgba(242,180,95,.18); }
+  .karne { margin:14px auto 0; max-width:420px; text-align:left; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.15); border-radius:14px; padding:12px 14px; }
+  .karne-baslik { font-weight:700; margin-bottom:8px; } .karne-satir { display:flex; justify-content:space-between; gap:10px; padding:4px 0; border-bottom:1px solid rgba(255,255,255,.08); font-size:14px; }
+  #tanitimBant { position:fixed; top:calc(6px + env(safe-area-inset-top)); left:50%; transform:translateX(-50%); z-index:9000; background:rgba(11,21,38,.86); color:#F4ECDC; border:1px solid #F2B45F; border-radius:20px; padding:5px 8px 5px 14px; display:flex; gap:10px; align-items:center; font-size:13px; }
+  #tanitimBant button { background:#F2B45F; color:#1b1b1b; border:0; border-radius:14px; padding:4px 10px; font-weight:700; }
   body.uc-aktif.giriste #oyun { visibility:hidden; }
   body.uc-aktif .kart { box-shadow:0 6px 16px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.7); }
   body.uc-aktif #giris { background:radial-gradient(ellipse at 50% 30%, rgba(6,10,20,0), rgba(6,10,20,.3) 50%, rgba(6,10,20,.82)); }
@@ -318,7 +325,7 @@
     <button id="bDevam" class="gizli" data-t="devam"></button>
     <button id="bGirisAyar" data-t="ayarlar"></button>
     <div class="girisSonlar" id="girisSonlar"></div>
-    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">1.2 · Serhat Tutak</div>
+    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">1.4 · Serhat Tutak</div>
   </div>
   <div id="zorlukSec" class="gizli" style="width:100%;display:flex;flex-direction:column;align-items:center">
     <h2 style="font-family:var(--baslik);font-size:32px;letter-spacing:2px;margin-bottom:4px" data-t="zorluk"></h2>
@@ -5735,7 +5742,7 @@ function durumEylemleri(id) {
     e.push({ ad:L('Yarayı temizle ve sar','Clean and dress the wound', 'Limpiar y vendar la herida'), dk:20, en:1, ana:true, kosul: var_('bez') && !!sivi, neden:L('Temiz bez ve su (tatlı ya da deniz suyu) gerekli.','You need a clean rag and water (fresh or sea).', 'Necesitas un trapo limpio y agua (dulce o de mar).'),
       fn:()=>{ ekle('bez',-1); ekle(sivi,-1); ekle('sise'); delete S.durum.kesik; beceri('sifa', 2); return tr2('Yarayı yıkayıp sardın. Acıdı ama iltihaplanmayacak.','You wash and dress the wound. It stings, but it won\'t fester.', 'Lavas y vendas la herida. Escuece, pero no se infectará.'); } });
     if (!var_('bez')) e.push({ ad:L('Sadece suyla yıka (bez yok)','Just rinse it (no rag)', 'Solo enjuagarla (sin trapo)'), dk:15, en:0, kosul:!!sivi, neden:L('Su gerekli (tatlı ya da deniz suyu).','You need water (fresh or sea).', 'Necesitas agua (dulce o de mar).'),
-      fn:()=>{ ekle(sivi,-1); ekle('sise'); beceri('sifa'); if (sans(.55)) { delete S.durum.kesik; return tr2('Yarayı iyice yıkadın. Kapanmaya başladı.','You rinse the wound well. It starts to close.', 'Enjuagas bien la herida. Empieza a cerrarse.'); } S.durum.kesik.bas = S.dk; return tr2('Yarayı yıkadın; hâlâ kırmızı ama biraz zaman kazandın.','You rinse the wound; still red, but you\'ve bought some time.', 'Enjuagas la herida; sigue roja, pero has ganado algo de tiempo.'); } });
+      fn:()=>{ ekle(sivi,-1); ekle('sise'); beceri('sifa'); if (sans(.55)) { delete S.durum.kesik; return tr2('Yarayı iyice yıkadın. Kapanmaya başladı.','You rinse the wound well. It starts to close.', 'Enjuagas bien la herida. Empieza a cerrarse.'); } if (S.durum.kesik) S.durum.kesik.bas = S.dk; return tr2('Yarayı yıkadın; hâlâ kırmızı ama biraz zaman kazandın.','You rinse the wound; still red, but you\'ve bought some time.', 'Enjuagas la herida; sigue roja, pero has ganado algo de tiempo.'); } });
     e.push({ bilgi:L(`İltihaplanmaya yaklaşık ${Math.max(0, Math.round((4320 - (S.dk - S.durum.kesik.bas)) / 60))} saat var.`, `About ${Math.max(0, Math.round((4320 - (S.dk - S.durum.kesik.bas)) / 60))} hours until it festers.`, `Faltan unas ${Math.max(0, Math.round((4320 - (S.dk - S.durum.kesik.bas)) / 60))} horas para que se infecte.`) });
   } else {
     if (var_('ilac')) e.push({ ad:L('İlaç kullan','Take medicine', 'Tomar medicina'), dk:15, en:0, ana:true, fn:()=>{ ekle('ilac',-1); delete S.durum[id]; S.g.sag = kis(S.g.sag + 10); beceri('sifa'); return tr2('İlacı aldın.','You take the medicine.', 'Tomas la medicina.'); } });
@@ -7251,7 +7258,8 @@ const GAZETE = [
   { m:['📻 “Kumcuk Feneri\'nin bekçisi bölgede dilden dile dolaşıyor!”','📻 “The keeper of Kumcuk Light is the talk of the region!”', '📻 “¡Toda la región habla del farero de Kumcuk!”'], fn:()=>{ S.puan += 3; S.g.mor = kis(S.g.mor + 10); return ['Senden bahsediyorlar! Moral +10','They\'re talking about you! Morale +10', '¡Hablan de ti! Moral +10']; } },
 ];
 function kazazedeKurtar(p) {
-  const id = S.kazazede;
+  let id = S.kazazede;
+  if (!SAKINLER[id]) { const aday = Object.keys(SAKINLER).filter(x => !sakinVar(x) && !(S.gidenler || []).includes(x)); id = S.kazazede = aday[0]; if (!id) { S.g.mor = kis(S.g.mor + 5); return tr2('Kazazedeyi kıyıya çektin; kendine gelince köye doğru yürüdü.', 'You pulled the castaway ashore; once recovered, they walked off toward the village.', 'Sacaste al náufrago a la orilla; al recuperarse, se fue caminando hacia el pueblo.'); } }
   if (!sans(p)) { S.g.mor = kis(S.g.mor - 12); S.gidenler = (S.gidenler || []).concat(id); gunlukYaz('Birini kurtarmaya çalıştım ama akıntı daha güçlüydü.','I tried to save someone, but the current was stronger.', 'Intenté salvar a alguien, pero la corriente era más fuerte.'); return ['Uzandın, parmakların değdi… ama bir dalga onu senden aldı. Uzun süre kıyıda oturdun.','You reached out, your fingers touched… but a wave tore them away. You sat on the shore for a long time.', 'Estiraste el brazo, vuestros dedos se tocaron… pero una ola te lo arrebató. Te quedaste mucho rato sentado en la orilla.']; }
   sakinEkle(id); vicdan(2); S.puan += 6; S.g.mor = kis(S.g.mor + 15);
   const yer = sakinSay() <= kapasite();
@@ -8323,9 +8331,9 @@ function ucNesneler() {
   const cati = new THREE.Mesh(new THREE.ConeGeometry(1.7, 1.8, 12), ucMat(0x2b2b33, { flatShading:false, metalness:.4, roughness:.4 })); cati.position.y = govdeH + 3.7; fener.add(cati);
   const lamba = new THREE.PointLight(0xffd27a, 0, 140, 1.6); lamba.position.y = govdeH + 1.6; fener.add(lamba); UC.fenerIsik = lamba;
   // huzme
-  const huzmeMat = new THREE.ShaderMaterial({ transparent:true, depthWrite:false, blending:THREE.AdditiveBlending, side:THREE.DoubleSide, uniforms:{ guc:{ value:0 } },
+  const huzmeMat = new THREE.ShaderMaterial({ transparent:true, depthWrite:false, blending:THREE.AdditiveBlending, side:THREE.DoubleSide, uniforms:{ guc:{ value:0 }, renk:{ value:new THREE.Color(1, .9, .62) } },
     vertexShader:'varying float vY; void main(){ vY = position.y; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
-    fragmentShader:'uniform float guc; varying float vY; void main(){ float t = clamp((vY + 70.0) / 140.0, 0.0, 1.0); gl_FragColor = vec4(1.0, 0.9, 0.62, guc * t * t * 0.55); }' });
+    fragmentShader:'uniform float guc; uniform vec3 renk; varying float vY; void main(){ float t = clamp((vY + 70.0) / 140.0, 0.0, 1.0); gl_FragColor = vec4(renk, guc * t * t * 0.55); }' });
   const huzme = new THREE.Group(); huzme.position.y = govdeH + 1.6;
   for (const yon of [1, -1]) { const c = new THREE.Mesh(new THREE.ConeGeometry(9, 140, 24, 1, true), huzmeMat); c.rotation.z = yon * Math.PI / 2; c.position.x = yon * 70; huzme.add(c); }
   fener.add(huzme); UC.huzme = huzme; UC.huzmeMat = huzmeMat;
@@ -8939,7 +8947,7 @@ function ayarAc() {
     <div class="ipucu">${L('Sesler ilk dokunuşta başlar. Hepsi kodla üretilir, internet gerekmez.','Sound starts on your first tap. Everything is generated in code; no internet needed.', 'El sonido empieza con tu primer toque. Todo se genera con código; no hace falta internet.')}</div>
     ${S && !S.bitti && S.sonsuz ? `<button class="eylem" onclick="sonsuzBitir()"><span>🏮 ${L('Bekçiliği bırak ve hikâyeyi bitir','Retire and end the story', 'Jubilarse y terminar la historia')}</span></button>` : ''}
     ${S && !S.bitti ? `<button class="kapat tehlike" onclick="if(window.__sor){kayitSil();location.reload();}else{window.__sor=1;this.textContent='${L('Emin misin? Tekrar dokun','Sure? Tap again', '¿Seguro? Toca otra vez')}';}">${L('Oyunu sıfırla','Reset game', 'Reiniciar partida')}</button>` : ''}
-    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 1.2<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
+    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 1.4<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
     ${kapatBtn()}`);
 }
 function ayarDegis(k, v, sessiz) {
@@ -9607,6 +9615,247 @@ ggAc = function () {
     : `<button class="eylem" onclick="erzakSandigi()"><span>📺 ${L('Reklam izle: erzak sandığı', 'Watch an ad: supply crate', 'Ver un anuncio: caja de provisiones')}</span><small>${L('günde 1', 'once a day', '1 al día')}</small></button>`;
   ic.after(b);
 };
+
+// ============================================================
+// 1.4 — Tanıtım modu, reklam gizlilik seçenekleri, Hikâye modu, kedi Tekir,
+//        Batık Denizaltı, fener yükseltmeleri, günlük giriş ödülü, oyun sonu karnesi
+// ============================================================
+
+// ---------- 1) Hikâye modu (en kolay zorluk, listenin başında) ----------
+(() => {
+  const eski = { ...ZORLUK }; for (const k in ZORLUK) delete ZORLUK[k];
+  ZORLUK.hikaye = { ad:['Hikâye','Story','Historia'], ik:'📖',
+    acik:['Sadece hikâyeyi yaşamak isteyenler için. İhtiyaçlar çok yavaş azalır, bol erzakla başlarsın, ölüm yok.',
+          'For players who just want the story. Needs drop very slowly, you start with plenty of supplies, and there is no death.',
+          'Para quien solo quiere vivir la historia. Las necesidades bajan muy despacio, empiezas con muchas provisiones y no hay muerte.'],
+    tuket:.45, bozul:3, yara:.3, olum:false, erzak:50, hedef:25, hedefGun:30, gemi:1.5,
+    ekle:{ gaz:2, konserve:4, tsu:3, sise:2, kibrit:6, olta:1 } };
+  Object.assign(ZORLUK, eski);
+})();
+
+// ---------- 2) Reklam gizlilik seçenekleri (Ayarlar) ----------
+async function reklamGizlilik() {
+  const P = typeof admob === 'function' ? admob() : null;
+  if (!P) { toast(L('Bu seçenek telefondaki oyunda açılır.', 'This option opens in the phone app.', 'Esta opción se abre en la app del teléfono.')); return; }
+  try {
+    if (P.showPrivacyOptionsForm) await P.showPrivacyOptionsForm();
+    else { const ci = await P.requestConsentInfo(); if (ci && ci.isConsentFormAvailable) await P.showConsentForm(); }
+  } catch (e) { toast(L('Reklam izin ayarı şu an açılamadı.', 'Ad consent settings could not be opened right now.', 'No se pudieron abrir los ajustes de consentimiento ahora.')); }
+}
+const _ayarAc14 = ayarAc;
+ayarAc = function () {
+  _ayarAc14.apply(this, arguments);
+  const s = $('sayfa'); const ilk = s.querySelector('button.eylem'); if (!ilk) return;
+  const d = document.createElement('div');
+  d.innerHTML = `<button class="eylem" onclick="kapat();setTimeout(tanitimBasla,320)"><span>▶️ ${L('Tanıtım modu (2 dk)', 'Demo mode (2 min)', 'Modo demostración (2 min)')}</span><small>${L('Oyun kendi kendine oynar; kayıtlarına dokunmaz', 'The game plays itself; your saves are untouched', 'El juego se juega solo; no toca tus partidas')}</small></button>
+    <button class="eylem" onclick="reklamGizlilik()"><span>🛡️ ${L('Reklam gizlilik seçenekleri', 'Ad privacy options', 'Opciones de privacidad de anuncios')}</span></button>`;
+  ilk.before(d);
+};
+
+// ---------- 3) Kedi Tekir ----------
+Object.assign(YERKART, {
+  kedi: { ad:['Tekir','Tekir','Tekir'], ik:'🐈', acik:['Kıyıya vuran sandıktan çıkan tekir kedi. Fareler artık erzakına yaklaşamıyor.', 'The tabby cat from the crate that washed ashore. Rats keep away from your stores now.', 'La gata atigrada de la caja que llegó a la orilla. Las ratas ya no se acercan a tus provisiones.'] },
+  denizalti: { ad:['Batık denizaltı','Sunken submarine','Submarino hundido'], ik:'🛟', acik:['Resifin dibinde, kumun içinde yarı gömülü kara bir gövde.', 'A dark hull half buried in the sand at the foot of the reef.', 'Un casco oscuro medio enterrado en la arena al pie del arrecife.'] },
+});
+Object.assign(OLAYLAR, {
+  kedi: { ik:'🐈', baslik:['Sandıktaki ses','A voice in the crate','Una voz en la caja'],
+    metin:()=>['Sabah kıyıya kırık bir tahta sandık vurmuş. İçinden ince bir miyavlama geliyor. Kapağı kaldırınca sırılsıklam, tekir bir kedi yavrusu gözlerini sana dikiyor.',
+               'A broken wooden crate has washed ashore this morning. A thin mewing comes from inside. When you lift the lid, a soaked tabby kitten stares up at you.',
+               'Esta mañana ha llegado a la orilla una caja de madera rota. Dentro se oye un maullido débil. Al levantar la tapa, una gatita atigrada empapada te mira fijamente.'],
+    secenek:()=>{ const y = ['balik','pbalik','kurubalik','tuzbalik','konserve','sut'].find(x => K[x] && var_(x)); return [
+      { ad:['Kurula ve besle','Dry it and feed it','Sécala y dale de comer'], kosul:!!y, neden:['Balık, konserve ya da süt gerekli.','You need fish, a tin or milk.','Necesitas pescado, una lata o leche.'],
+        fn:()=>{ ekle(y, -1); S.kedi = { gun:S.gun }; S.g.mor = kis(S.g.mor + 15);
+          gunlukYaz('Sandıktan bir kedi yavrusu çıktı. Adını Tekir koydum. Fener artık daha az sessiz.', 'A kitten came out of a crate. I named her Tekir. The lighthouse is a little less quiet now.', 'De una caja salió una gatita. La llamé Tekir. El faro ya no está tan silencioso.');
+          return ['Tekir sütünü içti, kucağında kıvrılıp uyudu. Artık fenerde yaşıyor. 🐈 (Fareler erzakına yaklaşamaz, her gün moral verir.)',
+                  'Tekir ate, curled up in your lap and fell asleep. She lives at the lighthouse now. 🐈 (Rats keep away from your stores, and she lifts your morale every day.)',
+                  'Tekir comió, se acurrucó en tu regazo y se durmió. Ahora vive en el faro. 🐈 (Las ratas no se acercan a tus provisiones y te sube la moral cada día.)']; } },
+      { ad:['Kendi haline bırak','Leave it be','Déjala'], fn:()=>{ S.kediGun = S.gun + 8; return null; } },
+    ]; } },
+});
+EK_OLAYLAR.push(() => !S.kedi && S.gun >= 4 && S.gun >= (S.kediGun || 0) && sans(.1) ? 'kedi' : null);
+
+// kedi: her sabah moral, fareleri kovar
+const _dunyaSabah14 = dunyaSabah;
+dunyaSabah = function () {
+  const kapanYok = S.kedi && !S.yapi.kapan; if (kapanYok) S.yapi.kapan = 1;
+  let r = _dunyaSabah14.apply(this, arguments);
+  if (kapanYok) {
+    delete S.yapi.kapan;
+    r = [r[0].replace('Kapana bir fare yakalanmış.', 'Tekir gece bir fare yakalamış, kapının önüne bırakmış.'),
+         r[1].replace('A rat was caught in the trap.', 'Tekir caught a rat in the night and left it at the door.'),
+         (r[2] ?? r[1]).replace('Una rata cayó en la trampa.', 'Tekir cazó una rata por la noche y la dejó en la puerta.').replace('A rat was caught in the trap.', 'Tekir cazó una rata por la noche y la dejó en la puerta.')];
+  }
+  if (S.kedi) S.g.mor = kis(S.g.mor + 2);
+  return r;
+};
+
+// ---------- 4) Fener yükseltmeleri ----------
+const LAMBA_RENK = { beyaz:[[1, .9, .62], ['Sıcak beyaz','Warm white','Blanco cálido']], gumus:[[.75, .88, 1], ['Gümüş','Silver','Plateado']], yesil:[[.55, 1, .6], ['Yeşil','Green','Verde']], kirmizi:[[1, .45, .38], ['Kırmızı','Red','Rojo']] };
+const KADEME = { 2:{ kristal:3, bakirtel:1, recine:1 }, 3:{ kristal:5, bakirtel:2, ayna:1 } };
+const _lambaVerim14 = lambaVerim;
+lambaVerim = function () { const k = (S.lamba && S.lamba.kademe) || 1; return Math.min(100, _lambaVerim14() + (k - 1) * 8); };
+
+// ---------- 5) Kartlar ----------
+const _dunyaKartlari14 = dunyaKartlari;
+dunyaKartlari = function (y) {
+  const l = _dunyaKartlari14(y);
+  if (y === 'fener' && S.kedi) l.push('kedi');
+  if (y === 'resif' && S.gun >= 6 && !(S.dz && S.dz.bitti)) l.push('denizalti');
+  return l;
+};
+const DZ_ADIM = [
+  { tr:'Gövdedeki yazıyı okudun: italyanca bir isim, "Tritone". Kum içinde paslı bir kapak buldun.', en:'You read the name on the hull: Italian, "Tritone". You found a rusted hatch in the sand.', es:'Leíste el nombre del casco: italiano, «Tritone». Encontraste una escotilla oxidada en la arena.', ver:{ demir:2 } },
+  { tr:'Kapağı açtın. Kontrol odasında bir subay defteri: "Eylül 1943. Mürettebat Kumcuk fenerinin ışığını gördü, ama mayına çarptık." Nikos o gece ışığı yakmıştı.', en:'You opened the hatch. In the control room, an officer\'s log: "September 1943. The crew saw the Kumcuk light, but we hit a mine." Nikos had lit the lamp that night.', es:'Abriste la escotilla. En la sala de control, el cuaderno de un oficial: «Septiembre de 1943. La tripulación vio la luz de Kumcuk, pero chocamos con una mina». Nikos había encendido la lámpara esa noche.', ver:{ bakirtel:2 } },
+  { tr:'Kaptan kamarasındaki çelik kasayı açtın: altın sikkeler ve mürettebatın ailelerine yazdığı mektuplar. Mektupları İzmir\'deki İtalyan konsolosluğuna göndereceksin.', en:'You opened the steel safe in the captain\'s cabin: gold coins and letters the crew wrote to their families. You will send the letters to the Italian consulate in İzmir.', es:'Abriste la caja fuerte del camarote del capitán: monedas de oro y cartas de la tripulación a sus familias. Enviarás las cartas al consulado italiano de Esmirna.', ver:{ hazine:1, inci:2 } },
+];
+const _ekYer14 = ekYerEylemleri;
+ekYerEylemleri = function (id, e) {
+  _ekYer14(id, e);
+  if (id === 'kedi') {
+    e.push({ ad:L('Tekir\'i sev', 'Pet Tekir', 'Acariciar a Tekir'), dk:10, en:0, ana:true, kosul:S.kedi.sev !== S.gun, neden:L('Bugün sevdin, mırlıyor.', 'You did today; she\'s purring.', 'Ya lo hiciste hoy; está ronroneando.'),
+      fn:()=>{ S.kedi.sev = S.gun; S.g.mor = kis(S.g.mor + 6); return tr2('Tekir sırtını eline sürttü ve mırlamaya başladı.', 'Tekir rubs against your hand and starts to purr.', 'Tekir se frota contra tu mano y empieza a ronronear.'); } });
+    e.push({ bilgi:L('Fareler erzakına yaklaşamaz, her sabah moral +2.', 'Rats keep away from your stores; +2 morale every morning.', 'Las ratas no se acercan a tus provisiones; +2 de moral cada mañana.') });
+  }
+  if (id === 'denizalti') {
+    S.dz = S.dz || { adim:0 };
+    const a = DZ_ADIM[S.dz.adim];
+    e.push({ bilgi:L(`Keşif: ${S.dz.adim}/3`, `Explored: ${S.dz.adim}/3`, `Explorado: ${S.dz.adim}/3`) });
+    if (a) e.push({ ad:L('Denizaltıya dal', 'Dive to the submarine', 'Bucear hasta el submarino'), dk:60, en:12, ana:true,
+      kosul: var_('gozluk') && !gece() && S.hava !== 'firtina' && S.dz.gun !== S.gun,
+      neden: !var_('gozluk') ? L('Dalış gözlüğü gerekli.', 'You need diving goggles.', 'Necesitas gafas de buceo.') : S.dz.gun === S.gun ? L('Bugün yeterince daldın.', 'You\'ve dived enough today.', 'Ya has buceado bastante hoy.') : L('Gündüz ve sakin havada dalabilirsin.', 'You can dive in daylight and calm weather.', 'Puedes bucear de día y con buen tiempo.'),
+      fn:()=>{ S.dz.gun = S.gun; S.dz.adim++; for (const [k, n] of Object.entries(a.ver)) if (K[k]) ekle(k, n); S.g.isi = Math.max(0, S.g.isi - 10);
+        gunlukYaz('Batık denizaltı: ' + a.tr, 'The sunken submarine: ' + a.en, 'El submarino hundido: ' + a.es);
+        if (S.dz.adim >= 3) { S.dz.bitti = true; S.g.mor = kis(S.g.mor + 15); }
+        return [a.tr, a.en, a.es]; } });
+  }
+  if (id === 'lamba') {
+    const k = S.lamba.kademe || 1, ist = KADEME[k + 1];
+    e.push({ bilgi:L(`🔆 Mercek kademesi: ${k}/3 · Işık: ${N(LAMBA_RENK[S.lamba.renk || 'beyaz'][1])}`, `🔆 Lens grade: ${k}/3 · Light: ${N(LAMBA_RENK[S.lamba.renk || 'beyaz'][1])}`, `🔆 Grado de lente: ${k}/3 · Luz: ${N(LAMBA_RENK[S.lamba.renk || 'beyaz'][1])}`) });
+    if (ist) {
+      const yaz = Object.entries(ist).map(([i, n]) => `${K[i] ? K[i].ik : ''}${n}`).join(' ');
+      const tamam = Object.entries(ist).every(([i, n]) => (S.canta[i] || 0) >= n);
+      e.push({ ad:L(`Merceği yükselt → kademe ${k + 1} (${yaz})`, `Upgrade the lens → grade ${k + 1} (${yaz})`, `Mejorar la lente → grado ${k + 1} (${yaz})`), dk:90, en:6,
+        kosul:tamam, neden:L('Malzeme eksik. Kristal mağarada, bakır tel batıkta.', 'Missing materials. Crystal is in the cave, copper wire in the wreck.', 'Faltan materiales. El cristal está en la cueva y el alambre de cobre en el naufragio.'),
+        fn:()=>{ for (const [i, n] of Object.entries(ist)) ekle(i, -n); S.lamba.kademe = k + 1; S.lamba.mercek = 100;
+          gunlukYaz(`Fenerin merceğini ${k + 1}. kademeye yükselttim. Işık artık daha uzağa gidiyor.`, `I upgraded the lens to grade ${k + 1}. The light reaches further now.`, `Mejoré la lente al grado ${k + 1}. Ahora la luz llega más lejos.`);
+          return tr2('Kristal prizmaları tek tek yerleştirdin. Işık artık çok daha uzağa ulaşıyor. 🔆', 'You fitted the crystal prisms one by one. The light reaches much further now. 🔆', 'Colocaste los prismas de cristal uno a uno. Ahora la luz llega mucho más lejos. 🔆'); } });
+    }
+    if (k >= 2) {
+      const sira = Object.keys(LAMBA_RENK), yeni = sira[(sira.indexOf(S.lamba.renk || 'beyaz') + 1) % sira.length];
+      e.push({ ad:L(`Işık camını değiştir → ${N(LAMBA_RENK[yeni][1])}`, `Change the light glass → ${N(LAMBA_RENK[yeni][1])}`, `Cambiar el cristal de la luz → ${N(LAMBA_RENK[yeni][1])}`), dk:15, en:1,
+        fn:()=>{ S.lamba.renk = yeni; return tr2(`Fenerin ışığı artık ${N(LAMBA_RENK[yeni][1]).toLowerCase()} yanacak.`, `The light will now burn ${N(LAMBA_RENK[yeni][1]).toLowerCase()}.`, `Ahora la luz será de color ${N(LAMBA_RENK[yeni][1]).toLowerCase()}.`); } });
+    }
+  }
+};
+// 3B huzme rengi
+setInterval(() => { try { if (UC && UC.huzmeMat && UC.huzmeMat.uniforms.renk && S && S.lamba) UC.huzmeMat.uniforms.renk.value.set(...LAMBA_RENK[S.lamba.renk || 'beyaz'][0]); } catch (e) {} }, 1000);
+
+// başarımlar
+BASARIMLAR.push(
+  { id:'tekir', ik:'🐈', ad:['Tekir','Tekir','Tekir'], acik:['Sandıktaki kediyi sahiplen.', 'Adopt the cat from the crate.', 'Adopta a la gata de la caja.'], ok:()=>!!S.kedi },
+  { id:'tritone', ik:'🛟', ad:['Tritone\'un Sırrı','The Secret of the Tritone','El secreto del Tritone'], acik:['Batık denizaltıyı baştan sona keşfet.', 'Fully explore the sunken submarine.', 'Explora por completo el submarino hundido.'], ok:()=>!!(S.dz && S.dz.bitti) },
+  { id:'mercek3', ik:'🔆', ad:['En Parlak Işık','The Brightest Light','La luz más brillante'], acik:['Fener merceğini 3. kademeye yükselt.', 'Upgrade the lens to grade 3.', 'Mejora la lente al grado 3.'], ok:()=>(S.lamba && S.lamba.kademe) >= 3 },
+);
+
+// ---------- 6) Günlük giriş ödülü (gerçek günler, 7 günlük takvim) ----------
+const GIRIS_ODUL = [{ kibrit:3 }, { konserve:1, tsu:1 }, { gaz:1 }, { ilac:1 }, { kahve:2, konserve:1 }, { gaz:1, bez:2 }, { inci:2, gaz:2, konserve:2 }];
+function bugunStr() { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; }
+function girisOdulKontrol() {
+  if (window.TANITIM || !S || S.bitti || sayfaAcikMi() || !$('giris').classList.contains('gizli') || KUYRUK.length) return;
+  let g; try { g = JSON.parse(localStorage.getItem('fener-giris') || '{}'); } catch (e) { g = {}; }
+  const bugun = bugunStr(); if (g.son === bugun) return;
+  const dun = new Date(Date.now() - 864e5); const dunStr = `${dun.getFullYear()}-${dun.getMonth() + 1}-${dun.getDate()}`;
+  const seri = g.son === dunStr ? (g.seri % 7) + 1 : 1;
+  try { localStorage.setItem('fener-giris', JSON.stringify({ son:bugun, seri })); } catch (e) {}
+  const odul = GIRIS_ODUL[seri - 1]; for (const [k, n] of Object.entries(odul)) if (K[k]) ekle(k, n); kaydet();
+  const kutu = GIRIS_ODUL.map((o, i) => `<div class="go-gun${i + 1 < seri ? ' alindi' : i + 1 === seri ? ' bugun' : ''}"><b>${i + 1}</b><span>${Object.entries(o).filter(([k]) => K[k]).map(([k, n]) => K[k].ik + n).join(' ')}</span></div>`).join('');
+  sayfaAc(`<h3><span>🎁</span>${L('Günlük hediye', 'Daily gift', 'Regalo diario')}</h3>
+    <div class="aciklama">${L(`Erzak teknesi bugün de uğradı! Art arda ${seri}. gün.`, `The supply boat stopped by again today! Day ${seri} in a row.`, `¡La barca de provisiones ha vuelto a pasar hoy! Día ${seri} seguido.`)}</div>
+    <div class="go-takvim">${kutu}</div>
+    <div class="ipucu">${L('Her gün oyuna gir, 7. günün hediyesi en büyüğü. Bir gün kaçırırsan takvim baştan başlar.', 'Play every day: day 7 has the biggest gift. Miss a day and the calendar starts over.', 'Juega cada día: el día 7 trae el mayor regalo. Si faltas un día, el calendario empieza de nuevo.')}</div>
+    <button class="eylem ana" onclick="kapat();ciz()"><span>${L('Teşekkürler', 'Thanks', 'Gracias')}</span></button>`);
+}
+setInterval(girisOdulKontrol, 3000);
+
+// ---------- 7) Oyun sonu karnesi ----------
+const _bitir14 = bitir;
+bitir = function (son) {
+  const r = _bitir14.apply(this, arguments);
+  try {
+    const el = $('sonMetin'); if (!el || window.TANITIM) return r;
+    const s = SONLAR[son] || {};
+    const satir = [
+      ['📅', L('Hayatta kalınan gün', 'Days survived', 'Días sobrevividos'), S.gun],
+      ['🚢', L('Işığını gören gemi', 'Ships that saw your light', 'Barcos que vieron tu luz'), (S.seyir || []).length],
+      ['🏠', L('Ev', 'House', 'Casa'), N(EV_SV[(S.ev && S.ev.sv) || 0].ad)],
+      ['👥', L('Ada halkı', 'Islanders', 'Isleños'), typeof sakinSay === 'function' ? sakinSay() : 0],
+      ['🏆', L('Başarım', 'Achievements', 'Logros'), `${AYAR.basarim.length}/${BASARIMLAR.length}`],
+    ];
+    const metin = `${L('Fener: Son Bekçi', 'Fener: The Last Keeper', 'Fener: El Último Farero')} — ${s.ik || '🏮'} ${s.ad ? N(s.ad) : ''}\n` + satir.map(x => `${x[0]} ${x[1]}: ${x[2]}`).join('\n');
+    window.KARNE = metin;
+    const d = document.createElement('div'); d.className = 'karne';
+    d.innerHTML = `<div class="karne-baslik">📜 ${L('Bekçi karnesi', 'Keeper\'s report', 'Informe del farero')}</div>` + satir.map(x => `<div class="karne-satir"><span>${x[0]} ${x[1]}</span><b>${x[2]}</b></div>`).join('') +
+      `<button class="eylem" onclick="karnePaylas()"><span>📤 ${L('Karneyi paylaş', 'Share the report', 'Compartir el informe')}</span></button>`;
+    el.after(d);
+  } catch (e) {}
+  return r;
+};
+async function karnePaylas() {
+  const t = window.KARNE || '';
+  try { if (navigator.share) { await navigator.share({ text:t }); return; } } catch (e) { return; }
+  try { await navigator.clipboard.writeText(t); toast(L('Karne kopyalandı.', 'Report copied.', 'Informe copiado.')); } catch (e) { toast(t.split('\n')[0]); }
+}
+
+// ---------- 8) Tanıtım modu (oyun 2 dakika kendi kendine oynar) ----------
+window.TANITIM = false;
+function tanitimBasla() {
+  if (window.TANITIM) return;
+  window.TANITIM = true; window.TANITIM_KAYIT = KAYIT; KAYIT = 'fener-tanitim';
+  yeniOyun('normal', 'halil'); ESKI = null;
+  $('giris').classList.add('gizli'); $('son-ekran').classList.add('gizli');
+  SAHNE_ANAHTAR = ''; ciz();
+  const b = document.createElement('div'); b.id = 'tanitimBant';
+  b.innerHTML = `<span>▶️ ${L('Tanıtım modu', 'Demo mode', 'Modo demostración')}</span><button onclick="tanitimBitir()">${L('Bitir', 'Stop', 'Terminar')}</button>`;
+  document.body.appendChild(b);
+  const ilkKart = (y) => { const k = yerKartlari(S.yer); return k.includes(y) ? y : k[0]; };
+  const eylemSec = (kelime) => { const i = (EYL || []).findIndex(e => !e.bilgi && (e.kosul === undefined || e.kosul) && !e.ozel && (!kelime || String(e.ad).toLowerCase().includes(kelime))); if (i >= 0) eylem(i); else kapat(); };
+  const ADIM = [
+    () => toast(L('Fener: Son Bekçi — 1953, Ege\'de ıssız bir ada', 'Fener: The Last Keeper — 1953, a lonely Aegean island', 'Fener: El Último Farero — 1953, una isla solitaria del Egeo')),
+    () => yerKart(ilkKart('lamba')),
+    () => eylemSec(),
+    () => { kapat(); yerKart(ilkKart('ocak')); },
+    () => eylemSec(),
+    () => { kapat(); haritaAc(); },
+    () => { const i = (EYL || []).findIndex(e => (e.kosul === undefined || e.kosul) && !e.bilgi); if (i >= 0) eylem(i); else kapat(); },
+    () => { kapat(); const k = yerKartlari(S.yer); yerKart(k[Math.min(1, k.length - 1)]); },
+    () => eylemSec(),
+    () => { kapat(); uretAc(); },
+    () => { kapat(); evAc(); },
+    () => { kapat(); gorevAc(); },
+    () => { kapat(); ggAc(); },
+    () => { kapat(); gunlukAc('gunluk'); },
+    () => { kapat(); gunlukAc('seyir'); },
+    () => { kapat(); S.dk = Math.floor(S.dk / 1440) * 1440 + 19 * 60; S.lamba.acik = true; S.lamba.yakit = Math.max(S.lamba.yakit, 6); SAHNE_ANAHTAR = ''; ciz(); toast(L('Gece: fenerin ışığı denizi tarıyor', 'Night: the lighthouse beam sweeps the sea', 'Noche: el haz del faro barre el mar')); },
+    () => { haritaAc(); },
+    () => { kapat(); ayarAc(); },
+    () => { kapat(); egitimAc(0); },
+    () => { kapat(); toast(L('Tanıtım bitti', 'Demo finished', 'Fin de la demostración')); },
+    () => tanitimBitir(),
+  ];
+  let i = 0;
+  window.TANITIM_ZAMAN = setInterval(() => { if (!window.TANITIM) return; try { KUYRUK.length = 0; if (AKTIF_OLAY && !sayfaAcikMi()) AKTIF_OLAY = null; ADIM[i](); } catch (e) {} i++; if (i >= ADIM.length) clearInterval(window.TANITIM_ZAMAN); }, 5500);
+}
+function tanitimBitir() {
+  clearInterval(window.TANITIM_ZAMAN);
+  try { localStorage.removeItem('fener-tanitim'); } catch (e) {}
+  KAYIT = window.TANITIM_KAYIT || KAYIT; window.TANITIM = false;
+  location.reload();
+}
+// tanıtımda reklam yok
+if (typeof gecisReklam === 'function') { const _gr = gecisReklam; gecisReklam = function () { if (!window.TANITIM) return _gr.apply(this, arguments); }; }
+// giriş ekranına tanıtım düğmesi
+(() => { const a = $('bGirisAyar'); if (!a) return; const b = document.createElement('button'); b.id = 'bTanitim'; b.onclick = tanitimBasla; a.after(b);
+  const yaz = () => { b.textContent = '▶️ ' + L('Tanıtım (2 dk)', 'Demo (2 min)', 'Demostración (2 min)'); }; yaz(); setInterval(yaz, 2000); })();
 
 </script>
 </body>
