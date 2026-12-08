@@ -140,8 +140,9 @@ drawStick = function (x, e) {
   if (e.k === 'pass' && e.to) { const q = P3(e.to.x, e.to.y, 0); x.setLineDash([4, 4]); x.strokeStyle = 'rgba(124,252,138,.85)'; x.beginPath(); x.moveTo(q.X, q.Y); x.lineTo(t.X, t.Y); x.stroke(); x.setLineDash([]); x.lineWidth = 3; x.beginPath(); x.ellipse(q.X, q.Y, 15, 6.5, 0, 0, 7); x.stroke(); }
   (e.dang || []).forEach(d => { if (d.p < .3) return; const q = P3(d.d.x, d.d.y, 0); x.strokeStyle = '#ff4b3a'; x.lineWidth = 2.5; x.beginPath(); x.ellipse(q.X, q.Y, 13, 5.5, 0, 0, 7); x.stroke(); x.font = '13px sans-serif'; x.textAlign = 'center'; x.fillText('⚠️', q.X, q.Y - 18); x.textAlign = 'left'; });
   const dist = Math.round(plen(e.P));
-  const lbl = e.k === 'shot' ? `⚽ ${T('ŞUT')} · ${T('GÜÇ')} ${Math.round(Math.min(pw, 2) * 50)}` : e.k === 'pass' ? `👟 ${T('PAS')} ${dist} m${e.lead ? ' · ' + T('önüne') : ''}${risky ? ' · ⚠️' : ''}` : e.k === 'drib' ? `💨 ${T('SÜR')}` : T('hedef yok');
-  x.font = '700 12px "Barlow Condensed",sans-serif'; const tw = x.measureText(lbl).width + 14, lx = cl(t.X, tw / 2 + 4, CV.W - tw / 2 - 4), ly = Math.max(24, t.Y - 24); x.fillStyle = 'rgba(0,0,0,.6)'; rr(x, lx - tw / 2, ly - 10, tw, 20, 10); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(lbl, lx, ly);
+  const sc18 = e.k === 'shot' && typeof shotChance18 === 'function' ? shotChance18(e, pw) : null;
+  const lbl = e.k === 'shot' ? (sc18 ? `⚽ ${T('ŞUT')} · ${T(sc18[0])}` : `⚽ ${T('ŞUT')} · ${T('GÜÇ')} ${Math.round(Math.min(pw, 2) * 50)}`) : e.k === 'pass' ? `👟 ${T('PAS')} ${dist} m${e.lead ? ' · ' + T('önüne') : ''}${risky ? ' · ⚠️' : ''}` : e.k === 'drib' ? `💨 ${T('SÜR')}` : T('hedef yok');
+  x.font = '700 12px "Barlow Condensed",sans-serif'; const tw = x.measureText(lbl).width + 14, lx = cl(sc18 ? c.X : t.X, tw / 2 + 4, CV.W - tw / 2 - 4), ly = sc18 ? Math.min(CV.H - 14, c.Y + 32) : Math.max(24, t.Y - 24); x.fillStyle = 'rgba(0,0,0,.6)'; rr(x, lx - tw / 2, ly - 10, tw, 20, 10); x.fill(); x.fillStyle = sc18 ? sc18[1] : '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(lbl, lx, ly);
   if (e.off) { x.fillStyle = '#ffe14d'; x.fillText(T('🚩 OFSAYT'), lx, ly - 22); }
   x.textAlign = 'left';
 };

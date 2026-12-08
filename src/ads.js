@@ -1,4 +1,4 @@
-/* Build: 2026-12-08 v5.3 test — sade NSS maç + şutta ağır çekim, top alıcıya yuvarlanır, havadan top yere sekerek düşer, uzaktan şutlar arada bir girer; TestFlight YOK */
+/* Build: 2026-12-09 v5.4 test — sade NSS maç + şut okunda gol şansı (yüksek/orta/düşük/dışarı), arkadaşların adı ayağının altında; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla

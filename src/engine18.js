@@ -80,3 +80,28 @@
     try { return _db18.apply(this, arguments); } finally { B.z = z0; }
   };
 }
+
+/* şut okunda "gol şansı": mesafe, köşe/orta ve güce göre (yaklaşık; testlerden ölçülen oranlar) */
+function shotChance18(e, pw) {
+  const s = S, c = s.car || s.me, D = Math.hypot(34 - c.x, GY - c.y), ax = Math.abs((e.tip ? e.tip.x : 34) - 34);
+  const tbl = [[8, .82], [12, .74], [16, .42], [20, .22], [26, .15], [34, .06]];
+  let b = .04; for (let i = 0; i < tbl.length; i++) { if (D <= tbl[i][0]) { const p = tbl[i - 1] || [0, .85]; b = p[1] + (tbl[i][1] - p[1]) * (D - p[0]) / (tbl[i][0] - p[0]); break; } }
+  const aim = ax > 3.75 ? .1 : ax > 2.1 ? 1 : ax > 1.4 ? .72 : .42, pwF = pw > 1.55 ? .6 : pw < .7 ? .7 : 1, ang = Math.abs(c.x - 34) > 16 ? .7 : 1;
+  const p = b * aim * pwF * ang;
+  if (ax > 3.75) return ['DIŞARI GİDER', '#ff8a80'];
+  return p > .5 ? ['GOL ŞANSI YÜKSEK', '#7cfc8a'] : p > .22 ? ['GOL ŞANSI ORTA', '#ffe34d'] : ['GOL ŞANSI DÜŞÜK', '#ff8a80'];
+}
+{
+  /* takım arkadaşlarının adı ayaklarının altında (NSS gibi; kime pas vereceğin belli olsun) */
+  const _ds18 = drawScene;
+  drawScene = function () {
+    const r = _ds18.apply(this, arguments), s = S, cv = $('cv'), x = cv && cv.getContext('2d'), W = CV.W, H = CV.H;
+    if (x && s && s.mode === 'atk' && (s.phase === 'draw') && !s.cel && !(s.rp && s.rp.t >= 0)) {
+      x.save(); const dp = CV.dpr || (cv.width / W) || 1; x.setTransform(dp, 0, 0, dp, 0, 0); x.font = '700 10px "Barlow Condensed",sans-serif'; x.textAlign = 'center'; x.textBaseline = 'top';
+      s.P.forEach(p => { if (p.side !== 'us' || p.gk || p === s.car || p.me || !p.n) return; const v = P3(p.x, p.y, 0); if (v.X < -20 || v.X > W + 20 || v.Y < 0 || v.Y > H) return;
+        const t = short(p.n), tw = x.measureText(t).width + 8; x.fillStyle = 'rgba(0,0,0,.45)'; rr(x, v.X - tw / 2, v.Y + 7, tw, 13, 6); x.fill(); x.fillStyle = '#fff'; x.fillText(t, v.X, v.Y + 8.5); });
+      x.restore();
+    }
+    return r;
+  };
+}

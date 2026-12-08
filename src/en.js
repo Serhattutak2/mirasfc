@@ -4713,5 +4713,9 @@ const EN_DICT = {
 "🏹 Parmağını sahaya koy, ÇEK ve BIRAK: okun ucu topun gideceği yer.": "🏹 Put your finger on the pitch, PULL and RELEASE: the arrow tip is where the ball goes.",
 "👟 Ok arkadaşında biterse pas · ⚽ kaleye uzanırsa şut.": "👟 Arrow ends on a teammate = pass · ⚽ reaches the goal = shot.",
 "📏 Az çek = yumuşak · çok çek = sert (ok kırmızıysa fazla sert).": "📏 Short pull = soft · long pull = hard (red arrow = too hard).",
-"👆 Top sürmek için boş alana DOKUN.": "👆 TAP on open space to dribble."
+"👆 Top sürmek için boş alana DOKUN.": "👆 TAP on open space to dribble.",
+"GOL ŞANSI YÜKSEK": "HIGH CHANCE",
+"GOL ŞANSI ORTA": "FAIR CHANCE",
+"GOL ŞANSI DÜŞÜK": "LOW CHANCE",
+"DIŞARI GİDER": "OFF TARGET"
 };

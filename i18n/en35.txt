@@ -8,3 +8,7 @@
 👟 Ok arkadaşında biterse pas · ⚽ kaleye uzanırsa şut. ⇒ 👟 Arrow ends on a teammate = pass · ⚽ reaches the goal = shot.
 📏 Az çek = yumuşak · çok çek = sert (ok kırmızıysa fazla sert). ⇒ 📏 Short pull = soft · long pull = hard (red arrow = too hard).
 👆 Top sürmek için boş alana DOKUN. ⇒ 👆 TAP on open space to dribble.
+GOL ŞANSI YÜKSEK ⇒ HIGH CHANCE
+GOL ŞANSI ORTA ⇒ FAIR CHANCE
+GOL ŞANSI DÜŞÜK ⇒ LOW CHANCE
+DIŞARI GİDER ⇒ OFF TARGET
