@@ -1,4 +1,4 @@
-/* Build: 2026-12-08 v5.2 test — SADE MAÇ (NSS tarzı 2B): 3B kapalı, TOPA BAS yok (çek-bırak anında vuruş), koşu komutu/sayaç/rüzgâr/ofsayt çizgisi kalktı, tek satır açıklama, iri oyuncu ve top, parlak çim; TestFlight YOK */
+/* Build: 2026-12-08 v5.3 test — sade NSS maç + şutta ağır çekim, top alıcıya yuvarlanır, havadan top yere sekerek düşer, uzaktan şutlar arada bir girer; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla

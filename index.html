@@ -14267,7 +14267,7 @@ pitchSVG = function (id, form) {
 };
 xiPreview = function (id, form) { return pitchSVG(id, form); };
 
-/* Build: 2026-12-08 v5.2 test — SADE MAÇ (NSS tarzı 2B): 3B kapalı, TOPA BAS yok (çek-bırak anında vuruş), koşu komutu/sayaç/rüzgâr/ofsayt çizgisi kalktı, tek satır açıklama, iri oyuncu ve top, parlak çim; TestFlight YOK */
+/* Build: 2026-12-08 v5.3 test — sade NSS maç + şutta ağır çekim, top alıcıya yuvarlanır, havadan top yere sekerek düşer, uzaktan şutlar arada bir girer; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
@@ -15564,7 +15564,8 @@ const BIGFLASH16 = /GOL|KURTAR|ÇELDİ|YAKALADI|DİREK|AUT|KESİLDİ|BARAJ|OFSAY
     if (ev.k === 'shot') {
       const sk = me ? st(s.head ? 'fiz' : 'sut') : (car.r || 70);
       const sweet = pw >= .8 && pw <= 1.55 ? .14 : pw < .8 ? -.1 + (pw - .5) * .3 : -(pw - 1.55) * .6;
-      q = cl(.56 + (sk - 70) / 110 + sweet + rf(-.12, .12), .2, 1);
+      const D18 = Math.hypot(34 - s.ball.x, GY - s.ball.y);
+      q = cl(.56 + (sk - 70) / 110 + sweet + rf(-.12, .12) + (D18 > 16 ? .07 : 0), .2, 1); /* uzaktan sert şut arada bir girsin */
       if (fk) { oy = .4; ox = (s.ball.x < 34 ? 1 : -1) * rf(.35, .6); }
       if (pen) q = cl(q + .05, .3, 1);
     } else {
@@ -15593,6 +15594,30 @@ const BIGFLASH16 = /GOL|KURTAR|ÇELDİ|YAKALADI|DİREK|AUT|KESİLDİ|BARAJ|OFSAY
     '👟 Ok arkadaşında biterse pas · ⚽ kaleye uzanırsa şut.',
     '📏 Az çek = yumuşak · çok çek = sert (ok kırmızıysa fazla sert).',
     '👆 Top sürmek için boş alana DOKUN.');
+
+  /* ---- akış ve his ---- */
+  const _st18 = step;
+  step = function (dt) {
+    const s = S;
+    /* şut kaleye yaklaşırken kısa ağır çekim (gol anının heyecanı; sonucu değiştirmez) */
+    if (s && s.phase === 'run' && s.run && s.run.k === 'shot' && !(s.rp && s.rp.t >= 0)) { const dg = GY - s.ball.y; if (dg < 6 && dg > -1.5) dt *= .5; }
+    const zb = s && s.ball ? (s.ball.z || 0) : 0;
+    const r = _st18.call(this, dt), s2 = S;
+    if (s2 && s2 === s && s2.ball) {
+      /* havadan gelen top yere değince iki kez seker (görsel) */
+      const z = s2.ball.z || 0; if (zb > .9 && z < .05) s2.ball.hop = { t: s2.t, h: Math.min(1.1, zb * .35 + .25) };
+      /* pas hedefte duruyorsa top alıcıya doğru yuvarlanır, yerde ölü beklemez */
+      if (s2.phase === 'anim' && s2.run && s2.run.waited && s2.run.to) { const b = s2.ball, to = s2.run.to, dx = to.x - b.x, dy = to.y - b.y, L = Math.hypot(dx, dy); if (L > .7) { const k = Math.min(L - .7, 2.6 * dt); b.x += dx / L * k; b.y += dy / L * k; b.rot = (b.rot || 0) + k * 2; } }
+    }
+    return r;
+  };
+  const _db18 = drawBall;
+  drawBall = function () {
+    const s = S, B = s && s.ball, h = B && B.hop; if (!h) return _db18.apply(this, arguments);
+    const u = (s.t - h.t) / .7; if (u > 1 || u < 0) { B.hop = null; return _db18.apply(this, arguments); }
+    const z0 = B.z; B.z = (z0 || 0) + h.h * (u < .6 ? Math.sin(u / .6 * Math.PI) : .35 * Math.sin((u - .6) / .4 * Math.PI));
+    try { return _db18.apply(this, arguments); } finally { B.z = z0; }
+  };
 }
 
 menu();
