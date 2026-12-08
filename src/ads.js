@@ -1,4 +1,4 @@
-/* Build: 2026-11-19 v4.6 — şut/pas (TOPA BAS) ve oyuncu hareketleri 4.5 gibi; yakın kamera, büyük oyuncu ve top, küçük olay etiketleri, kamera aksiyonu takip eder, oyuncular saha dışına çıkmaz, kaleciden dönen top tek sefer */
+/* Build: 2026-12-08 v5.0 test — 3B maç görüntüsü (engine17: Three.js stadyum, animasyonlu oyuncular, otomatik kadraj kamera); TestFlight yüklemesi YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
