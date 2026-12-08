@@ -42,8 +42,11 @@
   /* ---------- 2) vuruş ekranı (NSS) ---------- */
   const tpMode = () => { const s = S, tp = s.tp; if (tp.mode) return tp.mode;
     tp.mode = s.type === 'pen' || (s.type === 'fk' && s.dead) ? 'still' : (s.head || (s.ball.z || 0) > .6 || Math.random() < .3) ? 'bounce' : 'roll';
-    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4; s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor, kaçırmadan vur!' : 'Top zıplıyor, doğru anda vur!'; try { drawUIControls(); } catch (e) { } return tp.mode; };
-  tpR = function () { return Math.min(CV.W * .17, CV.H * .13); };
+    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4 * tpSkill() / Math.pow(s.df || 1, .5); s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor, kaçırmadan vur!' : 'Top zıplıyor, doğru anda vur!'; try { drawUIControls(); } catch (e) { } return tp.mode; };
+  /* oyuncunun yeteneği vuruş ekranını etkiler (NSS'deki gibi): iyi şutçuda/pasörde top
+     daha büyük görünür ve daha yavaş geçer; zayıf oyuncuda küçük ve hızlı */
+  const tpSkill = () => { const s = S, tp = s && s.tp, me = s && (s.car === s.me || !s.car); if (!tp) return 1; const sk = me ? st(tp.k === 'shot' ? 'sut' : 'pas') : ((s.car && s.car.r) || 70); return cl(1 + (sk - 70) / 110, .78, 1.25); };
+  tpR = function () { return Math.min(CV.W * .17, CV.H * .13) * (.88 + (tpSkill() - 1) * .6 + .12); };
   tpBall = function (t) {
     const s = S, tp = s.tp, W = CV.W, H = CV.H, R = tpR(), m = tpMode(), u = cl((t - tp.t0) / tp.dur, 0, 1.15), gy = H * .78;
     if (m === 'still') return { x: W / 2, y: gy - R, u, rot: 0 };
@@ -74,6 +77,15 @@
   const _tt18 = tapTick;
   tapTick = function (dt) { const s = S, tp = s.tp; if (tp) tpMode(); return _tt18.apply(this, arguments); };
 
+  /* rüzgâr şutu da etkiler: havalı vuruşta daha çok (NSS'deki gibi nişan alırken hesaba kat) */
+  const _lp18 = launchPath;
+  launchPath = function (P, ev, q, oy, ox) {
+    const s = S, w = (s && s.wind) || 0;
+    if (s && ev && ev.k === 'shot' && Math.abs(w) > .05 && P && P.length >= 2 && !(s.type === 'pen')) {
+      P = P.slice(); const e = P[P.length - 1], D = Math.hypot(e.x - P[0].x, e.y - P[0].y); P[P.length - 1] = { x: e.x + w * D * ((oy || 0) > .25 ? .07 : .025), y: e.y };
+    }
+    return _lp18.call(this, P, ev, q, oy, ox);
+  };
   /* ---------- 3) açıklamalar ---------- */
   drawHint = function () {
     const s = S; if (!s) return '';

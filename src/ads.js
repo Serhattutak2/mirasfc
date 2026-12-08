@@ -1,4 +1,4 @@
-/* Build: 2026-12-09 v6.0 test — New Star Soccer kontrolü: geriye çek (sapan), her vuruşta yakın çekim vuruş ekranı (duran/yuvarlanan/zıplayan top), rüzgâr, zorluk ayarı (takım gücüne göre / kolay / normal / zor); TestFlight YOK */
+/* Build: 2026-12-09 v6.1 test — NSS kontrol + yetenek vuruş ekranını etkiler (iyi oyuncuda top büyük ve yavaş), rüzgâr şutları da saptırır (havalıda daha çok); TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
