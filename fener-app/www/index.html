@@ -261,6 +261,12 @@
   #reklamDeneme div { display:flex; flex-direction:column; gap:12px; align-items:center; padding:24px; }
   #reklamDeneme span { font-size:48px; font-weight:700; }
   #reklamDeneme small { opacity:.7; max-width:260px; }
+  .klv-tuval { display:block; margin:8px auto; border-radius:12px; border:1px solid rgba(242,180,95,.5); touch-action:none; max-width:100%; }
+  .klv-alt span { white-space:nowrap; font-weight:700; } .klv-alt { display:flex; justify-content:space-between; align-items:center; gap:10px; } .klv-alt .kapat { flex:1 1 auto !important; width:auto !important; min-width:0; margin:0 !important; box-sizing:border-box; }
+  .liman-panel { margin:14px 0 10px; padding:12px; border-radius:14px; border:1px solid rgba(160,120,60,.35); background:rgba(160,120,60,.08); }
+  .liman-baslik { font-weight:700; margin-bottom:6px; } .liman-rutbe { font-size:17px; font-weight:700; } .liman-rutbe small { font-weight:400; opacity:.7; font-size:12px; margin-left:6px; }
+  .liman-cubuk { height:8px; border-radius:6px; background:rgba(0,0,0,.12); margin:6px 0 4px; overflow:hidden; } .liman-cubuk i { display:block; height:100%; background:linear-gradient(90deg,#c98a2e,#F2B45F); }
+  .liman-satir { display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid rgba(0,0,0,.07); font-size:14px; }
   .go-takvim { display:grid; grid-template-columns:repeat(7,1fr); gap:5px; margin:12px 0; }
   .go-gun { border:1px solid rgba(255,255,255,.18); border-radius:10px; padding:6px 2px; text-align:center; font-size:11px; display:flex; flex-direction:column; gap:3px; opacity:.7; }
   .go-gun b { font-size:13px; } .go-gun.alindi { opacity:.45; } .go-gun.bugun { opacity:1; border-color:#F2B45F; background:rgba(242,180,95,.18); }
@@ -325,7 +331,7 @@
     <button id="bDevam" class="gizli" data-t="devam"></button>
     <button id="bGirisAyar" data-t="ayarlar"></button>
     <div class="girisSonlar" id="girisSonlar"></div>
-    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">1.4 · Serhat Tutak</div>
+    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">1.5 · Serhat Tutak</div>
   </div>
   <div id="zorlukSec" class="gizli" style="width:100%;display:flex;flex-direction:column;align-items:center">
     <h2 style="font-family:var(--baslik);font-size:32px;letter-spacing:2px;margin-bottom:4px" data-t="zorluk"></h2>
@@ -8947,7 +8953,7 @@ function ayarAc() {
     <div class="ipucu">${L('Sesler ilk dokunuşta başlar. Hepsi kodla üretilir, internet gerekmez.','Sound starts on your first tap. Everything is generated in code; no internet needed.', 'El sonido empieza con tu primer toque. Todo se genera con código; no hace falta internet.')}</div>
     ${S && !S.bitti && S.sonsuz ? `<button class="eylem" onclick="sonsuzBitir()"><span>🏮 ${L('Bekçiliği bırak ve hikâyeyi bitir','Retire and end the story', 'Jubilarse y terminar la historia')}</span></button>` : ''}
     ${S && !S.bitti ? `<button class="kapat tehlike" onclick="if(window.__sor){kayitSil();location.reload();}else{window.__sor=1;this.textContent='${L('Emin misin? Tekrar dokun','Sure? Tap again', '¿Seguro? Toca otra vez')}';}">${L('Oyunu sıfırla','Reset game', 'Reiniciar partida')}</button>` : ''}
-    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 1.4<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
+    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 1.5<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
     ${kapatBtn()}`);
 }
 function ayarDegis(k, v, sessiz) {
@@ -9789,6 +9795,7 @@ bitir = function (son) {
       ['🚢', L('Işığını gören gemi', 'Ships that saw your light', 'Barcos que vieron tu luz'), (S.seyir || []).length],
       ['🏠', L('Ev', 'House', 'Casa'), N(EV_SV[(S.ev && S.ev.sv) || 0].ad)],
       ['👥', L('Ada halkı', 'Islanders', 'Isleños'), typeof sakinSay === 'function' ? sakinSay() : 0],
+      ...(typeof rutbeAd === 'function' ? [['⚓', L('Rütbe', 'Rank', 'Rango'), rutbeAd()], ['🔦', L('Kılavuzlanan gemi', 'Ships guided', 'Barcos guiados'), S.kilavuz || 0]] : []),
       ['🏆', L('Başarım', 'Achievements', 'Logros'), `${AYAR.basarim.length}/${BASARIMLAR.length}`],
     ];
     const metin = `${L('Fener: Son Bekçi', 'Fener: The Last Keeper', 'Fener: El Último Farero')} — ${s.ik || '🏮'} ${s.ad ? N(s.ad) : ''}\n` + satir.map(x => `${x[0]} ${x[1]}: ${x[2]}`).join('\n');
@@ -9836,7 +9843,9 @@ function tanitimBasla() {
     () => { kapat(); gunlukAc('gunluk'); },
     () => { kapat(); gunlukAc('seyir'); },
     () => { kapat(); S.dk = Math.floor(S.dk / 1440) * 1440 + 19 * 60; S.lamba.acik = true; S.lamba.yakit = Math.max(S.lamba.yakit, 6); SAHNE_ANAHTAR = ''; ciz(); toast(L('Gece: fenerin ışığı denizi tarıyor', 'Night: the lighthouse beam sweeps the sea', 'Noche: el haz del faro barre el mar')); },
-    () => { haritaAc(); },
+    () => { kapat(); S.geceHava = 'firtina'; S.kilavuzGemi = GEMI_ADLARI[0]; if (typeof kilavuzBaslat === 'function') { kilavuzBaslat(); if (KLV) KLV.hedef = { x:KLV.liman.x, y:KLV.liman.y }; } },
+    () => { if (typeof KLV !== 'undefined' && KLV) { KLV.bitti = true; KLV = null; } kapat(); gorevAc(); },
+    () => { kapat(); haritaAc(); },
     () => { kapat(); ayarAc(); },
     () => { kapat(); egitimAc(0); },
     () => { kapat(); toast(L('Tanıtım bitti', 'Demo finished', 'Fin de la demostración')); },
@@ -9856,6 +9865,242 @@ if (typeof gecisReklam === 'function') { const _gr = gecisReklam; gecisReklam = 
 // giriş ekranına tanıtım düğmesi
 (() => { const a = $('bGirisAyar'); if (!a) return; const b = document.createElement('button'); b.id = 'bTanitim'; b.onclick = tanitimBasla; a.after(b);
   const yaz = () => { b.textContent = '▶️ ' + L('Tanıtım (2 dk)', 'Demo (2 min)', 'Demostración (2 min)'); }; yaz(); setInterval(yaz, 2000); })();
+
+// ============================================================
+// 1.5 BÜYÜK GÜNCELLEME — "Fırtına Kılavuzu" ve "Liman İdaresi"
+//  • Fırtınalı/sisli gecelerde kayalara sürüklenen gemilere ışıkla yol gösterme mini oyunu
+//  • Liman İdaresi: hizmet puanı, 5 rütbe, rütbe mektupları ve ödülleri
+//  • Her 14 günde bir Müfettiş Cemal Bey'in teftişi (A–D not, ödül/uyarı)
+//  • Görevler sayfasında Liman İdaresi paneli, yeni başarımlar, karnede rütbe
+// ============================================================
+
+const RUTBELER = [
+  { min:0,   ik:'🪪', ad:['Geçici Bekçi','Temporary Keeper','Farero interino'] },
+  { min:20,  ik:'⚓', ad:['Bekçi','Keeper','Farero'], odul:{ gaz:2, konserve:2 } },
+  { min:50,  ik:'🎖️', ad:['Kıdemli Bekçi','Senior Keeper','Farero veterano'], odul:{ gaz:3, ilac:1, kahve:2, kristal:1 } },
+  { min:95,  ik:'🏅', ad:['Baş Bekçi','Head Keeper','Farero jefe'], odul:{ gaz:4, konserve:3, bakirtel:1, ilac:1 } },
+  { min:160, ik:'👑', ad:['Ege\'nin Işığı','Light of the Aegean','Luz del Egeo'], odul:{ gaz:5, inci:3, konserve:4 } },
+];
+function hizmet() {
+  return (S.seyir || []).length * 3 + (S.kilavuz || 0) * 8 + ((S.ist && S.ist.tamGece) || 0) +
+    (((S.lamba && S.lamba.kademe) || 1) - 1) * 8 + (S.mufPuan || 0);
+}
+function rutbeNo(h = hizmet()) { let r = 0; RUTBELER.forEach((x, i) => { if (h >= x.min) r = i; }); return r; }
+const rutbeAd = (i = rutbeNo()) => RUTBELER[i].ik + ' ' + N(RUTBELER[i].ad);
+
+// ---------------------------------------------------------------- Fırtına kılavuzu (gece olayı)
+const _geceOlayi15 = geceOlayi;
+geceOlayi = function () {
+  const r = _geceOlayi15.apply(this, arguments); if (r) return r;
+  if (S.gemiGecer && S.lamba.acik && S.kilavuzGun !== S.gun && S.gun >= 3) {
+    const p = S.geceHava === 'firtina' ? .6 : S.geceHava === 'sis' ? .5 : 0;
+    if (p && sans(p)) { S.kilavuzGun = S.gun; S.kilavuzGemi = GEMI_ADLARI[rnd(0, GEMI_ADLARI.length - 1)]; return 'kilavuz'; }
+  }
+  return null;
+};
+const kGemi = (i) => { const g = S.kilavuzGemi || ['Bir gemi', 'A ship', 'Un barco']; return i === 2 ? (g[2] || g[1]) : g[i]; };
+Object.assign(OLAYLAR, {
+  kilavuz: { ik:'🌊', baslik:['Kayalara sürüklenen gemi','A ship drifting onto the rocks','Un barco a la deriva hacia las rocas'],
+    metin:()=>[`Gece yarısına doğru ${S.geceHava === 'sis' ? 'sisin' : 'fırtınanın'} içinden bir geminin ışıkları beliriyor: ${kGemi(0)}. Rotasını kaybetmiş, doğruca batı kayalıklarına gidiyor! Fenerin huzmesini ona çevirip koya kadar yol gösterebilirsin.`,
+               `Near midnight a ship's lights appear through the ${S.geceHava === 'sis' ? 'fog' : 'storm'}: the ${kGemi(1)}. She has lost her course and is heading straight for the western rocks! You can turn the beam on her and guide her into the bay.`,
+               `Cerca de medianoche aparecen las luces de un barco entre ${S.geceHava === 'sis' ? 'la niebla' : 'la tormenta'}: el ${kGemi(2)}. Ha perdido el rumbo y va directo a las rocas del oeste. Puedes dirigir el haz hacia él y guiarlo hasta la cala.`],
+    secenek:()=>[
+      { ad:['Huzmeyi çevir, yol göster','Turn the beam and guide her','Girar el haz y guiarlo'], fn:()=>{ setTimeout(() => kilavuzBaslat(), 350); return null; } },
+      { ad:['Sis düdüğünü çal ve umut et','Sound the foghorn and hope','Tocar la sirena y esperar'], fn:()=> kilavuzSonuc(sans(.35 + lambaVerim() / 400), true) },
+    ] },
+});
+
+let KLV = null;
+function kilavuzBaslat() {
+  if (!AYAR.mini) { const r = kilavuzSonuc(sans(.45 + lambaVerim() / 300)); sirayaAl(`<div class="aciklama mektup">${N(r)}</div><button class="kapat" onclick="kapat()">${L('Devam', 'Continue', 'Continuar')}</button>`); return; }
+  sayfaAc(`<h3><span>🔦</span>${L('Gemiye yol göster', 'Guide the ship', 'Guía al barco')}</h3>
+    <div class="aciklama">${L('Parmağını denizde gezdir: huzme oraya döner, gemi ışığı izler. Kayalara çarpmadan <b>yeşil koya</b> getir!', 'Drag your finger across the sea: the beam follows it and the ship follows the light. Bring her into the <b>green bay</b> without hitting the rocks!', 'Desliza el dedo por el mar: el haz lo sigue y el barco sigue la luz. ¡Llévalo a la <b>cala verde</b> sin chocar con las rocas!')}</div>
+    <canvas id="klvTuval" class="klv-tuval"></canvas>
+    <div class="klv-alt"><span id="klvSure"></span><button class="kapat" onclick="kilavuzBitir(false, true)">${L('Vazgeç', 'Give up', 'Rendirse')}</button></div>`);
+  const cv = $('klvTuval'); const ctx = cv && cv.getContext && cv.getContext('2d');
+  if (!ctx) { KLV = { bitti:false }; kilavuzBitir(sans(.5)); return; }
+  const W = Math.min(340, (cv.parentElement.clientWidth || 340) - 8), H = Math.round(W * 1.2), dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.scale(dpr, dpr);
+  const firt = S.geceHava === 'firtina', zor = { kolay:.7, hikaye:.6, normal:1, zor:1.25 }[S.zorluk] || 1;
+  // kayalar: 3 sıra, her sırada geçilebilir bir boşluk
+  const kaya = [], bosluk = [];
+  for (let s = 0; s < 3; s++) {
+    const y = H * (.28 + s * .19), bos = W * (.22 + Math.random() * .56), gen = W * .34; bosluk.push({ x:bos, y });
+    for (let x = 16; x < W - 8; x += 40 + Math.random() * 16) if (Math.abs(x - bos) > gen / 2 + 12) kaya.push({ x, y:y + (Math.random() - .5) * 14, r:9 + Math.random() * 6 });
+  }
+  const liman = { x:W * (.25 + Math.random() * .5), y:H - 22, r:W * .13 };
+  KLV = { W, H, ctx, kaya, bosluk, liman, firt, zor, gemi:{ x:W * (.2 + Math.random() * .6), y:22, a:Math.PI / 2 }, hedef:null, t0:performance.now(), son:performance.now(), sure:45, bitti:false,
+    yag:Array.from({ length:firt ? 70 : 0 }, () => [Math.random() * W, Math.random() * H]), simsek:0 };
+  const nokta = (ev) => { const b = cv.getBoundingClientRect(); KLV.hedef = { x:(ev.clientX - b.left) * W / b.width, y:(ev.clientY - b.top) * H / b.height }; };
+  cv.addEventListener('pointerdown', (ev) => { ev.preventDefault(); nokta(ev); });
+  cv.addEventListener('pointermove', (ev) => { if (ev.buttons || ev.pointerType === 'touch') nokta(ev); });
+  cv.style.touchAction = 'none';
+  requestAnimationFrame(kilavuzKare);
+}
+function kilavuzKare(now) {
+  const k = KLV; if (!k || k.bitti) return;
+  if (!$('klvTuval')) { kilavuzBitir(false, true); return; }
+  const dt = Math.min(.05, (now - k.son) / 1000); k.son = now;
+  const g = k.gemi, gecen = (now - k.t0) / 1000;
+  // dümen: ışığa dön
+  if (k.hedef) {
+    let ist = Math.atan2(k.hedef.y - g.y, k.hedef.x - g.x), fark = ist - g.a;
+    while (fark > Math.PI) fark -= 2 * Math.PI; while (fark < -Math.PI) fark += 2 * Math.PI;
+    g.a += Math.max(-1, Math.min(1, fark)) * 3 * dt;
+  }
+  const hiz = k.H / 26 * k.zor;
+  const ruzgar = (k.firt ? 6 : 3) * k.zor * Math.sin(gecen * .7);
+  g.x += (Math.cos(g.a) * hiz + ruzgar) * dt; g.y += Math.sin(g.a) * hiz * dt;
+  g.x = Math.max(8, Math.min(k.W - 8, g.x)); g.y = Math.max(8, g.y);
+  if (g.y > k.H - 6) g.y = k.H - 6;
+  // çarpışma / varış
+  for (const r of k.kaya) if (Math.hypot(g.x - r.x, g.y - r.y) < r.r + 4) return kilavuzBitir(false);
+  if (Math.hypot(g.x - k.liman.x, g.y - k.liman.y) < k.liman.r) return kilavuzBitir(true);
+  if (g.y >= k.H - 8 && Math.abs(g.x - k.liman.x) > k.liman.r) return kilavuzBitir(false);
+  if (gecen > k.sure) return kilavuzBitir(false);
+  kilavuzCiz(gecen);
+  const s = $('klvSure'); if (s) s.textContent = '⏱ ' + Math.ceil(k.sure - gecen);
+  requestAnimationFrame(kilavuzKare);
+}
+function kilavuzCiz(gecen) {
+  const { ctx, W, H, kaya, liman, gemi } = KLV;
+  // deniz
+  const gr = ctx.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#0a1424'); gr.addColorStop(1, '#13263d');
+  ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = 'rgba(160,190,220,.10)'; ctx.lineWidth = 1;
+  for (let y = 14; y < H; y += 22) { ctx.beginPath(); for (let x = 0; x <= W; x += 8) ctx.lineTo(x, y + Math.sin(x * .05 + gecen * 2 + y) * 3); ctx.stroke(); }
+  // kıyı ve koy
+  ctx.fillStyle = '#2a2418'; ctx.fillRect(0, H - 10, W, 10);
+  ctx.fillStyle = 'rgba(90,200,120,.28)'; ctx.beginPath(); ctx.arc(liman.x, liman.y + 10, liman.r, Math.PI, 0); ctx.fill();
+  ctx.strokeStyle = 'rgba(120,230,150,.8)'; ctx.setLineDash([4, 4]); ctx.stroke(); ctx.setLineDash([]);
+  // fener ve huzme
+  const fx = 14, fy = H - 18;
+  if (KLV.hedef) {
+    const a = Math.atan2(KLV.hedef.y - fy, KLV.hedef.x - fx), u = Math.hypot(W, H);
+    const rk = (S.lamba && S.lamba.renk && typeof LAMBA_RENK !== 'undefined' && LAMBA_RENK[S.lamba.renk]) ? LAMBA_RENK[S.lamba.renk][0].map(v => Math.round(v * 255)) : [255, 230, 158];
+    const hg = ctx.createRadialGradient(fx, fy, 4, fx, fy, u); hg.addColorStop(0, `rgba(${rk},.55)`); hg.addColorStop(1, `rgba(${rk},0)`);
+    ctx.fillStyle = hg; ctx.beginPath(); ctx.moveTo(fx, fy); ctx.lineTo(fx + Math.cos(a - .13) * u, fy + Math.sin(a - .13) * u); ctx.lineTo(fx + Math.cos(a + .13) * u, fy + Math.sin(a + .13) * u); ctx.fill();
+  }
+  ctx.fillStyle = '#e9e2d0'; ctx.fillRect(fx - 4, fy - 6, 8, 16); ctx.fillStyle = '#ffd58a'; ctx.beginPath(); ctx.arc(fx, fy - 8, 4, 0, 7); ctx.fill();
+  // kayalar
+  for (const r of kaya) { ctx.fillStyle = '#3a3a3e'; ctx.beginPath(); for (let i = 0; i < 7; i++) { const aa = i / 7 * 6.283, rr = r.r * (.8 + ((i * 37 + r.x) % 5) / 12); ctx.lineTo(r.x + Math.cos(aa) * rr, r.y + Math.sin(aa) * rr); } ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,.25)'; ctx.beginPath(); ctx.arc(r.x, r.y, r.r + 3 + Math.sin(gecen * 3 + r.x) * 1.5, 0, 7); ctx.stroke(); }
+  // gemi
+  ctx.save(); ctx.translate(gemi.x, gemi.y); ctx.rotate(gemi.a); ctx.scale(1.4, 1.4);
+  ctx.fillStyle = '#c9b48a'; ctx.beginPath(); ctx.moveTo(11, 0); ctx.lineTo(-8, -5); ctx.lineTo(-8, 5); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = '#ffe9a8'; ctx.fillRect(-3, -1.5, 3, 3); ctx.restore();
+  // yağmur, sis, şimşek
+  if (KLV.firt) { ctx.strokeStyle = 'rgba(200,215,235,.35)'; ctx.beginPath(); for (const p of KLV.yag) { p[1] += 9; p[0] -= 2; if (p[1] > H) { p[1] = 0; p[0] = Math.random() * W; } ctx.moveTo(p[0], p[1]); ctx.lineTo(p[0] - 3, p[1] + 9); } ctx.stroke();
+    if (Math.random() < .006) KLV.simsek = 1; if (KLV.simsek > 0) { ctx.fillStyle = `rgba(230,235,255,${KLV.simsek * .45})`; ctx.fillRect(0, 0, W, H); KLV.simsek -= .08; } }
+  else { ctx.fillStyle = 'rgba(190,200,210,.16)'; ctx.fillRect(0, 0, W, H); }
+}
+function kilavuzBitir(ok, vazgec) {
+  if (!KLV || KLV.bitti) return; KLV.bitti = true; KLV = null;
+  const r = kilavuzSonuc(ok && !vazgec);
+  kapat();
+  setTimeout(() => { sirayaAl(`<h3><span>${ok ? '⚓' : '💥'}</span>${ok ? L('Gemi kurtuldu!', 'The ship is safe!', '¡El barco está a salvo!') : L('Gemi kayalara oturdu', 'The ship ran aground', 'El barco encalló')}</h3><div class="aciklama mektup">${N(r)}</div><button class="kapat" onclick="kapat()">${L('Devam', 'Continue', 'Continuar')}</button>`); ciz(); kaydet(); }, 300);
+}
+function kilavuzSonuc(ok, duduk) {
+  if (ok) {
+    S.kilavuz = (S.kilavuz || 0) + 1; S.puan += 5; S.g.mor = kis(S.g.mor + 18); S.kaptanHediye = true;
+    S.seyir.push({ gun:S.gun, ad:S.kilavuzGemi || ['Gemi', 'Ship', 'Barco'], firt:S.geceHava === 'firtina', kurtarildi:true });
+    gunlukYaz(`Gece ${kGemi(0)} kayalara gidiyordu. Huzmeyi çevirdim, koya kadar ışığı izledi. Kaptan üç kez düdük çaldı.`, `Tonight the ${kGemi(1)} was heading for the rocks. I turned the beam and she followed the light into the bay. The captain blew the horn three times.`, `Esta noche el ${kGemi(2)} iba hacia las rocas. Giré el haz y siguió la luz hasta la cala. El capitán tocó la sirena tres veces.`);
+    basarimKontrol();
+    return [`${duduk ? 'Düdüğünün sesini duydular! ' : ''}${kGemi(0)} kayaların arasından süzülüp koya demir attı. Güvertede insanlar el sallıyor; kaptan üç kez düdük çaldı. Sabah koyda bir teşekkür sandığı bulacaksın. (+18 moral, +8 hizmet puanı)`,
+            `${duduk ? 'They heard your horn! ' : ''}The ${kGemi(1)} slipped between the rocks and anchored in the bay. People wave from the deck; the captain blows the horn three times. In the morning you'll find a thank-you crate in the bay. (+18 morale, +8 service points)`,
+            `${duduk ? '¡Oyeron tu sirena! ' : ''}El ${kGemi(2)} se deslizó entre las rocas y fondeó en la cala. La gente saluda desde cubierta; el capitán toca la sirena tres veces. Por la mañana encontrarás una caja de agradecimiento en la cala. (+18 de moral, +8 puntos de servicio)`];
+  }
+  S.g.mor = kis(S.g.mor - 12); S.sandik = true; S.gemiStok = (S.gemiStok || 0) + 4; S.kazaGun = S.gun;
+  gunlukYaz(`${kGemi(0)} gece batı kayalıklarına oturdu. Mürettebat filikalarla kurtuldu ama gemi orada kaldı.`, `The ${kGemi(1)} ran aground on the western rocks. The crew escaped in the lifeboats, but the ship stayed there.`, `El ${kGemi(2)} encalló en las rocas del oeste. La tripulación se salvó en los botes, pero el barco se quedó allí.`);
+  return [`Gövde kayalara bindi; korkunç bir gıcırtı rüzgâra karıştı. Mürettebat filikalarla kıyıya çıktı, kimse ölmedi. Sabah kıyıya enkaz vuracak. (−12 moral)`,
+          `The hull rode up onto the rocks with a terrible groan. The crew made it ashore in the lifeboats; nobody died. Wreckage will wash up by morning. (−12 morale)`,
+          `El casco montó sobre las rocas con un crujido terrible. La tripulación llegó a la orilla en los botes; nadie murió. Por la mañana llegarán restos a la costa. (−12 de moral)`];
+}
+
+// ---------------------------------------------------------------- Liman İdaresi: rütbe, teftiş
+const _dunyaSabah15 = dunyaSabah;
+dunyaSabah = function () {
+  const r = _dunyaSabah15.apply(this, arguments).slice();
+  if (r[2] == null) r[2] = r[1];
+  const ek = (a, b, c) => { r[0] += ' ' + a; r[1] += ' ' + b; r[2] += ' ' + c; };
+  if (S.kaptanHediye) {
+    S.kaptanHediye = false; const h = { konserve:2, gaz:2, kahve:1, ilac:1 }; for (const [k, n] of Object.entries(h)) if (K[k]) ekle(k, n);
+    ek('Koyda kaptanın bıraktığı bir sandık var: konserve, gaz yağı, kahve ve ilaç. Üstünde "Teşekkürler bekçi" yazıyor.', 'In the bay is a crate the captain left: tins, kerosene, coffee and medicine. On it: "Thank you, keeper."', 'En la cala hay una caja que dejó el capitán: latas, queroseno, café y medicinas. Pone: «Gracias, farero».');
+  }
+  const rn = rutbeNo();
+  if (S.rutbe == null) S.rutbe = rn;
+  else if (rn > S.rutbe) { S.rutbe++; S.rutbeOlay = S.rutbe; }
+  return r;
+};
+Object.assign(OLAYLAR, {
+  rutbe: { ik:'📜', baslik:['Liman Reisliği\'nden mektup','A letter from the Harbour Office','Carta de la Capitanía'],
+    metin:()=>{ const x = RUTBELER[S.rutbeGoster || 1]; return [
+      `Erzak teknesi mühürlü bir zarf bıraktı. "Kumcuk Feneri bekçisine: Seyir defterlerindeki kayıtlar ve kaptanların raporları sonucunda <b>${N(x.ad).toLocaleUpperCase('tr')}</b> rütbesine terfi ettirilmiş bulunmaktasınız. Ekli erzak, hizmetinizin karşılığıdır." — İzmir Liman Reisliği`,
+      `The supply boat left a sealed envelope. "To the keeper of Kumcuk Light: based on the ship logs and the captains' reports, you are hereby promoted to <b>${N(x.ad).toUpperCase()}</b>. The enclosed supplies are in return for your service." — İzmir Harbour Office`,
+      `La barca de provisiones dejó un sobre sellado. «Al farero de Kumcuk: según los cuadernos de bitácora y los informes de los capitanes, queda usted ascendido a <b>${N(x.ad).toUpperCase()}</b>. Las provisiones adjuntas corresponden a su servicio». — Capitanía de Esmirna`]; },
+    secenek:()=>[{ ad:['Mektubu çerçevelet','Frame the letter','Enmarcar la carta'], fn:()=>{ const i = S.rutbeGoster || 1, x = RUTBELER[i]; for (const [k, n] of Object.entries(x.odul || {})) if (K[k]) ekle(k, n);
+      S.g.mor = kis(S.g.mor + 15); gunlukYaz(`Rütbem yükseldi: ${x.ad[0]}.`, `I've been promoted: ${x.ad[1]}.`, `Me han ascendido: ${x.ad[2]}.`); basarimKontrol();
+      const od = Object.entries(x.odul || {}).filter(([k]) => K[k]).map(([k, n]) => K[k].ik + n).join(' ');
+      return [`Yeni rütben: ${x.ik} ${x.ad[0]}. Gelen erzak: ${od}`, `Your new rank: ${x.ik} ${x.ad[1]}. Supplies received: ${od}`, `Tu nuevo rango: ${x.ik} ${x.ad[2]}. Provisiones recibidas: ${od}`]; } }] },
+  mufettis: { ik:'🧐', baslik:['Müfettiş Cemal Bey','Inspector Cemal Bey','El inspector Cemal Bey'],
+    metin:()=>[`Liman İdaresi'nin motoru iskeleye yanaştı. Siyah paltolu, ince bıyıklı Müfettiş Cemal Bey elinde defteriyle kuleye çıkıyor: "Teftiş, bekçi efendi. Lamba, mercek, yakıt ve seyir defteri. Bakalım bu iki haftayı nasıl geçirmişsiniz."`,
+               `The Harbour Office launch pulls up to the jetty. Inspector Cemal Bey, in a black coat and a thin moustache, climbs the tower with his notebook: "Inspection, keeper. Lamp, lens, fuel and ship log. Let's see how you've spent these two weeks."`,
+               `La lancha de la Capitanía atraca en el muelle. El inspector Cemal Bey, con abrigo negro y bigote fino, sube a la torre con su cuaderno: «Inspección, señor farero. Lámpara, lente, combustible y bitácora. Veamos cómo ha pasado estas dos semanas».`],
+    secenek:()=>[
+      { ad:['Kuleyi gezdir','Show him the tower','Enseñarle la torre'], fn:()=> mufettisNot(0) },
+      { ad:['Önce bir kahve ikram et','Offer him a coffee first','Ofrecerle antes un café'], kosul:var_('kahve'), neden:['Kahve gerekli.','You need coffee.','Necesitas café.'], fn:()=>{ ekle('kahve', -1); return mufettisNot(6); } },
+    ] },
+});
+function mufettisNot(bonus) {
+  const o = S.mufSon || { gemi:0, tam:0 };
+  const gemi = S.seyir.length - o.gemi, tam = (S.ist.tamGece || 0) - o.tam;
+  let p = Math.min(30, tam * 3) + Math.min(25, gemi * 6) + Math.round(lambaVerim() / 4) + Math.min(10, (S.lamba.yakit || 0) + (S.canta.gaz || 0) * 2) + bonus;
+  const not = p >= 70 ? 'A' : p >= 50 ? 'B' : p >= 30 ? 'C' : 'D';
+  S.mufSon = { gemi:S.seyir.length, tam:S.ist.tamGece || 0 }; S.mufNot = not; S.mufSay = (S.mufSay || 0) + 1; if (not === 'A') S.mufA = (S.mufA || 0) + 1;
+  const odul = { A:{ gaz:3, konserve:3, ilac:1 }, B:{ gaz:2, konserve:1 }, C:{}, D:{} }[not];
+  for (const [k, n] of Object.entries(odul)) if (K[k]) ekle(k, n);
+  S.mufPuan = (S.mufPuan || 0) + { A:10, B:5, C:0, D:-5 }[not];
+  S.g.mor = kis(S.g.mor + { A:12, B:5, C:0, D:-10 }[not]);
+  const od = Object.entries(odul).filter(([k]) => K[k]).map(([k, n]) => K[k].ik + n).join(' ');
+  gunlukYaz(`Müfettiş Cemal Bey teftişe geldi. Not: ${not}.`, `Inspector Cemal Bey came to inspect. Grade: ${not}.`, `El inspector Cemal Bey vino a inspeccionar. Nota: ${not}.`);
+  basarimKontrol();
+  const T = { A:['Defterine uzun uzun yazdı, sonra elini sıktı: "Böyle bekçi az bulunur." Not: <b>A</b>. Teknesinden erzak indirtti: ' + od, 'He wrote at length, then shook your hand: "Keepers like you are rare." Grade: <b>A</b>. He had supplies unloaded from his launch: ' + od, 'Escribió largo rato y luego te dio la mano: «Fareros así hay pocos». Nota: <b>A</b>. Hizo descargar provisiones de su lancha: ' + od],
+    B:['"Fena değil, bekçi efendi. Ama mercek daha parlak olabilir." Not: <b>B</b>. Bıraktığı erzak: ' + od, '"Not bad, keeper. But the lens could be brighter." Grade: <b>B</b>. He left: ' + od, '«No está mal, señor farero. Pero la lente podría brillar más». Nota: <b>B</b>. Dejó: ' + od],
+    C:['Dudak büktü: "Idare eder. Geceleri daha düzenli yakmalısınız." Not: <b>C</b>.', 'He pursed his lips: "Passable. You must light it more regularly at night." Grade: <b>C</b>.', 'Frunció los labios: «Pasable. Debe encenderla con más regularidad por las noches». Nota: <b>C</b>.'],
+    D:['Kaşlarını çattı: "Bu fener karanlıkta kalmış! Bir dahaki teftişe kadar düzelmezse rapor yazarım." Not: <b>D</b>. (−10 moral)', 'He frowned: "This light has been left dark! If it doesn\'t improve by the next inspection, I\'ll write a report." Grade: <b>D</b>. (−10 morale)', 'Frunció el ceño: «¡Este faro se ha quedado a oscuras! Si no mejora para la próxima inspección, escribiré un informe». Nota: <b>D</b>. (−10 de moral)'] }[not];
+  return T;
+}
+EK_OLAYLAR.unshift(
+  () => { if (S.rutbeOlay) { S.rutbeGoster = S.rutbeOlay; S.rutbeOlay = 0; return 'rutbe'; } return null; },
+  () => { if (S.mufGun == null) S.mufGun = Math.max(10, S.gun + 9); if (S.gun >= S.mufGun) { S.mufGun = S.gun + 14; return 'mufettis'; } return null; },
+);
+
+// ---------------------------------------------------------------- Görevler sayfasına Liman İdaresi paneli
+const _gorevAc15 = gorevAc;
+gorevAc = function () {
+  _gorevAc15.apply(this, arguments);
+  const s = $('sayfa'); if (!s) return;
+  const h = hizmet(), i = rutbeNo(h), son = RUTBELER[i + 1];
+  const yuzde = son ? Math.round((h - RUTBELER[i].min) / (son.min - RUTBELER[i].min) * 100) : 100;
+  const d = document.createElement('div'); d.className = 'liman-panel';
+  d.innerHTML = `<div class="liman-baslik">⚓ ${L('Liman İdaresi', 'Harbour Office', 'Capitanía')}</div>
+    <div class="liman-rutbe">${rutbeAd(i)} <small>${h} ${L('hizmet puanı', 'service points', 'puntos de servicio')}</small></div>
+    <div class="liman-cubuk"><i style="width:${yuzde}%"></i></div>
+    <small>${son ? L(`Sonraki rütbe: ${N(son.ad)} (${son.min})`, `Next rank: ${N(son.ad)} (${son.min})`, `Próximo rango: ${N(son.ad)} (${son.min})`) : L('En yüksek rütbedesin.', 'You hold the highest rank.', 'Tienes el rango más alto.')}</small>
+    <div class="liman-satir"><span>🔦 ${L('Kılavuzlanan gemi', 'Ships guided', 'Barcos guiados')}</span><b>${S.kilavuz || 0}</b></div>
+    <div class="liman-satir"><span>🧐 ${L('Sonraki teftiş', 'Next inspection', 'Próxima inspección')}</span><b>${L('Gün', 'Day', 'Día')} ${S.mufGun || Math.max(10, S.gun + 9)}</b></div>
+    ${S.mufNot ? `<div class="liman-satir"><span>📋 ${L('Son teftiş notu', 'Last inspection grade', 'Última nota de inspección')}</span><b>${S.mufNot}</b></div>` : ''}
+    <div class="ipucu">${L('Hizmet puanı: ışığını gören her gemi +3, kılavuzladığın gemi +8, tam yanan gece +1, mercek kademesi +8, teftiş notu.', 'Service points: each ship that sees your light +3, each ship you guide +8, each full night +1, each lens grade +8, plus inspection grades.', 'Puntos de servicio: cada barco que ve tu luz +3, cada barco guiado +8, cada noche completa +1, cada grado de lente +8, más las notas de inspección.')}</div>`;
+  const k = s.querySelector('button.kapat'); if (k) k.before(d); else s.appendChild(d);
+};
+
+// ---------------------------------------------------------------- başarımlar
+BASARIMLAR.push(
+  { id:'kilavuz1', ik:'🔦', ad:['Fırtına Kılavuzu','Storm Pilot','Piloto de tormenta'], acik:['Kayalara giden bir gemiyi ışıkla koya getir.', 'Guide a ship headed for the rocks into the bay with your light.', 'Guía con tu luz a la cala un barco que iba hacia las rocas.'], ok:()=>(S.kilavuz || 0) >= 1 },
+  { id:'kilavuz5', ik:'🌊', ad:['Kayaların Efendisi','Master of the Rocks','Señor de las rocas'], acik:['5 gemiyi kayalardan kurtar.', 'Save 5 ships from the rocks.', 'Salva 5 barcos de las rocas.'], ok:()=>(S.kilavuz || 0) >= 5 },
+  { id:'basbekci', ik:'🏅', ad:['Baş Bekçi','Head Keeper','Farero jefe'], acik:['Liman İdaresi\'nde Baş Bekçi rütbesine yüksel.', 'Reach the rank of Head Keeper at the Harbour Office.', 'Alcanza el rango de farero jefe en la Capitanía.'], ok:()=>(S.rutbe || 0) >= 3 },
+  { id:'mufA', ik:'🧐', ad:['Tam Not','Top Marks','Matrícula'], acik:['Müfettiş Cemal Bey\'den A notu al.', 'Get an A from Inspector Cemal Bey.', 'Consigue una A del inspector Cemal Bey.'], ok:()=>(S.mufA || 0) >= 1 },
+);
 
 </script>
 </body>
