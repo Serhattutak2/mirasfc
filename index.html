@@ -5177,7 +5177,14 @@ const EN_DICT = {
 "🌧️ Islak zemin: top kayar": "🌧️ Wet pitch: the ball skids",
 "❄️ Karlı zemin": "❄️ Snowy pitch",
 "⚡ YARIM VOLE!": "⚡ HALF-VOLLEY!",
-"Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.": "The ball is bouncing! Strike it as it lands for a half-volley: more power."
+"Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.": "The ball is bouncing! Strike it as it lands for a half-volley: more power.",
+"Vuruş karnesi": "Strike report",
+"Vuruş": "Strikes",
+"Ortalama isabet": "Average accuracy",
+"Tam ortası": "Sweet spot",
+"Yarım vole": "Half-volleys",
+"Iska/geç": "Miss/late",
+"Nasıl oynanır: pozisyonda oyun durur. Topa dokun ve parmağını GERİYE çek (sapan gibi): ok arkadaşında biterse pas, kalede biterse şut. Bırakınca top yakından görünür: TOPA VUR. Ortası = güç, altı = havalı, yanı = falso. Zıplayan topa yere değdiği an vurursan yarım vole. Kısa dokunursan top sürersin. Savunmada oyuncunu pas yoluna sürükle.": "How to play: play pauses at each chance. Touch the ball and pull your finger BACK (like a slingshot): ends on a teammate = pass, on goal = shot. On release the ball appears close up: STRIKE IT. Centre = power, bottom = lift, side = curl. Strike a bouncing ball as it lands for a half-volley. Quick tap to dribble. On defence, drag your player into the passing lane."
 };
 
 /* ============================================================
@@ -10222,13 +10229,13 @@ function matchUI() {
   if (M.stage === 'scene' && S) return `${scoreBar()}<div class="scene"><div class="stitle">${MTITLE[S.type]} <span>${S.min}'</span></div><div class="cvwrap"><canvas id="cv" aria-label="Maç sahnesi"></canvas></div><div id="mctl" class="mctl">${ctlHTML()}</div></div>`;
   if (M.stage === 'post') {
     const my = M.res.my;
-    return `${scoreBar()}<div class="card"><div class="eyebrow">Maç raporu</div>${M.plays ? `<div class="rate"><b>${my.rating.toFixed(1)}</b><span>Senin puanın</span></div><div class="stats4"><div><b>${my.g}</b>Gol</div><div><b>${my.a}</b>Asist</div><div><b>${my.sh}</b>Şut</div><div><b>${my.tk}</b>Top kapma</div></div><div class="m">${my.mins} dakika oynadın.</div>` : '<div class="m">Bu maçta forma giymedin.</div>'}</div>${feedHTML()}<div class="bar-actions"><button class="btn big" onclick="matchDone()">Devam</button></div>`;
+    return `${scoreBar()}<div class="card"><div class="eyebrow">Maç raporu</div>${M.plays ? `<div class="rate"><b>${my.rating.toFixed(1)}</b><span>Senin puanın</span></div><div class="stats4"><div><b>${my.g}</b>Gol</div><div><b>${my.a}</b>Asist</div><div><b>${my.sh}</b>Şut</div><div><b>${my.tk}</b>Top kapma</div></div><div class="m">${my.mins} dakika oynadın.</div>${typeof kickRep18 === 'function' ? kickRep18() : ''}` : '<div class="m">Bu maçta forma giymedin.</div>'}</div>${feedHTML()}<div class="bar-actions"><button class="btn big" onclick="matchDone()">Devam</button></div>`;
   }
   const wr = g.wr || 'dengeli', wrUI = M.plays ? `<div class="m">Oyun tarzın (pozisyon türlerini ve kondisyonu etkiler):</div><div class="segs">${[['savunma', 'Savunma'], ['dengeli', 'Dengeli'], ['hucum', 'Hücum']].map(([k, l]) => `<button class="seg ${wr === k ? 'on' : ''}" onclick="setWR('${k}')">${l}</button>`).join('')}</div>` : '';
   const nx = M.mom[M.mi], waiting = M.plays && M.on > 0 && M.t < M.on, tip = WXTIP[M.info.wx || 'acik'];
   return `${scoreBar()}<div class="card">${tip ? `<div class="m">${WX[M.info.wx].i} ${tip}</div>` : ''}${M.plays ? (waiting ? `<div class="m">Yedek kulübesindesin. ${M.on}. dakikada oyuna gireceksin.</div>` : '') : `<div class="m">${esc(M.sel.why || 'Bu maçta oynamıyorsun')}.</div>`}
   ${wrUI}
-  ${M.mi === 0 && M.plays ? `<div class="m dim">Nasıl oynanır: pozisyonda oyun durur. Topu kimde ise ondan başlayarak parmağınla bir YOL ÇİZ: arkadaşında biterse pas, kalede biterse şut (kavis = falso), boşlukta biterse topla sürersin. Şut ve paslarında top havaya çıkar: topa bas, ortasına basarsan mükemmel vuruş. Kırmızı yanan yerleri rakip keser. Pası kesersen ya da hamle zinciri kurarsan 🔥 puanın artar. Savunmada oyuncunu pas yoluna sürükle.</div>` : ''}
+  ${M.mi === 0 && M.plays ? `<div class="m dim">Nasıl oynanır: pozisyonda oyun durur. Topa dokun ve parmağını GERİYE çek (sapan gibi): ok arkadaşında biterse pas, kalede biterse şut. Bırakınca top yakından görünür: TOPA VUR. Ortası = güç, altı = havalı, yanı = falso. Zıplayan topa yere değdiği an vurursan yarım vole. Kısa dokunursan top sürersin. Savunmada oyuncunu pas yoluna sürükle.</div>` : ''}
   ${nx ? `<button class="btn big" onclick="nextMoment()">Sonraki pozisyon · ${nx.min}' · ${MTITLE[nx.type]}</button><button class="btn ghost" onclick="simRest()">Kalan ${M.mom.length - M.mi} pozisyonu simüle et</button>` : `<button class="btn big" onclick="endMatch()">Maçı tamamla</button>`}</div>${feedHTML()}`;
 }
 function playMatch() {
@@ -14297,7 +14304,7 @@ pitchSVG = function (id, form) {
 };
 xiPreview = function (id, form) { return pitchSVG(id, form); };
 
-/* Build: 2026-12-09 v6.3 test — NSS kontrol + yarım vole (zıplayan topa yere değerken vur: daha sert); TestFlight YOK */
+/* Build: 2026-12-09 v6.4 test — NSS kontrol + maç raporunda vuruş karnesi (A-D not, isabet, tam ortası, yarım vole), maç öncesi "nasıl oynanır" metni güncellendi; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
@@ -15657,10 +15664,11 @@ const BIGFLASH16 = /GOL|KURTAR|ÇELDİ|YAKALADI|DİREK|AUT|KESİLDİ|BARAJ|OFSAY
   const _tb18 = tapBall;
   tapBall = function (px, py) {
     const s = S, tp = s && s.tp, pre = tp && !tp.hit && tpMode() === 'bounce' ? tpBall(s.t) : null;
-    const r = _tb18.apply(this, arguments);
+    const had = tp && !tp.hit, r = _tb18.apply(this, arguments);
+    if (had && tp.hit && typeof M !== 'undefined' && M.my && (s.car === s.me || !s.car)) { const K = M.my.kick18 || (M.my.kick18 = { n: 0, q: 0, top: 0, vole: 0, miss: 0 }); K.n++; K.q += tp.hit.q; if (tp.hit.q >= .9) K.top++; if (tp.hit.q < .3) K.miss++; tp.k18 = K; }
     if (pre && tp.hit && tp.hit.q > .45) {
       const gy = CV.H * .78, R = tpR(), hz = (gy - R) - pre.y;
-      if (hz < R * .55) { tp.hit.q = Math.min(1, tp.hit.q + .07); flash(T('⚡ YARIM VOLE!') + ' ' + (tp.hit.q > .9 ? T('✨ TAM ORTASI') : T('👍 İYİ VURUŞ'))); }
+      if (hz < R * .55) { tp.hit.q = Math.min(1, tp.hit.q + .07); if (tp.k18) tp.k18.vole++; flash(T('⚡ YARIM VOLE!') + ' ' + (tp.hit.q > .9 ? T('✨ TAM ORTASI') : T('👍 İYİ VURUŞ'))); }
     }
     return r;
   };
@@ -15727,6 +15735,13 @@ const BIGFLASH16 = /GOL|KURTAR|ÇELDİ|YAKALADI|DİREK|AUT|KESİLDİ|BARAJ|OFSAY
     const z0 = B.z; B.z = (z0 || 0) + h.h * (u < .6 ? Math.sin(u / .6 * Math.PI) : .35 * Math.sin((u - .6) / .4 * Math.PI));
     try { return _db18.apply(this, arguments); } finally { B.z = z0; }
   };
+}
+
+/* maç raporunda vuruş karnesi */
+function kickRep18() {
+  const K = typeof M !== 'undefined' && M.my && M.my.kick18; if (!K || !K.n) return '';
+  const avg = Math.round(K.q / K.n * 100), g = avg >= 85 ? ['A', '#7cfc8a'] : avg >= 72 ? ['B', '#c8f56a'] : avg >= 60 ? ['C', '#ffe34d'] : ['D', '#ff8a80'];
+  return `<div class="m" style="margin-top:8px"><b>${T('Vuruş karnesi')}</b> <span style="display:inline-block;min-width:22px;text-align:center;border-radius:6px;padding:0 6px;background:${g[1]};color:#111;font-weight:800">${g[0]}</span><br>${T('Vuruş')}: ${K.n} · ${T('Ortalama isabet')}: %${avg} · ✨ ${T('Tam ortası')}: ${K.top}${K.vole ? ` · ⚡ ${T('Yarım vole')}: ${K.vole}` : ''}${K.miss ? ` · 😅 ${T('Iska/geç')}: ${K.miss}` : ''}</div>`;
 }
 
 menu();

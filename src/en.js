@@ -4742,5 +4742,12 @@ const EN_DICT = {
 "🌧️ Islak zemin: top kayar": "🌧️ Wet pitch: the ball skids",
 "❄️ Karlı zemin": "❄️ Snowy pitch",
 "⚡ YARIM VOLE!": "⚡ HALF-VOLLEY!",
-"Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.": "The ball is bouncing! Strike it as it lands for a half-volley: more power."
+"Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.": "The ball is bouncing! Strike it as it lands for a half-volley: more power.",
+"Vuruş karnesi": "Strike report",
+"Vuruş": "Strikes",
+"Ortalama isabet": "Average accuracy",
+"Tam ortası": "Sweet spot",
+"Yarım vole": "Half-volleys",
+"Iska/geç": "Miss/late",
+"Nasıl oynanır: pozisyonda oyun durur. Topa dokun ve parmağını GERİYE çek (sapan gibi): ok arkadaşında biterse pas, kalede biterse şut. Bırakınca top yakından görünür: TOPA VUR. Ortası = güç, altı = havalı, yanı = falso. Zıplayan topa yere değdiği an vurursan yarım vole. Kısa dokunursan top sürersin. Savunmada oyuncunu pas yoluna sürükle.": "How to play: play pauses at each chance. Touch the ball and pull your finger BACK (like a slingshot): ends on a teammate = pass, on goal = shot. On release the ball appears close up: STRIKE IT. Centre = power, bottom = lift, side = curl. Strike a bouncing ball as it lands for a half-volley. Quick tap to dribble. On defence, drag your player into the passing lane."
 };

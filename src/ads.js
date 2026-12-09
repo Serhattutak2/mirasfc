@@ -1,4 +1,4 @@
-/* Build: 2026-12-09 v6.3 test — NSS kontrol + yarım vole (zıplayan topa yere değerken vur: daha sert); TestFlight YOK */
+/* Build: 2026-12-09 v6.4 test — NSS kontrol + maç raporunda vuruş karnesi (A-D not, isabet, tam ortası, yarım vole), maç öncesi "nasıl oynanır" metni güncellendi; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla

@@ -88,10 +88,11 @@
   const _tb18 = tapBall;
   tapBall = function (px, py) {
     const s = S, tp = s && s.tp, pre = tp && !tp.hit && tpMode() === 'bounce' ? tpBall(s.t) : null;
-    const r = _tb18.apply(this, arguments);
+    const had = tp && !tp.hit, r = _tb18.apply(this, arguments);
+    if (had && tp.hit && typeof M !== 'undefined' && M.my && (s.car === s.me || !s.car)) { const K = M.my.kick18 || (M.my.kick18 = { n: 0, q: 0, top: 0, vole: 0, miss: 0 }); K.n++; K.q += tp.hit.q; if (tp.hit.q >= .9) K.top++; if (tp.hit.q < .3) K.miss++; tp.k18 = K; }
     if (pre && tp.hit && tp.hit.q > .45) {
       const gy = CV.H * .78, R = tpR(), hz = (gy - R) - pre.y;
-      if (hz < R * .55) { tp.hit.q = Math.min(1, tp.hit.q + .07); flash(T('⚡ YARIM VOLE!') + ' ' + (tp.hit.q > .9 ? T('✨ TAM ORTASI') : T('👍 İYİ VURUŞ'))); }
+      if (hz < R * .55) { tp.hit.q = Math.min(1, tp.hit.q + .07); if (tp.k18) tp.k18.vole++; flash(T('⚡ YARIM VOLE!') + ' ' + (tp.hit.q > .9 ? T('✨ TAM ORTASI') : T('👍 İYİ VURUŞ'))); }
     }
     return r;
   };
@@ -158,4 +159,11 @@
     const z0 = B.z; B.z = (z0 || 0) + h.h * (u < .6 ? Math.sin(u / .6 * Math.PI) : .35 * Math.sin((u - .6) / .4 * Math.PI));
     try { return _db18.apply(this, arguments); } finally { B.z = z0; }
   };
+}
+
+/* maç raporunda vuruş karnesi */
+function kickRep18() {
+  const K = typeof M !== 'undefined' && M.my && M.my.kick18; if (!K || !K.n) return '';
+  const avg = Math.round(K.q / K.n * 100), g = avg >= 85 ? ['A', '#7cfc8a'] : avg >= 72 ? ['B', '#c8f56a'] : avg >= 60 ? ['C', '#ffe34d'] : ['D', '#ff8a80'];
+  return `<div class="m" style="margin-top:8px"><b>${T('Vuruş karnesi')}</b> <span style="display:inline-block;min-width:22px;text-align:center;border-radius:6px;padding:0 6px;background:${g[1]};color:#111;font-weight:800">${g[0]}</span><br>${T('Vuruş')}: ${K.n} · ${T('Ortalama isabet')}: %${avg} · ✨ ${T('Tam ortası')}: ${K.top}${K.vole ? ` · ⚡ ${T('Yarım vole')}: ${K.vole}` : ''}${K.miss ? ` · 😅 ${T('Iska/geç')}: ${K.miss}` : ''}</div>`;
 }
