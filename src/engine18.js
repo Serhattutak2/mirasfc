@@ -42,7 +42,7 @@
   /* ---------- 2) vuruş ekranı (NSS) ---------- */
   const tpMode = () => { const s = S, tp = s.tp; if (tp.mode) return tp.mode;
     tp.mode = s.type === 'pen' || (s.type === 'fk' && s.dead) ? 'still' : (s.head || (s.ball.z || 0) > .6 || Math.random() < .3) ? 'bounce' : 'roll';
-    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4 * tpSkill() * tpMods().d / Math.pow(s.df || 1, .5); s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor, kaçırmadan vur!' : 'Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.'; try { drawUIControls(); } catch (e) { } return tp.mode; };
+    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4 * tpSkill() * tpMods().d / Math.pow(s.df || 1, .5); s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor! Ortaya geldiğinde vurursan tam zamanında: daha isabetli.' : 'Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.'; try { drawUIControls(); } catch (e) { } return tp.mode; };
   /* oyuncunun yeteneği vuruş ekranını etkiler (NSS'deki gibi): iyi şutçuda/pasörde top
      daha büyük görünür ve daha yavaş geçer; zayıf oyuncuda küçük ve hızlı */
   const tpSkill = () => { const s = S, tp = s && s.tp, me = s && (s.car === s.me || !s.car); if (!tp) return 1; const sk = me ? st(s.head ? 'fiz' : tp.k === 'shot' ? 'sut' : 'pas') : ((s.car && s.car.r) || 70); return cl(1 + (sk - 70) / 110, .78, 1.25); };
@@ -90,6 +90,8 @@
     const s = S, tp = s && s.tp, pre = tp && !tp.hit && tpMode() === 'bounce' ? tpBall(s.t) : null;
     const had = tp && !tp.hit, r = _tb18.apply(this, arguments);
     if (had && tp.hit && typeof M !== 'undefined' && M.my && (s.car === s.me || !s.car)) { const K = M.my.kick18 || (M.my.kick18 = { n: 0, q: 0, top: 0, vole: 0, miss: 0 }); K.n++; K.q += tp.hit.q; if (tp.hit.q >= .9) K.top++; if (tp.hit.q < .3) K.miss++; tp.k18 = K; }
+    /* yuvarlanan topa ekranın ortasındayken vurursan "tam zamanında": biraz daha isabetli */
+    if (had && tp.hit && tp.hit.q > .45 && tpMode() === 'roll') { const bb = tpBall(tp.hit.t); if (Math.abs(bb.x - CV.W / 2) < CV.W * .14) { tp.hit.q = Math.min(1, tp.hit.q + .04); flash(T('🎯 TAM ZAMANINDA!') + ' ' + (tp.hit.q > .9 ? T('✨ TAM ORTASI') : T('👍 İYİ VURUŞ'))); } }
     if (pre && tp.hit && tp.hit.q > .45) {
       const gy = CV.H * .78, R = tpR(), hz = (gy - R) - pre.y;
       if (hz < R * .55) { tp.hit.q = Math.min(1, tp.hit.q + .07); if (tp.k18) tp.k18.vole++; flash(T('⚡ YARIM VOLE!') + ' ' + (tp.hit.q > .9 ? T('✨ TAM ORTASI') : T('👍 İYİ VURUŞ'))); }
@@ -165,5 +167,6 @@
 function kickRep18() {
   const K = typeof M !== 'undefined' && M.my && M.my.kick18; if (!K || !K.n) return '';
   const avg = Math.round(K.q / K.n * 100), g = avg >= 85 ? ['A', '#7cfc8a'] : avg >= 72 ? ['B', '#c8f56a'] : avg >= 60 ? ['C', '#ffe34d'] : ['D', '#ff8a80'];
-  return `<div class="m" style="margin-top:8px"><b>${T('Vuruş karnesi')}</b> <span style="display:inline-block;min-width:22px;text-align:center;border-radius:6px;padding:0 6px;background:${g[1]};color:#111;font-weight:800">${g[0]}</span><br>${T('Vuruş')}: ${K.n} · ${T('Ortalama isabet')}: %${avg} · ✨ ${T('Tam ortası')}: ${K.top}${K.vole ? ` · ⚡ ${T('Yarım vole')}: ${K.vole}` : ''}${K.miss ? ` · 😅 ${T('Iska/geç')}: ${K.miss}` : ''}</div>`;
+  const eff = K.n >= 2 ? Math.max(-.4, Math.min(.4, (K.q / K.n - .72) * 2)) : 0;
+  return `<div class="m" style="margin-top:8px"><b>${T('Vuruş karnesi')}</b> <span style="display:inline-block;min-width:22px;text-align:center;border-radius:6px;padding:0 6px;background:${g[1]};color:#111;font-weight:800">${g[0]}</span><br>${T('Vuruş')}: ${K.n} · ${T('Ortalama isabet')}: %${avg} · ✨ ${T('Tam ortası')}: ${K.top}${K.vole ? ` · ⚡ ${T('Yarım vole')}: ${K.vole}` : ''}${K.miss ? ` · 😅 ${T('Iska/geç')}: ${K.miss}` : ''}${Math.abs(eff) >= .05 ? `<br>${T('Puanına etkisi')}: ${eff > 0 ? '+' : ''}${eff.toFixed(1)}` : ''}</div>`;
 }

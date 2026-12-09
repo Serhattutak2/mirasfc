@@ -84,6 +84,8 @@ function shootout(m) {
 function finishMatch(m) {
   const my = m.my, w = m.sc[0] > m.sc[1] || (m.pens && m.pens[0] > m.pens[1]), d = m.sc[0] === m.sc[1] && !m.pens;
   let r = 6 + my.g * 1.05 + my.a * .65 + my.ok * .14 - my.bad * .16 - my.con * .45 + my.tk * .2 + (w ? .35 : d ? 0 : -.3);
+  /* vuruş karnesi puanı etkiler: temiz vuran oyuncu ödüllenir (en fazla ±0.4) */
+  const K18 = my.kick18; if (K18 && K18.n >= 2) r += cl((K18.q / K18.n - .72) * 2, -.4, .4);
   if (m.my.mins < 30) r = 6 + (r - 6) * .7;
   m.rating = m.plays ? +cl(r, 3, 10).toFixed(1) : 0;
   m.res = { sc: [...m.sc], pens: m.pens || null, win: w, draw: d, my: { ...my, played: m.plays, rating: m.rating }, opp: m.T.th.n, us: m.T.us.n };
