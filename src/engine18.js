@@ -75,14 +75,18 @@
     return { x: W * .5 - tp.dir * W * .07 + tp.dir * xd, y: gy - R - Math.max(0, hgt), u, rot: tp.dir * xd / R };
   };
   drawTap = function (x, W, H) {
-    const s = S, tp = s.tp; if (!tp) return; const b = tpBall(s.t), R = tpR(), gy = H * .78;
+    const s = S, tp = s.tp; if (!tp) return; let b = tp.hit && tp.hitB ? tp.hitB : tpBall(s.t), R = tpR(); const gy = H * .78, R0 = R;
+    /* vurulan top ekrandan uçup gider (vuruşun yönü ve gücüyle): havalıda yukarı, falsoda yana kıvrılarak */
+    if (tp.hit && tp.hitB) { const k = cl((s.t - tp.hit.t) / .5, 0, 1), e = 1 - Math.pow(1 - k, 2), q = tp.hit.q || .5;
+      b = { x: tp.hitB.x - (tp.hit.ox || 0) * W * .35 * e + (tp.hit.ox || 0) * W * .5 * e * e, y: tp.hitB.y - e * H * (.35 + Math.max(0, tp.hit.oy || 0) * .45) * (.6 + q * .5), rot: tp.hitB.rot + e * 14 * (tp.hit.ox || .3) };
+      R = R0 * (1 - e * .75); }
     /* yakından çim */
     const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#2f8f2a'); g.addColorStop(1, '#45b53b'); x.fillStyle = g; x.fillRect(0, 0, W, H);
     for (let i = 0; i < 7; i++) { x.fillStyle = i % 2 ? 'rgba(255,255,255,.05)' : 'rgba(0,0,0,.04)'; x.fillRect(0, H * (i / 7), W, H / 7); }
-    x.fillStyle = 'rgba(255,255,255,.85)'; x.fillRect(0, gy + R * .25, W, 3);
+    x.fillStyle = 'rgba(255,255,255,.85)'; x.fillRect(0, gy + R0 * .25, W, 3);
     /* gölge */
-    const hz = Math.max(0, gy - R - b.y), shs = Math.max(.35, 1 - hz / (H * .5));
-    x.fillStyle = `rgba(0,0,0,${.32 * shs})`; x.beginPath(); x.ellipse(b.x, gy + R * .05, R * .85 * shs, R * .2 * shs, 0, 0, 7); x.fill();
+    const hz = Math.max(0, gy - R0 - b.y), shs = Math.max(.15, 1 - hz / (H * .5));
+    x.fillStyle = `rgba(0,0,0,${.32 * shs})`; x.beginPath(); x.ellipse(b.x, gy + R0 * .05, R0 * .85 * shs, R0 * .2 * shs, 0, 0, 7); x.fill();
     drawFancyBall(x, b.x, b.y, R, b.rot);
     if (!tp.hit) { x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineWidth = 1; x.setLineDash([3, 4]); x.beginPath(); x.moveTo(b.x - R, b.y); x.lineTo(b.x + R, b.y); x.moveTo(b.x, b.y - R); x.lineTo(b.x, b.y + R); x.stroke(); x.setLineDash([]); }
     if (tp.hit && tp.hit.x > -50) { const k = (s.t - tp.hit.t) / .55; x.fillStyle = '#ffe34d'; star(x, tp.hit.x, tp.hit.y, 9 + k * 24); x.fillStyle = '#fff'; star(x, tp.hit.x, tp.hit.y, 4 + k * 10); }
@@ -97,7 +101,8 @@
   const _tb18 = tapBall;
   tapBall = function (px, py) {
     const s = S, tp = s && s.tp, pre = tp && !tp.hit && tpMode() === 'bounce' ? tpBall(s.t) : null;
-    const had = tp && !tp.hit, r = _tb18.apply(this, arguments);
+    const had = tp && !tp.hit, hb = had ? tpBall(s.t) : null, r = _tb18.apply(this, arguments);
+    if (had && tp.hit) { tp.hitB = hb; try { sfx('kick', .5 + (tp.hit.q || .5) * .9); } catch (e) { } }
     if (had && tp.hit && typeof M !== 'undefined' && M.my && (s.car === s.me || !s.car)) { const K = M.my.kick18 || (M.my.kick18 = { n: 0, q: 0, top: 0, vole: 0, miss: 0 }); K.n++; K.q += tp.hit.q; if (tp.hit.q >= .9) K.top++; if (tp.hit.q < .3) K.miss++; tp.k18 = K; }
     /* yuvarlanan topa ekranın ortasındayken vurursan "tam zamanında": biraz daha isabetli */
     if (had && tp.hit && tp.hit.q > .45 && tpMode() === 'roll') { const bb = tpBall(tp.hit.t); if (Math.abs(bb.x - CV.W / 2) < CV.W * .14) { tp.hit.q = Math.min(1, tp.hit.q + .04); flash(T('🎯 TAM ZAMANINDA!') + ' ' + (tp.hit.q > .9 ? T('✨ TAM ORTASI') : T('👍 İYİ VURUŞ'))); } }
@@ -108,7 +113,7 @@
     return r;
   };
   const _tt18 = tapTick;
-  tapTick = function (dt) { const s = S, tp = s.tp; if (tp) tpMode(); return _tt18.apply(this, arguments); };
+  tapTick = function (dt) { const s = S, tp = s.tp; if (tp) { tpMode(); if (!tp.hit && tp.mode === 'bounce') { const b = tpBall(s.t), low = (CV.H * .78 - tpR()) - b.y < 2; if (low && !tp.lowNow) { try { sfx('touch'); } catch (e) { } } tp.lowNow = low; } } return _tt18.apply(this, arguments); };
 
   /* rüzgâr şutu da etkiler: havalı vuruşta daha çok (NSS'deki gibi nişan alırken hesaba kat) */
   const _lp18 = launchPath;

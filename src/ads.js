@@ -1,4 +1,4 @@
-/* Build: 2026-12-09 v6.6 test — vuruş ekranında gerçekçi yavaş top fiziği (sürtünmeyle yavaşlayan yuvarlanma, yerçekimli sekme), öğretici satır satır açılır, maçta canlı adım adım rehber; TestFlight YOK */
+/* Build: 2026-12-09 v6.7 test — vuruş ekranında vurulan top yönüne göre uçup gider, vuruş sesi güce göre, zıplayan topta sekme sesi; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
