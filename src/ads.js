@@ -1,4 +1,4 @@
-/* Build: 2026-12-09 v6.5 test — NSS kontrol + yuvarlanan topta tam zamanında bonusu, vuruş karnesi maç puanını etkiler (±0.4); TestFlight YOK */
+/* Build: 2026-12-09 v6.6 test — vuruş ekranında gerçekçi yavaş top fiziği (sürtünmeyle yavaşlayan yuvarlanma, yerçekimli sekme), öğretici satır satır açılır, maçta canlı adım adım rehber; TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
