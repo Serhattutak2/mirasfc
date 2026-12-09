@@ -1,4 +1,4 @@
-/* Build: 2026-12-09 v6.2 test — NSS kontrol + vuruş ekranını yetenek, yorgunluk, form ve zemin (yağmur/kar) etkiler, ekranda gösterilir; TestFlight YOK */
+/* Build: 2026-12-09 v6.3 test — NSS kontrol + yarım vole (zıplayan topa yere değerken vur: daha sert); TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla

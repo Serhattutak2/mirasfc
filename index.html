@@ -5175,7 +5175,9 @@ const EN_DICT = {
 "💪 Formdasın": "💪 You're in form",
 "😟 Özgüvenin düşük": "😟 Low confidence",
 "🌧️ Islak zemin: top kayar": "🌧️ Wet pitch: the ball skids",
-"❄️ Karlı zemin": "❄️ Snowy pitch"
+"❄️ Karlı zemin": "❄️ Snowy pitch",
+"⚡ YARIM VOLE!": "⚡ HALF-VOLLEY!",
+"Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.": "The ball is bouncing! Strike it as it lands for a half-volley: more power."
 };
 
 /* ============================================================
@@ -14295,7 +14297,7 @@ pitchSVG = function (id, form) {
 };
 xiPreview = function (id, form) { return pitchSVG(id, form); };
 
-/* Build: 2026-12-09 v6.2 test — NSS kontrol + vuruş ekranını yetenek, yorgunluk, form ve zemin (yağmur/kar) etkiler, ekranda gösterilir; TestFlight YOK */
+/* Build: 2026-12-09 v6.3 test — NSS kontrol + yarım vole (zıplayan topa yere değerken vur: daha sert); TestFlight YOK */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
@@ -15609,7 +15611,7 @@ const BIGFLASH16 = /GOL|KURTAR|ÇELDİ|YAKALADI|DİREK|AUT|KESİLDİ|BARAJ|OFSAY
   /* ---------- 2) vuruş ekranı (NSS) ---------- */
   const tpMode = () => { const s = S, tp = s.tp; if (tp.mode) return tp.mode;
     tp.mode = s.type === 'pen' || (s.type === 'fk' && s.dead) ? 'still' : (s.head || (s.ball.z || 0) > .6 || Math.random() < .3) ? 'bounce' : 'roll';
-    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4 * tpSkill() * tpMods().d / Math.pow(s.df || 1, .5); s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor, kaçırmadan vur!' : 'Top zıplıyor, doğru anda vur!'; try { drawUIControls(); } catch (e) { } return tp.mode; };
+    tp.dir = Math.random() < .5 ? 1 : -1; tp.dur = tp.mode === 'still' ? 6 : 2.4 * tpSkill() * tpMods().d / Math.pow(s.df || 1, .5); s.msg = tp.mode === 'still' ? 'Top yerinde. Acele etme, iyi yerinden vur.' : tp.mode === 'roll' ? 'Top yuvarlanıyor, kaçırmadan vur!' : 'Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.'; try { drawUIControls(); } catch (e) { } return tp.mode; };
   /* oyuncunun yeteneği vuruş ekranını etkiler (NSS'deki gibi): iyi şutçuda/pasörde top
      daha büyük görünür ve daha yavaş geçer; zayıf oyuncuda küçük ve hızlı */
   const tpSkill = () => { const s = S, tp = s && s.tp, me = s && (s.car === s.me || !s.car); if (!tp) return 1; const sk = me ? st(s.head ? 'fiz' : tp.k === 'shot' ? 'sut' : 'pas') : ((s.car && s.car.r) || 70); return cl(1 + (sk - 70) / 110, .78, 1.25); };
@@ -15650,6 +15652,17 @@ const BIGFLASH16 = /GOL|KURTAR|ÇELDİ|YAKALADI|DİREK|AUT|KESİLDİ|BARAJ|OFSAY
     const wd = s.wind || 0, tg = tpMods().tags.slice(); if (Math.abs(wd) > .05) tg.unshift(`🌬️ ${wd > 0 ? '→' : '←'} ${Math.round(Math.abs(wd) * 10)}`); if (tg.length) { x.font = '700 12px "Barlow Condensed",sans-serif'; x.fillText(tg.join('  ·  '), W / 2, 84); }
     if (!tp.hit && tpMode() === 'still') { const f = cl(1 - (s.t - tp.t0) / tp.dur, 0, 1); x.fillStyle = 'rgba(0,0,0,.3)'; rr(x, W * .25, H - 18, W * .5, 5, 3); x.fill(); x.fillStyle = '#ffe34d'; rr(x, W * .25, H - 18, W * .5 * f, 5, 3); x.fill(); }
     x.textAlign = 'left';
+  };
+  /* zıplayan topa yere değdiği an vurursan "yarım vole": daha sert ve isabetli (zamanlama ödülü) */
+  const _tb18 = tapBall;
+  tapBall = function (px, py) {
+    const s = S, tp = s && s.tp, pre = tp && !tp.hit && tpMode() === 'bounce' ? tpBall(s.t) : null;
+    const r = _tb18.apply(this, arguments);
+    if (pre && tp.hit && tp.hit.q > .45) {
+      const gy = CV.H * .78, R = tpR(), hz = (gy - R) - pre.y;
+      if (hz < R * .55) { tp.hit.q = Math.min(1, tp.hit.q + .07); flash(T('⚡ YARIM VOLE!') + ' ' + (tp.hit.q > .9 ? T('✨ TAM ORTASI') : T('👍 İYİ VURUŞ'))); }
+    }
+    return r;
   };
   const _tt18 = tapTick;
   tapTick = function (dt) { const s = S, tp = s.tp; if (tp) tpMode(); return _tt18.apply(this, arguments); };

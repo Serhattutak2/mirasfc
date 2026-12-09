@@ -4740,5 +4740,7 @@ const EN_DICT = {
 "💪 Formdasın": "💪 You're in form",
 "😟 Özgüvenin düşük": "😟 Low confidence",
 "🌧️ Islak zemin: top kayar": "🌧️ Wet pitch: the ball skids",
-"❄️ Karlı zemin": "❄️ Snowy pitch"
+"❄️ Karlı zemin": "❄️ Snowy pitch",
+"⚡ YARIM VOLE!": "⚡ HALF-VOLLEY!",
+"Top zıplıyor! Yere değdiği an vurursan yarım vole: daha sert.": "The ball is bouncing! Strike it as it lands for a half-volley: more power."
 };
