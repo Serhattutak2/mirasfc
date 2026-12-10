@@ -10,6 +10,7 @@ import jwt
 BUNDLE = "com.serhattutak.fener"
 URUN = "com.serhattutak.fener.tamsurum"
 FIYAT_USD = os.environ.get("FIYAT", "2.99")
+FIYAT_TR = os.environ.get("FIYAT_TR", "49.99")   # Türkiye için elle belirlenen fiyat
 GORSEL = "fener-app/magaza/iap_inceleme.png"
 KID = "".join(c for c in os.environ.get("KID", "") if c.isalnum())
 ISS = "".join(c for c in os.environ.get("ISS", "") if c.isalnum() or c == "-")
@@ -89,14 +90,18 @@ for loc, (ad, acik) in LOK.items():
 pp = hepsi(f"/v2/inAppPurchases/{IID}/pricePoints?filter[territory]=USA&limit=200")
 nokta = next((p for p in pp if p["attributes"].get("customerPrice") == FIYAT_USD), None)
 if not nokta: die(f"ABD için {FIYAT_USD} $ fiyat noktası bulunamadı")
+tr_pp = hepsi(f"/v2/inAppPurchases/{IID}/pricePoints?filter[territory]=TUR&limit=400")
+tr_nokta = next((p for p in tr_pp if p["attributes"].get("customerPrice") in (FIYAT_TR, FIYAT_TR.rstrip("0").rstrip("."))), None)
+if not tr_nokta: print("✗ Türkiye için", FIYAT_TR, "TL fiyat noktası yok; yakın olanlar:", sorted({p["attributes"]["customerPrice"] for p in tr_pp}, key=float)[:40])
+fiyatlar = [("${fiyat1}", nokta["id"])] + ([("${fiyat2}", tr_nokta["id"])] if tr_nokta else [])
 st, r = api("POST", "/v1/inAppPurchasePriceSchedules", {
     "data": {"type": "inAppPurchasePriceSchedules", "relationships": {
         "inAppPurchase": {"data": {"type": "inAppPurchases", "id": IID}},
         "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
-        "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${fiyat1}"}]}}},
-    "included": [{"type": "inAppPurchasePrices", "id": "${fiyat1}", "attributes": {"startDate": None},
-                  "relationships": {"inAppPurchasePricePoint": {"data": {"type": "inAppPurchasePricePoints", "id": nokta["id"]}}}}]})
-print(("✓" if st in (200, 201) else "✗"), f"fiyat: ABD {FIYAT_USD} $", "" if st in (200, 201) else err(r))
+        "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": k} for k, _ in fiyatlar]}}},
+    "included": [{"type": "inAppPurchasePrices", "id": k, "attributes": {"startDate": None},
+                  "relationships": {"inAppPurchasePricePoint": {"data": {"type": "inAppPurchasePricePoints", "id": v}}}} for k, v in fiyatlar]})
+print(("✓" if st in (200, 201) else "✗"), f"fiyat: ABD {FIYAT_USD} $" + (f", Türkiye {FIYAT_TR} TL" if tr_nokta else ""), "" if st in (200, 201) else err(r))
 try:
     st, r = api("GET", f"/v1/inAppPurchasePricePoints/{nokta['id']}/equalizations?filter[territory]=TUR,DEU,GBR&limit=10")
     for x in r.get("data", []):
@@ -132,6 +137,9 @@ if os.path.exists(GORSEL):
         print("✗ inceleme görseli", err(r))
 
 time.sleep(5)
+st, r = api("GET", f"/v1/inAppPurchasePriceSchedules/{IID}/manualPrices?include=inAppPurchasePricePoint,territory&limit=50")
+for inc in r.get("included", []):
+    if inc["type"] == "inAppPurchasePricePoints": print("   elle fiyat noktası:", inc["attributes"].get("customerPrice"))
 st, r = api("GET", f"/v2/inAppPurchases/{IID}")
 print("\nÜrün durumu:", r.get("data", {}).get("attributes", {}).get("state"), "(READY_TO_SUBMIT = hazır; sürümle birlikte gönderilecek)")
 print("Gönderim yapılmadı.")
