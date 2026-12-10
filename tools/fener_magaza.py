@@ -238,7 +238,7 @@ if r.get("data"):
         a = (r2.get("data") or {}).get("attributes") or {}
         if a.get("contactPhone"): iletisim = a; break
 at = {"contactFirstName": "Serhat", "contactLastName": "Tutak", "contactEmail": "serhattutak2@icloud.com", "demoAccountRequired": False,
-      "notes": "Offline single-player game. No account, no login, no ads, no in-app purchases. Language can be changed in Settings (Turkish, English, Spanish)."}
+      "notes": open("fener-app/magaza/inceleme_notu.txt", encoding="utf-8").read().strip()[:3990]}
 if iletisim:
     for k in ("contactFirstName", "contactLastName", "contactEmail", "contactPhone"):
         if iletisim.get(k): at[k] = iletisim[k]
