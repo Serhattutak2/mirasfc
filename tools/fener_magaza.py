@@ -285,33 +285,49 @@ if not GONDER:
     print("Gönderim yapılmadı (adım: magaza)."); sys.exit(0)
 
 # 12) incelemeye gönder
+st, r = api("GET", f"/v1/builds?filter[app]={app_id}&filter[preReleaseVersion.version]={VER}&sort=-uploadedDate&limit=3")
+print("  build durumu:", [(b["attributes"].get("version"), b["attributes"].get("processingState")) for b in r.get("data", [])])
 st, r = api("GET", f"/v1/reviewSubmissions?filter[app]={app_id}&limit=20")
-sub = next((s for s in r.get("data", []) if s["attributes"].get("state") in ("READY_FOR_REVIEW", "UNRESOLVED_ISSUES")), None)
+for s0 in r.get("data", []):
+    if s0["attributes"].get("state") == "UNRESOLVED_ISSUES":
+        st2, r2 = api("PATCH", f"/v1/reviewSubmissions/{s0['id']}", {"data": {"type": "reviewSubmissions", "id": s0["id"], "attributes": {"canceled": True}}})
+        ok(st2, r2, "reddedilen eski gönderim kapatıldı")
+for k in range(12):
+    st, r = api("GET", f"/v1/reviewSubmissions?filter[app]={app_id}&limit=20")
+    if not any(x["attributes"].get("state") == "CANCELING" for x in r.get("data", [])): break
+    print("  eski gönderim kapanıyor…"); time.sleep(10)
+sub = next((x for x in r.get("data", []) if x["attributes"].get("state") == "READY_FOR_REVIEW"), None)
 if not sub:
     st, r = api("POST", "/v1/reviewSubmissions", {"data": {"type": "reviewSubmissions", "attributes": {"platform": "IOS"}, "relationships": {"app": {"data": {"type": "apps", "id": app_id}}}}})
     if not ok(st, r, "gönderim oluştur"): die("gönderim açılamadı")
     sub = r["data"]
 sid = sub["id"]
 st, r = api("GET", f"/v1/reviewSubmissions/{sid}/items?include=appStoreVersion&limit=50")
-print("  gönderim durumu:", sub["attributes"].get("state"), "öğe:", len(r.get("data", [])))
-if sub["attributes"].get("state") != "UNRESOLVED_ISSUES" and not any((it.get("relationships", {}).get("appStoreVersion", {}).get("data") or {}).get("id") == ver_id for it in r.get("data", [])):
+if not any((it.get("relationships", {}).get("appStoreVersion", {}).get("data") or {}).get("id") == ver_id for it in r.get("data", [])):
     st, r = api("POST", "/v1/reviewSubmissionItems", {"data": {"type": "reviewSubmissionItems", "relationships": {
         "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sid}}, "appStoreVersion": {"data": {"type": "appStoreVersions", "id": ver_id}}}}})
     if not ok(st, r, "sürümü gönderime ekle"):
-        for e in r.get("errors", []):
-            for k, v in (e.get("meta", {}).get("associatedErrors") or {}).items():
-                for x in v: print("   eksik:", x.get("code"), "—", x.get("detail"))
-        die("sürüm gönderime eklenemedi (yukarıdaki eksikler App Store Connect'te elle tamamlanmalı)")
-# uygulama içi satın alma (Tam Sürüm) — ilk ürün sürümle birlikte incelemeye girer
-st, r = api("GET", f"/v1/apps/{app_id}/inAppPurchasesV2?limit=50")
-for it in r.get("data", []):
-    if it["attributes"].get("productId") != "com.serhattutak.fener.tamsurum": continue
-    print("  satın alma ürünü durumu:", it["attributes"].get("state"))
-    if it["attributes"].get("state") in ("READY_TO_SUBMIT", "DEVELOPER_ACTION_NEEDED", "REJECTED"):
-        st2, r2 = api("POST", "/v1/inAppPurchaseSubmissions", {"data": {"type": "inAppPurchaseSubmissions", "relationships": {"inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": it["id"]}}}}})
-        print("  ", "✓ satın alma ürünü gönderime eklendi" if st2 in (200, 201) else "✗ satın alma ürünü eklenemedi: " + err(r2))
-        if st2 not in (200, 201): print("   ", json.dumps([e.get("meta") for e in r2.get("errors", [])], ensure_ascii=False)[:1500])
-st, r = api("PATCH", f"/v1/reviewSubmissions/{sid}", {"data": {"type": "reviewSubmissions", "id": sid, "attributes": {"submitted": True}}})
-if not ok(st, r, "incelemeye gönder"):
-    print(json.dumps(r, ensure_ascii=False)[:4000]); die("gönderilemedi")
+        print(json.dumps(r, ensure_ascii=False)[:2000]); die("sürüm gönderime eklenemedi")
+
+def iap_gonder():
+    st, r = api("GET", f"/v1/apps/{app_id}/inAppPurchasesV2?limit=50")
+    for it in r.get("data", []):
+        if it["attributes"].get("productId") != "com.serhattutak.fener.tamsurum": continue
+        print("  satın alma ürünü durumu:", it["attributes"].get("state"))
+        if it["attributes"].get("state") in ("READY_TO_SUBMIT", "DEVELOPER_ACTION_NEEDED", "REJECTED"):
+            st2, r2 = api("POST", "/v1/inAppPurchaseSubmissions", {"data": {"type": "inAppPurchaseSubmissions", "relationships": {"inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": it["id"]}}}}})
+            if st2 in (200, 201): print("  ✓ satın alma ürünü incelemeye eklendi"); return True
+            print("  ✗ satın alma ürünü eklenemedi:", err(r2), json.dumps([e.get("meta") for e in r2.get("errors", [])], ensure_ascii=False)[:800]); return False
+        return True
+    return False
+
+iap_tamam = iap_gonder()
+for k in range(20):
+    st, r = api("PATCH", f"/v1/reviewSubmissions/{sid}", {"data": {"type": "reviewSubmissions", "id": sid, "attributes": {"submitted": True}}})
+    if st == 200: break
+    if "not ready to be submitted yet" in json.dumps(r): print("  sürüm henüz hazır değil, bekleniyor…"); time.sleep(30); continue
+    print(json.dumps(r, ensure_ascii=False)[:3000]); die("gönderilemedi")
+if st != 200: die("sürüm 10 dakikada hazır olmadı; biraz sonra tekrar dene")
 print("GÖNDERİLDİ ✓ Durum:", r["data"]["attributes"].get("state"))
+if not iap_tamam:
+    time.sleep(10); iap_gonder()

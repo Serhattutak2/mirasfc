@@ -43,7 +43,7 @@ jobs:
     needs: sec
     if: needs.sec.outputs.adim != 'testflight'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     env:
       KID: ${{ secrets.ASC_KEY_ID }}
       ISS: ${{ secrets.ASC_ISSUER_ID }}
