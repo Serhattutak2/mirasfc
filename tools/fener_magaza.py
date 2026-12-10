@@ -292,8 +292,9 @@ if not sub:
     if not ok(st, r, "gönderim oluştur"): die("gönderim açılamadı")
     sub = r["data"]
 sid = sub["id"]
-st, r = api("GET", f"/v1/reviewSubmissions/{sid}/items?limit=50")
-if not any((it.get("relationships", {}).get("appStoreVersion", {}).get("data") or {}).get("id") == ver_id for it in r.get("data", [])):
+st, r = api("GET", f"/v1/reviewSubmissions/{sid}/items?include=appStoreVersion&limit=50")
+print("  gönderim durumu:", sub["attributes"].get("state"), "öğe:", len(r.get("data", [])))
+if sub["attributes"].get("state") != "UNRESOLVED_ISSUES" and not any((it.get("relationships", {}).get("appStoreVersion", {}).get("data") or {}).get("id") == ver_id for it in r.get("data", [])):
     st, r = api("POST", "/v1/reviewSubmissionItems", {"data": {"type": "reviewSubmissionItems", "relationships": {
         "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sid}}, "appStoreVersion": {"data": {"type": "appStoreVersions", "id": ver_id}}}}})
     if not ok(st, r, "sürümü gönderime ekle"):
