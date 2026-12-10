@@ -5,6 +5,7 @@
 #   testflight : divan-app klasörünü derler, TestFlight'a yükler
 #   tfgrup     : iç test grubunu kurar, hesap kullanıcılarına TestFlight daveti (e-posta) gider
 #   durum      : uygulama ve build durumu
+#   iap        : uygulama içi satın alma ürünlerini (tam sürüm + servet paketleri) kurar
 # Günlükler: Releases > ci-logs > divan-<adim>.txt
 name: Divan
 on:
@@ -13,7 +14,7 @@ on:
       adim:
         description: "Adım"
         type: choice
-        options: [hazirlik, testflight, tfgrup, durum]
+        options: [hazirlik, testflight, tfgrup, durum, iap]
         default: durum
   push:
     branches: [main]
@@ -52,7 +53,7 @@ jobs:
       - name: Çalıştır
         run: |
           set -o pipefail
-          python3 tools/divan_asc.py "$ADIM" 2>&1 | tee "$RUNNER_TEMP/log.txt"
+          if [ "$ADIM" = iap ]; then python3 tools/divan_iap.py 2>&1 | tee "$RUNNER_TEMP/log.txt"; else python3 tools/divan_asc.py "$ADIM" 2>&1 | tee "$RUNNER_TEMP/log.txt"; fi
       - name: Günlüğü yayınla
         if: always()
         env:
