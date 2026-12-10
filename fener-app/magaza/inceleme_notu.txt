@@ -1,16 +1,17 @@
 Thank you for reviewing Fener: Son Bekçi (The Last Keeper).
 
 1. SCREEN RECORDING
-A screen recording captured on a physical iPhone running the latest iOS is attached to our reply in App Review / Resolution Center. It starts with launching the app from the Home Screen and shows the typical user flow: the App Tracking Transparency prompt, starting a new game, choosing a keeper, playing (tapping location cards, inventory, crafting, the island map, the house panel), the Settings screen (language, graphics, sound) and an optional rewarded ad (supply crate). The app has no account registration, no login, no account deletion, no user-generated content and no paid content or in-app purchases.
+A screen recording captured on a physical iPhone running the latest iOS is attached to our reply in App Review. It starts with launching the app from the Home Screen and shows the typical user flow: starting a new game, choosing a keeper, playing (location cards, inventory, crafting, the island map, the house panel), the Settings screen and the "Full Version" purchase screen. Tip: the "Demo" button on the start screen plays a 2-minute automatic tour of the main features. The app has no account registration, no login, no account deletion and no user-generated content.
 
 2. PURPOSE AND AUDIENCE
-Fener: Son Bekçi is a single-player, story-driven survival game for teens and adults (rated 13+). The player is a lighthouse keeper on a remote Aegean island in 1953 who must stay alive (food, water, warmth, health), keep the lighthouse lamp burning every night for passing ships, build a home and uncover the island's story through choices with multiple endings. It offers a calm but challenging single-player experience; no internet connection is required to play.
+Fener: Son Bekçi is a single-player, story-driven survival game for teens and adults (rated 13+). The player is a lighthouse keeper on a remote Aegean island in 1953 who must stay alive (food, water, warmth, health), keep the lighthouse lamp burning every night for passing ships, build a home and uncover the island's story through choices with multiple endings. No internet connection is required to play.
 
-3. HOW TO ACCESS THE MAIN FEATURES
-No login or credentials are needed. Open the app > tap "Yeni oyun / New game" > choose a difficulty and a keeper > play. Tap the cards under "Here" to act; use the bottom bar for Bag, Go (map), Craft, Tasks, Journal and House. Language (Turkish, English, Spanish), graphics and sound are in Settings (gear icon). An optional rewarded ad can be watched from Tasks > "Watch an ad: supply crate".
+3. HOW TO ACCESS THE MAIN FEATURES AND THE IN-APP PURCHASE
+No login or credentials are needed. Open the app > tap "New game" > choose a difficulty and a keeper > play. Tap the cards under "Here" to act; use the bottom bar for the map, crafting, tasks, journal and house. Language (Turkish, English, Spanish), graphics and sound are in Settings (gear icon).
+The first two chapters (or the first 14 in-game days) are free. After that the game asks for a single non-consumable in-app purchase, "Full Version" (com.serhattutak.fener.tamsurum), which unlocks the rest of the story permanently. To test it quickly: open Settings (gear icon) during a game > "Unlock the full version". "Restore purchases" is available on the same screen and in Settings.
 
 4. EXTERNAL SERVICES
-The only third-party service is Google AdMob (Google Mobile Ads SDK) for advertising, including Google's User Messaging Platform consent form where required. Ads are shown only with the App Tracking Transparency choice respected. There is no backend server, no analytics service, no payment processor, no authentication service and no AI service in the app. Game progress is stored only on the device.
+The only external service is Apple's StoreKit for the in-app purchase. There are no ads, no advertising or analytics SDKs, no tracking, no backend server, no authentication service and no AI service. Game progress is stored only on the device.
 
 5. REGIONAL DIFFERENCES
 None. The app functions the same in all regions where it is available. It is not offered in mainland China.

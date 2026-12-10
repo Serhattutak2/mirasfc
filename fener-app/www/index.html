@@ -257,10 +257,13 @@
   .alt button .aik { font-size:18px; line-height:1; }
   .alt button .aet { font-size:calc(11.5px * var(--fs)); line-height:1.1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; }
   @media (max-height:700px) { body.uc-aktif #sahne { height:calc(205px + env(safe-area-inset-top)); } }
-  #reklamDeneme { position:fixed; inset:0; z-index:9999; background:rgba(0,0,0,.88); display:flex; align-items:center; justify-content:center; color:#fff; text-align:center; }
-  #reklamDeneme div { display:flex; flex-direction:column; gap:12px; align-items:center; padding:24px; }
-  #reklamDeneme span { font-size:48px; font-weight:700; }
-  #reklamDeneme small { opacity:.7; max-width:260px; }
+  .tam-ust { text-align:center; } .tam-rozet { font-size:46px; line-height:1; margin:4px 0 2px; }
+  .tam-liste { margin:12px 0; display:flex; flex-direction:column; gap:7px; }
+  .tam-madde { display:flex; gap:10px; align-items:flex-start; font-size:14px; line-height:1.35; } .tam-madde span:first-child { flex:0 0 22px; text-align:center; }
+  #bTamAl { flex-direction:column !important; align-items:center !important; justify-content:center !important; text-align:center; gap:3px; } #bTamAl span { font-size:17px; } #bTamAl small { margin:0 !important; }
+  #bTamAl.yukleniyor { opacity:.55; pointer-events:none; }
+  .tam-durum { text-align:center; padding:10px; margin-bottom:8px; border-radius:12px; background:rgba(242,180,95,.16); font-weight:700; }
+  #tamNot { margin-top:10px; font-size:12px; opacity:.75; text-align:center; }
   .klv-tuval { display:block; margin:8px auto; border-radius:12px; border:1px solid rgba(242,180,95,.5); touch-action:none; max-width:100%; }
   .klv-alt span { white-space:nowrap; font-weight:700; } .klv-alt { display:flex; justify-content:space-between; align-items:center; gap:10px; } .klv-alt .kapat { flex:1 1 auto !important; width:auto !important; min-width:0; margin:0 !important; box-sizing:border-box; }
   .liman-panel { margin:14px 0 10px; padding:12px; border-radius:14px; border:1px solid rgba(160,120,60,.35); background:rgba(160,120,60,.08); }
@@ -331,7 +334,7 @@
     <button id="bDevam" class="gizli" data-t="devam"></button>
     <button id="bGirisAyar" data-t="ayarlar"></button>
     <div class="girisSonlar" id="girisSonlar"></div>
-    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">1.5 · Serhat Tutak</div>
+    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">1.6 · Serhat Tutak</div>
   </div>
   <div id="zorlukSec" class="gizli" style="width:100%;display:flex;flex-direction:column;align-items:center">
     <h2 style="font-family:var(--baslik);font-size:32px;letter-spacing:2px;margin-bottom:4px" data-t="zorluk"></h2>
@@ -8953,7 +8956,7 @@ function ayarAc() {
     <div class="ipucu">${L('Sesler ilk dokunuşta başlar. Hepsi kodla üretilir, internet gerekmez.','Sound starts on your first tap. Everything is generated in code; no internet needed.', 'El sonido empieza con tu primer toque. Todo se genera con código; no hace falta internet.')}</div>
     ${S && !S.bitti && S.sonsuz ? `<button class="eylem" onclick="sonsuzBitir()"><span>🏮 ${L('Bekçiliği bırak ve hikâyeyi bitir','Retire and end the story', 'Jubilarse y terminar la historia')}</span></button>` : ''}
     ${S && !S.bitti ? `<button class="kapat tehlike" onclick="if(window.__sor){kayitSil();location.reload();}else{window.__sor=1;this.textContent='${L('Emin misin? Tekrar dokun','Sure? Tap again', '¿Seguro? Toca otra vez')}';}">${L('Oyunu sıfırla','Reset game', 'Reiniciar partida')}</button>` : ''}
-    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 1.5<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
+    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 1.6<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
     ${kapatBtn()}`);
 }
 function ayarDegis(k, v, sessiz) {
@@ -9487,142 +9490,6 @@ document.addEventListener('visibilitychange', () => {
 window.addEventListener('pagehide', () => kaydet());
 
 // ============================================================
-// 1.3 — Reklamlar (Google AdMob, @capacitor-community/admob)
-// - Ödüllü reklam (isteğe bağlı, oyuncu seçer):
-//     • İkinci şans: ölünce bir kez, reklam izleyip ağır yaralı uyan (oyun başına 1)
-//     • Erzak sandığı: Görevler panelinden günde 1 küçük erzak
-// - Geçiş reklamı: yalnızca sabah geçişlerinde, en az 5 dk arayla, oturumun ilk 4 dk'sında yok,
-//   açık pencere ya da olay varken asla.
-// - Telefonda gerçek AdMob; tarayıcıda (test sayfası) 3 sn'lik deneme reklamı.
-// - Kimlikler REKLAM_KIMLIK'te. Boşsa Google'ın resmi TEST reklamları gösterilir.
-// ============================================================
-const REKLAM_KIMLIK = { gecis: 'ca-app-pub-4873666267587702/1621467065', odullu: 'ca-app-pub-4873666267587702/2463775445' };
-const RK = {
-  test: !REKLAM_KIMLIK.gecis || !REKLAM_KIMLIK.odullu,
-  gecis: REKLAM_KIMLIK.gecis || 'ca-app-pub-3940256099942544/4411468910',
-  odullu: REKLAM_KIMLIK.odullu || 'ca-app-pub-3940256099942544/1712485313',
-  aralik: 300000, ilk: 240000, t0: Date.now(), son: 0,
-  hazir: { gecis: 0, odullu: 0 }, kuruldu: 0,
-};
-
-function admob() {
-  try {
-    const C = window.Capacitor; if (!C || !(C.isNativePlatform && C.isNativePlatform())) return null;
-    return (C.Plugins && C.Plugins.AdMob) || (C.registerPlugin ? C.registerPlugin('AdMob') : null);
-  } catch (e) { return null; }
-}
-async function reklamKur() {
-  const P = admob(); if (!P || RK.kuruldu) return; RK.kuruldu = 1;
-  try { await P.initialize({ initializeForTesting: RK.test }); } catch (e) {}
-  // AB/İngiltere için Google onay formu; 6 sn'de cevap gelmezse geç
-  const sure = (p, ms) => Promise.race([p, new Promise((_, h) => setTimeout(() => h(new Error('zaman')), ms))]);
-  try { const ci = await sure(P.requestConsentInfo(), 6000); if (ci && ci.isConsentFormAvailable && ci.status === 'REQUIRED') await P.showConsentForm(); } catch (e) {}
-  try { await P.requestTrackingAuthorization(); } catch (e) {}
-  reklamYukle();
-}
-function reklamYukle() {
-  const P = admob(); if (!P) return;
-  if (!RK.hazir.gecis) P.prepareInterstitial({ adId: RK.gecis, isTesting: RK.test }).then(() => { RK.hazir.gecis = 1; }).catch(() => { RK.hazir.gecis = 0; });
-  if (!RK.hazir.odullu) P.prepareRewardVideoAd({ adId: RK.odullu, isTesting: RK.test }).then(() => { RK.hazir.odullu = 1; }).catch(() => { RK.hazir.odullu = 0; });
-}
-if (admob()) ['touchend', 'click'].forEach(o => document.addEventListener(o, () => reklamKur(), { once: true, capture: true }));
-
-// Sesi reklam süresince kıs
-function reklamSes(kapat) { try { if (SES.ctx) kapat ? SES.ctx.suspend() : SES.ctx.resume(); } catch (e) {} }
-
-// Ödüllü reklam: cb(true) = ödül kazanıldı
-function odulluReklam(cb) {
-  const P = admob();
-  if (P) {
-    if (!RK.hazir.odullu) { RK.izleniyor = 0; RK.olumSayfa = !!(S && S.olumBekle); reklamYukle(); toast(L('Reklam hazırlanıyor, birazdan tekrar dene.', 'The ad is loading, try again in a moment.', 'El anuncio se está cargando, inténtalo de nuevo en un momento.')); return; }
-    RK.hazir.odullu = 0; reklamSes(true);
-    P.showRewardVideoAd().then(r => cb(true)).catch(() => cb(false)).finally(() => { reklamSes(false); RK.son = Date.now(); setTimeout(reklamYukle, 1000); });
-    return;
-  }
-  // tarayıcı: deneme reklamı
-  const d = document.createElement('div'); d.id = 'reklamDeneme';
-  d.innerHTML = `<div><b>📺 ${L('Deneme reklamı', 'Test ad', 'Anuncio de prueba')}</b><span>3</span><small>${L('Telefondaki oyunda burada gerçek bir reklam oynar.', 'In the phone app a real ad plays here.', 'En la app del teléfono aquí se reproduce un anuncio real.')}</small></div>`;
-  document.body.appendChild(d); let n = 3;
-  const z = setInterval(() => { n--; const s = d.querySelector('span'); if (s) s.textContent = n; if (n <= 0) { clearInterval(z); d.remove(); cb(true); } }, 1000);
-}
-
-function gecisReklam() {
-  const P = admob(); if (!P) return;
-  const t = Date.now();
-  if (t - RK.t0 < RK.ilk || t - RK.son < RK.aralik) return;
-  if (!RK.hazir.gecis) { reklamYukle(); return; }
-  if (S && (S.bitti || S.olay || AKTIF_OLAY)) return;
-  if (sayfaAcikMi()) return;
-  RK.hazir.gecis = 0; RK.son = t; reklamSes(true);
-  P.showInterstitial().catch(() => {}).finally(() => { reklamSes(false); setTimeout(reklamYukle, 1000); });
-}
-
-// ---------- Geçiş reklamı: sabah geçişlerinde ----------
-const _sabahRK = sabah;
-sabah = function () { const r = _sabahRK.apply(this, arguments); if (S && S.gun > 1) setTimeout(gecisReklam, 1200); return r; };
-
-// ---------- Ödüllü: İkinci şans ----------
-const _olumRK = olum;
-olum = function () {
-  if (!Z().olum) return _olumRK.apply(this, arguments);
-  if (S.olumBekle) { S.zorla = true; return; }
-  if (S.reklamCan) return _olumRK.apply(this, arguments);
-  S.olumBekle = true; S.g.sag = 1; S.zorla = true;
-  setTimeout(() => {
-    KUYRUK.length = 0; RK.olumSayfa = true;
-    sayfaAc(`<h3><span>🕯️</span>${L('Her şey kararıyor…', 'Everything is going dark…', 'Todo se oscurece…')}</h3>
-      <div class="aciklama">${L('Bedenin pes etmek üzere. Ama ışık hâlâ seni bekliyor.', 'Your body is about to give up. But the light is still waiting for you.', 'Tu cuerpo está a punto de rendirse. Pero la luz todavía te espera.')}</div>
-      <button class="eylem" onclick="ikinciSans(true)"><span>📺 ${L('Reklam izle: ikinci şans', 'Watch an ad: second chance', 'Ver un anuncio: segunda oportunidad')}</span><small>${L('oyun başına 1 kez', 'once per game', 'una vez por partida')}</small></button>
-      <button class="eylem" onclick="ikinciSans(false)"><span>${L('Kabul et', 'Accept it', 'Aceptarlo')}</span></button>`);
-  }, 60);
-};
-// pencere seçim yapılmadan kapatılırsa ölüm gerçekleşir
-const _kapatRK = kapat;
-kapat = function () { const acik = RK.olumSayfa && sayfaAcikMi(); _kapatRK.apply(this, arguments); if (acik && S && S.olumBekle && !S.bitti && !RK.izleniyor) { RK.olumSayfa = false; S.olumBekle = false; S.g.sag = 0; _olumRK(); kaydet(); } };
-function ikinciSans(izle) {
-  RK.olumSayfa = false;
-  const bitirGercek = () => { S.olumBekle = false; S.g.sag = 0; kapat(); _olumRK(); kaydet(); };
-  if (!izle) return bitirGercek();
-  RK.izleniyor = 1;
-  odulluReklam(ok => {
-    RK.izleniyor = 0;
-    if (!ok) return bitirGercek();
-    const g = S.g; S.olumBekle = false; S.reklamCan = 1;
-    g.sag = 35; g.tok = Math.max(g.tok, 30); g.su = Math.max(g.su, 30); g.isi = Math.max(g.isi, 40); g.en = Math.max(g.en, 25); g.mor = kis(g.mor - 10);
-    S.durum = {}; S.dk += 240;
-    gunlukYaz('Ölümün kıyısından döndüm. Bu ikinci şansı boşa harcamayacağım.', 'I came back from the edge of death. I won\'t waste this second chance.', 'Volví del borde de la muerte. No desperdiciaré esta segunda oportunidad.');
-    sonYaz('Saatler sonra gözlerini açtın. Yaşıyorsun. Ama dikkatli ol: ikinci bir şans daha yok.', 'Hours later you open your eyes. You\'re alive. But be careful: there won\'t be another chance.', 'Horas después abres los ojos. Estás vivo. Pero ten cuidado: no habrá otra oportunidad.');
-    kapat(); kaydet(); ciz();
-  });
-}
-
-// ---------- Ödüllü: Günlük erzak sandığı (Görevler panelinde) ----------
-const ERZAK_SANDIK = [{ gaz:1, konserve:1 }, { tsu:2, kibrit:2 }, { konserve:1, tsu:1, bez:1 }, { gaz:1, kibrit:2 }, { ilac:1, tsu:1 }];
-function erzakSandigi() {
-  if (S.sandikGun === S.gun) return;
-  odulluReklam(ok => {
-    if (!ok) return;
-    S.sandikGun = S.gun;
-    const p = Object.entries(ERZAK_SANDIK[Math.floor(Math.random() * ERZAK_SANDIK.length)]).filter(([id]) => K[id]);
-    p.forEach(([id, n]) => ekle(id, n));
-    sonYaz('Sandığı açtın: ' + p.map(([id, n]) => `${K[id].ik} ${n} ${K[id].ad[0].toLowerCase()}`).join(', ') + '.',
-           'You open the crate: ' + p.map(([id, n]) => `${K[id].ik} ${n} ${K[id].ad[1].toLowerCase()}`).join(', ') + '.',
-           'Abres la caja: ' + p.map(([id, n]) => `${K[id].ik} ${n} ${N(K[id].ad).toLowerCase()}`).join(', ') + '.');
-    kapat(); kaydet(); ciz();
-  });
-}
-const _ggAcRK = ggAc;
-ggAc = function () {
-  _ggAcRK.apply(this, arguments);
-  const ic = document.querySelector('#sayfa .ipucu.ust-cizgi'); if (!ic) return;
-  const b = document.createElement('div');
-  b.innerHTML = S.sandikGun === S.gun
-    ? `<div class="ipucu">📦 ${L('Bugünün erzak sandığını aldın. Yarın yine gel.', 'You\'ve opened today\'s supply crate. Come back tomorrow.', 'Ya abriste la caja de provisiones de hoy. Vuelve mañana.')}</div>`
-    : `<button class="eylem" onclick="erzakSandigi()"><span>📺 ${L('Reklam izle: erzak sandığı', 'Watch an ad: supply crate', 'Ver un anuncio: caja de provisiones')}</span><small>${L('günde 1', 'once a day', '1 al día')}</small></button>`;
-  ic.after(b);
-};
-
-// ============================================================
 // 1.4 — Tanıtım modu, reklam gizlilik seçenekleri, Hikâye modu, kedi Tekir,
 //        Batık Denizaltı, fener yükseltmeleri, günlük giriş ödülü, oyun sonu karnesi
 // ============================================================
@@ -9640,21 +9507,12 @@ ggAc = function () {
 })();
 
 // ---------- 2) Reklam gizlilik seçenekleri (Ayarlar) ----------
-async function reklamGizlilik() {
-  const P = typeof admob === 'function' ? admob() : null;
-  if (!P) { toast(L('Bu seçenek telefondaki oyunda açılır.', 'This option opens in the phone app.', 'Esta opción se abre en la app del teléfono.')); return; }
-  try {
-    if (P.showPrivacyOptionsForm) await P.showPrivacyOptionsForm();
-    else { const ci = await P.requestConsentInfo(); if (ci && ci.isConsentFormAvailable) await P.showConsentForm(); }
-  } catch (e) { toast(L('Reklam izin ayarı şu an açılamadı.', 'Ad consent settings could not be opened right now.', 'No se pudieron abrir los ajustes de consentimiento ahora.')); }
-}
 const _ayarAc14 = ayarAc;
 ayarAc = function () {
   _ayarAc14.apply(this, arguments);
   const s = $('sayfa'); const ilk = s.querySelector('button.eylem'); if (!ilk) return;
   const d = document.createElement('div');
-  d.innerHTML = `<button class="eylem" onclick="kapat();setTimeout(tanitimBasla,320)"><span>▶️ ${L('Tanıtım modu (2 dk)', 'Demo mode (2 min)', 'Modo demostración (2 min)')}</span><small>${L('Oyun kendi kendine oynar; kayıtlarına dokunmaz', 'The game plays itself; your saves are untouched', 'El juego se juega solo; no toca tus partidas')}</small></button>
-    <button class="eylem" onclick="reklamGizlilik()"><span>🛡️ ${L('Reklam gizlilik seçenekleri', 'Ad privacy options', 'Opciones de privacidad de anuncios')}</span></button>`;
+  d.innerHTML = `<button class="eylem" onclick="kapat();setTimeout(tanitimBasla,320)"><span>▶️ ${L('Tanıtım modu (2 dk)', 'Demo mode (2 min)', 'Modo demostración (2 min)')}</span><small>${L('Oyun kendi kendine oynar; kayıtlarına dokunmaz', 'The game plays itself; your saves are untouched', 'El juego se juega solo; no toca tus partidas')}</small></button>`;
   ilk.before(d);
 };
 
@@ -10101,6 +9959,127 @@ BASARIMLAR.push(
   { id:'basbekci', ik:'🏅', ad:['Baş Bekçi','Head Keeper','Farero jefe'], acik:['Liman İdaresi\'nde Baş Bekçi rütbesine yüksel.', 'Reach the rank of Head Keeper at the Harbour Office.', 'Alcanza el rango de farero jefe en la Capitanía.'], ok:()=>(S.rutbe || 0) >= 3 },
   { id:'mufA', ik:'🧐', ad:['Tam Not','Top Marks','Matrícula'], acik:['Müfettiş Cemal Bey\'den A notu al.', 'Get an A from Inspector Cemal Bey.', 'Consigue una A del inspector Cemal Bey.'], ok:()=>(S.mufA || 0) >= 1 },
 );
+
+// ============================================================
+// 1.6 — Tam sürüm (tek seferlik uygulama içi satın alma, App Store / StoreKit)
+//  • Reklamlar tamamen kaldırıldı.
+//  • Ücretsiz bölüm: Bölüm 1 ve 2 (Nikos'un izini bulana kadar) ya da en fazla 14 gün.
+//  • Sonrası için tek seferlik "Tam Sürüm" satın alması; abonelik yok.
+//  • Satın alma yalnızca iOS uygulamasında (@capgo/native-purchases). Ödeme onaylanmadan açılmaz.
+//  • Ayarlarda "Satın alımları geri yükle" (Apple şartı).
+// ============================================================
+const TAM_URUN = 'com.serhattutak.fener.tamsurum';
+const TAM_GUN = 15;                 // bu güne gelindiğinde (bölüm 2 bitmemiş olsa da) satın alma istenir
+const TAM = { fiyat:'', mesgul:false };
+
+function satinEklenti() {
+  try { const C = window.Capacitor; if (!C || !(C.isNativePlatform && C.isNativePlatform())) return null;
+    return (C.Plugins && C.Plugins.NativePurchases) || (C.registerPlugin ? C.registerPlugin('NativePurchases') : null); } catch (e) { return null; }
+}
+function tamSurum() { try { return localStorage.getItem('fener-tam') === '1'; } catch (e) { return false; } }
+function tamAc(kaynak) {
+  try { localStorage.setItem('fener-tam', '1'); } catch (e) {}
+  if (TAM_KILIT) { TAM_KILIT = false; kapat(); }
+  toast(L('Tam sürüm açıldı. İyi bekçilikler! 🏮', 'Full version unlocked. Good keeping! 🏮', 'Versión completa desbloqueada. ¡Buena guardia! 🏮'));
+  if (S) { SAHNE_ANAHTAR = ''; ciz(); kaydet(); }
+}
+async function tamFiyat() {
+  const P = satinEklenti(); if (!P) return;
+  try { const r = await P.getProducts({ productIdentifiers:[TAM_URUN], productType:'inapp' }); const p = (r.products || [])[0]; if (p) TAM.fiyat = p.priceString || ''; } catch (e) {}
+}
+// açılışta: daha önce alınmışsa (yeniden yükleme, yeni telefon) sessizce geri yükle
+async function tamDenetle(sesli) {
+  const P = satinEklenti();
+  if (!P) { if (sesli) toast(L('Satın alma yalnızca App Store uygulamasında yapılabilir.', 'Purchases are only available in the App Store app.', 'Las compras solo están disponibles en la app de la App Store.')); return false; }
+  try {
+    if (sesli && P.restorePurchases) await P.restorePurchases();
+    const r = await P.getPurchases({ productType:'inapp' });
+    const var_ = (r.purchases || []).some(t => t.productIdentifier === TAM_URUN && !t.revocationDate);
+    if (var_) { if (!tamSurum() || sesli) tamAc(); return true; }
+    if (sesli) toast(L('Bu Apple hesabında geri yüklenecek satın alma bulunamadı.', 'No purchase to restore was found on this Apple account.', 'No se encontró ninguna compra para restaurar en esta cuenta de Apple.'));
+  } catch (e) { if (sesli) toast(L('Geri yükleme şu an yapılamadı. İnternet bağlantını kontrol et.', 'Restore failed right now. Check your connection.', 'No se pudo restaurar ahora. Comprueba tu conexión.')); }
+  return false;
+}
+async function tamSatinAl() {
+  const P = satinEklenti();
+  if (!P) { toast(L('Satın alma yalnızca App Store\'dan indirilen Fener uygulamasında yapılabilir.', 'Purchases can only be made in the Fener app from the App Store.', 'Las compras solo pueden hacerse en la app Fener de la App Store.')); return; }
+  if (TAM.mesgul) return; TAM.mesgul = true;
+  const b = $('bTamAl'); if (b) b.classList.add('yukleniyor');
+  try {
+    const t = await P.purchaseProduct({ productIdentifier:TAM_URUN, productType:'inapp', quantity:1, isConsumable:false });
+    if (t && (t.transactionId || t.productIdentifier)) tamAc('satin');
+  } catch (e) {
+    const m = String((e && (e.message || e.code)) || e);
+    toast(/cancel|iptal/i.test(m) ? L('Satın alma iptal edildi.', 'Purchase cancelled.', 'Compra cancelada.')
+      : /pending|bekle/i.test(m) ? L('Ödeme onay bekliyor (ör. Aile Paylaşımı onayı). Onaylanınca tam sürüm açılır.', 'Payment is pending approval (e.g. Ask to Buy). The full version unlocks once approved.', 'El pago está pendiente de aprobación (p. ej. «Preguntar para comprar»). Se desbloqueará al aprobarse.')
+      : L('Ödeme tamamlanamadı. Daha sonra tekrar dene.', 'The payment could not be completed. Please try again later.', 'No se pudo completar el pago. Inténtalo más tarde.'));
+  } finally { TAM.mesgul = false; if (b) b.classList.remove('yukleniyor'); }
+}
+
+// ------------------------------------------------ kilit
+let TAM_KILIT = false;
+function tamGerekli() {
+  if (!S || S.bitti || window.TANITIM || tamSurum()) return false;
+  return (S.bolum || 0) >= 2 || S.gun >= TAM_GUN;
+}
+function tamSayfa() {
+  TAM_KILIT = true;
+  const fiyat = TAM.fiyat ? ` — ${TAM.fiyat}` : '';
+  const bolumBitti = (S.bolum || 0) >= 2;
+  const madde = [
+    ['📄', L('4 yeni bölüm: Kayıp Bekçi, Nikos\'un Yolu, Sessiz Telsiz ve Son Işık', '4 more chapters: The Lost Keeper, Nikos\'s Path, The Silent Radio and The Last Light', '4 capítulos más: El farero perdido, El camino de Nikos, La radio muda y La última luz')],
+    ['🏮', L('Hikâyenin bütün sonları ve sonsuz bekçi modu', 'Every ending of the story, plus endless keeper mode', 'Todos los finales de la historia y el modo farero infinito')],
+    ['⛵', L('Deniz seferleri, ada pazarları, Batık Denizaltı ve Liman İdaresi rütbeleri', 'Sea voyages, island markets, the Sunken Submarine and Harbour Office ranks', 'Travesías, mercados de las islas, el Submarino Hundido y los rangos de la Capitanía')],
+    ['🏠', L('Evini Fener Köşkü\'ne kadar büyüt, ada halkını topla', 'Grow your home into the Lighthouse Mansion and gather the islanders', 'Convierte tu casa en la Mansión del Faro y reúne a los isleños')],
+    ['🚫', L('Tek seferlik ödeme. Reklam yok, abonelik yok. Gelecek güncellemeler dahil.', 'One-time payment. No ads, no subscription. Future updates included.', 'Pago único. Sin anuncios ni suscripción. Futuras actualizaciones incluidas.')],
+  ].map(x => `<div class="tam-madde"><span>${x[0]}</span><span>${x[1]}</span></div>`).join('');
+  sayfaAc(`<div class="tam-ust"><div class="tam-rozet">🏮</div>
+    <h3 style="justify-content:center">${L('Hikâye devam ediyor…', 'The story goes on…', 'La historia continúa…')}</h3></div>
+    <div class="aciklama mektup">${bolumBitti
+      ? L('Bu adada senden önce biri daha yalnız kalmış. Nikos Kalafatis\'in sayfaları seni bekliyor: 1943\'te ne oldu, Nikos nereye gitti, Ege Yıldızı\'nın gerçeği ne?', 'Someone was alone on this island before you. Nikos Kalafatis\'s pages are waiting: what happened in 1943, where did Nikos go, and what is the truth about the Ege Yıldızı?', 'Alguien estuvo solo en esta isla antes que tú. Las páginas de Nikos Kalafatis te esperan: ¿qué pasó en 1943, adónde fue Nikos y cuál es la verdad del Ege Yıldızı?')
+      : L(`${S.gun}. gündesin ve fener hâlâ yanıyor. Ücretsiz bölüm burada bitiyor; Kumcuk\'un asıl sırrı yeni başlıyor.`, `You've reached day ${S.gun} and the light still burns. The free part ends here; Kumcuk's real secret is just beginning.`, `Has llegado al día ${S.gun} y la luz sigue encendida. La parte gratuita termina aquí; el verdadero secreto de Kumcuk acaba de empezar.`)}</div>
+    <div class="tam-liste">${madde}</div>
+    <button class="eylem ana" id="bTamAl" onclick="tamSatinAl()"><span>🔓 ${L('Tam sürümü aç', 'Unlock the full version', 'Desbloquear la versión completa')}${fiyat}</span><small>${L('İlerlemen kaldığı yerden devam eder', 'Your progress continues right where you left off', 'Tu progreso continúa donde lo dejaste')}</small></button>
+    <button class="eylem" onclick="tamDenetle(true)"><span>↩️ ${L('Satın alımları geri yükle', 'Restore purchases', 'Restaurar compras')}</span></button>
+    <button class="eylem" onclick="tamMenu()"><span>🏠 ${L('Ana menüye dön', 'Back to the main menu', 'Volver al menú principal')}</span><small>${L('Oyunun kaydedildi', 'Your game is saved', 'Tu partida está guardada')}</small></button>
+    <div class="ipucu">${L('Ödeme Apple hesabından alınır. Aynı Apple hesabıyla başka cihazlarda geri yükleyebilirsin.', 'Payment is charged to your Apple account. You can restore it on other devices with the same Apple account.', 'El pago se carga a tu cuenta de Apple. Puedes restaurarlo en otros dispositivos con la misma cuenta.')}</div>`);
+}
+function tamMenu() { TAM_KILIT = false; try { kaydet(); } catch (e) {} location.reload(); }
+// kilit açıkken sayfa kapatılırsa (kaydırma, dışarı dokunma) geri aç
+const _kapat16 = kapat;
+kapat = function () {
+  if (TAM_KILIT && !tamSurum()) { if (!$('sayfa').querySelector('#bTamAl')) tamSayfa(); return; }
+  return _kapat16.apply(this, arguments);
+};
+// kilitliyken oyun eylemleri çalışmaz
+const _eylem16 = eylem;
+eylem = function () { if (tamGerekli()) { tamKontrol(); return; } return _eylem16.apply(this, arguments); };
+function tamKontrol() {
+  if (!tamGerekli()) return;
+  if (TAM_KILIT && $('sayfa').querySelector('#bTamAl') && sayfaAcikMi()) return;
+  if (!$('giris').classList.contains('gizli')) return;
+  if (KUYRUK.length || (sayfaAcikMi() && !TAM_KILIT)) return;   // bölüm bitti sayfası vb. önce okunsun
+  tamSayfa();
+}
+setInterval(tamKontrol, 1200);
+
+// ------------------------------------------------ Ayarlar: tam sürüm durumu ve geri yükleme
+const _ayarAc16 = ayarAc;
+ayarAc = function () {
+  _ayarAc16.apply(this, arguments);
+  const s = $('sayfa'); const ilk = s.querySelector('button.eylem'); if (!ilk) return;
+  const d = document.createElement('div');
+  d.innerHTML = tamSurum()
+    ? `<div class="tam-durum">🏮 ${L('Tam sürüm açık. Teşekkürler!', 'Full version unlocked. Thank you!', 'Versión completa desbloqueada. ¡Gracias!')}</div>`
+    : `<button class="eylem ana" onclick="kapat();setTimeout(tamSayfa,320)"><span>🔓 ${L('Tam sürümü aç', 'Unlock the full version', 'Desbloquear la versión completa')}${TAM.fiyat ? ' — ' + TAM.fiyat : ''}</span><small>${L('Ücretsiz bölüm: ilk 2 bölüm ya da 14 gün', 'Free part: first 2 chapters or 14 days', 'Parte gratuita: 2 primeros capítulos o 14 días')}</small></button>
+       <button class="eylem" onclick="tamDenetle(true)"><span>↩️ ${L('Satın alımları geri yükle', 'Restore purchases', 'Restaurar compras')}</span></button>`;
+  ilk.before(d);
+};
+// giriş ekranında küçük not
+(() => { const a = $('girisAna'); if (!a) return; const n = document.createElement('div'); n.id = 'tamNot'; a.appendChild(n);
+  const yaz = () => { n.textContent = tamSurum() ? '🏮 ' + L('Tam sürüm', 'Full version', 'Versión completa') : L('İlk 2 bölüm ücretsiz', 'First 2 chapters free', 'Los 2 primeros capítulos gratis'); }; yaz(); setInterval(yaz, 2500); })();
+
+setTimeout(() => { tamFiyat(); tamDenetle(false); }, 2000);
 
 </script>
 </body>

@@ -52,10 +52,8 @@ def die(m, r=None):
 
 
 meta = json.load(open(os.path.join(MD, "meta.json")))
-if GONDER and not json.load(open("fener-app/reklam.json")).get("uygulama"):
-    die("reklam.json'da gerçek AdMob uygulama kimliği yok — test reklamlarıyla App Store'a gönderilmez")
-if GONDER and "REKLAM_KIMLIK = { gecis: ''" in open("fener-app/www/index.html", encoding="utf-8").read():
-    die("oyunda gerçek reklam birimi kimlikleri yok — test reklamlarıyla App Store'a gönderilmez")
+if GONDER and "NativePurchases" not in open("fener-app/www/index.html", encoding="utf-8").read():
+    die("oyunda satın alma modülü yok — derleme eski olabilir")
 
 # 1) uygulama
 st, r = api("GET", f"/v1/apps?filter[bundleId]={BUNDLE}&limit=1")
@@ -303,6 +301,14 @@ if not any((it.get("relationships", {}).get("appStoreVersion", {}).get("data") o
             for k, v in (e.get("meta", {}).get("associatedErrors") or {}).items():
                 for x in v: print("   eksik:", x.get("code"), "—", x.get("detail"))
         die("sürüm gönderime eklenemedi (yukarıdaki eksikler App Store Connect'te elle tamamlanmalı)")
+# uygulama içi satın alma (Tam Sürüm) — ilk ürün sürümle birlikte incelemeye girer
+st, r = api("GET", f"/v1/apps/{app_id}/inAppPurchasesV2?limit=50")
+for it in r.get("data", []):
+    if it["attributes"].get("productId") != "com.serhattutak.fener.tamsurum": continue
+    print("  satın alma ürünü durumu:", it["attributes"].get("state"))
+    if it["attributes"].get("state") in ("READY_TO_SUBMIT", "DEVELOPER_ACTION_NEEDED", "REJECTED"):
+        st2, r2 = api("POST", "/v1/inAppPurchaseSubmissions", {"data": {"type": "inAppPurchaseSubmissions", "relationships": {"inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": it["id"]}}}}})
+        print("  ", "✓ satın alma ürünü gönderime eklendi" if st2 in (200, 201) else "✗ satın alma ürünü eklenemedi: " + err(r2))
 st, r = api("PATCH", f"/v1/reviewSubmissions/{sid}", {"data": {"type": "reviewSubmissions", "id": sid, "attributes": {"submitted": True}}})
 if not ok(st, r, "incelemeye gönder"):
     print(json.dumps(r, ensure_ascii=False)[:4000]); die("gönderilemedi")
