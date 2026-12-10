@@ -310,6 +310,7 @@ for it in r.get("data", []):
     if it["attributes"].get("state") in ("READY_TO_SUBMIT", "DEVELOPER_ACTION_NEEDED", "REJECTED"):
         st2, r2 = api("POST", "/v1/inAppPurchaseSubmissions", {"data": {"type": "inAppPurchaseSubmissions", "relationships": {"inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": it["id"]}}}}})
         print("  ", "✓ satın alma ürünü gönderime eklendi" if st2 in (200, 201) else "✗ satın alma ürünü eklenemedi: " + err(r2))
+        if st2 not in (200, 201): print("   ", json.dumps([e.get("meta") for e in r2.get("errors", [])], ensure_ascii=False)[:1500])
 st, r = api("PATCH", f"/v1/reviewSubmissions/{sid}", {"data": {"type": "reviewSubmissions", "id": sid, "attributes": {"submitted": True}}})
 if not ok(st, r, "incelemeye gönder"):
     print(json.dumps(r, ensure_ascii=False)[:4000]); die("gönderilemedi")
