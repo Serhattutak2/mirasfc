@@ -8,6 +8,10 @@ import os, sys, time, json, hashlib, urllib.request, urllib.error
 import jwt
 
 BUNDLE = "com.serhattutak.baskanlikdivani"
+KID = "".join(c for c in os.environ.get("KID", "") if c.isalnum())
+ISS = "".join(c for c in os.environ.get("ISS", "") if c.isalnum() or c == "-")
+P8 = "\n".join(l.strip() for l in os.environ.get("P8", "").replace("\r", "").split("\n") if l.strip()) + "\n"
+BASE = "https://api.appstoreconnect.apple.com"
 
 
 def token():
