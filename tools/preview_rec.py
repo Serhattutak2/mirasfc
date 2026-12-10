@@ -25,7 +25,7 @@ def main():
         pg.add_init_script('(()=>{ let s=' + SEED + '>>>0; const r=()=>{ s=(s+0x6D2B79F5)>>>0; let t=s; t=Math.imul(t^(t>>>15),t|1); t^=t+Math.imul(t^(t>>>7),t|61); return ((t^(t>>>14))>>>0)/4294967296; }; Math.random=r; })()')
         t0 = time.time(); mark = lambda k: T.__setitem__(k, round(time.time() - t0, 2))
         pg.goto('file://' + src); pg.evaluate("localStorage.clear()"); pg.reload(); pg.wait_for_timeout(500)
-        pg.evaluate("(l)=>{ try{ setLang(l) }catch(e){} try{ tutEnd(0) }catch(e){} const A=acct(); A.sub=1; A.tok=640; A.tutMatch=1; acctSave(); menu(); }", lang)
+        pg.evaluate("(l)=>{ try{ setLang(l) }catch(e){} try{ tutEnd(0) }catch(e){} const A=acct(); A.sub=1; A.tok=640; A.tutMatch=1; A.coach18=6; acctSave(); menu(); }", lang)
         pg.wait_for_timeout(600)
         # 1) çocukluk hikâyesi
         pg.evaluate(CHILD); pg.wait_for_timeout(300); mark('child0')
@@ -41,9 +41,9 @@ def main():
         pg.evaluate(TO_PRO); print('pro', pg.evaluate("()=>[scr,g.phase,g.club&&g.club.n]")); pg.evaluate(MATCH, 'one'); print('match', pg.evaluate("()=>[scr,!!M,!!S,M&&M.stage,document.querySelectorAll('canvas').length, document.getElementById('app').innerText.slice(0,300)]")); pg.wait_for_timeout(700); mark('m0')
         cv = pg.locator('canvas').first.bounding_box()
         def stick(dx, dy, hold=500):
-            x0, y0 = cv['x'] + cv['width'] * .5, cv['y'] + cv['height'] * .62
+            x0, y0 = cv['x'] + cv['width'] * .5, cv['y'] + cv['height'] * .45
             pg.mouse.move(x0, y0); pg.mouse.down()
-            for i in range(1, 13): pg.mouse.move(x0 + dx * i / 12, y0 + dy * i / 12); pg.wait_for_timeout(30)
+            for i in range(1, 13): pg.mouse.move(x0 - dx / 1.15 * i / 12, y0 - dy / 1.15 * i / 12); pg.wait_for_timeout(30)  # NSS: geriye çek
             pg.wait_for_timeout(hold); pg.mouse.up()
         def aim_goal(power=1.0):
             v = pg.evaluate("()=>{ const s=S, car=s.car, P=P3(car.x,car.y,0), G=P3(34+(car.x<34?1.6:-1.6),GY,0), r=document.querySelector('canvas').getBoundingClientRect(), k=r.width/CV.W; return [ (G.X-P.X)*k, (G.Y-P.Y)*k ]; }")

@@ -22,7 +22,7 @@ def page(p):
     pg.evaluate("localStorage.clear()")
     pg.reload(); pg.wait_for_timeout(400)
     pg.evaluate("(l)=>{ try{ setLang(l) }catch(e){} }", lang)
-    pg.evaluate("()=>{ try{ tutEnd(0); }catch(e){} try{ const A=acct(); A.sub=1; A.tok=640; acctSave(); }catch(e){} try{ menu(); }catch(e){} }")
+    pg.evaluate("()=>{ try{ tutEnd(0); }catch(e){} try{ const A=acct(); A.sub=1; A.tok=640; A.coach18=6; acctSave(); }catch(e){} try{ menu(); }catch(e){} }")
     pg.wait_for_timeout(300)
     return b, pg
 
@@ -62,7 +62,7 @@ if __name__ == '__main__':
                     box = pg.locator('canvas').first.bounding_box()
                     pos = pg.evaluate("()=>{ try{ const cv=document.querySelector('canvas'); const r=cv.getBoundingClientRect(); const me=S.pl.find(p=>p.me)||S.pl.find(p=>p.has); const P=(typeof P3==='function')?P3(me.x,me.y,0):null; return P?[r.left+P[0]*r.width/cv.width, r.top+P[1]*r.height/cv.height]:null; }catch(e){ return null } }")
                     x0, y0 = pos if pos else (165, 567)
-                    pg.mouse.move(x0, y0); pg.mouse.down(); pg.mouse.move(x0 + 60, y0 - 150, steps=8); pg.mouse.move(x0 + 95, y0 - 235, steps=8)
+                    pg.mouse.move(x0, y0); pg.mouse.down(); pg.mouse.move(x0 - 25, y0 + 60, steps=8); pg.mouse.move(x0 - 40, y0 + 95, steps=8)  # NSS: geriye çek
                     pg.wait_for_timeout(400); snap(pg, name); pg.mouse.up(); pg.wait_for_timeout(int(os.environ.get('TAPWAIT','900'))); snap(pg, name + '_after'); continue
                 if js:
                     if js.startswith('(n)'): pg.evaluate(js, 'Kerem Aksoy')

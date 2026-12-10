@@ -9,13 +9,14 @@ W, H, FPS = 886, 1920, 30
 SW, SH, SX, SY = 734, 1590, 76, 318  # görüntü alanı
 wd = plan['work']; os.makedirs(wd, exist_ok=True)
 
-CSS = """@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap');
+CSS = """
 *{margin:0;padding:0;box-sizing:border-box} html,body{width:886px;height:1920px;overflow:hidden}
-body{background:radial-gradient(700px 600px at 50% 1100px, rgba(232,196,104,.16), transparent 70%), linear-gradient(180deg,#123323 0%,#0a1f14 45%,#05100a 100%)}
-.cap{position:absolute;left:60px;right:60px;top:64px;height:220px;display:flex;flex-direction:column;justify-content:center}
-h1{font:800 92px/0.95 'Barlow Condensed',sans-serif;color:#eef3ef;text-transform:uppercase;white-space:nowrap}
-h1 .g{color:#e8c468;display:block}
-.fr{position:absolute;left:SXpx;top:SYpx;width:SWpx;height:SHpx;border-radius:46px;box-shadow:0 0 0 6px #1b211d,0 0 0 8px rgba(232,196,104,.35),0 40px 90px rgba(0,0,0,.6)}
+body{background:linear-gradient(160deg,var(--a,#0f9d47) 0%,var(--b,#7ddc3c) 100%)}
+body::before{content:'';position:absolute;inset:-300px;background:repeating-conic-gradient(from 0deg at 50% 45%, rgba(255,255,255,.10) 0 8deg, transparent 8deg 20deg)}
+.cap{position:absolute;left:40px;right:40px;top:50px;height:240px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+h1{font:800 100px/0.92 'Barlow Condensed',sans-serif;color:#fff;text-transform:uppercase;white-space:nowrap;text-shadow:0 8px 0 rgba(0,0,0,.22)}
+h1 .g{display:table;margin:10px auto 0;color:#111;background:var(--c,#fff35c);padding:4px 22px 8px;border-radius:16px;transform:rotate(-2deg);text-shadow:none}
+.fr{position:absolute;left:SXpx;top:SYpx;width:SWpx;height:SHpx;border-radius:46px;box-shadow:0 0 0 10px #15191a,0 0 0 13px rgba(255,255,255,.25),0 40px 90px rgba(0,0,0,.45)}
 """.replace("SXpx", f"{SX}px").replace("SYpx", f"{SY}px").replace("SWpx", f"{SW}px").replace("SHpx", f"{SH}px")
 
 
@@ -25,9 +26,10 @@ def caps():
         for i, sc in enumerate(plan['scenes']):
             a, c = sc['cap'].split('|')
             f = os.path.join(wd, f'cap{i}.html')
-            open(f, 'w').write(f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='cap'><h1>{html.escape(a)}<span class='g'>{html.escape(c)}</span></h1></div><div class='fr'></div></body></html>")
+            th = sc.get('th', ['#0f9d47', '#7ddc3c', '#fff35c']); FD = os.environ.get('FONTDIR', '/tmp/fonts'); fl = ''.join(f"<link rel='stylesheet' href='file://{FD}/fontsource-barlow-condensed-5.3.1/{w}.css'>" for w in (700, 800))
+            open(f, 'w').write(f"<!doctype html><html><head><meta charset='utf-8'>{fl}<style>{CSS}</style></head><body style='--a:{th[0]};--b:{th[1]};--c:{th[2]}'><div class='cap'><h1>{html.escape(a)}<span class='g'>{html.escape(c)}</span></h1></div><div class='fr'></div></body></html>")
             pg.goto('file://' + f); pg.wait_for_timeout(700); pg.evaluate("document.fonts.ready")
-            pg.evaluate("()=>{ const h=document.querySelector('h1'); let s=92; while(s>56 && h.scrollWidth>h.clientWidth+1){ s-=3; h.style.fontSize=s+'px'; } }")
+            pg.evaluate("()=>{ const h=document.querySelector('h1'); let s=100; while(s>56 && h.scrollWidth>h.clientWidth+1){ s-=3; h.style.fontSize=s+'px'; } }")
             pg.screenshot(path=os.path.join(wd, f'cap{i}.png'))
         b.close()
 
