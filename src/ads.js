@@ -1,4 +1,4 @@
-/* Build: 2026-12-10 v5.0 App Store — NSS maç motoru (geriye çek + vuruş ekranı), yeni simge; */
+/* Build: 2026-12-11 v5.0.1 App Store — yeni simge: Miras FC kulüp kalkanı */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
