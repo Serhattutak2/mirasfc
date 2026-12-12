@@ -265,6 +265,11 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .fr{font-family:Oswald;font-size:15px;padding:2px 9px;border-radius:6px;color:#fff}.fr.w{background:#2d8a58}.fr.l{background:#b03a2e}.fr.d{background:#7a7060}.fo{font-size:12px;color:var(--mute);padding:2px 8px;border-radius:6px;background:#ffffff0d}.fo.zor{color:#ff8a76;background:#b03a2e22}.fo.kolay{color:#7fe0a8;background:#2d8a5822}.drb{font-style:normal;font-size:9.5px;font-weight:900;letter-spacing:.5px;color:#fff;background:#b03a2e;padding:1px 5px;border-radius:4px;margin-left:4px}
 .soc{margin:12px 0;padding:12px;border-radius:14px;background:linear-gradient(160deg,#151c28,#0c111a);border:1px solid #ffffff14;color:#e8edf4}.sot{display:block;font-family:Oswald;font-size:16px;margin-bottom:8px;color:#9fc3ff}.sp{display:grid;grid-template-columns:36px 1fr;gap:10px;padding:10px 0;border-top:1px solid #ffffff10}.sav{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;border:1px solid #ffffff30}.sph b{font-size:13.5px}.sph small{display:block;font-size:11.5px;color:#8a97ab}.sp p{margin:4px 0 6px;font-size:14px;line-height:1.4}.spf{display:flex;gap:18px;font-size:12px;color:#8a97ab}
 .tln{position:relative;padding-left:22px}.tln::before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:2px;background:linear-gradient(#d2ab55,#d2ab5522)}.tli{position:relative;display:flex;gap:10px;align-items:flex-start;margin:0 0 12px}.tli>i{position:absolute;left:-22px;top:0;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;background:#1a120c;border:1.5px solid #d2ab55}.tli.kupa>i{background:#d2ab55}.tli.dus>i{border-color:#ff6a52}.tli small{display:block;color:#d2ab55;font-size:11.5px;font-weight:800}.tli b{font-size:14px}.tli>div{padding-left:6px}
+.hst{display:block;color:#d2ab55!important;font-size:11.5px!important;margin-top:2px}
+.mrs{padding:14px;border-radius:16px;background:linear-gradient(160deg,#2b1d10,#140d08);border:1px solid #d2ab5566;box-shadow:inset 0 1px 0 #ffffff14}.mrsy{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}.mrsy small{font-size:11px;letter-spacing:2px;color:#d2ab55;font-weight:800}.mrsy b{font-family:Oswald;font-size:34px;color:#f3e6d2}.mrsy span{color:var(--mute);font-size:13px}
+.mrsn{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px;margin-bottom:10px}.mrsn div{text-align:center;padding:10px 6px;border-radius:12px;background:radial-gradient(circle at 50% 0%,#d2ab5533,#ffffff06)}.mrsn b{display:block;font-family:Oswald;font-size:30px;color:#f2c14e;line-height:1}.mrsn span{font-size:11.5px;color:#e9dcc4}
+.mrse{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.mrse span{font-size:12.5px;padding:4px 10px;border-radius:99px;background:#e8d27a22;color:#f2d38a;border:1px solid #e8d27a55}
+.tli.kur>i{background:#f2c14e;color:#1a120c}
 .hof{display:grid;gap:8px}.hl{position:relative;display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:14px;background:#ffffff0a}.hl.one{background:linear-gradient(135deg,#d2ab5533,#ffffff08);border:1px solid #d2ab5566}.hl b{display:block;font-size:15px}.hl small{color:var(--mute);font-size:12px}.hl span{display:block;font-size:12.5px;color:#f2c14e}.hl em{position:absolute;right:10px;top:8px;font-style:normal;font-family:Oswald;font-size:22px;color:#d2ab55aa}
 .kitw{display:flex;gap:12px;align-items:center;padding:12px;border-radius:16px;background:radial-gradient(circle at 30% 40%,#ffffff14,#0000 70%),#ffffff06}.kitv svg{filter:drop-shadow(0 10px 14px #0007)}.kitc{flex:1}.kitc b{font-family:Oswald;font-size:19px;display:block}.kitc small{display:block;color:var(--mute);font-size:12.5px;margin:4px 0 10px}
 .kitrow{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:10px 0}.kitrow div{border-radius:10px;padding:4px;display:flex;justify-content:center;background:#ffffff06;opacity:.6}.kitrow div.on{opacity:1;background:#d2ab5526;outline:1px solid #d2ab5588}
@@ -557,8 +562,7 @@ body[data-s=season] #bgfx{background:linear-gradient(180deg,#1a140a,#110d07 55%,
 <div class="ov" id="ov" role="dialog" aria-modal="true"><div class="doc" id="doc"></div></div>
 <div class="flash" id="flash"></div>
 </div>
-<script>
-// Başkanlık Divanı — dünya veritabanı
+<script>// Başkanlık Divanı — dünya veritabanı
 // Ülke: [kod, ad, güç katsayısı, isim stili, kademeler, şehirler]
 // Kademe: [ad, grup sayısı, grup başına takım, grup başına küme düşen, gerçek kulüpler ("|" ile), grup adları ("|" ile, isteğe bağlı)]
 var STYLES={
@@ -800,6 +804,46 @@ function alter(name){
 var KIT=[['#d1121b','#ffffff'],['#1b3fa0','#ffffff'],['#111111','#ffffff'],['#f2c200','#14213d'],['#0f7a3d','#ffffff'],['#7a1f3d','#7fb8e6'],['#f27a1a','#111111'],['#7fb8e6','#ffffff'],['#d1121b','#111111'],['#f2c200','#d1121b'],['#14213d','#ffffff'],['#5b2a86','#ffffff'],['#0f7a3d','#111111'],['#1b3fa0','#f2c200'],['#d1121b','#1b3fa0'],['#ffffff','#d1121b'],['#0e6655','#f2c200']];
 var KNOWN_KIT={'Galatasaray':['#a90432','#fdb912'],'Fenerbahçe':['#14213d','#f2c200'],'Beşiktaş':['#111111','#ffffff'],'Trabzonspor':['#7a1f3d','#7fb8e6'],'Bursaspor':['#0f7a3d','#ffffff'],'Göztepe':['#f2c200','#d1121b'],'Karşıyaka':['#0f7a3d','#d1121b'],'Eskişehirspor':['#d1121b','#111111'],'Arsenal':['#d1121b','#ffffff'],'Chelsea':['#1b3fa0','#ffffff'],'Liverpool':['#c8102e','#ffffff'],'Manchester City':['#7fb8e6','#ffffff'],'Manchester United':['#d1121b','#111111'],'Real Madrid':['#ffffff','#c9a24a'],'Barcelona':['#a50044','#1b3fa0'],'Juventus':['#111111','#ffffff'],'Milan':['#d1121b','#111111'],'Inter':['#1b3fa0','#111111'],'Bayern München':['#dc052d','#ffffff'],'Borussia Dortmund':['#fde100','#111111'],'Ajax':['#ffffff','#d1121b'],'Celtic':['#0f7a3d','#ffffff'],'Rangers':['#1b3fa0','#ffffff'],'Boca Juniors':['#103f79','#f2c200'],'River Plate':['#ffffff','#d1121b'],'Flamengo':['#d1121b','#111111']};
 
+// Gerçek kulüp renkleri (ana, ikinci) — oyunda isimler 1-2 harf değişik görünür
+var KNOWN_KIT2={
+ // Türkiye
+ 'Galatasaray':['#a90432','#fdb912'],'Fenerbahçe':['#14213d','#f2c200'],'Beşiktaş':['#111111','#ffffff'],'Trabzonspor':['#7a1f3d','#7fb8e6'],'Başakşehir':['#f26b1d','#1c2a4a'],'Samsunspor':['#d71920','#ffffff'],'Göztepe':['#f2c200','#d1121b'],'Eyüpspor':['#5b2a86','#f2c200'],'Kasımpaşa':['#1c2c6b','#ffffff'],'Antalyaspor':['#e30613','#ffffff'],'Konyaspor':['#0f7a3d','#ffffff'],'Alanyaspor':['#f28c00','#0f7a3d'],'Gaziantep FK':['#d1121b','#111111'],'Kayserispor':['#f2c200','#d1121b'],'Rizespor':['#0f7a3d','#1b5fb0'],'Kocaelispor':['#0f7a3d','#111111'],'Gençlerbirliği':['#d1121b','#111111'],'Fatih Karagümrük':['#c8102e','#111111'],
+ 'Sivasspor':['#d1121b','#ffffff'],'Hatayspor':['#7a1f3d','#ffffff'],'Adana Demirspor':['#0b2a6f','#5bb2e8'],'Erzurumspor':['#1b5fb0','#ffffff'],'Pendikspor':['#d1121b','#ffffff'],'Bodrum FK':['#0f8a5f','#ffffff'],'Sakaryaspor':['#0f7a3d','#111111'],'Amedspor':['#d1121b','#0f7a3d'],'Keçiörengücü':['#5b2a86','#ffffff'],'Ümraniyespor':['#d1121b','#ffffff'],'Boluspor':['#d1121b','#ffffff'],'Çorum FK':['#d1121b','#111111'],'Sarıyer':['#14213d','#ffffff'],'İstanbulspor':['#f2c200','#111111'],
+ 'Bursaspor':['#0f7a3d','#ffffff'],'Ankaragücü':['#f2c200','#1b2a6b'],'Altay':['#111111','#ffffff'],'Denizlispor':['#0f7a3d','#111111'],'Eskişehirspor':['#d1121b','#111111'],'Karşıyaka':['#0f7a3d','#d1121b'],'Adanaspor':['#f28c00','#ffffff'],'Mersin İdmanyurdu':['#d1121b','#14213d'],'Altınordu':['#d1121b','#14213d'],'Şanlıurfaspor':['#f2c200','#0f7a3d'],'Elazığspor':['#7a1f3d','#ffffff'],'Giresunspor':['#0f7a3d','#ffffff'],'1461 Trabzon':['#7a1f3d','#7fb8e6'],'Bucaspor 1928':['#f2c200','#14213d'],'Orduspor':['#5b2a86','#ffffff'],'Diyarbekirspor':['#d1121b','#0f7a3d'],'Kahramanmaraşspor':['#d1121b','#14213d'],'Malatyaspor':['#f2c200','#111111'],'Kütahyaspor':['#d1121b','#ffffff'],'Edirnespor':['#d1121b','#ffffff'],
+ // İngiltere
+ 'Tottenham Hotspur':['#ffffff','#132257'],'Newcastle United':['#111111','#ffffff'],'Aston Villa':['#670e36','#95bfe5'],'Brighton':['#0057b8','#ffffff'],'Nottingham Forest':['#dd0000','#ffffff'],'Bournemouth':['#da291c','#111111'],'Crystal Palace':['#1b458f','#c4122e'],'Brentford':['#e30613','#ffffff'],'Fulham':['#ffffff','#111111'],'Everton':['#003399','#ffffff'],'West Ham United':['#7a263a','#1bb1e7'],'Wolverhampton':['#fdb913','#231f20'],'Leeds United':['#ffffff','#1d428a'],'Sunderland':['#eb172b','#ffffff'],'Burnley':['#6c1d45','#99d6ea'],
+ 'Ipswich Town':['#0044a9','#ffffff'],'Leicester City':['#003090','#fdbe11'],'Southampton':['#d71920','#ffffff'],'Sheffield United':['#ee2737','#ffffff'],'Middlesbrough':['#e11b22','#ffffff'],'Coventry City':['#59cbe8','#ffffff'],'West Bromwich Albion':['#122f67','#ffffff'],'Norwich City':['#fff200','#00a650'],'Hull City':['#f5a12d','#111111'],'Millwall':['#001d5e','#ffffff'],'Bristol City':['#e21a23','#ffffff'],'Watford':['#fbee23','#ed2127'],'Derby County':['#ffffff','#111111'],'Preston North End':['#ffffff','#14213d'],'Swansea City':['#ffffff','#111111'],'Stoke City':['#e03a3e','#ffffff'],'Queens Park Rangers':['#1d5ba4','#ffffff'],'Blackburn Rovers':['#009ee0','#ffffff'],'Portsmouth':['#001489','#ffffff'],'Sheffield Wednesday':['#0e00f7','#ffffff'],'Charlton Athletic':['#d4021d','#ffffff'],'Wrexham':['#d71920','#ffffff'],'Birmingham City':['#0000ff','#ffffff'],'Luton Town':['#f78f1e','#002d62'],'Cardiff City':['#0070b5','#ffffff'],'Bolton Wanderers':['#ffffff','#263c7e'],'Huddersfield Town':['#0e63ad','#ffffff'],'Reading':['#004494','#ffffff'],'Blackpool':['#f68712','#ffffff'],
+ // Almanya
+ 'Bayer Leverkusen':['#e32221','#111111'],'RB Leipzig':['#ffffff','#dd0741'],'Eintracht Frankfurt':['#e1000f','#111111'],'VfB Stuttgart':['#ffffff','#e32219'],'SC Freiburg':['#d10d2a','#111111'],'VfL Wolfsburg':['#65b32e','#ffffff'],'Borussia Mönchengladbach':['#ffffff','#111111'],'Werder Bremen':['#1d9053','#ffffff'],'TSG Hoffenheim':['#1961b5','#ffffff'],'Mainz 05':['#c3141e','#ffffff'],'FC Augsburg':['#ba3733','#46714d'],'Union Berlin':['#eb1923','#ffffff'],'1. FC Köln':['#ffffff','#ed1c24'],'Hamburger SV':['#ffffff','#0a3f86'],'1. FC Heidenheim':['#e2001a','#003b79'],'FC St. Pauli':['#624839','#ffffff'],'Hertha BSC':['#005ca9','#ffffff'],'Schalke 04':['#004d9d','#ffffff'],'Hannover 96':['#c3002b','#111111'],'1. FC Kaiserslautern':['#e30613','#ffffff'],'Fortuna Düsseldorf':['#e30613','#ffffff'],'1. FC Nürnberg':['#a5162b','#111111'],'VfL Bochum':['#005ca9','#ffffff'],'Dynamo Dresden':['#f6d800','#111111'],'1860 München':['#6fa8dc','#ffffff'],
+ // İspanya
+ 'Atlético Madrid':['#cb3524','#ffffff'],'Athletic Club':['#ee2523','#ffffff'],'Villarreal':['#ffe667','#005187'],'Real Betis':['#0bb363','#ffffff'],'Real Sociedad':['#0067b1','#ffffff'],'Sevilla':['#ffffff','#d71920'],'Valencia':['#ffffff','#111111'],'Celta Vigo':['#8ac3ee','#ffffff'],'Girona':['#d71920','#ffffff'],'Osasuna':['#d91a21','#0a346f'],'Rayo Vallecano':['#ffffff','#e53027'],'Mallorca':['#e20613','#111111'],'Getafe':['#005999','#ffffff'],'Espanyol':['#007fc8','#ffffff'],'Alavés':['#1f4f9c','#ffffff'],'Levante':['#b4053f','#004d98'],'Elche':['#ffffff','#05642c'],'Real Oviedo':['#0a49a3','#ffffff'],'Deportivo La Coruña':['#1b5fb0','#ffffff'],'Málaga':['#7fb8e6','#ffffff'],'Zaragoza':['#ffffff','#1b3fa0'],'Sporting Gijón':['#d1121b','#ffffff'],'Valladolid':['#5b2a86','#ffffff'],'Las Palmas':['#ffe400','#0055a5'],
+ // İtalya
+ 'Napoli':['#12a0d7','#ffffff'],'Atalanta':['#1e71b8','#111111'],'Roma':['#8e1f2f','#f0bc42'],'Lazio':['#87d8f7','#ffffff'],'Fiorentina':['#482e92','#ffffff'],'Bologna':['#1a2f48','#a21c26'],'Como':['#1b3fa0','#ffffff'],'Torino':['#881f19','#ffffff'],'Udinese':['#111111','#ffffff'],'Genoa':['#ad1919','#0e2e5c'],'Cagliari':['#a5162b','#002350'],'Lecce':['#f2c200','#d1121b'],'Parma':['#ffffff','#f2c200'],'Verona':['#1b3fa0','#f2c200'],'Sassuolo':['#00a752','#111111'],'Cremonese':['#c8102e','#9b9b9b'],'Pisa':['#111111','#1b3fa0'],'Palermo':['#f5a7c7','#111111'],'Sampdoria':['#1b3fa0','#ffffff'],'Venezia':['#111111','#f28c00'],'Empoli':['#1b5fb0','#ffffff'],
+ // Fransa
+ 'Paris Saint-Germain':['#004170','#da291c'],'Marseille':['#ffffff','#2faee0'],'Monaco':['#e7303a','#ffffff'],'Lille':['#e01e13','#14213d'],'Lyon':['#ffffff','#1b3fa0'],'Nice':['#d1121b','#111111'],'Lens':['#f2c200','#d1121b'],'Rennes':['#e13327','#111111'],'Strasbourg':['#009fe3','#ffffff'],'Brest':['#e30613','#ffffff'],'Toulouse':['#5b2a86','#ffffff'],'Nantes':['#fcd405','#00953b'],'Auxerre':['#ffffff','#1b5fb0'],'Saint-Étienne':['#009639','#ffffff'],'Bordeaux':['#14213d','#ffffff'],
+ // Hollanda / Portekiz
+ 'PSV':['#ed1c24','#ffffff'],'Feyenoord':['#ed1c24','#ffffff'],'AZ':['#d1121b','#ffffff'],'FC Twente':['#d1121b','#ffffff'],'FC Utrecht':['#d1121b','#ffffff'],'Heerenveen':['#1b5fb0','#ffffff'],'Vitesse':['#f2c200','#111111'],
+ 'Benfica':['#e30613','#ffffff'],'Porto':['#003893','#ffffff'],'Sporting CP':['#008057','#ffffff'],'Braga':['#d1121b','#ffffff'],'Vitória Guimarães':['#ffffff','#111111'],'Boavista':['#111111','#ffffff']
+};
+// Kulüp tarihi: y=kuruluş, l=lig şampiyonluğu, k=ulusal kupa, e=Avrupa kupaları
+var HIST={
+ 'Galatasaray':{y:1905,l:25,k:19,e:['UEFA Kupası (2000)','UEFA Süper Kupası (2000)']},'Fenerbahçe':{y:1907,l:19,k:7},'Beşiktaş':{y:1903,l:16,k:11},'Trabzonspor':{y:1967,l:7,k:9},'Başakşehir':{y:1990,l:1},'Bursaspor':{y:1963,l:1,k:1},
+ 'Kocaelispor':{y:1966,k:2},'Göztepe':{y:1925,k:2},'Altay':{y:1914,k:2},'Ankaragücü':{y:1910,k:2},'Gençlerbirliği':{y:1923,k:2},'Sakaryaspor':{y:1965,k:1},'Kayserispor':{y:1966,k:1},'Konyaspor':{y:1922,k:1},'Sivasspor':{y:1967,k:1},'Eskişehirspor':{y:1965,k:1},
+ 'Antalyaspor':{y:1966},'Alanyaspor':{y:1948},'Rizespor':{y:1953},'Kasımpaşa':{y:1921},'Eyüpspor':{y:1919},'Samsunspor':{y:1965},'Gaziantep FK':{y:1988},'Fatih Karagümrük':{y:1926},'Hatayspor':{y:1967},'Adana Demirspor':{y:1940},'Karşıyaka':{y:1912},'Altınordu':{y:1923},'Denizlispor':{y:1966},'Mersin İdmanyurdu':{y:1925},'Boluspor':{y:1965},'Giresunspor':{y:1967},'Elazığspor':{y:1967},'Orduspor':{y:1967},
+ 'Real Madrid':{y:1902,l:36,k:20,e:['15 Şampiyonlar Kupası/Ligi']},'Barcelona':{y:1899,l:28,k:32,e:['5 Şampiyonlar Kupası/Ligi']},'Atlético Madrid':{y:1903,l:11,k:10,e:['3 UEFA Avrupa Ligi']},'Sevilla':{y:1890,l:1,k:5,e:['7 UEFA Kupası/Avrupa Ligi']},'Valencia':{y:1919,l:6,k:8},
+ 'Bayern München':{y:1900,l:34,k:20,e:['6 Şampiyonlar Kupası/Ligi']},'Borussia Dortmund':{y:1909,l:8,k:5,e:['Şampiyonlar Ligi (1997)']},'Hamburger SV':{y:1887,l:6,k:3,e:['Şampiyon Kulüpler Kupası (1983)']},'Borussia Mönchengladbach':{y:1900,l:5,k:3,e:['2 UEFA Kupası']},'Schalke 04':{y:1904,l:7,k:5,e:['UEFA Kupası (1997)']},
+ 'Liverpool':{y:1892,l:20,k:8,e:['6 Şampiyonlar Kupası/Ligi']},'Manchester United':{y:1878,l:20,k:13,e:['3 Şampiyonlar Kupası/Ligi']},'Manchester City':{y:1880,l:10,k:7,e:['Şampiyonlar Ligi (2023)']},'Arsenal':{y:1886,l:13,k:14},'Chelsea':{y:1905,l:6,k:8,e:['2 Şampiyonlar Ligi']},'Tottenham Hotspur':{y:1882,l:2,k:8,e:['UEFA Avrupa Ligi (2025)']},'Aston Villa':{y:1874,l:7,k:7,e:['Şampiyon Kulüpler Kupası (1982)']},'Everton':{y:1878,l:9,k:5},'Nottingham Forest':{y:1865,l:1,k:2,e:['2 Şampiyon Kulüpler Kupası']},
+ 'Juventus':{y:1897,l:36,k:15,e:['2 Şampiyonlar Kupası/Ligi']},'Milan':{y:1899,l:19,k:5,e:['7 Şampiyonlar Kupası/Ligi']},'Inter':{y:1908,l:20,k:9,e:['3 Şampiyonlar Kupası/Ligi']},'Roma':{y:1927,l:3,k:9},'Napoli':{y:1926,l:4,k:6},'Lazio':{y:1900,l:2,k:7},
+ 'Ajax':{y:1900,l:36,k:20,e:['4 Şampiyonlar Kupası/Ligi']},'PSV':{y:1913,l:26,k:10,e:['Şampiyon Kulüpler Kupası (1988)']},'Feyenoord':{y:1908,l:16,k:14,e:['Şampiyon Kulüpler Kupası (1970)']},
+ 'Paris Saint-Germain':{y:1970,l:13,k:16,e:['Şampiyonlar Ligi (2025)']},'Marseille':{y:1899,l:9,k:10,e:['Şampiyonlar Ligi (1993)']},'Lyon':{y:1950,l:7,k:5},'Saint-Étienne':{y:1919,l:10,k:6},
+ 'Benfica':{y:1904,l:38,k:26,e:['2 Şampiyon Kulüpler Kupası']},'Porto':{y:1893,l:30,k:20,e:['2 Şampiyonlar Kupası/Ligi']},'Sporting CP':{y:1906,l:20,k:17}
+};
+
+var FANS={'Galatasaray':121000,'Fenerbahçe':118000,'Beşiktaş':80000,'Trabzonspor':60000,'Başakşehir':5000,'Samsunspor':30000,'Göztepe':24000,'Eyüpspor':6000,'Kasımpaşa':7000,'Antalyaspor':17000,'Konyaspor':30000,'Alanyaspor':9000,'Gaziantep FK':16000,'Kayserispor':22000,'Rizespor':12000,'Kocaelispor':32000,'Gençlerbirliği':12000,'Fatih Karagümrük':8000,
+ 'Sivasspor':22000,'Hatayspor':14000,'Adana Demirspor':28000,'Erzurumspor':18000,'Pendikspor':6000,'Bodrum FK':5000,'Bandırmaspor':7000,'Manisa FK':9000,'Sakaryaspor':26000,'Amedspor':22000,'Keçiörengücü':5000,'Ümraniyespor':5000,'Boluspor':12000,'Çorum FK':12000,'Sarıyer':4000,'İstanbulspor':4000,
+ 'Bursaspor':45000,'Ankaragücü':36000,'Altay':16000,'Denizlispor':18000,'Eskişehirspor':26000,'Karşıyaka':22000,'Adanaspor':10000,'Mersin İdmanyurdu':12000,'Altınordu':4000,'Şanlıurfaspor':14000,'Elazığspor':14000,'Giresunspor':12000,'Orduspor':12000,'Diyarbekirspor':12000,'Kahramanmaraşspor':9000,'Malatyaspor':12000};
+var STADC={'Galatasaray':52000,'Fenerbahçe':47800,'Beşiktaş':42400,'Trabzonspor':40800,'Başakşehir':17100,'Samsunspor':33900,'Göztepe':19700,'Eyüpspor':3500,'Kasımpaşa':14200,'Antalyaspor':32500,'Konyaspor':41900,'Alanyaspor':10100,'Gaziantep FK':33500,'Kayserispor':32800,'Rizespor':15500,'Kocaelispor':34700,'Gençlerbirliği':20500,'Fatih Karagümrük':9000,
+ 'Sivasspor':27500,'Adana Demirspor':33500,'Hatayspor':25000,'Erzurumspor':21900,'Sakaryaspor':28100,'Bursaspor':43300,'Ankaragücü':20500,'Eskişehirspor':34900,'Altay':15000,'Karşıyaka':15000,'Denizlispor':18700,'Boluspor':8900,'Giresunspor':22000,'Mersin İdmanyurdu':25000,'Elazığspor':14000,'Orduspor':11000};
 function buildWorld(){
   var rnd=mulberry(1903),clubs=[],countries=[];
   COUNTRIES.forEach(function(C,ci){
@@ -826,10 +870,10 @@ function buildWorld(){
         var rank=Math.floor(k/T[1]),spread=T[2];
         var q=isReal?(1-rank/spread):(0.25+rnd()*0.6);
         var ovr=Math.round(tierBase+(q-0.5)*(ti===0?20:12)+(rnd()-0.5)*3);
-        var kit=(isReal&&KNOWN_KIT[rn])||KIT[Math.floor(rnd()*KIT.length)];
-        var fan=Math.round(Math.max(150,(isReal?1.4:0.7)*Math.pow(1.13,ovr-40)*(220+rnd()*160)));
+        var kit=(isReal&&(KNOWN_KIT2[rn]||KNOWN_KIT[rn]))||KIT[Math.floor(rnd()*KIT.length)];var hs=isReal&&HIST[rn]||null;
+        var fan=(isReal&&FANS[rn])||Math.round(Math.max(150,(isReal?1.4:0.7)*Math.pow(1.13,ovr-40)*(220+rnd()*160)));
         var id=clubs.length;
-        clubs.push({id:id,ad:nm,c:code,k:kit,ovr:Math.max(35,Math.min(94,ovr)),fan:fan,ref:isReal?1:0,tr:ti,gr:g2,yil:1900+Math.floor(rnd()*95)});
+        clubs.push({id:id,ad:nm,c:code,k:kit,ovr:Math.max(35,Math.min(94,ovr)),fan:fan,ref:isReal?1:0,tr:ti,gr:g2,yil:hs?hs.y:1900+Math.floor(rnd()*95),h:hs,cap:isReal&&STADC[rn]||0});
         groups[g2].push(id);
       }
       tiers.push({ad:T[0],down:T[3],groups:groups,gnames:gnames,rpo:T[6]==='rpo'});
@@ -847,10 +891,8 @@ var REAL_SQ={
  'Beşiktaş':'Mert Günok|KL|37|76|TR;Ersin Destanoğlu|KL|25|75|TR;Gabriel Paulista|DF|35|76|BR;Felix Uduokhai|DF|28|77|DE;Emmanuel Agbadou|DF|29|79|CI;Rıdvan Yılmaz|DF|25|76|TR;Amir Murillo|DF|30|77|PA;Wilfred Ndidi|OS|29|81|NG;Orkun Kökçü|OS|25|83|TR;Salih Uçan|OS|32|74|TR;Cengiz Ünder|OS|29|79|TR;Rafa Silva|OS|33|81|PT;Milot Rashica|OS|30|77|XK;Václav Černý|OS|28|78|CZ;Tammy Abraham|FV|28|81|EN;El Bilal Touré|FV|24|77|ML',
  'Trabzonspor':'André Onana|KL|30|81|CM;Arseniy Batagov|DF|24|75|UA;Stefan Savić|DF|35|77|ME;Wagner Pina|DF|23|75|PT;Mustafa Eskihellaç|DF|29|74|TR;Okay Yokuşlu|OS|32|76|TR;Tim Jabol-Folcarelli|OS|26|75|FR;Ernest Muçi|OS|25|78|AL;Edin Višća|OS|36|74|BA;Oleksandr Zubkov|OS|30|77|UA;Christ Oulaï|OS|20|76|CI;Paul Onuachu|FV|32|80|NG;Felipe Augusto|FV|22|75|BR'
 };
-
 </script>
-<script>
-{
+<script>{
 const $=q=>document.querySelector(q);
 const clamp=v=>Math.max(0,Math.min(100,Math.round(v)));
 const r1=v=>Math.round(v*1e4)/1e4;
@@ -1020,7 +1062,7 @@ const ZOR=['Kolay','Normal','Gerçekçi'];
 const STN={K:'Kuzey',G:'Güney',D:'Doğu',B:'Batı'};
 const STF=[0,.07,.11,.15,.2,.26];
 const standCap=k=>Math.max([0,220,380,600,900,1300][G.std[k]]||0,Math.round(me().fan*STF[G.std[k]]));
-const capOf=()=>Object.keys(STN).reduce((s,k)=>s+standCap(k),0)+(G.std.ek||0);
+const capOf=()=>Math.max(500,Object.keys(STN).reduce((s,k)=>s+standCap(k),0)+(G.std.ek||0)+(G.std.adj||0));
 
 // ================= kayıt =================
 const SAVE='bd_kariyer_v3';
@@ -1067,7 +1109,9 @@ function stepScen(){
     else if(S.cty){const C=ctry(S.cty),ti=S.tierLast?C.tiers.length-1:S.tierN,ids=[...C.tiers[ti].groups.flat()].sort((a,b)=>CL(b).ovr-CL(a).ovr);start(S.tierLast?pick(ids):pick(ids.slice(0,Math.ceil(ids.length/2))))}
     else stepCountry()};
 }
-function clubRow(c){const v=value(c),poor=SU.mode==='sahip'&&v>servet0();return `<button class="crow" data-id="${c.id}" ${poor?'disabled':''}>${crest(c,32,36)}<span><b>${esc(c.ad)}</b><small>${esc(ctry(c.c).ad)} · ${esc(lgName(c))} · Güç ${c.ovr}</small></span><span class="pr">${money(v)}<small>${poor?'Servet yetmez':SU.mode==='sahip'?'Satın al':'Aday ol'}</small></span></button>`}
+function facStart(c){const sc=(c.ovr-52)/9+Math.log10(Math.max(500,c.fan)/8000)*.8+(c.h&&c.h.l?Math.min(.6,c.h.l*.05):0),L=x=>Math.max(1,Math.min(c.ovr>=90?5:4,Math.round(x)));
+  return{saglik:L(sc),ant:L(sc),alt:L(sc+(c.h&&c.h.l>=5?.4:0)-.2),tic:L(1+Math.log2(Math.max(500,c.fan)/6000)),b:{}}}
+function clubRow(c){const v=value(c),poor=SU.mode==='sahip'&&v>servet0();return `<button class="crow" data-id="${c.id}" ${poor?'disabled':''}>${crest(c,32,36)}<span><b>${esc(c.ad)}</b><small>${esc(ctry(c.c).ad)} · ${esc(lgName(c))} · Güç ${c.ovr}</small>${c.h?`<small class="hst">Kuruluş ${c.yil}${c.h.l?` · ${c.h.l} lig şampiyonluğu`:''}${c.h.k?` · ${c.h.k} kupa`:''}${c.h.e?` · ${c.h.e.length} Avrupa kupası`:''}</small>`:`<small class="hst">Kuruluş ${c.yil}</small>`}</span><span class="pr">${money(v)}<small>${poor?'Servet yetmez':SU.mode==='sahip'?'Satın al':'Aday ol'}</small></span></button>`}
 function stepCountry(){
   if(!W)W=buildWorld();
   $('#setupBox').innerHTML=`${steps(5)}${SU.carry==null?'<button class="back" id="bk">‹ Geri</button>':''}<h2>Kulübünü seç</h2><p class="sub">${W.countries.length} ülke, ${leagueCount()} lig. ${SU.mode==='sahip'?`Servetin: <b>${money(servet0())}</b>`:''}</p><input class="srch" id="q" placeholder="Kulüp ara: Bursaspar, Wrexhom…" aria-label="Kulüp ara"><div id="res"></div><div class="grid2" id="cl">${W.countries.map(c=>`<button class="cty" data-k="${c.k}"><b>${esc(c.ad)}</b><small>${c.tiers.reduce((n,t)=>n+t.groups.length,0)} lig · ${c.tiers.length} kademe</small></button>`).join('')}</div>`;
@@ -1098,7 +1142,7 @@ function start(id){
   const grp=grpOf(c),pos=[...grp].sort((a,b)=>CL(b).ovr-CL(a).ovr).indexOf(id)/grp.length,lvl=c.tr===0?3:c.tr<=2?2:1;
   G={me:id,mode:SU.mode,bg:SU.bg,scen:S0.k,servet,season:1,y0:2026,pid:0,
      S:{kasa:0,borc:0,taraftar:clamp(70-pos*30+rint(-5,5)+(SU.bg==='futbolcu'?8:0)),divan:S0.divan||52},moral:55,
-     hist:[],cool:{},streak:0,val0:v,goal:S0.goal?{...S0.goal}:null,cups:[],fac:{saglik:lvl,ant:lvl,alt:lvl,tic:lvl,b:{}},expiring:[],ypool:[],sps:{},form:[],loanOut:[],staff:{sd:1,scout:1,paz:1,fin:1,sag:1},viz:SU.viz||'basari',zor:SU.zor==null?2:SU.zor,scr:{},std:{K:lvl,G:lvl,D:lvl,B:lvl,loca:c.tr===0?1:0,b:{}},set:{bilet:1,prim:1},
+     hist:[],cool:{},streak:0,val0:v,goal:S0.goal?{...S0.goal}:null,cups:[],fac:facStart(c),expiring:[],ypool:[],sps:{},form:[],loanOut:[],staff:{sd:1,scout:1,paz:1,fin:1,sag:1},viz:SU.viz||'basari',zor:SU.zor==null?2:SU.zor,scr:{},std:{K:lvl,G:lvl,D:lvl,B:lvl,loca:c.tr===0?1:0,b:{}},set:{bilet:1,prim:1},
      sponsor:null,unpaid:0,ban:0,ded:0,euroNext:null,news:[],borc0:0};
   newSeason(true);
   G.S.kasa=r3(G.S.kasa+G.R*(.04+Math.random()*.08));G.S.borc=r3(v*(S0.borcX||(.08+Math.random()*.4)));G.borc0=G.S.borc;
@@ -1117,6 +1161,7 @@ function newSeason(first){
   G.refOvr=Math.round(G.squad.reduce((s,p)=>s+p.ovr,0)/G.squad.length+3);G.baseW=r3(G.R*.56/G.weeks/24);
   updOvr();
   G.expRank=[...grp].sort((a,b)=>CL(b).ovr-CL(a).ovr).indexOf(G.me)+1;G.first=first;
+  if(c.cap&&G.std.adj==null){G.std.adj=0;G.std.adj=c.cap-capOf()}
   G.kap=capOf();G.tp=G.R*.24/(G.weeks/2)/(c.fan*.5);G.euSigned=0;G.form=[];
   if(!first&&G.squad.length<20){const add=[];const need=['KL','DF','DF','OS','OS','FV'];while(G.squad.length<20){const p=newP(need[G.squad.length%need.length],c.ovr-5+rint(-3,2),rint(22,31),c.c);p.soz=1;G.squad.push(p);add.push(p.ad)}G.news.push('Kadro 20 kişinin altına düştüğü için sportif direktör serbest oyuncularla 1 yıllık anlaşma yaptı: '+add.join(', '))}
   G.kombN=Math.round(G.kap*Math.min(.65,G.S.taraftar/100*.85)*[1.15,1,.8][G.set.bilet]);
@@ -1522,12 +1567,12 @@ function renderKulup(){
     <div style="padding:16px 0"><button class="btn ghost" id="quit">Ana menüye dön (kayıt saklanır)</button></div>`}
   if(k==='per'){body=`<p class="mute">Departman başkanları kulübün işleyişini belirler. Daha iyi isim daha pahalıdır; işe alırken bir sezonluk maaşın yarısı kadar imza ücreti ödenir.</p><div class="goal"><b>Vizyon:</b> ${esc(VIZ[G.viz||'basari'].ad)} · <b>Zorluk:</b> ${ZOR[G.zor==null?2:G.zor]}</div>`+Object.entries(STAFF).map(([k,d])=>{const l=stf(k),nw=r3(G.R*.0011*(l+1)*G.weeks/2);return `<div class="fac"><div class="fh"><b>${d.ad}</b><span class="lv">${'■'.repeat(l)}${'□'.repeat(5-l)}</span></div><small>${d.d} Yıllık maliyet ${money(r3(G.R*.0011*l*G.weeks))}.</small>${l<5?`<button class="btn ghost" data-stf="${k}" style="margin-top:8px">Daha iyisini işe al (${l+1}. seviye) · ${money(nw)}</button>`:''}</div>`}).join('')}
   const RC=G.rec||{};const recHTML=`<h4 class="ph">Kulüp rekorları</h4><table class="rect"><tbody><tr><td></td><td>En farklı galibiyet</td><td>${RC.win?esc(RC.win.t)+' ('+RC.win.s+')':'-'}</td></tr><tr><td></td><td>En ağır yenilgi</td><td>${RC.loss?esc(RC.loss.t)+' ('+RC.loss.s+')':'-'}</td></tr><tr><td></td><td>Seyirci rekoru</td><td>${(RC.att||0).toLocaleString('tr-TR')}</td></tr><tr><td></td><td>Rekor transfer</td><td>${RC.buy?esc(RC.buy.ad)+' · '+money(RC.buy.f):'-'}</td></tr><tr><td></td><td>Rekor satış</td><td>${RC.sell?money(RC.sell):'-'}</td></tr></tbody></table>`;
-  if(k==='muz'){body=(G.cups.length?`<div class="cab">${G.cups.map(t=>`<div class="tro"><svg viewBox="0 0 40 48" width="40" height="48"><path d="M10 6h20l-2 16c-1 6-15 6-16 0z" fill="${t.c||'#d2ab55'}"/><path d="M10 9c-7 0-7 9 0 9M30 9c7 0 7 9 0 9" stroke="${t.c||'#d2ab55'}" stroke-width="2.5" fill="none"/><rect x="17" y="27" width="6" height="8" fill="${t.c||'#d2ab55'}"/><rect x="11" y="35" width="18" height="6" rx="1" fill="#6a3620"/></svg><b>${esc(t.ad)}</b><small>${esc(t.s)}</small></div>`).join('')}</div>`:'<p class="mute">Vitrin boş. İlk kupa için yer hazır.</p>')+recHTML+'<h4 class="ph">Kulüp tarihi</h4>'+timelineHTML()+'<h4 class="ph">Onur listesi</h4>'+legendHTML()+'<h4 class="ph">Sezonlar</h4>'+careerChart()}
+  if(k==='muz'){body='<h4 class="ph">Kulüp mirası</h4>'+mirasHTML()+'<h4 class="ph">Senin dönemin</h4>'+(G.cups.length?`<div class="cab">${G.cups.map(t=>`<div class="tro"><svg viewBox="0 0 40 48" width="40" height="48"><path d="M10 6h20l-2 16c-1 6-15 6-16 0z" fill="${t.c||'#d2ab55'}"/><path d="M10 9c-7 0-7 9 0 9M30 9c7 0 7 9 0 9" stroke="${t.c||'#d2ab55'}" stroke-width="2.5" fill="none"/><rect x="17" y="27" width="6" height="8" fill="${t.c||'#d2ab55'}"/><rect x="11" y="35" width="18" height="6" rx="1" fill="#6a3620"/></svg><b>${esc(t.ad)}</b><small>${esc(t.s)}</small></div>`).join('')}</div>`:'<p class="mute">Senin döneminde henüz kupa yok. İlk kupa için yer hazır.</p>')+recHTML+'<h4 class="ph">Kulüp tarihi</h4>'+timelineHTML()+'<h4 class="ph">Onur listesi</h4>'+legendHTML()+'<h4 class="ph">Sezonlar</h4>'+careerChart()}
   $('#v-kul').innerHTML=`<h3>Kulüp</h3>${seg('kulup',[['fin','Finans'],['bor','Borsa'],['tes','Tesisler'],['sub','Şubeler'],['per','Personel'],['yon','Yönetim'],['muz','Müze'],['for','Forma'],['mag','Mağaza']])}${body}`;
   const q=$('#quit');if(q)q.onclick=()=>{save();show('splash');$('#cont').hidden=false};
   $('#v-kul').onclick=kulupAct;
 }
-const facCost=f=>r3(G.R*.15*G.fac[f]*(G.bg==='muteahhit'?.7:1));
+const facCost=f=>r3(G.R*.09*Math.pow(1.55,G.fac[f]-1)*(me().c==='TR'?.85:1)*(G.bg==='muteahhit'?.7:1));
 const facTime=f=>3+G.fac[f]*2;
 const stCost=k=>r3(G.R*(k==='loca'?.2*(G.std.loca+1):.12*G.std[k])*(G.bg==='muteahhit'?.7:1));
 const stTime=k=>k==='loca'?6:6+G.std[k]*2;
@@ -1540,7 +1585,7 @@ function stadiumHTML(){const S=G.std,b=S.b||{},D=k=>12+S[k]*7,k=me().k;
   return `<div class="fac"><div class="fh"><b>${esc(G.stadAd||'Stadyum')}</b><span class="lv">${G.kap.toLocaleString('tr-TR')} kişi</span></div>
   ${stad3d({id:G.me,lv:{K:S.K,G:S.G,B:S.B,D:S.D},b,loca:S.loca,ek:S.ek,att:G.lastAtt&&G.kap?G.lastAtt/G.kap:.72,k:me().k,name:G.stadAd||me().ad,sb:me().ad.split(' ')[0].toLocaleUpperCase('tr-TR').slice(0,12),flare:G.S.taraftar>=80,ys:G.ys?(G.ys.top-G.ys.k)/G.ys.top:0})}
   <div class="stlv">${Object.keys(STN).map(t=>`<span class="${b[t]?'bld':''}"><b>${STN[t]}</b>${b[t]?`inşaat ${b[t]} hf`:`${S[t]}. seviye`}</span>`).join('')}${S.loca?`<span><b>Loca</b>${S.loca}. seviye</span>`:''}</div>
-  <table><tbody>${Object.keys(STN).map(t=>`<tr><td></td><td>${STN[t]} tribünü · ${S[t]}. seviye${b[t]?` <em>(inşaat: ${b[t]} hf, sonra ${Math.round(me().fan*STF[S[t]+1]).toLocaleString('tr-TR')})</em>`:''}</td><td>${standCap(t).toLocaleString('tr-TR')}</td></tr>`).join('')}${G.std.ek?`<tr><td></td><td>Yeni stadın ek bölümleri</td><td>${G.std.ek.toLocaleString('tr-TR')}</td></tr>`:''}<tr class="me"><td></td><td>Toplam kapasite</td><td>${G.kap.toLocaleString('tr-TR')}</td></tr></tbody></table>
+  <table><tbody>${Object.keys(STN).map(t=>`<tr><td></td><td>${STN[t]} tribünü · ${S[t]}. seviye${b[t]?` <em>(inşaat: ${b[t]} hf, sonra ${Math.round(me().fan*STF[S[t]+1]).toLocaleString('tr-TR')})</em>`:''}</td><td>${standCap(t).toLocaleString('tr-TR')}</td></tr>`).join('')}${G.std.adj?`<tr><td></td><td>${G.std.adj>0?'Köşe ve protokol bölümleri':'Güvenlik nedeniyle kapalı bölümler'}</td><td>${(G.std.adj>0?'+':'')+G.std.adj.toLocaleString('tr-TR')}</td></tr>`:''}${G.std.ek?`<tr><td></td><td>Yeni stadın ek bölümleri</td><td>${G.std.ek.toLocaleString('tr-TR')}</td></tr>`:''}<tr class="me"><td></td><td>Toplam kapasite</td><td>${G.kap.toLocaleString('tr-TR')}</td></tr></tbody></table>
   <p class="mute">Son iç saha maçı: ${(G.lastAtt||0).toLocaleString('tr-TR')} seyirci${G.lastAtt>=G.kap*.98?' · <b style="color:var(--ok)">kapalı gişe</b>, tribün büyütmek gelir getirir':''}.</p>
   <small>Her tribün 5 seviyeye kadar büyütülür; her yükseltme o tribünün kapasitesini artırır ve taraftar tabanını %3 büyütür. Localar (mavi) bilet gelirini seviye başına %10 artırır. İnşaat süren tribün sarı-siyah taranmış görünür.</small>
   <div class="act">${[...Object.keys(STN),'loca'].map(k=>{const lv=k==='loca'?S.loca:S[k],mx=k==='loca'?3:5;return b[k]?`<button class="btn ghost" disabled>${k==='loca'?'Localar':STN[k]}: ${b[k]} hf</button>`:lv>=mx?`<button class="btn ghost" disabled>${k==='loca'?'Localar':STN[k]}: tam</button>`:`<button class="btn ghost" data-st="${k}">${k==='loca'?'Loca':STN[k]} ${lv+1}. sv · ${money(stCost(k))}</button>`}).join('')}</div></div>`}
@@ -1818,8 +1863,12 @@ let WINK='';function drawWindow(){const g=$('#winview');if(!g||typeof G==='undef
   const sv=stad3d({id:G.me,lv:{K:S.K,G:S.G,B:S.B,D:S.D},b:S.b||{},loca:S.loca,ek:S.ek,att:day?.04:Math.max(.35,G.lastAtt&&G.kap?G.lastAtt/G.kap:.72),k:me().k,name:G.stadAd||me().ad,sb:'',flare:!day&&G.S.taraftar>=80,ys:G.ys?(G.ys.top-G.ys.k)/G.ys.top:0,day});
   g.innerHTML=sv.replace(/<svg viewBox="[^"]*" class="stad3"/,'<svg x="94" y="46" width="202" height="146" viewBox="10 34 340 214" preserveAspectRatio="xMidYMid slice"').replace(/id="(\w+3)"/g,'id="$1w"').replace(/url\(#(\w+3)\)/g,'url(#$1w)');
   const of=$('#office');if(of)of.classList.toggle('gunduz',day)}
+// ===== KULÜP MİRASI
+function mirasHTML(){const c=me(),h=c.h;if(!h)return `<div class="mrs"><div class="mrsy"><small>KURULUŞ</small><b>${c.yil}</b></div><p class="mute">Kulübün vitrininde henüz büyük bir kupa yok. Tarih seninle yazılabilir.</p></div>`;
+  const it=[];if(h.l)it.push([h.l,'Lig şampiyonluğu']);if(h.k)it.push([h.k,CUPN[c.c]||'Ulusal kupa']);if(h.e)it.push([h.e.length,'Avrupa kupası']);
+  return `<div class="mrs"><div class="mrsy"><small>KURULUŞ</small><b>${h.y}</b><span>${(G.y0||2026)+G.season-1-h.y} yıllık geçmiş</span></div>${it.length?`<div class="mrsn">${it.map(([n,l])=>`<div><b>${n}</b><span>${esc(l)}</span></div>`).join('')}</div>`:''}${h.e?`<div class="mrse">${h.e.map(x=>`<span>★ ${esc(x)}</span>`).join('')}</div>`:''}<small class="mute">Bu kupalar senden önceki dönemlere ait. Senin döneminde kazanılanlar vitrinde ayrıca görünür.</small></div>`}
 // ===== OFİS KUPA VİTRİNİ
-function drawCabinet(){const g=$('#cabinet');if(!g)return;const cups=(G&&G.cups)||[];
+function drawCabinet(){const g=$('#cabinet');if(!g)return;const H=G&&me().h,heri=H?Math.min(7,(H.l?Math.ceil(H.l/5):0)+(H.k?Math.ceil(H.k/6):0)+(H.e?H.e.length:0)):0,cups=[...Array.from({length:heri},(_,i)=>({c:i<(H&&H.e?H.e.length:0)?'#e8d27a':'#b8913a'})),...((G&&G.cups)||[])];
   const tro=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-6 0h12l-2 8c-1 4-7 4-8 0z" fill="${c}"/><path d="M-6 2c-4 0-4 5 0 5M6 2c4 0 4 5 0 5" stroke="${c}" stroke-width="1.4" fill="none"/><rect x="-1.5" y="10" width="3" height="4" fill="${c}"/><rect x="-4.5" y="14" width="9" height="3" fill="#5a2e18"/></g>`;
   let s='';const top=cups.slice(-2),bot=cups.slice(-7,-2);
   if(!cups.length)s+=`<rect x="22" y="200" width="10" height="20" fill="#8a8a8a"/><rect x="38" y="204" width="12" height="16" fill="#a56b2a"/><text x="35" y="178" text-anchor="middle" font-size="6" fill="#c9a24a88">BOŞ</text>`;
@@ -1898,8 +1947,8 @@ function socialHTML(res,drb,op,my,th,motm){const M=me(),O=CL(op),sl=s=>s.toLocal
   return `<div class="soc"><b class="sot">Sosyal medyada gündem</b>${P.slice(0,4).map(([u,txt,l])=>`<div class="sp">${av(u,U[u][1])}<div><div class="sph"><b>${esc(U[u][1])}</b><small>@${esc(U[u][0])} · şimdi</small></div><p>${txt}</p><div class="spf"><span>💬 ${lk(l*.08)}</span><span>🔁 ${lk(l*.25)}</span><span>♥ ${lk(l)}</span></div></div></div>`).join('')}</div>`}
 // ===== KULÜP TARİHİ
 function tl(ic,t){G.tl=G.tl||[];G.tl.push({s:typeof seasonLbl==='function'?seasonLbl():'',ic,t});if(G.tl.length>60)G.tl=G.tl.slice(-60)}
-function timelineHTML(){const L=(G.tl||[]).slice().reverse();if(!L.length)return '<p class="mute">Kulübün tarihi senin kararlarınla yazılacak.</p>';
-  const I={bas:'🖋',kupa:'🏆',yuk:'⬆',dus:'⬇',tra:'✍',stad:'🏟',bor:'🔔',sec:'🗳'};
+function timelineHTML(){const c=me(),L=(G.tl||[]).slice().reverse().concat([{s:String(c.yil),ic:'kur',t:`${c.ad} kuruldu`+(c.h&&c.h.l?` · bugüne dek ${c.h.l} lig şampiyonluğu`:'')}]);
+  const I={kur:'★',bas:'🖋',kupa:'🏆',yuk:'⬆',dus:'⬇',tra:'✍',stad:'🏟',bor:'🔔',sec:'🗳'};
   return `<div class="tln">${L.slice(0,20).map(x=>`<div class="tli ${x.ic}"><i>${I[x.ic]||'•'}</i><div><small>${esc(x.s)}</small><b>${esc(x.t)}</b></div></div>`).join('')}</div>`}
 
 // ===== SES (WebAudio ile üretilen; dosya yok)
@@ -2479,7 +2528,6 @@ setTimeout(()=>{iapFiyat();iapDenetle(false)},900);
   const t=document.querySelector('#splash .ttl h1');if(t)t.insertAdjacentHTML('beforebegin','<svg class="emb" viewBox="0 0 64 72" width="52" height="58" aria-hidden="true"><defs><linearGradient id="emg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dd92"/><stop offset="1" stop-color="#a87a28"/></linearGradient></defs><path d="M32 2 L60 12 V36 C60 54 46 64 32 70 C18 64 4 54 4 36 V12 Z" fill="#1a100b" stroke="url(#emg)" stroke-width="3"/><path d="M32 10 L52 17 V36 C52 49 43 57 32 62 C21 57 12 49 12 36 V17 Z" fill="none" stroke="#d2ab5555"/><text x="32" y="44" text-anchor="middle" font-family="Oswald" font-size="22" font-weight="700" fill="url(#emg)">BD</text><path d="M20 18 l4 -6 4 6 4 -6 4 6 4 -6 4 6" fill="none" stroke="url(#emg)" stroke-width="2"/></svg>')})();
 $('#ov').addEventListener('click',e=>{if(e.target.id==='ov'&&!$('#ok')&&!$('#doc [data-i]'))closeDoc()});
 }
-
 </script>
 </body>
 </html>
