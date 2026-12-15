@@ -330,6 +330,38 @@ body{-webkit-user-select:none;user-select:none;overscroll-behavior:none}
 .act .btn{min-height:46px;font-size:15px}
 .season h1{font-size:40px;padding:34px 20px 8px}
 .chip{display:inline-block;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:800;background:#4cc38a22;color:#7fe0ae;margin:2px 4px 2px 0}.chip.n{background:#e2412b22;color:#ff8a78}
+/* ===== akıcılık ve hareket ===== */
+@keyframes vin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes vfade{from{opacity:0}to{opacity:1}}
+@keyframes sheet{from{transform:translateY(70px) scale(.98);opacity:.3}to{transform:none;opacity:1}}
+@keyframes dfl{0%{opacity:0;transform:translate(-50%,6px) scale(.8)}18%{opacity:1;transform:translate(-50%,0) scale(1.08)}100%{opacity:0;transform:translate(-50%,-24px) scale(1)}}
+@keyframes tabb{0%{transform:scale(1)}40%{transform:scale(1.22) translateY(-3px)}100%{transform:scale(1)}}
+@keyframes glint{0%{background-position:-160% 0}100%{background-position:260% 0}}
+@keyframes hudp{0%{box-shadow:0 0 0 0 var(--hp)}100%{box-shadow:0 0 0 10px transparent}}
+.scr.on{animation:vfade .4s ease both}
+.view.sw>*{animation:vin .45s cubic-bezier(.2,.8,.2,1) both}
+.view.sw>*:nth-child(2){animation-delay:.05s}.view.sw>*:nth-child(3){animation-delay:.1s}.view.sw>*:nth-child(4){animation-delay:.15s}.view.sw>*:nth-child(5){animation-delay:.2s}.view.sw>*:nth-child(n+6){animation-delay:.24s}
+.view.sw .prow,.view.sw .fac,.view.sw .ch{animation:vin .45s cubic-bezier(.2,.8,.2,1) both}
+.view.sw .prow:nth-of-type(2),.view.sw .fac:nth-of-type(2){animation-delay:.06s}.view.sw .prow:nth-of-type(3),.view.sw .fac:nth-of-type(3){animation-delay:.1s}.view.sw .prow:nth-of-type(4),.view.sw .fac:nth-of-type(4){animation-delay:.14s}.view.sw .prow:nth-of-type(n+5),.view.sw .fac:nth-of-type(n+5){animation-delay:.18s}
+#ov.on{animation:vfade .25s ease both;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+#ov.on>.doc{animation:sheet .5s cubic-bezier(.16,1,.3,1) both}
+.btn,.ch,.prow,.chips button,.seg button,.spd button,.fac,.tab{transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .25s,box-shadow .25s,color .2s,border-color .25s}
+.btn:active,.ch:active,.prow:active,.chips button:active,.seg button:active,.spd button:active{transform:scale(.965)}
+.seg{position:relative}.seg button.on{box-shadow:0 4px 14px #d2ab5540,inset 0 1px 0 #fff6}
+.tab.on svg{animation:tabb .45s cubic-bezier(.2,.8,.2,1)}
+.btn:not(.ghost){background-image:linear-gradient(100deg,transparent 30%,#fff5 48%,transparent 66%),linear-gradient(180deg,#f0d48a,#c99a3c);background-size:220% 100%,100% 100%;background-repeat:no-repeat;animation:glint 5.5s ease-in-out infinite;box-shadow:0 6px 18px #d2ab5533,inset 0 1px 0 #fff8}
+.btn:disabled{animation:none;filter:grayscale(.6) brightness(.75)}
+.st{position:relative;overflow:visible}
+.st .dl{position:absolute;left:50%;top:-4px;font:800 12px Manrope,sans-serif;white-space:nowrap;pointer-events:none;animation:dfl 1.6s ease-out forwards;text-shadow:0 1px 4px #000}
+.st .dl.p{color:#5ee29a}.st .dl.n{color:#ff7d68}
+.st.up{--hp:#5ee29a66;animation:hudp .9s ease-out}.st.dn{--hp:#ff7d6866;animation:hudp .9s ease-out}
+.fac,.prow,.coach{background-image:linear-gradient(160deg,#ffffff0a,transparent 45%)}
+.fac{box-shadow:0 10px 26px #0005,inset 0 1px 0 #ffffff12}
+.ph{display:flex;align-items:center;gap:10px}.ph::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#d2ab5566,transparent)}
+.panel>h2,.panel>h1{background:linear-gradient(180deg,#fff7e2,#d9b86a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 8px #0008)}
+#bgfx .l{will-change:transform}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
 
 body::before,body::after{content:none!important}
 #bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:#0c0705;transition:background .6s}
@@ -842,18 +874,21 @@ var HIST={
 var FANS={'Galatasaray':121000,'Fenerbahçe':118000,'Beşiktaş':80000,'Trabzonspor':60000,'Başakşehir':5000,'Samsunspor':30000,'Göztepe':24000,'Eyüpspor':6000,'Kasımpaşa':7000,'Antalyaspor':17000,'Konyaspor':30000,'Alanyaspor':9000,'Gaziantep FK':16000,'Kayserispor':22000,'Rizespor':12000,'Kocaelispor':32000,'Gençlerbirliği':12000,'Fatih Karagümrük':8000,
  'Sivasspor':22000,'Hatayspor':14000,'Adana Demirspor':28000,'Erzurumspor':18000,'Pendikspor':6000,'Bodrum FK':5000,'Bandırmaspor':7000,'Manisa FK':9000,'Sakaryaspor':26000,'Amedspor':22000,'Keçiörengücü':5000,'Ümraniyespor':5000,'Boluspor':12000,'Çorum FK':12000,'Sarıyer':4000,'İstanbulspor':4000,
  'Bursaspor':45000,'Ankaragücü':36000,'Altay':16000,'Denizlispor':18000,'Eskişehirspor':26000,'Karşıyaka':22000,'Adanaspor':10000,'Mersin İdmanyurdu':12000,'Altınordu':4000,'Şanlıurfaspor':14000,'Elazığspor':14000,'Giresunspor':12000,'Orduspor':12000,'Diyarbekirspor':12000,'Kahramanmaraşspor':9000,'Malatyaspor':12000};
-var STADC={'Galatasaray':52000,'Fenerbahçe':47800,'Beşiktaş':42400,'Trabzonspor':40800,'Başakşehir':17100,'Samsunspor':33900,'Göztepe':19700,'Eyüpspor':3500,'Kasımpaşa':14200,'Antalyaspor':32500,'Konyaspor':41900,'Alanyaspor':10100,'Gaziantep FK':33500,'Kayserispor':32800,'Rizespor':15500,'Kocaelispor':34700,'Gençlerbirliği':20500,'Fatih Karagümrük':9000,
+var STADC={'Arsenal':60704,'Manchester City':53400,'Liverpool':61276,'Chelsea':40343,'Manchester United':74197,'Tottenham Hotspur':62850,'Newcastle United':52258,'Aston Villa':42640,'Brighton':31876,'Nottingham Forest':30404,'Bournemouth':11307,'Crystal Palace':25486,'Brentford':17250,'Fulham':29589,'Everton':52888,'West Ham United':62500,'Wolverhampton':31750,'Leeds United':37645,'Sunderland':49000,'Burnley':21944,'Bayern München':75024,'Borussia Dortmund':81365,'Bayer Leverkusen':30210,'RB Leipzig':47069,'Eintracht Frankfurt':58000,'VfB Stuttgart':60449,'SC Freiburg':34700,'VfL Wolfsburg':28917,'Borussia Mönchengladbach':54042,'Werder Bremen':42100,'TSG Hoffenheim':30150,'Mainz 05':33305,'FC Augsburg':30660,'Union Berlin':22012,'1. FC Köln':50000,'Hamburger SV':57000,'1. FC Heidenheim':15000,'FC St. Pauli':29546,'Real Madrid':83186,'Barcelona':99354,'Atlético Madrid':70460,'Athletic Club':53289,'Villarreal':23500,'Real Betis':60721,'Real Sociedad':39500,'Sevilla':43883,'Valencia':49430,'Celta Vigo':24870,'Girona':14624,'Osasuna':23576,'Rayo Vallecano':14708,'Mallorca':23142,'Getafe':16500,'Espanyol':40000,'Alavés':19840,'Levante':26354,'Elche':31388,'Real Oviedo':30500,'Inter':75817,'Napoli':54726,'Juventus':41507,'Milan':75817,'Atalanta':24950,'Roma':70634,'Lazio':70634,'Fiorentina':43147,'Bologna':36462,'Como':13602,'Torino':27958,'Udinese':25144,'Genoa':33205,'Cagliari':16416,'Lecce':31533,'Parma':22352,'Verona':31045,'Sassuolo':21584,'Cremonese':16003,'Pisa':10000,'Paris Saint-Germain':47929,'Marseille':67394,'Monaco':18523,'Lille':50186,'Lyon':59186,'Nice':36178,'Lens':38223,'Rennes':29778,'Strasbourg':26109,'Brest':15220,'Toulouse':33150,'Nantes':35322,'Auxerre':18541,'Angers':18752,'Le Havre':25178,'Lorient':18890,'Paris FC':20000,'Metz':30000,'Ajax':55865,'PSV':35000,'Feyenoord':47500,'AZ':19478,'FC Twente':30205,'FC Utrecht':23750,'NEC':12500,'Go Ahead Eagles':10400,'Heerenveen':27224,'Sparta Rotterdam':11026,'FC Groningen':22525,'PEC Zwolle':14000,'Fortuna Sittard':12500,'Heracles':12080,'NAC Breda':19000,'Excelsior':4400,'FC Volendam':6984,'Telstar':3060,'Benfica':64642,'Porto':50033,'Sporting CP':50095,'Braga':30286,'Vitória Guimarães':30000,'Famalicão':5307,'Gil Vicente':12046,'Moreirense':6153,'Estoril':5100,'Rio Ave':5300,'Arouca':5600,'Casa Pia':2500,'Santa Clara':12500,'Nacional':5132,'Estrela Amadora':9288,'Tondela':5000,'Alverca':7705,'AVS':5000,'Galatasaray':52000,'Fenerbahçe':47800,'Beşiktaş':42400,'Trabzonspor':40800,'Başakşehir':17100,'Samsunspor':33900,'Göztepe':19700,'Eyüpspor':3500,'Kasımpaşa':14200,'Antalyaspor':32500,'Konyaspor':41900,'Alanyaspor':10100,'Gaziantep FK':33500,'Kayserispor':32800,'Rizespor':15500,'Kocaelispor':34700,'Gençlerbirliği':20500,'Fatih Karagümrük':9000,
  'Sivasspor':27500,'Adana Demirspor':33500,'Hatayspor':25000,'Erzurumspor':21900,'Sakaryaspor':28100,'Bursaspor':43300,'Ankaragücü':20500,'Eskişehirspor':34900,'Altay':15000,'Karşıyaka':15000,'Denizlispor':18700,'Boluspor':8900,'Giresunspor':22000,'Mersin İdmanyurdu':25000,'Elazığspor':14000,'Orduspor':11000};
+// Kulübün şehrini gerçek isimden çıkar (yerel sponsorlar için)
+var TOWNFIX={'Galatasaray':'İstanbul','Fenerbahçe':'İstanbul','Beşiktaş':'İstanbul','Başakşehir':'İstanbul','Kasımpaşa':'İstanbul','Eyüpspor':'İstanbul','Fatih Karagümrük':'İstanbul','Göztepe':'İzmir','Karşıyaka':'İzmir','Altay':'İzmir','Trabzonspor':'Trabzon','Çaykur Rizespor':'Rize','Gençlerbirliği':'Ankara','MKE Ankaragücü':'Ankara','Arsenal':'London','Chelsea':'London','Tottenham Hotspur':'London','West Ham United':'London','Fulham':'London','Crystal Palace':'London','Brentford':'London','Millwall':'London','Charlton Athletic':'London','Queens Park Rangers':'London','Liverpool':'Liverpool','Everton':'Liverpool','Manchester City':'Manchester','Manchester United':'Manchester','Wolverhampton Wanderers':'Wolverhampton','Aston Villa':'Birmingham','Newcastle United':'Newcastle','Real Madrid':'Madrid','Atlético Madrid':'Madrid','Rayo Vallecano':'Madrid','Athletic Club':'Bilbao','Real Sociedad':'San Sebastián','Bayern München':'München','Borussia Dortmund':'Dortmund','Bayer Leverkusen':'Leverkusen','Borussia Mönchengladbach':'Mönchengladbach','Eintracht Frankfurt':'Frankfurt','Inter':'Milano','AC Milan':'Milano','Juventus':'Torino','Paris Saint-Germain':'Paris','Olympique de Marseille':'Marseille','Olympique Lyonnais':'Lyon','Ajax':'Amsterdam','PSV':'Eindhoven','Feyenoord':'Rotterdam','Benfica':'Lisboa','Sporting CP':'Lisboa','FC Porto':'Porto','Real Betis':'Sevilla','Atalanta':'Bergamo','Lazio':'Roma','AS Roma':'Roma','Roma':'Roma','Fiorentina':'Firenze','Udinese':'Udine','Genoa':'Genova','Sampdoria':'Genova','Osasuna':'Pamplona','Inter':'Milano','Milan':'Milano','Villarreal':'Villarreal','Bournemouth':'Bournemouth'};
+function townOf(n){if(TOWNFIX[n])return TOWNFIX[n];var t=n.replace(/\b(FC|AFC|CF|SC|SK|FK|AC|AS|SS|SSC|US|UD|CD|RC|RCD|SD|SV|VfB|VfL|TSG|BSC|1\.|United|City|Town|Rovers|Athletic|Wanderers|Albion|County|Hotspur|Rangers|Real|Club|Deportivo|Atlético|Sporting|Olympique|Stade|Racing|Borussia|Bayer|Eintracht|Calcio|Hellas|Unión|Union|de|del|di|la|le|Fortuna|Dynamo|Dinamo|Spartak|Lokomotiv|Hapoel|Maccabi|Al|RB|Werder|Forest|Celta|Schalke|Hertha)\b/g,'').replace(/\b\d+\b/g,'').replace(/\s*(spor|gücü|idmanyurdu|İdmanyurdu|Belediyespor|Belediye|FK)\s*$/i,'').replace(/(spor|gücü)$/i,'').replace(/\s+/g,' ').replace(/^[\s.]+/,'').trim();return t||n}
 function buildWorld(){
   var rnd=mulberry(1903),clubs=[],countries=[];
   COUNTRIES.forEach(function(C,ci){
     var code=C[0],ad=C[1],coef=C[2],style=STYLES[C[3]],towns=(C[5]||'').split('|').filter(Boolean),used={},tiers=[];
-    var tp=0;
+    var tp=0,lastT='';
     function gen(){
       for(var tries=0;tries<400;tries++){
         var t=towns.length?towns[Math.floor(rnd()*towns.length)]:'Kent'+Math.floor(rnd()*99);
         var p=style[Math.floor(rnd()*style.length)],n=p.replace('{t}',t);
-        if(!used[n]){used[n]=1;return n}
+        if(!used[n]){used[n]=1;lastT=t;return n}
       }
       var n2=towns[tp++%Math.max(1,towns.length)]+' '+(tp+1);used[n2]=1;return n2;
     }
@@ -866,14 +901,14 @@ function buildWorld(){
       for(var g=0;g<T[1];g++)groups.push([]);
       for(var k=0;k<total;k++){
         var g2=k%T[1],isReal=ri<real.length,nm;
-        if(isReal){var rn=real[ri++];nm=alter(rn);used[nm]=1}else nm=gen();
+        var tw;if(isReal){var rn=real[ri++];nm=alter(rn);used[nm]=1;tw=townOf(rn)}else{nm=gen();tw=lastT||nm}
         var rank=Math.floor(k/T[1]),spread=T[2];
         var q=isReal?(1-rank/spread):(0.25+rnd()*0.6);
         var ovr=Math.round(tierBase+(q-0.5)*(ti===0?20:12)+(rnd()-0.5)*3);
         var kit=(isReal&&(KNOWN_KIT2[rn]||KNOWN_KIT[rn]))||KIT[Math.floor(rnd()*KIT.length)];var hs=isReal&&HIST[rn]||null;
         var fan=(isReal&&FANS[rn])||Math.round(Math.max(150,(isReal?1.4:0.7)*Math.pow(1.13,ovr-40)*(220+rnd()*160)));
         var id=clubs.length;
-        clubs.push({id:id,ad:nm,c:code,k:kit,ovr:Math.max(35,Math.min(94,ovr)),fan:fan,ref:isReal?1:0,tr:ti,gr:g2,yil:hs?hs.y:1900+Math.floor(rnd()*95),h:hs,cap:isReal&&STADC[rn]||0});
+        clubs.push({id:id,ad:nm,c:code,k:kit,ovr:Math.max(35,Math.min(94,ovr)),fan:fan,ref:isReal?1:0,tr:ti,gr:g2,yil:hs?hs.y:1900+Math.floor(rnd()*95),h:hs,cap:isReal&&STADC[rn]||0,tw:tw});
         groups[g2].push(id);
       }
       tiers.push({ad:T[0],down:T[3],groups:groups,gnames:gnames,rpo:T[6]==='rpo'});
@@ -1061,7 +1096,7 @@ const ZOR=['Kolay','Normal','Gerçekçi'];
 // ---- stadyum tribünleri
 const STN={K:'Kuzey',G:'Güney',D:'Doğu',B:'Batı'};
 const STF=[0,.07,.11,.15,.2,.26];
-const standCap=k=>Math.max([0,220,380,600,900,1300][G.std[k]]||0,Math.round(me().fan*STF[G.std[k]]));
+const standRaw=(k,l)=>Math.max([0,220,380,600,900,1300][l]||0,Math.round(me().fan*STF[l])),standCap=(k,l)=>Math.round(standRaw(k,l==null?G.std[k]:l)*(G.std.m||1));
 const capOf=()=>Math.max(500,Object.keys(STN).reduce((s,k)=>s+standCap(k),0)+(G.std.ek||0)+(G.std.adj||0));
 
 // ================= kayıt =================
@@ -1161,7 +1196,7 @@ function newSeason(first){
   G.refOvr=Math.round(G.squad.reduce((s,p)=>s+p.ovr,0)/G.squad.length+3);G.baseW=r3(G.R*.56/G.weeks/24);
   updOvr();
   G.expRank=[...grp].sort((a,b)=>CL(b).ovr-CL(a).ovr).indexOf(G.me)+1;G.first=first;
-  if(c.cap&&G.std.adj==null){G.std.adj=0;G.std.adj=c.cap-capOf()}
+  const capT=c.cap||(()=>{const r=Object.keys(STN).reduce((x,k)=>x+standRaw(k,G.std[k]),0);return r>45000?Math.round(30000+Math.min(25000,(r-45000)*.1)):0})();if(capT&&G.std.adj==null&&G.std.m==null){G.std.adj=0;const raw=Object.keys(STN).reduce((a,k)=>a+standRaw(k,G.std[k]),0);G.std.m=+(capT/Math.max(1,raw)).toFixed(3);G.std.adj=capT-capOf()}
   G.kap=capOf();G.tp=G.R*.24/(G.weeks/2)/(c.fan*.5);G.euSigned=0;G.form=[];
   if(!first&&G.squad.length<20){const add=[];const need=['KL','DF','DF','OS','OS','FV'];while(G.squad.length<20){const p=newP(need[G.squad.length%need.length],c.ovr-5+rint(-3,2),rint(22,31),c.c);p.soz=1;G.squad.push(p);add.push(p.ad)}G.news.push('Kadro 20 kişinin altına düştüğü için sportif direktör serbest oyuncularla 1 yıllık anlaşma yaptı: '+add.join(', '))}
   G.kombN=Math.round(G.kap*Math.min(.65,G.S.taraftar/100*.85)*[1.15,1,.8][G.set.bilet]);
@@ -1299,7 +1334,7 @@ const EV=[
   {b:'Yönetime al',s:'Barış ama iki başlılık.',fx:{divan:3,guc:-2}},
   {b:'Mahkemeye git',s:'Uzun ve pahalı.',risk:.5,ok:{fx:{divan:8},m:'Mahkeme senden yana karar verdi.'},no:{fx:{divan:-8,kasa:-1},m:'Dava uzadı, kulüp yıprandı.'}}]},
  {id:'cevher',o:'dosya',kim:'Altyapı Sorumlusu',t:'17 yaşında bir cevher',x:()=>`U19'un yıldızı 17 yaşındaki bir oyuncumuz var. Büyük kulüpler göz dikti. Profesyonel sözleşme imzalamazsak bedavaya gidecek.`,ch:[
-  {b:'Profesyonel sözleşme ver',s:'A takıma katılır, potansiyeli yüksek.',run:()=>{const p=newP(pick(['DF','OS','FV','KL']),me().ovr-10,17,me().c,me().ovr+8+G.fac.alt*2);p.ucret=r3(p.ucret*.5);p.soz=4;p.yeni=1;G.squad.push(p)},fx:{taraftar:3}},
+  {b:'Profesyonel sözleşme ver',s:'A takıma katılır, potansiyeli yüksek.',run:()=>{const p=newP(pick(['DF','OS','FV','KL']),me().ovr-14+rint(-2,3),17,me().c,me().ovr+G.fac.alt+rint(-4,6));p.ucret=r3(p.ucret*.5);p.soz=4;p.yeni=1;G.squad.push(p)},fx:{taraftar:3}},
   {b:'Büyük kulübe sat',s:'Hazır para.',fx:{kasa:2.5,taraftar:-4}},
   {b:'Bekle',s:'Belki kalır.',risk:.35,ok:{run:()=>{const p=newP(pick(['DF','OS','FV']),me().ovr-10,17,me().c,me().ovr+6);p.soz=3;G.squad.push(p)},fx:{},m:'Oyuncu kulüpte kalmayı seçti.'},no:{fx:{taraftar:-3},m:'Oyuncu bedavaya gitti.'}}]},
  {id:'maas',o:'telefon',c:g=>g.unpaid>0,kim:'Takım kaptanı',t:'Maaş boykotu',x:()=>`"Başkanım, ${G.unpaid} haftadır maaşlar ödenmiyor. FIFA'ya şikâyet edeceğiz, cumartesi sahaya çıkmayabiliriz."`,ch:[
@@ -1362,12 +1397,21 @@ function nextFixtures(){
   if(G.euro&&G.euro.alive&&euroThisWeek())out.push(G.euro.ad);
   return out.join(' · ');
 }
+// ---- akıcılık: görünüm girişleri, HUD sayaçları, parallax
+function vAnim(v){if(!v)return;v.classList.remove('sw');void v.offsetWidth;v.classList.add('sw');clearTimeout(v._sw);v._sw=setTimeout(()=>v.classList.remove('sw'),900)}
+document.addEventListener('click',e=>{const b=e.target.closest('.view .seg button');if(b){const v=b.closest('.view');setTimeout(()=>vAnim(v),0)}},true);
+function hudFx(prev,hv){if(!prev)return;const S=G.S;['kasa','taraftar','divan'].forEach(k=>{const d=S[k]-prev[k];if(!d||Math.abs(d)<.0005)return;const st=$('#hud .st[data-k='+k+']');if(!st)return;const b=st.querySelector('b'),a=prev[k],z=S[k],t0=performance.now(),D=700,f=x=>k==='kasa'?money(x):'%'+Math.round(x);
+    const step=t=>{const q=Math.min(1,(t-t0)/D),e=1-Math.pow(1-q,3);b.textContent=f(a+(z-a)*e);if(q<1)requestAnimationFrame(step)};requestAnimationFrame(step);
+    const dl=document.createElement('i');dl.className='dl '+(d>0?'p':'n');dl.textContent=(d>0?'+':'')+(k==='kasa'?money(d).replace(/^-/,'−'):Math.round(d));st.appendChild(dl);setTimeout(()=>dl.remove(),1700)})}
+(()=>{let tk=0;addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;const y=Math.min(600,scrollY);document.querySelectorAll('#bgfx .l').forEach(l=>l.style.transform=`translateY(${-y*.12}px) scale(1.04)`)})},{passive:true})})();
 function render(prev){
   try{drawCabinet();drawWindow();const k=me().k;document.documentElement.style.setProperty('--c1',k[0]);document.documentElement.style.setProperty('--c2',k[1]||'#fff')}catch(e){}
   updOvr();
   const S=G.S,L=LBL();
   const it=[['kasa',money(S.kasa),Math.max(0,Math.min(100,S.kasa/G.R*250))],['taraftar','%'+S.taraftar,S.taraftar],['divan','%'+S.divan,S.divan],['guc',me().ovr,me().ovr]];
-  $('#hud').innerHTML=it.map(([k,v,w])=>{const d=prev?(k==='guc'?0:S[k]-prev[k]):0;return `<div class="st ${d>0?'up':d<0?'dn':''} ${w<30?'low':''}"><span>${k==='guc'?'Takım gücü':L[k]}</span><b>${v}</b><i><u style="width:${w}%"></u></i></div>`}).join('');
+  const hv={};it.forEach(([k])=>{const e=$('#hud .st[data-k='+k+'] b');if(e)hv[k]=e.dataset.n});
+  $('#hud').innerHTML=it.map(([k,v,w])=>{const d=prev?(k==='guc'?0:S[k]-prev[k]):0;return `<div class="st ${d>0?'up':d<0?'dn':''} ${w<30?'low':''}" data-k="${k}"><span>${k==='guc'?'Takım gücü':L[k]}</span><b data-n="${k==='guc'?me().ovr:S[k]}">${v}</b><i><u style="width:${w}%"></u></i></div>`}).join('');
+  hudFx(prev,hv);
   const wn=window_();
   $('#clbar').innerHTML=`<div class="wm" aria-hidden="true">${crest(me(),150,170)}</div>${crest(me(),34,38)}<div><h2>${esc(me().ad)}</h2><small>${esc(lgName(me()))} · ${rank()}. sıra${G.ded?` (−${G.ded} puan)`:''}</small><span class="form">${(G.form||[]).map(r=>`<i class="f${r}">${{w:'G',d:'B',l:'M'}[r]}</i>`).join('')}</span></div><div class="wk">${G.y0+G.season-1}/${String(G.y0+G.season).slice(2)}<br><small style="color:var(--mute);font-family:Manrope;font-size:12px">Hafta ${G.week}/${G.weeks}${wn?' · '+wn+' transfer':''}</small></div>`;
   $('#badges').innerHTML=Object.keys(G.pending).map(o=>{const[x,y]=POS[o];return `<g class="badge" pointer-events="none"><circle cx="${x}" cy="${y}" r="13" class="pulse" opacity=".5"/><circle cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y+4.5}" text-anchor="middle">!</text></g>`}).join('');
@@ -1572,9 +1616,9 @@ function renderKulup(){
   const q=$('#quit');if(q)q.onclick=()=>{save();show('splash');$('#cont').hidden=false};
   $('#v-kul').onclick=kulupAct;
 }
-const facCost=f=>r3(G.R*.09*Math.pow(1.55,G.fac[f]-1)*(me().c==='TR'?.85:1)*(G.bg==='muteahhit'?.7:1));
+const FACP=[0,1.6,4.5,11,26],facCost=f=>r3((FACP[G.fac[f]]||26)*(G.bg==='muteahhit'?.7:1));
 const facTime=f=>3+G.fac[f]*2;
-const stCost=k=>r3(G.R*(k==='loca'?.2*(G.std.loca+1):.12*G.std[k])*(G.bg==='muteahhit'?.7:1));
+const STP=[.4,.9,2.2,4.8,9.5],LCP=[1.2,3,6.5],stCost=k=>r3((k==='loca'?LCP[G.std.loca]||6.5:STP[G.std[k]]||9.5)*(G.bg==='muteahhit'?.7:1));
 const stTime=k=>k==='loca'?6:6+G.std[k]*2;
 function stadiumHTML(){const S=G.std,b=S.b||{},D=k=>12+S[k]*7,k=me().k;
   const px=90,py=78,pw=180,ph=110,dN=D('K'),dG=D('G'),dB=D('B'),dD=D('D');
@@ -1585,7 +1629,7 @@ function stadiumHTML(){const S=G.std,b=S.b||{},D=k=>12+S[k]*7,k=me().k;
   return `<div class="fac"><div class="fh"><b>${esc(G.stadAd||'Stadyum')}</b><span class="lv">${G.kap.toLocaleString('tr-TR')} kişi</span></div>
   ${stad3d({id:G.me,lv:{K:S.K,G:S.G,B:S.B,D:S.D},b,loca:S.loca,ek:S.ek,att:G.lastAtt&&G.kap?G.lastAtt/G.kap:.72,k:me().k,name:G.stadAd||me().ad,sb:me().ad.split(' ')[0].toLocaleUpperCase('tr-TR').slice(0,12),flare:G.S.taraftar>=80,ys:G.ys?(G.ys.top-G.ys.k)/G.ys.top:0})}
   <div class="stlv">${Object.keys(STN).map(t=>`<span class="${b[t]?'bld':''}"><b>${STN[t]}</b>${b[t]?`inşaat ${b[t]} hf`:`${S[t]}. seviye`}</span>`).join('')}${S.loca?`<span><b>Loca</b>${S.loca}. seviye</span>`:''}</div>
-  <table><tbody>${Object.keys(STN).map(t=>`<tr><td></td><td>${STN[t]} tribünü · ${S[t]}. seviye${b[t]?` <em>(inşaat: ${b[t]} hf, sonra ${Math.round(me().fan*STF[S[t]+1]).toLocaleString('tr-TR')})</em>`:''}</td><td>${standCap(t).toLocaleString('tr-TR')}</td></tr>`).join('')}${G.std.adj?`<tr><td></td><td>${G.std.adj>0?'Köşe ve protokol bölümleri':'Güvenlik nedeniyle kapalı bölümler'}</td><td>${(G.std.adj>0?'+':'')+G.std.adj.toLocaleString('tr-TR')}</td></tr>`:''}${G.std.ek?`<tr><td></td><td>Yeni stadın ek bölümleri</td><td>${G.std.ek.toLocaleString('tr-TR')}</td></tr>`:''}<tr class="me"><td></td><td>Toplam kapasite</td><td>${G.kap.toLocaleString('tr-TR')}</td></tr></tbody></table>
+  <table><tbody>${Object.keys(STN).map(t=>`<tr><td></td><td>${STN[t]} tribünü · ${S[t]}. seviye${b[t]?` <em>(inşaat: ${b[t]} hf, sonra ${standCap(t,S[t]+1).toLocaleString('tr-TR')})</em>`:''}</td><td>${standCap(t).toLocaleString('tr-TR')}</td></tr>`).join('')}${G.std.adj?`<tr><td></td><td>${G.std.adj>0?'Köşe ve protokol bölümleri':'Güvenlik nedeniyle kapalı bölümler'}</td><td>${(G.std.adj>0?'+':'')+G.std.adj.toLocaleString('tr-TR')}</td></tr>`:''}${G.std.ek?`<tr><td></td><td>Yeni stadın ek bölümleri</td><td>${G.std.ek.toLocaleString('tr-TR')}</td></tr>`:''}<tr class="me"><td></td><td>Toplam kapasite</td><td>${G.kap.toLocaleString('tr-TR')}</td></tr></tbody></table>
   <p class="mute">Son iç saha maçı: ${(G.lastAtt||0).toLocaleString('tr-TR')} seyirci${G.lastAtt>=G.kap*.98?' · <b style="color:var(--ok)">kapalı gişe</b>, tribün büyütmek gelir getirir':''}.</p>
   <small>Her tribün 5 seviyeye kadar büyütülür; her yükseltme o tribünün kapasitesini artırır ve taraftar tabanını %3 büyütür. Localar (mavi) bilet gelirini seviye başına %10 artırır. İnşaat süren tribün sarı-siyah taranmış görünür.</small>
   <div class="act">${[...Object.keys(STN),'loca'].map(k=>{const lv=k==='loca'?S.loca:S[k],mx=k==='loca'?3:5;return b[k]?`<button class="btn ghost" disabled>${k==='loca'?'Localar':STN[k]}: ${b[k]} hf</button>`:lv>=mx?`<button class="btn ghost" disabled>${k==='loca'?'Localar':STN[k]}: tam</button>`:`<button class="btn ghost" data-st="${k}">${k==='loca'?'Loca':STN[k]} ${lv+1}. sv · ${money(stCost(k))}</button>`}).join('')}</div></div>`}
@@ -1653,14 +1697,42 @@ function openDoc(h){$('#doc').innerHTML=h;$('#doc').onclick=null;$('#ov').classL
 function closeDoc(){$('#ov').classList.remove('on')}
 
 // ================= sponsor =================
-const SPS={gogus:{ad:'Forma göğüs sponsoru',k:.10,f:['Marmara Bank','Volt Enerji','Hız Telekom','Anadolu Sigorta','Atlas Havayolları']},
- kol:{ad:'Forma kol sponsoru',k:.025,f:['Ege Tekstil','Yıldız Lojistik','Kuzey Gıda','Bulut Yazılım']},
- stad:{ad:'Stadyum isim hakkı',k:.05,f:['Rams','Volt','Arena Holding','Nef','Atlas']},
- tekn:{ad:'Teknik sponsor (forma üreticisi)',k:.04,f:['Puma','Adidas','Nike','Macron','Joma','Umbro']},
- resmi:{ad:'Resmi partnerler',k:.03,f:['Kahve zinciri','Otomotiv markası','Akaryakıt şirketi','Bahçe Market']}};
+// Ülkeye ve şehre özgü sponsorlar: ulusal markalar + kulübün şehrinden yerel firmalar
+const SPN={
+ TR:{n:['Marmara Bank','Anadolu Sigorta','Hız Telekom','Atlas Havayolları','Volt Enerji','Boğaziçi Katılım','Yeşilyurt Holding','Toros Çimento'],l:['{t} Yapı','{t} Çimento','{t} Süt','{t} Otomotiv','{t} Enerji','{t} Mobilya','{t} Un Sanayi','{t} Tekstil'],r:['Kahve Durağı','Ege Zeytinyağı','Anadolu Akaryakıt','Usta Lastik','Şimşek Kargo','Köşe Market'],st:'{x} Stadyumu',stp:['Rams','Nef','Atlas','Volt','Marmara']},
+ EN:{n:['Albion Bank','Crown Insurance','Sterling Airways','Union Mobile','Kingsway Bet','Thames Spring Water','Highland Energy'],l:['{t} Building Society','{t} Brewery','{t} Motors','{t} Bus Company','{t} Pies','{t} Port & Docks','{t} College','{t} Utilities'],r:['Corner Tea Rooms','Bluebell Fuel','Northern Rail Tours','Penny Post Co.','Pub & Grill Ltd'],st:'{x} Stadium',stp:['Albion','Crown','Sterling','Kingsway']},
+ SC:{n:['Caledonia Bank','Thistle Insurance','Highland Whisky','Loch Energy'],l:['{t} Distillery','{t} Building Society','{t} Motors','{t} Fisheries'],r:['Tartan Mills','Glen Water','Piper Coaches'],st:'{x} Park',stp:['Caledonia','Thistle','Highland']},
+ WA:{n:['Cymru Bank','Dragon Insurance','Valley Energy'],l:['{t} Brewery','{t} Motors','{t} Building Society'],r:['Leek & Co.','Coal Valley Tours'],st:'{x} Stadium',stp:['Dragon','Cymru']},
+ IE:{n:['Shamrock Bank','Emerald Insurance','Liffey Telecom'],l:['{t} Credit Union','{t} Dairies','{t} Motors'],r:['Clover Creamery','Harp Fuel'],st:'{x} Park',stp:['Emerald','Shamrock']},
+ DE:{n:['Rhein Bank','Adler Versicherung','Nord Energie','Falke Mobilfunk','Alpen Luftfahrt','Hansa Logistik'],l:['Sparkasse {t}','Stadtwerke {t}','Brauerei {t}','Autohaus {t}','Kreisbank {t}','{t}er Bau'],r:['Bäckerei Krause','Wurst & Co.','Kaffeehaus Weber','Reifen Schmidt'],st:'{x} Arena',stp:['Rhein','Adler','Hansa','Nord']},
+ AT:{n:['Donau Bank','Alpen Versicherung','Tirol Energie'],l:['Landbank {t}','Stadtwerke {t}','Brauerei {t}'],r:['Kaffee Mozart','Schnee Reisen'],st:'{x} Arena',stp:['Donau','Alpen']},
+ CH:{n:['Helvetia Kredit','Matterhorn Versicherung','Swisslink Telecom'],l:['Kantonalbank {t}','Uhren {t}','Käserei {t}'],r:['Schoggi AG','Bergbahn Reisen'],st:'{x} Arena',stp:['Helvetia','Matterhorn']},
+ ES:{n:['Banco Ibérico','Seguros Sol','Aerolíneas Brisa','Telco Ibérica','Energía Peninsular','Apuestas Olé'],l:['Caja {t}','Cervezas {t}','Construcciones {t}','Aceites {t}','Autobuses {t}','Turismo de {t}'],r:['Jamones del Sur','Café Andaluz','Naranjas Valencianas','Gasolineras Ruta'],st:'Estadio {x}',stp:['Ibérico','Sol','Brisa']},
+ IT:{n:['Banca Tricolore','Assicurazioni Leone','Energia Alpina','Telefonia Azzurra','Aerolinee Vespa'],l:['Banca Popolare di {t}','Pastificio {t}','Caseificio {t}','Edilizia {t}','Vini di {t}','Trasporti {t}'],r:['Caffè Roma','Gelato Bello','Olio Toscano','Pneumatici Veloce'],st:'Stadio {x}',stp:['Tricolore','Leone','Azzurra']},
+ FR:{n:['Banque Hexagone','Assurances Coq','Énergie Lumière','Télécom Bleu','Air Gauloise'],l:['Crédit de {t}','Brasserie de {t}','Transports {t}','Mutuelle de {t}','Boulangerie {t}','Vins de {t}'],r:['Fromagerie Doré','Café Parisien','Pneus Rapide'],st:'Stade {x}',stp:['Hexagone','Lumière','Bleu']},
+ NL:{n:['Oranje Bank','Polder Verzekeringen','Tulp Energie','Delta Telecom','Molen Luchtvaart'],l:['Bouwbedrijf {t}','Brouwerij {t}','Haven {t}','Boerenbank {t}','Fietsen {t}'],r:['Kaashandel Gouda','Stroopwafel & Co.','Bloemen Veiling'],st:'{x} Stadion',stp:['Oranje','Polder','Tulp']},
+ BE:{n:['Banque Belge','Brabant Verzekeringen','Ardennes Énergie'],l:['Brouwerij {t}','Chocolaterie {t}','Bouw {t}'],r:['Frites Royal','Wafel & Co.'],st:'{x} Stadion',stp:['Brabant','Ardennes']},
+ PT:{n:['Banco Lusitano','Seguros Atlântico','Energia Tejo','Telecom Navegante','Aérea Caravela'],l:['Construções {t}','Vinhos de {t}','Conservas {t}','Transportes {t}','Cortiça {t}'],r:['Pastelaria Nata','Café Galo','Sardinhas do Mar'],st:'Estádio {x}',stp:['Lusitano','Atlântico','Tejo']},
+ BR:{n:['Banco Verde-Amarelo','Seguros Cruzeiro','Energia Amazônia','Telecom Samba','Bet Canarinho'],l:['Construtora {t}','Cervejaria {t}','Transportes {t}','Supermercados {t}'],r:['Café Brasileiro','Açaí Tropical','Pneus Rápido'],st:'Arena {x}',stp:['Amazônia','Cruzeiro','Samba']},
+ AR:{n:['Banco Pampa','Seguros Gaucho','Energía Andina','Telecom Tango'],l:['Frigorífico {t}','Bodega {t}','Constructora {t}'],r:['Mate & Co.','Alfajores del Sur','Parrilla Don Juan'],st:'Estadio {x}',stp:['Pampa','Andina']},
+ US:{n:['Liberty Bank','Eagle Insurance','Stars Wireless','Frontier Airlines Co.','Pioneer Energy'],l:['{t} Health','{t} Motors','{t} Credit Union','{t} Brewing Co.','{t} Realty'],r:['Diner Express','Prairie Fuel','Big Burger Co.'],st:'{x} Field',stp:['Liberty','Eagle','Pioneer']},
+ MX:{n:['Banco Mexica','Seguros Águila','Cerveza Sol de México','Telnorte'],l:['Constructora {t}','Transportes {t}','Tequila {t}'],r:['Tacos Don Pepe','Café Maya'],st:'Estadio {x}',stp:['Águila','Azteca']},
+ GR:{n:['Aegean Trapeza','Olympos Asfalies','Hellas Energy'],l:['{t} Shipping','{t} Olive Oil','{t} Construction'],r:['Feta & Co.','Souvlaki Express'],st:'{x} Stadium',stp:['Olympos','Aegean']},
+ SA:{n:['Gulf National Bank','Desert Energy','Falcon Airways','Oasis Telecom'],l:['{t} Development','{t} Holding','{t} Real Estate'],r:['Dates & Co.','Arabica Coffee House'],st:'{x} Stadium',stp:['Falcon','Oasis']},
+ JP:{n:['Sakura Bank','Fuji Insurance','Shinkansen Travel','Kaze Telecom','Hikari Electric'],l:['{t} Railway','{t} Brewery','{t} Motors','{t} Electric'],r:['Ramen Ichiban','Matcha House'],st:'{x} Stadium',stp:['Sakura','Hikari']},
+ KR:{n:['Hangang Bank','Tiger Insurance','K-Telecom Plus','Seoul Motors Group'],l:['{t} Construction','{t} Logistics','{t} Electronics'],r:['Kimchi House','Bubble Tea Co.'],st:'{x} Stadium',stp:['Tiger','Hangang']},
+ _:{n:['Globo Bank','Orbit Telecom','Nova Energy','Skyline Airways','Atlas Insurance'],l:['{t} Bank','{t} Energy','{t} Construction','{t} Logistics','{t} Brewery'],r:['City Coffee','Express Fuel','Metro Market'],st:'{x} Stadium',stp:['Globo','Nova','Skyline']}};
+const spSet=()=>SPN[me().c]||SPN._,spTown=()=>me().tw||me().ad,spLoc=t=>t.replace('{t}',spTown());
+// büyük kulübe ulusal/uluslararası markalar, küçük kulübe yerel esnaf
+function spName(k){const S=spSet(),big=me().tr===0&&me().fan>20000,loc=()=>spLoc(pick(S.l));
+  if(k==='tekn')return pick(me().tr===0?['Puma','Adidas','Nike','Macron','Umbro','New Balance','Kappa','Hummel']:['Macron','Joma','Kappa','Hummel','Erreà','Umbro','Lotto']);
+  if(k==='resmi')return pick(S.r.concat([loc()]));
+  if(k==='stad')return S.st.replace('{x}',Math.random()<(big?.7:.35)?pick(S.stp):spLoc(pick(S.l)));
+  return Math.random()<(big?.8:me().tr>=2?.15:.5)?pick(S.n):loc()}
+const SPS={gogus:{ad:'Forma göğüs sponsoru',k:.10},kol:{ad:'Forma kol sponsoru',k:.025},stad:{ad:'Stadyum isim hakkı',k:.05},tekn:{ad:'Teknik sponsor (forma üreticisi)',k:.04},resmi:{ad:'Resmi partnerler',k:.03}};
 const spMul=()=>(G.bg==='medya'?1.2:1)*(1+.05*(stf('paz')-1))*(G.viz==='basari'?1.1:1)*[1.05,1,.92][G.zor==null?2:G.zor]*(1+(G.S.taraftar-55)/200)*(G.euro?1.15:1)*(me().tr===0?1:.85);
 const spYil=()=>r3(Object.values(G.sps||{}).reduce((a,x)=>a+x.yil,0));
-function spOffers(k){const D=SPS[k],b=G.R*D.k*spMul(),nm=()=>pick(D.f)+(k==='stad'?' Stadyumu':'');
+function spOffers(k){const D=SPS[k],b=G.R*D.k*spMul(),nm=()=>spName(k);
   return[{ad:nm(),yil:r3(b*1.08),yrs:1,bon:0,d:'1 yıllık, en yüksek bedel.'},{ad:nm(),yil:r3(b*.95),yrs:3,bon:0,d:'3 yıllık, sabit gelir.'},{ad:nm(),yil:r3(b*.7),yrs:2,bon:r3(b*.012),d:`2 yıllık, düşük sabit + her galibiyete ${money(r3(b*.012))}; şampiyonlukta 1 yıllık bedel kadar bonus.`}]}
 // ===== 3D STADYUM
 function stad3d(o){
@@ -2157,7 +2229,7 @@ function open(o){
 }
 function apply(fx){for(const[f,v]of Object.entries(fx)){if(f==='guc'){G.moral=clamp(G.moral+v*2);continue}if(f==='kasa'){G.S.kasa=r1(G.S.kasa+v);continue}if(f==='borc'){G.S.borc=Math.max(0,r1(G.S.borc+v));continue}G.S[f]=clamp(G.S[f]+v)}}
 document.querySelectorAll('.hot').forEach(h=>{h.addEventListener('click',()=>open(h.dataset.obj));h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(h.dataset.obj)}})});
-document.querySelectorAll('.tab[data-v]').forEach(t=>t.onclick=()=>{try{drawCabinet();drawWindow()}catch(e){}document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));document.body.dataset.v=t.dataset.v;sfx('tik');document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+t.dataset.v));scrollTo(0,0)});
+document.querySelectorAll('.tab[data-v]').forEach(t=>t.onclick=()=>{try{drawCabinet();drawWindow()}catch(e){}document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));document.body.dataset.v=t.dataset.v;sfx('tik');document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+t.dataset.v));vAnim($('#v-'+t.dataset.v));scrollTo({top:0,behavior:'smooth'})});
 
 // ================= maç =================
 // Dakika dakika işleyen maç motoru: canlı maçta başkanın talimatları kalan dakikaları etkiler
@@ -2437,13 +2509,16 @@ function seasonEnd(){
   const topS=[...G.squad].sort((a,b)=>(b.gol||0)-(a.gol||0))[0],bestR=[...G.squad].filter(p=>(p.mac||0)>=8).sort((a,b)=>b.puan/b.mac-a.puan/a.mac)[0];G.lastAwards={gol:topS&&topS.gol?`${topS.ad} (${topS.gol} gol)`:'',oyuncu:bestR?`${bestR.ad} (${(bestR.puan/bestR.mac).toFixed(2)})`:''};G.lastAwardsP={gol:topS&&topS.gol?{id:topS.id,n:topS.gol,p:{...topS}}:null,oy:bestR?{id:bestR.id,r:(bestR.puan/bestR.mac).toFixed(2),p:{...bestR}}:null};
   const youngUsed=G.squad.filter(p=>p.yas<=21&&(p.mac||0)>=10).length;
   legendUpd();
-  G.squad.forEach(p=>{const kb={Profesyonel:1,Hırslı:1,Tembel:-1}[p.kar]||0;if(p.yas<=27)p.ovr=Math.min(p.pot,p.ovr+kb);p.mac=0;p.gol=0;p.asist=0;p.puan=0;p.kon=100;p.mutsuz=0;p.yas++;p.soz--;const tr=G.fac.ant;
-    if(p.yas<=23)p.ovr=Math.min(p.pot,p.ovr+rint(1,3)+Math.floor(tr/2));else if(p.yas<=28)p.ovr=Math.min(p.pot+1,p.ovr+rint(0,1+Math.floor(tr/3)));else if(p.yas<=31)p.ovr+=rint(-1,1);else p.ovr-=rint(1,3)+(p.yas>33?1:0);
+  G.squad.forEach(p=>{const pm=p.mac||0,kb={Profesyonel:1,Hırslı:1,Tembel:-1}[p.kar]||0;if(p.yas<=24&&Math.random()<.5)p.ovr=Math.min(p.pot,p.ovr+kb);p.mac=0;p.gol=0;p.asist=0;p.puan=0;p.kon=100;p.mutsuz=0;p.yas++;p.soz--;const tr=G.fac.ant;
+    if(p.yas<=21)p.ovr=Math.min(p.pot,p.ovr+(Math.random()<.18?0:rint(1,3)+(tr>=4?1:0)+(pm>=15?1:0)));else if(p.yas<=23)p.ovr=Math.min(p.pot,p.ovr+(Math.random()<.25?0:rint(0,2)+(tr>=3?1:0)));else if(p.yas<=28)p.ovr=Math.min(p.pot+1,p.ovr+rint(0,1+Math.floor(tr/3)));else if(p.yas<=31)p.ovr+=rint(-1,1);else p.ovr-=rint(1,3)+(p.yas>33?1:0);
     p.ovr=Math.max(30,p.ovr);if(p.yas<=21&&p.ovr>=me().ovr-2)grown.push(p.ad)});
   G.squad=G.squad.filter(p=>{if(p.yas>=37||(p.yas>=35&&Math.random()<.5)){gone.push(p.ad+' (emekli)');if(p.ovr>=68&&(!G.jub||p.ovr>G.jub.o))G.jub={ad:p.ad,o:p.ovr};return false}return true});
   const avgO=G.squad.reduce((a,p)=>a+p.ovr,0)/G.squad.length;G.expiring=G.squad.filter(p=>p.soz<=0);G.expiring.forEach(p=>{p.keep=p.ovr>=avgO-3&&p.yas<=32?1:0;p.yeniU=r3(Math.max(p.ucret*1.08,wageFor(p.ovr,p.yas)))});
   const nY=5+G.fac.alt,poss=shuffle(['KL','DF','DF','DF','OS','OS','OS','FV','FV','DF','OS','FV']);G.ypool=[];G.ymax=2+Math.floor(G.fac.alt/2);
-  for(let i=0;i<nY;i++){const p=newP(poss[i%poss.length],me().ovr-15+G.fac.alt*2+rint(-4,4)+(G.viz==='genc'?2:0),rint(16,18),me().c,me().ovr-12+G.fac.alt*2+stf('scout')+rint(0,14)+(G.viz==='genc'?3:0)+2*Math.min(G.ayB||0,2));p.ucret=r3(p.ucret*.4);p.soz=3;p.yeni=1;G.ypool.push(p)}
+  for(let i=0;i<nY;i++){const A=G.fac.alt,lvl=me().ovr,roll=Math.random(),gem=roll<.005+A*.005+(G.viz==='genc'?.006:0),good=!gem&&roll<.12+A*.02;
+    const ov=lvl-21+A*1.2+rint(-5,3)+(G.viz==='genc'?1:0)+(gem?4:0);
+    const pt=gem?lvl+rint(3,9)+Math.floor(A/2):good?lvl-8+A+rint(0,5)+stf('scout')+Math.min(G.ayB||0,2):lvl-14+A+rint(-4,5)+Math.floor(stf('scout')/2);
+    const p=newP(poss[i%poss.length],ov,rint(16,18),me().c,Math.max(ov+2,Math.min(pt,92)));p.ucret=r3(p.ucret*.4);p.soz=3;p.yeni=1;if(gem)p.cev=1;G.ypool.push(p)}
   G.coach.soz=Math.max(0,G.coach.soz-1);let coachTxt='';if(G.coach.soz===0&&!G.coach.gecici){coachTxt=`${G.coach.ad}'ın sözleşmesi bitti ve kulüpten ayrıldı.`;G.coach={...G.coach,ad:'Yardımcı antrenör',r:G.coach.r-12,ucret:r3(G.coach.ucret*.3),gecici:1}}
   for(const k in (G.sps||{})){const x=G.sps[k];if(champ&&x.bon)addPrize(x.yil,`${x.ad} şampiyonluk bonusu`);x.yrs--;if(x.yrs<=0){delete G.sps[k];if(k==='stad')G.stadAd=null}}
   me().fan=Math.round(me().fan*(champ||up?1.08:down?.93:1.01));
@@ -2502,7 +2577,7 @@ function seasonEnd(){
 }
 
 function expHTML(){return G.expiring.map(p=>`<button class="prow ${p.keep?'sel':''}" data-e="${p.id}">${avatar(p)}<span><b>${esc(p.ad)}</b><small>${p.yas} yaş · şimdi ${money(p.ucret)} → istenen ${money(p.yeniU)}/hf</small></span><span class="ov">${p.ovr}<small>${p.keep?'Tut':'Bırak'}</small></span></button>`).join('')}
-function ypoolHTML(){const n=G.ypool.filter(x=>x.sel).length;return `<p class="mute">Seçilen: ${n}/${G.ymax}</p>`+G.ypool.sort((a,b)=>b.pot-a.pot).map(p=>`<button class="prow ${p.sel?'sel':''}" data-y="${p.id}">${avatar(p)}<span><b>${esc(p.ad)}</b><small>${p.yas} yaş · potansiyel ${p.pot>=me().ovr+6?'yıldız adayı':p.pot>=me().ovr-2?'A takım oyuncusu':'yedek'} · ${money(p.ucret)}/hf</small></span><span class="ov">${p.ovr}<small>${p.sel?'Seçildi':'Seç'}</small></span></button>`).join('')}
+function ypoolHTML(){const n=G.ypool.filter(x=>x.sel).length;return `<p class="mute">Seçilen: ${n}/${G.ymax}</p>`+G.ypool.sort((a,b)=>b.pot-a.pot).map(p=>`<button class="prow ${p.sel?'sel':''}" data-y="${p.id}">${avatar(p)}<span><b>${esc(p.ad)}</b><small>${p.cev?'<em style="color:#f2c14e">★ Cevher</em> · ':''}${p.yas} yaş · potansiyel ${p.pot>=me().ovr+6?'yıldız adayı':p.pot>=me().ovr-2?'A takım oyuncusu':'yedek'} · ${money(p.ucret)}/hf</small></span><span class="ov">${p.ovr}<small>${p.sel?'Seçildi':'Seç'}</small></span></button>`).join('')}
 // ================= satış ve son =================
 function sellClub(){const gain=r1((G.offer||value(me()))*(G.bors&&G.bors.on?G.bors.own:1));G.servet=r1(G.servet+gain);ending('sold',gain)}
 function ending(kind,gain){
