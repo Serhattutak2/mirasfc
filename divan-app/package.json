@@ -9,5 +9,5 @@
     "@capacitor/ios": "8.5.3",
     "@capgo/native-purchases": "8.9.6"
   },
-  "surum": "1.4"
+  "surum":"1.5"
 }
