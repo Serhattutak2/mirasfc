@@ -1,0 +1,526 @@
+4550	Nächster Gegner
+4551	dein Plan passt gegen diesen Gegner ({0} richtige Entscheidungen)
+4552	dein Plan könnte dem Gegner in die Karten spielen
+4553	neutrales Duell
+4554	. Details: Matchplan.
+4555	{0} angewendet
+4556	Tempo: {0}
+4557	Breite: {0}
+4558	HALBZEIT
+4559	ENDE
+4560	HZ
+4561	Gleich ist Anstoß.
+4562	❚❚ Pause
+4563	▶ Weiter
+4564	▶ 2. Halbzeit
+4565	⏭ Ergebnis
+4566	Halbzeit · {0}
+4567	🚑 Verletzung! Das Spiel ist unterbrochen: bring einen Ersatz.
+4568	(nächste 15 Min.)
+4569	▶ Spiel fortsetzen
+4570	Das medizinische Team hat eingegriffen: Wechsel automatisch vorgenommen
+4571	Ersetze zuerst den verletzten Spieler
+4572	Solange du im Gefängnis bist, verhandelt kein Verein über einen Vertrag
+4573	Vereine machen keine Angebote, bis deine Sperre endet ({0} Wochen)
+4574	Vereine machen keine Angebote, bis du genesen bist ({0} Wochen)
+4575	{0} hat deinen Vertrag wegen deiner langen Verletzung aufgelöst. Du setzt deine Reha allein fort.
+4576	{0} hat sich vom verletzten {1} getrennt.
+4577	Spiele
+4578	Siege
+4579	Titel
+4580	Vereine
+4581	Weil du entlassen wurdest, machen dir nur Vereine auf dem Niveau deines alten Vereins (Stärke {0}–{1}) Angebote. Erfolg in einem neuen Job öffnet die Türen wieder.
+4582	Zu Großklubs steigst du Schritt für Schritt auf: der Erfolg im letzten Job entscheidet, wie groß dein nächster Verein sein kann.
+4583	Deine Karriere reicht für diesen Verein noch nicht
+4584	🐢 Langsam
+4585	▶ Normal
+4586	⏩ Schnell
+4587	Tippen: Spielerkarte · gelbe Zahl Stärke · farbiger Punkt Moral · untere Linie Energie · orangefarbener Rand falsche Position
+4588	🏹 ZIEHEN = PASS/SCHUSS: die Pfeilspitze ist das Ziel des Balls (kurz = weich, lang = hart). Spiele einem Mitspieler in den Lauf; zum Tor ziehen = Schuss. Tippe unter den Ball, um ihn hochzuheben. 👟 TIPPE dorthin, wohin du dribbeln willst.
+4589	🏹 ZIEHEN = PASS/SCHUSS: die Pfeilspitze ist das Ziel des Balls (kurz = weich, lang = hart). Spiele einem Mitspieler in den Lauf; zum Tor ziehen = Schuss. Tippe unter den Ball, um ihn hochzuheben. 👟 TIPPE dorthin, wohin du dribbeln willst. 🏃 Berühre einen Mitspieler und ziehe, um ihm einen Laufweg zu zeigen ({0}).
+4590	🏹 ziehen = Pass/Schuss
+4591	👟 tippen = Dribbling
+4592	📺 4 Wochen simulieren
+4593	📺 Saison simulieren
+4594	💡 Was ist eine Leihe?
+4595	Bei deinem Verein bekommst du gerade keine Spielzeit.
+4596	für eine Saison bei einem anderen Verein bedeutet regelmäßige Spiele, Erfahrung und Form, während dein Stammverein weiter dein Gehalt zahlt. Am Saisonende kommst du stärker zurück.
+4597	Willst du das nicht, tippe auf „Ich bleibe bei meinem Verein“ und kämpfe weiter um deinen Platz.
+4598	Der Verein schlägt vor, dich für eine Saison zu verleihen, damit du spielst.
+4599	⚡ Szene des Tages
+4600	Elfmeter in letzter Minute
+4601	1:1 in der 94. Minute. Du bist am Ball.
+4602	Freistoß an der Strafraumgrenze
+4603	89. Minute, wir liegen 0:1 hinten. Die Mauer steht, das ganze Stadion ist auf den Beinen.
+4604	Allein vor dem Torwart
+4605	93. Minute, 2:2. Du bist hinter die Abwehr gestartet; nur noch der Torwart.
+4606	Letzte Ecke
+4607	90. Minute, 0:0. Die Flanke kommt, köpf ihn rein.
+4608	Letzter Angriff
+4609	88. Minute, wir liegen 1:2 hinten. Mit diesem Angriff muss ein Tor her.
+4610	Konter in letzter Sekunde
+4611	91. Minute, 1:1. Wir haben den Ball erobert und vorn ist Platz!
+4612	Den Sieg verteidigen
+4613	92. Minute, 1:0 vorn. Sie kommen ein letztes Mal: fang ihn ab.
+4614	Szene spielen
+4615	Morgen kommt eine neue Szene.
+4616	❌ Du hast die heutige Szene vergeben.
+4617	Du hast die heutige Szene gespielt; morgen kommt eine neue
+4618	Erledige zuerst die Aufgaben dieser Woche
+4619	Die Szene konnte nicht geöffnet werden
+4620	Kein Gegner gefunden
+4621	Szene des Tages
+4622	🔥 {0} Tage
+4623	✅ Du hast die heutige Szene gemeistert und +{0} 🪙 verdient.
+4624	Ein Versuch pro Tag · Erfolg bringt +{0} 🪙 · 7 Tage in Folge bringen +{1} 🪙
+4625	⚡ Geschafft! +{0} 🪙 · Serie von {1} Tagen
+4626	Diesmal nicht · Serie von {0} Tagen
+4627	Diesmal nicht · Serienbelohnung +{0} 🪙 · Serie von {1} Tagen
+4628	⚡ Szene des Tages: {0}
+4629	🎬 Dein Leben als Film
+4630	DEIN LEBEN ALS FILM
+4631	KAPITEL 1
+4632	KAPITEL 2
+4633	KAPITEL 3
+4634	KAPITEL 4
+4635	KAPITEL 5
+4636	ENDE
+4637	Ein Fußballleben beginnt.
+4638	Der Tag, an dem der Traum unterschrieben wurde.
+4639	Der Höhepunkt
+4640	Der Trophäenschrank blieb leer, aber jedes Spiel war eine Geschichte.
+4641	Abseits des Platzes
+4642	Ehepartner
+4643	Partner
+4644	Kinder
+4645	Kinder
+4646	Titel
+4647	Ging seinen eigenen Weg.
+4648	MIRAS FC · App Store
+4649	🎬 Film ansehen
+4650	🎬 Film
+4651	📤 Film teilen
+4652	Mein Leben als Film
+4653	Dieses Gerät konnte den Film nicht zeichnen
+4654	Teilen hat sich nicht geöffnet; halte ein Bild gedrückt, um es zu speichern
+4655	Tippe auf das Bild, um weiterzugehen. Klappt Teilen nicht, halte ein Bild gedrückt, um es zu speichern.
+4656	Erzähle dieses Leben in 6 Bildern: Geburt, erster Vertrag, Höhepunkt, Titel, Familie und Erbe. Teile es in deiner Story.
+4657	Tore
+4658	Vorlagen
+4659	🎭 Szenario-Modus
+4660	Spring mitten in ein Leben und erreiche das Ziel. Je schneller du es schaffst, desto mehr Sterne bekommst du.
+4661	{0} Jahre · {1} Saisons
+4662	Akademie-Wunderkind
+4663	Kreuzbandriss
+4664	Der letzte Tanz
+4665	Heimkehr
+4666	Mit 17 hast du beim größten Verein des Landes unterschrieben, aber der Trainer gibt dir keine Chance.
+4667	Bestreite vor deinem 21. Geburtstag 5 A-Länderspiele.
+4668	Du warst der Star eines Großklubs, als du dir das Kreuzband gerissen hast. Die Ärzte sagen 30 Wochen Pause.
+4669	Bestreite nächste Saison mindestens 20 Spiele und erobere deinen Platz zurück.
+4670	Du bist 33, spielst in der zweiten Liga, und schlechte Investitionen haben dir 1,2 Mio. € Schulden eingebrockt.
+4671	Erziele 15 Tore und tilge deine Schulden innerhalb von zwei Saisons.
+4672	Du bist in Europa ein Star geworden. Dein Kindheitsverein steht am Tabellenende und braucht dich.
+4673	Kehre zu deinem Kindheitsverein zurück und beende innerhalb von 3 Saisons unter den Top 6.
+4674	🎯 Ziel
+4675	⭐⭐⭐ in der ersten Saison · ⭐⭐ in der zweiten · ⭐ danach
+4676	⭐⭐⭐ in der zweiten Saison · ⭐⭐ in der dritten
+4677	· Deine Bestleistung: {0}
+4678	Für ein Szenario brauchst du einen leeren Speicherplatz. Lösche einen Spielstand im Hauptmenü oder schalte einen Platz im Shop frei.
+4679	Szenario starten
+4680	A-Länderspiele: {0} / 5 · noch {1} Jahre
+4681	Verletzung: noch {0} Wochen
+4682	Diese Saison: {0} / 20 Spiele
+4683	Tore: {0} / 15 · Vermögen: {1} · noch {2} Saisons
+4684	Du bist bei deinem Kindheitsverein · noch {0} Saisons
+4685	Du bist noch nicht bei deinem Kindheitsverein · noch {0} Saisons
+4686	✅ Geschafft! {0}
+4687	❌ Du hast das Ziel nicht rechtzeitig erreicht. Das Leben geht weiter.
+4688	Szenario {0} · {1}
+4689	Ausblenden
+4690	🎭 SZENARIO GESCHAFFT: {0} {1}
+4691	🎭 Die Szenariozeit ist abgelaufen: {0}. Das Leben geht weiter.
+4692	🎭 Szenario gestartet: {0}. Ziel: {1}
+4693	Szenario-Belohnung
+4694	Dein Kreuzband ist gerissen. Ein langer Weg zurück liegt vor dir.
+4695	Schlechte Investitionen haben dir 1,2 Mio. € Schulden eingebrockt.
+4696	Dein Kindheitsverein will dich zurück. Die Fans werden am Flughafen warten.
+4697	Unverändert
+4698	👆 TIPPE auf einen freien Raum zum Dribbeln (ziehen = nur Pass/Schuss).
+4699	nationale Pokale
+4700	Meistertitel
+4701	Meisterpokal
+4702	🏹 Pfeil ziehen: Pass oder Schuss (gelber Pfeil = sauberer Schuss, rot = zu hart) · 👟 Tippen: Dribbling
+4703	🏹 Pfeil ziehen: Pass oder Schuss (gelber Pfeil = sauberer Schuss, rot = zu hart) · 👟 Tippen: Dribbling · 🏃 Mitspieler ziehen: Laufweg ({0})
+4704	🏹 ZIEHEN = PASS/SCHUSS: die Pfeilspitze ist das Ziel des Balls. Ein gelber Schusspfeil bedeutet sauberer Schuss, rot zu hart. Steht ein Gegner im Weg, wird ein langer Pass automatisch hoch gespielt. 👟 TIPPE dorthin, wohin du dribbeln willst.
+4705	🏹 ZIEHEN = PASS/SCHUSS: die Pfeilspitze ist das Ziel des Balls. Ein gelber Schusspfeil bedeutet sauberer Schuss, rot zu hart. Steht ein Gegner im Weg, wird ein langer Pass automatisch hoch gespielt. 👟 TIPPE dorthin, wohin du dribbeln willst. 🏃 Berühre einen Mitspieler und ziehe, um ihm einen Laufweg zu zeigen ({0}).
+4706	🎯 Elfmeter: ziehen, die Pfeilspitze auf eine Torecke richten, loslassen.
+4707	🎯 Freistoß: Richtung Tor ziehen und loslassen. Der Ball dreht sich über die Mauer.
+4708	🏹 Ziehen & loslassen: Pass zu einem Mitspieler oder Schuss aufs Tor · 👆 Tippen: Dribbling
+4709	😅 SCHWACHER SCHUSS
+4710	🏹 Finger auf den Platz, ZIEHEN und LOSLASSEN: die Pfeilspitze ist das Ziel des Balls.
+4711	👟 Pfeil endet bei einem Mitspieler = Pass · ⚽ reicht bis ins Tor = Schuss.
+4712	📏 Kurz ziehen = weich · lang ziehen = hart (roter Pfeil = zu hart).
+4713	👆 TIPPE auf freien Raum zum Dribbeln.
+4714	HOHE CHANCE
+4715	MITTLERE CHANCE
+4716	GERINGE CHANCE
+4717	NICHT AUFS TOR
+4718	⚽ TRIFF DEN BALL!
+4719	👟 TRIFF DEN BALL!
+4720	Mitte = Kraft · Unten = Höhe · Seite = Effet
+4721	🎯 Elfmeter: berühre den Ball, ziehe ZURÜCK (der Pfeil zeigt aufs Tor), lass los. Dann triff den Ball.
+4722	🎯 Freistoß: berühre den Ball, ziehe ZURÜCK, lass los. Dann triff ihn: unten = Höhe, Seite = Effet.
+4723	🏹 Berühren und ZURÜCKZIEHEN, loslassen: Pass oder Schuss · 👆 Kurz tippen: Dribbling
+4724	🏹 Berühre den Ball und ziehe den Finger ZURÜCK (wie eine Schleuder): der Pfeil zeigt, wohin der Ball geht.
+4725	📏 Kurz ziehen = weich · lang ziehen = hart. Pfeil endet bei einem Mitspieler = Pass, im Tor = Schuss.
+4726	⚽ Beim Loslassen erscheint der Ball groß: TRIFF IHN. Mitte = Kraft, unten = Höhe, Seite = Effet.
+4727	👆 Kurz TIPPEN zum Dribbeln.
+4728	Nach Teamstärke
+4729	Leicht
+4730	Schwer
+4731	Feste Schwierigkeit: die Stärke des Gegners spielt keine Rolle
+4732	Je stärker der Gegner, desto schwerer das Spiel
+4733	Der Ball liegt still. Nimm dir Zeit und triff ihn gut.
+4734	Der Ball rollt, triff ihn, bevor er weg ist!
+4735	Der Ball springt, triff ihn im richtigen Moment!
+4736	🔋 Du bist müde: der Ball ist schnell
+4737	💪 Du bist in Form
+4738	😟 Wenig Selbstvertrauen
+4739	🌧️ Nasser Platz: der Ball rutscht
+4740	❄️ Verschneiter Platz
+4741	⚡ DROPKICK!
+4742	Der Ball springt! Triff ihn beim Aufkommen für einen Dropkick: mehr Kraft.
+4743	Schussbericht
+4744	Schüsse
+4745	Durchschnittliche Präzision
+4746	Sweet Spot
+4747	Dropkicks
+4748	Verfehlt/zu spät
+4749	So spielst du: das Spiel pausiert bei jeder Chance. Berühre den Ball und ziehe den Finger ZURÜCK (wie eine Schleuder): endet er bei einem Mitspieler = Pass, im Tor = Schuss. Beim Loslassen erscheint der Ball groß: TRIFF IHN. Mitte = Kraft, unten = Höhe, Seite = Effet. Triff einen springenden Ball beim Aufkommen für einen Dropkick. Kurz tippen zum Dribbeln. In der Abwehr ziehst du deinen Spieler in den Passweg.
+4750	🎯 PERFEKTES TIMING!
+4751	Der Ball rollt! Triff ihn, wenn er die Mitte erreicht, für perfektes Timing: genauer.
+4752	Einfluss auf deine Note
+4753	6 · Passen und schießen: zurückziehen
+4754	Wenn du den Ball hast, pausiert das Spiel.
+4755	Berühre den Ball und ziehe den Finger ZURÜCK, genau wie eine Schleuder.
+4756	Der Pfeil spannt sich in die andere Richtung, dorthin, wo der Ball hingeht.
+4757	Kurz ziehen ist weich, lang ziehen hart. Ein roter Pfeil ist zu hart.
+4758	Endet er bei einem Mitspieler = PASS, im Tor = SCHUSS.
+4759	Kurz tippen dribbelt den Ball.
+4760	7 · Triff den Ball
+4761	Beim Loslassen erscheint der Ball groß.
+4762	Tippe in die MITTE für einen kraftvollen, genauen Schuss.
+4763	Tippe UNTEN, um den Ball zu heben.
+4764	Tippe an die SEITE für Effet.
+4765	Verfehlst du ihn oder tippst zu spät, wird der Schuss schwach.
+4766	8 · Drei Arten von Bällen
+4767	RUHENDER BALL (Freistoß, Elfmeter): nimm dir Zeit und triff ihn gut.
+4768	ROLLENDER BALL: wird beim Vorbeirollen langsamer. Triff ihn in der Mitte für 🎯 perfektes Timing.
+4769	SPRINGENDER BALL: er springt herunter. Triff ihn beim Aufkommen für einen ⚡ Dropkick: mehr Kraft.
+4770	9 · Was beeinflusst deinen Schuss?
+4771	Mit hohem Schuss- und Passwert wirkt der Ball größer und bewegt sich langsamer.
+4772	Bist du müde, wird der Ball schneller und kleiner.
+4773	In Form wird der Ball größer; mit wenig Selbstvertrauen schrumpft er.
+4774	Regen lässt den Ball rutschen; Wind treibt hohe Schüsse ab.
+4775	Nach dem Spiel bekommst du einen Schussbericht, der deine Note beeinflusst.
+4776	Zum Weitermachen tippen
+4777	Weiter ▸
+4778	👆 Berühre den Ball und ziehe den Finger ZURÜCK
+4779	Wie eine Schleuder: der Pfeil spannt sich in die andere Richtung
+4780	🏹 Ziele auf einen Mitspieler oder das Tor, LOSLASSEN
+4781	Kurz ziehen = weich · lang ziehen = hart
+4782	⚽ Tippe in die MITTE des Balls!
+4783	Mitte = Kraft und Präzision
+4784	👍 Super! Unten = Höhe, Seite = Effet
+4785	👆 Kurz tippen dribbelt den Ball
+4786	Tippe einmal dorthin, wohin du willst
+4787	Die Spielanleitung startet bei der nächsten Chance neu
+4788	Spielanleitung
+4789	Die Steuerung im Spiel noch einmal Schritt für Schritt zeigen
+4790	Noch einmal zeigen
+4791	Speicherplatz: hier beginnt ein neues Fußballleben. Tippe auf „Neues Leben“; auch ein gespeichertes Leben setzt du hier fort.
+4792	Vollversion: deine ersten 2 Profisaisons sind gratis. Gefällt es dir, kaufst du einmal; keine Werbung, kein Abo.
+4793	Vermächtnismünzen: gibt es für Tagesbelohnungen, Erfolge und Saisonbelohnungen. Du gibst sie aus, um Entscheidungen rückgängig zu machen, für Energie, Behandlung und mehr.
+4794	Szenario-Modus: steig mit fertigen Geschichten ein (verletzter Star, letzter Tanz …).
+4795	Ruhmeshalle: hier werden deine abgeschlossenen Leben und Legenden aufbewahrt.
+4796	Einstellungen: Ton, Spieltempo, Spielschwierigkeit, Sprache und Käufe wiederherstellen.
+4797	Identität: gib deinen Namen ein, wähle Land und Stadt. Deine Herkunft kann dir eine zweite Nationalmannschaft eröffnen.
+4798	Fußballer: deine Position, dein Spielstil, Körperbau und starker Fuß. Dein Stil bestimmt, welche Eigenschaften schneller wachsen.
+4799	Leben: die Lage deiner Familie und dein Traum. Eine arme Familie startet schwer, hat aber eine starke Geschichte; eine wohlhabende startet leicht.
+4800	Wenn du bereit bist, beginne hier dein Leben.
+4801	Deine Geschichte: deine Kindheit wird Jahr für Jahr geschrieben. Mit „Das Jahr leben“ geht es weiter; mit 5, 9, 12 und 15 kommen große Entscheidungen.
+4802	Entscheidungsmoment: unter jeder Option steht, was sie bringt und was sie kostet. Deine Wahl prägt Charakter und Talent.
+4803	Obere Leiste: dein Alter, dein Geld und deine Münzen. Mit ☰ geht es zum Hauptmenü; das Spiel speichert bei jedem Schritt.
+4804	Untere Leiste: Start (deine Geschichte), Leben (Familie und Freunde), Vermächtnis (was du hinterlässt).
+4805	Ein Moment aus deinem Leben: deine Entscheidungen beeinflussen Karriere und Beziehungen. Lies die Auswirkungen unter jeder Option.
+4806	Diese Woche: deine Spiele und Energie. „Woche starten“ spielt die Woche; im Spiel steuerst du den Ball in den Schlüsselszenen.
+4807	Vorspulen: spielt 4 Wochen oder die ganze Saison automatisch (Vollversion).
+4808	Szene des Tages: jeden Tag eine neue Szene, für alle gratis. Bei Erfolg gibt es Münzen.
+4809	Form, Fitness und Moral: sie entscheiden, ob dich der Trainer in die Startelf stellt.
+4810	Obere Leiste: Alter, Verein, Gesamtwert, Energie und Geld. Tippe auf Energie, um den Ausgabenbildschirm zu öffnen.
+4811	Untere Leiste: Training, Spielplan, Karriere, Leben, Geld und Vermächtnis. Wenn du einen Tab zum ersten Mal öffnest, erkläre ich ihn Schritt für Schritt.
+4812	Deine Energie diese Woche: du gibst sie für die Aktivitäten unten aus. Ungenutzte Energie wird zu Erholung.
+4813	Training: verbessert deine Eigenschaften, senkt aber deine Fitness.
+4814	Erholung: Ruhe und Pflege. Senkt das Verletzungsrisiko und steigert die Fitness.
+4815	Leben: Zeit mit Familie, Partnerin und Freunden. Stärkt dein Glück und deine Beziehungen.
+4816	Geschäft: Einnahmen und Chancen außerhalb des Fußballs.
+4817	Medien: dein Ruhm und die Liebe der Fans. Vorsicht, ein falsches Wort kann zur Krise werden.
+4818	Spezialfähigkeiten: besondere Moves, die sich ab bestimmten Stufen freischalten.
+4819	Eigenschaften: Schuss, Pass, Tempo, Technik, Physis … Zusammen ergeben sie deinen Gesamtwert.
+4820	Saisonkalender: Liga-, Pokal-, Europa- und Länderspiele. Mit den Knöpfen oben siehst du Tabelle und Pokal.
+4821	Dein Verein: Vertrag, Rolle und Gehalt. Deine Rolle (Stammspieler, Rotation, Bank) bestimmt, wie viel du spielst.
+4822	Berater: steht dir bei Transfers und Vertragsgesprächen zur Seite, gegen Provision.
+4823	Karriere: deine Titel, Auszeichnungen und Statistiken Saison für Saison.
+4824	Nationalmannschaft: bleib in Form und du wirst berufen; hier sind die großen Turniere.
+4825	Lebenslanger Rivale: ein Star deiner Generation, der deine ganze Karriere lang mit dir konkurriert.
+4826	Deine Familie: deine Bindung zu Eltern und Geschwistern. Zeit mit ihnen macht dich glücklicher.
+4827	Partnerin und Kinder: heiratest du und hast Kinder, geht dein Erbe auf sie über.
+4828	Deine Freunde: sie stehen dir an schweren Tagen bei.
+4829	Nettovermögen: all dein Geld, deine Investitionen und Immobilien.
+4830	Dieses Jahr: deine Einnahmen und Ausgaben.
+4831	Ausgaben: Haus, Auto und Lebensstil. Hohe Ausgaben lassen das Vermögen schmelzen.
+4832	Vermächtnispunkte: die Spur, die Karriere und Leben hinterlassen.
+4833	Erbe weitergeben: nach dem Karriereende kannst du mit deinem Kind weiterspielen.
+4834	Vermächtnisbuch: hier stehen die Wendepunkte deines Lebens.
+4835	Der Verein gehört dir: Entscheidungen zu Budget, Kader und Anlagen triffst du hier.
+4836	Trainerjob: stelle den Kader zusammen, wähle die Taktik, coache die Spiele von der Seitenlinie.
+4837	Angebote: Vereine wollen dich. Achte auf Rolle (Stammspieler, Rotation, Bank), Gehalt und Laufzeit.
+4838	Auf jeder Karte nimmt „Unterschreiben“ das Angebot sofort an; „Verhandeln“ bringt dich an den Tisch.
+4839	Gefällt dir keines, kannst du ablehnen; später können neue Angebote kommen.
+4840	Stimmung am Tisch: ruhig → Bruchpunkt. Geht die Geduld aus, steigt der Verein aus.
+4841	Forderungen: Gehalt, Laufzeit und Klauseln mit − / + anpassen.
+4842	Gib dein Angebot ab und lies die Worte des Sportdirektors. Bei Einigung erscheint „Unterschreiben“.
+4843	Wähle deine Rückennummer. Dunkle Nummern sind vergeben; du kannst den Besitzer darum bitten.
+4844	Saisonende: Platzierung, Tore, Notenschnitt und Saisonbelohnung.
+4845	„Weiter“ bringt dich in die Sommerpause und die neue Saison.
+4846	Shop-Tabs: Münzen, Pass, Ausgeben, Aussehen, Pakete und Erfolge.
+4847	Vollversion: ein einmaliger Kauf. Keine Münzpakete, kein Abo.
+4848	Münzen bekommst du durch Tagesbelohnungen, Erfolge und Saisonbelohnungen
+4849	Wiederherstellen funktioniert nur in der App aus dem App Store
+4850	Deine Käufe werden geprüft …
+4851	Die Vollversion ist bereits freigeschaltet ✔
+4852	Wiederherstellen gerade nicht möglich, versuch es gleich noch einmal
+4853	Auf diesem Apple-Konto wurde kein Kauf der Vollversion gefunden
+4854	Kindheit übersprungen: du bist jetzt 16
+4855	Die Anleitung kannst du in den Einstellungen wieder einschalten
+4856	Anleitung an: ich erkläre jeden Bildschirm wieder Schritt für Schritt
+4857	In dieser Web-Testversion gibt es keine echte Zahlung. Vollversion zum Testen freischalten? (Kostenlos.)
+4858	3 Speicherplätze
+4859	300 Münzen als Willkommensgeschenk
+4860	Einmalig
+4861	4 Wochen oder eine ganze Saison mit einem Tipp
+4862	Spiele 4 Wochen oder die ganze Saison mit einem Tipp.
+4863	Goldpass jeden Monat inklusive
+4864	Drei getrennte Leben gleichzeitig
+4865	Dazu Extraenergie, schnellere Behandlung, doppelte Belohnungen
+4866	Öffnen
+4867	Diese Funktion gibt es in der Vollversion
+4868	Die Kindheit ist deine Familie, dein erster Ball, Straßenkicks und Probetrainings. Du kannst diese Jahre selbst erleben, oder wir springen direkt zu 16 und deinen ersten Profiangeboten.
+4869	Die Testversion hat 1 Speicherplatz. Mit der Vollversion kannst du 3 getrennte Leben führen.
+4870	Zusätzliche Speicherplätze gibt es in der Vollversion
+4871	Wiederherstellen
+4872	Jeden Bildschirm noch einmal Schritt für Schritt erklären
+4873	1 Szenenwiederholung pro Spiel
+4874	Du entscheidest jedes Jahr und jeden Wendepunkt selbst
+4875	Schnelle Simulation
+4876	Schnelle Simulation gibt es in der Vollversion
+4877	Keine Münzpakete, kein Abo. Einmal kaufen und alles freischalten.
+4878	Die Entscheidungen werden für dich getroffen; du startest mit deinen ersten Vertragsangeboten
+4879	Die Goldbelohnungen des Karrierepasses
+4880	Damit deine Karriere weitergeht, ist die Vollversion 7 Tage lang gratis. Gefällt sie dir, kannst du sie einmalig kaufen.
+4881	Vermächtnis über Generationen
+4882	Das Vermächtnis über Generationen gibt es in der Vollversion
+4883	Miras FC Vollversion
+4884	Was wird freigeschaltet?
+4885	Szenenwiederholung gibt es in der Vollversion
+4886	Anleitung
+4887	Käufe wiederherstellen
+4888	Käufe
+4889	Unbegrenzte Karriere
+4890	Vollversion
+4891	Vollversion holen
+4892	Mit der Vollversion kannst du in jedem Spiel eine Szene wiederholen.
+4893	Einmal kaufen; keine Werbung, kein Abo.
+4894	Einmalige Zahlung · Gilt für alle Spielstände
+4895	Trainerjob und Vereinsbesitz
+4896	Das Leben geht nach dem Fußball weiter
+4897	Wenn du das Handy gewechselt oder die App neu installiert hast
+4898	Das Transferfenster öffnet sich; Großklubs beobachten dich. Lass deine Geschichte nicht hier enden: setze deine Karriere dort fort, wo du aufgehört hast.
+4899	Transfers, Europapokal, Nationalmannschaft, Karriereende
+4900	Willst du deine Kindheit erleben?
+4901	Mit Kind und Enkel weiterspielen
+4902	Mit Kind und Enkel weiterspielen; lass deine Familie zur Legende werden.
+4903	Deine zwei Profisaisons sind vorbei!
+4904	Erste 2 Profisaisons gratis
+4905	Deine ersten 2 Profisaisons sind gratis. Gefällt es dir, kauf einmalig: unbegrenzte Karriere, Vermächtnis über Generationen, keine Werbung.
+4906	⏩ Überspringen
+4907	🧒 Ja, ich will meine Kindheit erleben
+4908	✨ Doppelt nehmen
+4909	✨ Doppelt
+4910	⭐ Miras FC Vollversion
+4911	⭐ Vollversion
+4912	🎁 Miras FC ist jetzt werbefrei
+4913	🎁 Danke!
+4914	Miras FC ist jetzt werbefrei. Weil du uns schon unterstützt hast, schenken wir dir die Vollversion.
+4915	Super
+4916	💾 Deine Spielstände bleiben erhalten
+4917	📘 Anleitung
+4918	🔁 Kein Abo
+4919	🔒 Vollversion
+4920	🚫 Keine Werbung
+4921	🧭 Anleitung
+4922	Anleitung schließen
+4923	Verstanden ✓
+4924	Weiter ⚽
+4925	Vollversion freigeschaltet!
+4926	Die Vollversion gehört dir, als Geschenk!
+4927	Weil du Miras FC schon unterstützt hast, ist die Vollversion gratis freigeschaltet. Danke!
+4928	Danke für deine Unterstützung. Die ganze Karriere, alle Generationen und alle Funktionen sind jetzt freigeschaltet.
+4929	Alles freigeschaltet · keine Werbung
+4930	Freigeschaltet · danke!
+4931	Gratis-Testphase läuft
+4932	Die Testphase endet in
+4933	Tagen.
+4934	Deine kostenlose Vollversion-Testphase läuft:
+4935	Tage übrig. Danach kannst du sie kaufen, um weiterzuspielen.
+4936	🔒 Gratis-Teil abgeschlossen
+4937	Du hast deine ersten 2 Profisaisons gespielt. Um deine Karriere fortzusetzen, brauchst du die Vollversion; dein Spielstand wartet hier auf dich.
+4938	In der Vollversion enthalten: weiter durch alle Generationen. ✨
+4939	Das Weiterspielen über Generationen ist in der Vollversion enthalten.
+4940	Goldpass in der Vollversion enthalten
+4941	Bildschirmanleitung
+4942	⏩ 4 Wochen simulieren
+4943	⏩ Saison simulieren
+4944	✨ Behandlung beschleunigen
+4945	✨ Extraenergie +25⚡
+4946	✨ Dein Berater ruft ein letztes Mal an
+4947	↻ Szene wiederholen
+4948	🔭 Vereine, die dich beobachten
+4949	Interesse
+4950	Scouts sitzen bei einigen deiner Spiele auf der Tribüne. Spiel gut, damit ihr Interesse steigt; über 50 % klopfen sie im Transferfenster an.
+4951	🔭 Ein Scout von {0} sitzt auf der Tribüne!
+4952	{0} hat dir nach dem Bericht seiner Scouts ein Angebot gemacht.
+4953	Ihre Scouts haben dich beobachtet
+4954	Tore schießen
+4955	Tore + Vorlagen
+4956	In der Startelf stehen
+4957	🎯 Deine Saisonziele
+4958	Jedes Ziel: +8 🪙, Ruhm und Moral. Alle drei: eine Zielprämie.
+4959	🎯 Saisonziele: {0}/3 erreicht
+4960	du hast die Zielprämie verdient.
+4961	Prämie für Saisonziele
+4962	1 Spiel spielen
+4963	Tor oder Vorlage
+4964	1 Spiel gewinnen
+4965	2 Wochen abschließen
+4966	Die Szene des Tages spielen
+4967	Ein Spezialtraining machen
+4968	📋 Tagesaufgaben
+4969	Jede Aufgabe +5 🪙
+4970	alle drei +10 🪙
+4971	jeden Tag neu
+4972	Tagesaufgabe: {0}
+4973	Alle Aufgaben des Tages
+4974	Du hast das erste Tor deiner Profikarriere erzielt!
+4975	Du hast das {0}. Tor deiner Karriere erzielt!
+4976	Du hast das erste Spiel deiner Profikarriere bestritten!
+4977	Du hast das {0}. Spiel deiner Karriere bestritten!
+4978	Der erste Hattrick deiner Karriere!
+4979	Dein erstes Tor im Europapokal!
+4980	Dein erstes Tor für die Nationalmannschaft!
+4981	Deine erste Note von 9+!
+4982	Du hast {0} gewonnen!
+4983	Elfmeter {0}
+4984	{0}: ✅ TOR
+4985	{0}: ❌ verschossen
+4986	Das Spiel endete unentschieden: Elfmeterschießen! Du schießt den ersten.
+4987	🔥 TOR IN LETZTER MINUTE!
+4988	🥅 ELFMETERSCHIESSEN
+4989	⏱ SCHLUSSMINUTEN
+4990	Spieler des Spiels
+4991	⭐ Deine besten Momente des Spiels
+4992	Ansehen
+4993	Der Scout von {0} hat seinen Bericht geschrieben.
+4994	Er war beeindruckt.
+4995	Er war nicht sehr beeindruckt.
+4996	Er wird dich weiter beobachten.
+4997	Freistoßtraining
+4998	Über die Mauer und aufs Tor: gib ihm Effet.
+4999	Kontertraining
+5000	Lauf in den freien Raum und schließ ab.
+5001	Pass- und Aufbautraining
+5002	Trag den Ball nach vorn, finde den richtigen Pass.
+5003	Dribbeltraining
+5004	Schlag deinen Gegenspieler im Eins-gegen-eins.
+5005	Abwehrtraining
+5006	Stell den Passweg zu, erobere den Ball.
+5007	Kopfballtraining
+5008	Steig zur Flanke hoch und köpf ihn.
+5009	🏋️ Spezialtraining der Woche
+5010	Bei Erfolg verbessert sich {0} dreimal so schnell wie im normalen Training.
+5011	Einmal pro Woche, kostet keine Energie.
+5012	✅ Du hast das Training dieser Woche gemeistert.
+5013	☑️ Du hast das Training dieser Woche gemacht.
+5014	Nächste Woche gibt es ein neues.
+5015	Zum Training
+5016	🏋️ Training
+5017	Training konnte nicht starten
+5018	🏋️ Tolle Einheit! {0} verbessert sich schnell
+5019	🏋️ Training beendet
+5020	{0} hat sich etwas verbessert
+5021	Pressekonferenz nach dem Spiel.
+5022	Meine Mitspieler loben
+5023	Sagen: „Das Beste kommt noch“
+5024	Dem Trainer und den Fans danken
+5025	Nach einem schwachen Spiel werden dir die Mikrofone hingehalten.
+5026	Verantwortung übernehmen
+5027	Dem Schiedsrichter die Schuld geben
+5028	Den Kritikern hart antworten
+5029	Schweigen, ich rede auf dem Platz
+5030	Disziplinarstrafe (Schiedsrichterkritik)
+5031	Deine Aussagen über den Schiedsrichter brachten dir eine Disziplinarstrafe ein.
+5032	Deine harten Worte waren am nächsten Tag in den Schlagzeilen; die Fans sind gespalten.
+5033	Das Team wählt einen neuen Kapitän. In der Kabine richten sich alle Augen auf dich.
+5034	Dem Routinier überlassen
+5035	Deine Mitspieler haben dich zum Kapitän gewählt. Die Binde gehört dir.
+5036	Du hast die Kapitänswahl knapp verloren.
+5037	Ein Mitspieler hat dich im Training mit einem harten Tackling umgemäht. Die Stimmung in der Kabine ist angespannt.
+5038	Auf ihn losgehen
+5039	Ruhig bleiben, dem Trainer sagen
+5040	Ihn zum Essen einladen und Frieden schließen
+5041	Vereinsinterne Geldstrafe
+5042	Der Verein hat dich wegen der Rangelei im Training bestraft.
+5043	Essen mit einem Mitspieler
+5044	Ein Junge, der gerade aus der Akademie kam, hat dich nach dem Spiel um Rat gefragt.
+5045	„Arbeite hart“ sagen und weitergehen
+5046	Du kümmerst dich jetzt um einen jungen Mitspieler.
+5047	Der Star des Teams passt dir im Training nicht zu; er scheint Angst zu haben, dass du ihm den Platz wegnimmst.
+5048	Reden und das Eis brechen
+5049	Beim Trainer beschweren
+5050	Ein Mitspieler hat Geburtstag; in der Kabine wird eine Überraschungstorte vorbereitet.
+5051	Selbst organisieren
+5052	Einfach mitfeiern
+5053	Geburtstagsüberraschung
+5054	🃏 Deine Spielerkarte
+5055	Gesamtwert, Eigenschaften und Verein auf einer Karte. Teile sie!
+5056	Karte öffnen
+5057	Meine Spielerkarte
+5058	Halte die Karte gedrückt, um sie zu speichern
+5059	Tagesaufgaben: jeden Tag 3 kleine Aufgaben. Erledige sie und verdiene Münzen.
+5060	Deine Saisonziele: jedes erreichte Ziel zahlt sich am Saisonende aus.
+5061	Vereine, die dich beobachten: Scouts besuchen einige deiner Spiele. Über 50 % Interesse kommt ein Angebot.
+5062	Spezialtraining der Woche: wird mit dem Schussbildschirm des Spiels gespielt. Bei Erfolg wächst deine Eigenschaft schnell.
+5063	Deine Spielerkarte: eine teilbare Karte mit Gesamtwert und Eigenschaften.
+5064	Spielsprache ändern
+5065	China
+5066	Chinese Super League
+5067	Schanghai
+5068	Peking
+5069	Dein Vater {0} ist {1}; deine Mutter {2} ist {3}.
+5070	Dein Traum: {0}.
+5071	Du bist in {0} aufgewachsen, {1}.
+5072	Du bist in {0} aufgewachsen, {1}.
+5073	Du bist in {0} aufgewachsen, {1}.
+5074	Du bist in {0} aufgewachsen, {1}.
+5075	Istanbul

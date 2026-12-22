@@ -13,7 +13,7 @@ try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) { }
 const inMatch = () => typeof scr !== 'undefined' && ((scr === 'match' && typeof M !== 'undefined' && M && M.plays !== false) || scr === 'lmatch');
 function vxPlay(k, pri, force) {
   if (!setOf('voice') || (!force && !inMatch())) return;
-  const D = typeof VOXDATA !== 'undefined' ? VOXDATA[LANG === 'en' ? 'en' : 'tr'] : null, L = D && D[k]; if (!L) return;
+  const D = typeof VOXDATA !== 'undefined' ? (VOXDATA[LANG] || {}) : null, L = D && D[k]; if (!L) return;
   if (!SND.ctx) { try { sndInit(); } catch (e) { } } if (!SND.ctx) return;
   pri = pri == null ? 1 : pri;
   if (VX.cur && pri < VX.curPri) return; if (VX.cur && pri <= VX.curPri && pri < 2) return;

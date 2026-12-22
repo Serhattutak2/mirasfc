@@ -1,0 +1,650 @@
+3250	Vision: {0}
+3251	Ticketpreis: {0}.
+3252	Trikotsponsor: {0} ({1}/J.).
+3253	Trainerwechsel: {0} ({1}).
+3254	{0} verkauft ({1}).
+3255	Verpflichtung: {0} ({1}) {2}.
+3256	{0} Stufe {1}.
+3257	Bankkredit zurückgezahlt ({0}).
+3258	Schreibtisch: {0}
+3259	Erhöht Ticket-, Sponsoren- und Namensrechteeinnahmen. Der Bau dauert eine Saison; die Ticketeinnahmen sinken währenddessen um 15 %.
+3260	Erhöht das Potenzial der jährlichen Talente.
+3261	Trainingszentrum
+3262	Spieler entwickeln sich jedes Jahr schneller; die Teamstärke steigt etwas.
+3263	Medizinisches Zentrum
+3264	Weniger und kürzere Verletzungen.
+3265	Scoutingnetz
+3266	Bessere und jüngere Spieler auf dem Transfermarkt.
+3267	Fanshop und Digital
+3268	Erhöht die Einnahmen aus Trikots und Merchandise.
+3269	{0} ist auf höchster Stufe
+3270	Der Stadionbau läuft bereits
+3271	{0}: Stadionbau begonnen ({1}); {2} öffnet am Saisonende.
+3272	{0}: {1} Stufe {2} ({3}).
+3273	{0} → Bau begonnen
+3274	Die Bank leiht nicht mehr (Limit: 60 % des Vereinswerts)
+3275	{0} hat einen Bankkredit über {1} aufgenommen (7 % Jahreszins).
+3276	+{0} Kredit
+3277	Keine Schulden
+3278	Kein Geld in der Kasse
+3279	{0} hat {1} Schulden zurückgezahlt.
+3280	−{0} Schulden
+3281	{0} bietet {2} für {1}. Der Spieler will unbedingt wechseln.
+3282	Der Spieler ist nicht mehr im Verein.
+3283	{0} für {1} verkauft.
+3284	{0} bleibt, aber seine Moral ist gesunken.
+3285	Das Feilschen hat sich gelohnt: {0} für {1} verkauft.
+3286	{0} hat das Gebot zurückgezogen.
+3287	Ein Investmentfonds zahlt {1} für {0} % des Vereins. Das Geld geht an den Verein; dein Anteil an einem Verkauf schrumpft.
+3288	Anteil verkaufen
+3289	Du hast den Investor abgewiesen.
+3290	{0} % des Vereins verkauft; {1} in die Vereinskasse.
+3291	Eine Investorengruppe bietet {0} für den ganzen Verein.
+3292	Verein verkaufen
+3293	Nicht zu verkaufen
+3294	Du hast gesagt, der Verein steht nicht zum Verkauf.
+3295	Du hast den Verein verkauft und {0} erhalten.
+3296	Trainer {0} will zusätzlich {1}, um den Kader zu verstärken.
+3297	Budget bewilligen
+3298	Der Trainer ist enttäuscht.
+3299	Es war nicht genug Geld in der Kasse.
+3300	{0} wurde verpflichtet.
+3301	Budget bewilligt; der Trainer ist zufrieden.
+3302	Fangruppen protestieren gegen teure Tickets; die Tribünen könnten leer bleiben.
+3303	Fangruppen protestieren gegen schwache Ergebnisse; die Tribünen könnten leer bleiben.
+3304	Ticketpreise senken
+3305	Einen Startransfer versprechen
+3306	Die Tickets sind billiger; die Fans sind zufrieden.
+3307	Du hast etwas versprochen; die Fans warten.
+3308	Die Proteste sind gewachsen.
+3309	Die Stadt bietet ein Grundstück im Zentrum für ein neues Stadion an. Der Bau kostet {0}; das Stadion springt zwei Stufen.
+3310	Das Projekt starten
+3311	Du hast das Grundstück abgelehnt.
+3312	Der Bau des neuen Stadions hat begonnen!
+3313	Akademiespieler {0} (Potenzial ~{1}) ist im Visier der Großklubs. Sein Berater will einen Profivertrag.
+3314	Mit Vertrag hochziehen
+3315	Einen Verkauf verhandeln
+3316	Abwarten
+3317	Der Spieler ist nicht mehr in der Akademie.
+3318	{0} ist Profi geworden.
+3319	{0} ist ablösefrei zu einem anderen Verein gegangen.
+3320	{0} bleibt vorerst.
+3321	{0} will {1} Jahre lang {2} pro Jahr zahlen, um dein Stadion zu benennen.
+3322	Der Stadionname ist unsere Geschichte
+3323	Die Fans haben deine Entscheidung gefeiert.
+3324	Der neue Name des Stadions: {0} Arena.
+3325	{0} will dir sein junges Talent {1} ({2}, {3}) eine Saison lang kostenlos ausleihen.
+3326	Kein Platz im Kader
+3327	Du hast die Leihe abgelehnt.
+3328	{0} ist auf Leihbasis gekommen.
+3329	Transferfenster geschlossen
+3330	{0} ist innerhalb der Gruppe zu {1} gewechselt.
+3331	{0}: neues Stadion eröffnet — {1}!
+3332	{0} hat sein neues Stadion eröffnet.
+3333	{0}: der Namensrechtevertrag fürs Stadion ist ausgelaufen.
+3334	{0}: Verstoß gegen das Financial Fair Play! Eine Saison Transfersperre und {1} Strafe.
+3335	{0} wurde nach FFP bestraft.
+3336	{0}: FFP-Warnung — Verluste senken oder Transfersperre droht.
+3337	{0}: dein Transferversprechen an die Fans wurde nicht gehalten.
+3338	Geschäftsführer von {0}: {1}
+3339	Deine Vereinsgruppe · {0} Vereine · Gesamtwert {1}
+3340	Kasse {0}
+3341	Dein Verein · seit {0} J. in deinem Besitz · dein Anteil {1} %
+3342	· Geschäftsführer: {0}
+3343	(Autopilot)
+3344	FFP-Strafe: Transfersperre in dieser Saison.
+3345	FFP-Warnung: Verlustgrenze überschritten.
+3346	Schulden
+3347	Schreibtisch ({0})
+3348	Schreibtisch
+3349	Vorstand
+3350	Anlagen
+3351	Kommerz
+3352	📥 {0} Entscheidungen warten auf deinem Schreibtisch.
+3353	🏗 Stadionbau läuft → {0}
+3354	Status
+3355	Abschluss des letzten Jahres
+3356	TV + Prämien
+3357	Merchandise
+3358	Gehälter
+3359	Sonstiges
+3360	Du kannst eine Gruppe von bis zu {0} Vereinen aufbauen. Neue Vereine kaufst du unter Finanzen → Verein kaufen; du kannst Spieler zwischen ihnen schicken und jedem einen eigenen Geschäftsführer geben.
+3361	Schreibtisch des Besitzers · {0}
+3362	Keine offenen Entscheidungen. Gebote, Investoren und Fanforderungen landen hier; antwortest du nicht, entscheidet der Geschäftsführer (oder eine Voreinstellung) am Jahresende.
+3363	Geschäftsführer und Autopilot
+3364	{0} · {1}
+3365	Qualität {0} · {1}/J.
+3366	🤖 Autopilot an
+3367	Autopilot einschalten
+3368	Entlassen
+3369	Stelle einen Geschäftsführer ein, um den Autopiloten einzuschalten: Tickets, Sponsoren, Verträge, Transfers, Trainer und Anlageninvestitionen laufen nach deiner Vision. Du kannst jederzeit eingreifen.
+3370	Vereinsvision
+3371	Ein besserer Geschäftsführer findet bessere Sponsoren und Neuzugänge.
+3372	Bericht des Geschäftsführers
+3373	{0} · Qualität {1}
+3374	Gruppeninterner Transfer
+3375	Schicke einen Spieler kostenlos zu einem anderen Verein deiner Gruppe (im Transferfenster oder im Ruhestand).
+3376	→ {0}
+3377	FFP-Strafe: du kannst diese Saison keine Spieler verpflichten.
+3378	Transfermarkt · Scoutingnetz {0}
+3379	Anlagen · Kasse {0}
+3380	{0} · {1}/{2}
+3381	Max
+3382	Im Bau
+3383	Anlagen kosten jährlichen Unterhalt; große Investitionen belasten die Finanzen.
+3384	Teure Tickets bringen mehr ein, verärgern aber die Fans.
+3385	{0} Arena · {1} J.
+3386	Wenn dein Stadion wächst, bieten Marken für die Namensrechte (Schreibtisch).
+3387	Namensrechte des Stadions
+3388	Trikot- und Merchandiseverkäufe hängen von Fanbasis, Liga, Starspielern und Shop-Stufe ab. Letztes Jahr: {0}.
+3389	Bank
+3390	Kredit: 10 % des Werts
+3391	Kredit: 25 % des Werts
+3392	Schulden zurückzahlen
+3393	7 % Jahreszins; 12 % der Schulden werden jährlich aus der Vereinskasse getilgt.
+3394	⚠ Du bist nah an der Grenze.
+3395	✔ Du hältst die Regeln ein.
+3396	✘ Grenze überschritten: ein weiteres Jahr darüber bringt Transfersperre und Strafe.
+3397	Geld aus deiner eigenen Tasche zählt nicht.
+3398	Financial Fair Play
+3399	Nettoergebnis der letzten 3 Jahre
+3400	Erlaubter Verlust
+3401	Merch
+3402	Von der Familie geerbte Vereine: {0}.
+3403	Nach dem Kauf eines Vereins steuerst du Kader, Trainer, Stadion, Akademie und Transfers im Tab „Mein Verein“. Im Ruhestand kannst du ihn selbst trainieren. Du kannst bis zu {0} Vereine besitzen (jetzt {1}).
+3404	· ausgeliehen
+3405	Kein anstehendes Spiel.
+3406	{0} für {1} verkauft.
+3407	Das Feilschen hat sich gelohnt: {0} für {1} verkauft.
+3408	Freistoß: mit HOCH an weich und gebogen wischen, damit der Ball über die Mauer geht und sich ins Tor senkt. Oder flanken oder kurz spielen.
+3409	Flanke kommt! Wenn der Ball deinen Kopf erreicht, läuft die Zeit langsamer: WISCHE deinen Kopfball Richtung Tor oder wähle eine Ecke.
+3410	Du hast den Ball und das Spiel pausiert. WISCHEN: Richtung, Kraft und Effet liegen bei dir. Oder tippe auf einen Mitspieler / das Tor oder nutze die Pfeile zum Dribbeln. Das Risiko schätzt du ein.
+3411	Elfmeter: Richtung Tor wischen (Länge = Kraft; zu hart und er fliegt drüber) oder eine Ecke wählen. Der Torwart springt in eine Ecke.
+3412	Über die Mauer zirkeln
+3413	Flanke: {0}
+3414	Kurzpass: {0}
+3415	Ecke wählen oder aufs Tor wischen
+3416	{0} Dribbling
+3417	Über den Torwart
+3418	Wähle deine Ecke, tippe aufs Tor oder WISCHE Richtung Tor.
+3419	Du hast zu hart geschossen!
+3420	Mit Effet!
+3421	JETZT! WISCHE deinen Kopfball aufs Tor oder wähle eine Ecke.
+3422	KOPFBALL VERPASST
+3423	Der Ball segelte über deinen Kopf
+3424	In die Ecke gezirkelt!
+3425	Wie eine Rakete!
+3426	Ins Kreuzeck!
+3427	Der Torwart hat pariert, der Abpraller gehört dir!
+3428	Vom Pfosten, und er landet wieder bei dir!
+3429	Der Ball gehört wieder dir.
+3430	{0} hat dir den Ball gegeben. Du bist dran!
+3431	TORWART PACKT ZU
+3432	Der Torwart hielt den Schuss von {0}
+3433	{0} hat vollendet
+3434	Der Ball kam von der Latte zurück
+3435	Der Ball ging ins Aus
+3436	EINWURF
+3437	Der Ball ging ins Seitenaus
+3438	ECKE
+3439	Der Torwart lenkte ihn im letzten Moment ins Toraus
+3440	{0} hat ihn mit dem Körper geblockt
+3441	Der Ball sprang frei
+3442	{0} zieht ab!
+3443	{0} spielt ihn zu dir zurück …
+3444	{0} geht zum Kopfball!
+3445	Flanke kommt … wenn der Ball deinen Kopf erreicht, läuft die Zeit langsamer!
+3446	KOPFBALLDUELL VERLOREN
+3447	{0} stieg höher als du
+3448	Du kamst nicht an den Ball
+3449	ZEITLUPE — JETZT WISCHEN!
+3450	👆 Wischen: Richtung + Kraft + Effet · Tippen: unterstütztes Spiel
+3451	🎯 Wische deinen Kopfball Richtung Tor
+3452	🎯 Richtung Tor wischen oder Ecke wählen
+3453	⬆ Hoch: AN
+3454	⬆ Hoch: aus
+3455	WISCHEN ODER AUFS TOR TIPPEN
+3456	EFFET ↷
+3457	EFFET ↶
+3458	Kopfball!
+3459	Geschossen!
+3460	Schuss!
+3461	So spielst du (wie New Star Soccer): Das Spiel pausiert, wenn du den Ball hast. Finger aufsetzen, wie eine Schleuder ZURÜCKZIEHEN und loslassen: der Pfeil bestimmt Richtung und Kraft. Dann tippst du, wo du den rollenden Ball triffst: oben = flach und hart, unten = hoch, seitlich = Effet; das Timing bestimmt die Kraft. Der Ball fliegt mit echter Physik; Gegner fangen Pässe ab, der Torwart springt. Du kannst auch die Optionen antippen; das Risiko schätzt du ein. Bei Kopfbällen läuft die Zeit langsamer, wenn der Ball kommt. In der Abwehr ziehst du deinen Spieler in den Passweg; eroberst du den Ball, geht es mit einem Pass im Mittelfeld, dann einem Dribbling (links/rechts tippen) und dem Angriff weiter. Stärkere Gegner bedeuten einen schnelleren Torwart und eine engere Abwehr.
+3462	Du hast die heutigen Werbebelohnungen verbraucht (3/3)
+3463	Werbebelohnung ({0}/3)
+3464	3 pro Tag · noch {0}
+3465	Nur deine Söhne können erben
+3466	Für Generation {0} brauchst du das Vermächtnispaket ({1}). Das Paket gilt nur für diesen Spielstand; es schaltet alle künftigen Generationen dieser Familie frei.
+3467	Paket holen
+3468	Vermächtnispaket für diesen Spielstand freigeschaltet
+3469	Du hast keinen Sohn, der das Erbe antritt; die Geschichte endet mit dir.
+3470	🔒 Generation {0} braucht das Vermächtnispaket · {1} · nur dieser Spielstand
+3471	Töchter übernehmen das Erbe nicht.
+3472	Vermächtnispaket (dieser Spielstand)
+3473	Mit Enkel und weiter spielen · nur dieser Spielstand
+3474	Vermächtnispaket
+3475	In diesem Spielstand freigeschaltet: du kannst durch alle Generationen weiterspielen. ✨
+3476	👨‍👦 Über Generationen weiterspielen
+3477	Starte zuerst ein Leben
+3478	Die erste Übergabe vom Gründer an seinen Sohn ist gratis. Das Paket gilt nur für den Spielstand, in dem es gekauft wurde.
+3479	Vereine zum Verkauf · Bargeld {0} · mit allem Vermögen {1}
+3480	Vermögen verkaufen & kaufen
+3481	Bargeld {0}, Verein {1}. Investitionen, Immobilien und notfalls Firmen verkaufen, um die fehlenden {2} zu decken?
+3482	Verkaufen und weiter
+3483	Selbst dein gesamtes Vermögen reicht nicht: {0} nötig
+3484	Für den Vereinskauf liquidiertes Vermögen: {0}.
+3485	Er wird Teil deiner Vereinsgruppe.
+3486	Gute Flanke, aber ein Verteidiger köpfte sie weg
+3487	Der Ball gehört dir! Die Zeit läuft in Zeitlupe, aber die Gegner rücken näher. WISCHEN: kurz = Dribbling, lang = Pass oder Schuss, gebogen = Effet. Tippe auf einen Mitspieler zum Passen.
+3488	👆 Kurz wischen: Dribbling · Lang wischen: Pass / Schuss · Gebogen wischen: Effet
+3489	Unterstütztes Spiel (tippen)
+3490	⏸ STANDARD
+3491	◔ ZEITLUPE · DEIN BALL
+3492	Ball kommt! WISCHE für einen Direktschuss/-pass oder warte und nimm ihn an.
+3493	Direktschuss!
+3494	Direktpass!
+3495	Du hast zu lange gewartet; die Abwehr hat sich formiert
+3496	{0} hat dir den Ball abgenommen
+3497	{0} ging zu Boden, du bist vorbei!
+3498	{0} hat dir den Ball weggespitzelt
+3499	Der Ball ist weggesprungen
+3500	Tippe im richtigen Moment auf den Ball!
+3501	Wo triffst du ihn? Tippe auf den rollenden Ball: oben = flach, unten = hoch, seitlich = Effet.
+3502	Du hast den Kopfball nicht sauber erwischt!
+3503	Du hast ihn verstolpert!
+3504	Perfektes Timing!
+3505	Falsches Timing, Kraft verloren
+3506	Perfektes Timing! Mit Effet!
+3507	Falsches Timing, Kraft verloren. Mit Effet!
+3508	OBEN: FLACH UND HART
+3509	UNTEN: HOCH · SEITE: EFFET
+3510	TIPPEN: KOPFBALL!
+3511	Der Gegner passt gleich! ZIEHE deinen Spieler in den Passweg oder tippe auf den Weg: er läuft dorthin.
+3512	Ein weiterer Pass kommt, fang ihn ab!
+3513	Du warst dran, aber er sprang weiter …
+3514	ABGEFANGEN!
+3515	Du bist dazwischengegangen und hast den Ball erobert
+3516	Der Gegner wird passen. ZIEHE deinen Spieler in den Passweg oder tippe darauf; erreichst du ihn, fängst du den Pass ab.
+3517	👆 Finger auf den Platz, wie eine Schleuder ZURÜCKZIEHEN und loslassen: Richtung + Kraft. Dann wähle, wo du den Ball triffst.
+3518	🎯 Kopfball: zurückziehen und loslassen oder eine Ecke wählen
+3519	🎯 Zurückziehen und loslassen oder eine Ecke wählen
+3520	Dein Ball, das Spiel pausiert. Finger aufsetzen, ZURÜCKZIEHEN und loslassen: Richtung und Länge des Pfeils bestimmen den Schuss. Dann wähle, wo du den rollenden Ball triffst.
+3521	Elfmeter: zurückziehen und loslassen (Länge = Kraft) oder eine Ecke wählen, dann auf den Ball tippen. Triffst du ihn unten, kann er drüberfliegen.
+3522	Freistoß: zurückziehen und loslassen, dann die untere Seite des Balls treffen, damit er über die Mauer geht und sich hineindreht. Achte auf den Wind.
+3523	KRAFT {0}
+3524	Dribbling-Lauf
+3525	Abgefangen!
+3526	Abgefangen! Jetzt baue das Spiel auf: passe zu einem Mitspieler.
+3527	Einfacher Pass
+3528	Guter Pass
+3529	Toller Pass!
+3530	Sensationeller Pass!!
+3531	{0} ({1} m)
+3532	{0} · {1} m
+3533	{0}. Der Ball ist wieder bei dir, jetzt ein Dribbling-Lauf!
+3534	{0}. Der Angriff läuft!
+3535	TOLLER PASS!
+3536	GUTER PASS
+3537	EINFACHER PASS
+3538	{0} hat ihn im Lauf mitgenommen
+3539	Dribbling-Lauf! Dein Spieler treibt den Ball nach vorn. Wenn ein Verteidiger kommt, tippe auf die LINKE oder RECHTE Bildschirmseite: du weichst in diese Richtung aus. Mit gutem Timing geht er in die falsche Richtung.
+3540	Finte! {0} ging in die falsche Richtung
+3541	{0} hat dir den Weg versperrt
+3542	Dribbling-Lauf: du hast die Abwehr überwunden!
+3543	Du bist durch! Jetzt vollende.
+3544	LINKS / RECHTS TIPPEN: AUSWEICHEN
+3545	Deine Spielweise (beeinflusst deine Szenen und deine Fitness):
+3546	TIPPE AUF DEN BALL!
+3547	OBEN: FLACH · UNTEN: HOCH · SEITE: EFFET
+3548	ABFANGEN
+3549	DRIBBLING
+3550	ANGRIFF
+3551	ALLEIN VORM TOR
+3552	KONTER
+3553	KOPFBALL
+3554	FREISTOSS
+3555	SENSATIONELLER PASS!!
+3556	🎯 Elfmeter! Zeichne eine Linie vom Ball ins Tor. Eine Kurve gibt Effet; der Torwart springt in eine Ecke.
+3557	🎯 Freistoß: zeichne eine gebogene Linie um die Mauer oder einen Pass zu einem Mitspieler.
+3558	✍️ Zeichne eine Linie ab dem Ball: zu einem Mitspieler → Pass · ins Tor → Schuss · in den freien Raum → Dribbling. 🟥 Rot = ein Gegner fängt ab.
+3559	Flanke kommt! Wenn sie deinen Kopf erreicht, zeichne eine Linie aufs Tor: Kopfball.
+3560	Hier muss die Linie bei einem Mitspieler oder im Tor enden.
+3561	🎯 Kopfball! Zeichne eine Linie aufs Tor oder zu einem Mitspieler.
+3562	👟 zum Mitspieler = Pass
+3563	🎯 ins Tor = Schuss
+3564	💨 in den Raum = Dribbling
+3565	🟥 = wird abgefangen
+3566	⚡ Automatischer Zug
+3567	Weiter ▶
+3568	zu lang: der Lauf wird kürzer
+3569	BALL VERLOREN
+3570	{0} konnte ihn nicht kontrollieren
+3571	{0} hat den Schuss geblockt
+3572	{0} hat dir den Ball abgenommen
+3573	Der Torwart parierte den Schuss von {0}
+3574	Ein Hammer aus der Distanz!
+3575	{0} gewann das Kopfballduell
+3576	⚽ TOR!
+3577	🧤 GEHALTEN
+3578	❌ ABGEFANGEN
+3579	🛡️ GEBLOCKT
+3580	🛡️ GEKLÄRT
+3581	🥅 PFOSTEN
+3582	😩 DRÜBER
+3583	😩 DANEBEN
+3584	😬 VERSPRUNGEN
+3585	🤕 ZWEIKAMPF VERLOREN
+3586	🎯 KOPFBALL!
+3587	💨 DRIBBLING
+3588	So spielst du: das Spiel pausiert in jeder Szene. ZEICHNE vom Ballführenden aus EINE LINIE mit dem Finger: endet sie bei einem Mitspieler, ist es ein Pass, im Tor ein Schuss (Kurve = Effet), im Raum ein Dribbling. Bei deinen Schüssen und Pässen erscheint der Ball groß: tippe darauf, die Mitte bringt den perfekten Schuss. Rote Punkte werden von Gegnern abgefangen. Abfangen und Kombinationsketten 🔥 steigern deine Note. In der Abwehr ziehst du deinen Spieler in den Passweg.
+3589	⚽ Der Ball ist in der Luft! TIPPE darauf: die Mitte bringt den perfekten Schuss.
+3590	👟 TIPPE auf den Ball: die Mitte bringt den perfekten Pass.
+3591	⚽ TIPPE AUF DEN BALL!
+3592	👟 TIPPE AUF DEN BALL!
+3593	Mitte = hart und genau · Unten = hoch · Seite = Effet
+3594	Mitte treffen: perfekter Pass
+3595	✨ PERFEKT
+3596	👍 GUTER SCHUSS
+3597	🙂 ORDENTLICH
+3598	😅 SCHWACH
+3599	⏱️ ZU SPÄT
+3600	Am Morgen des Feiertags hast du deinem Großvater die Hand geküsst; vom Taschengeld kauftest du dir deinen allerersten eigenen Ball.
+3601	In den Gassen waren zwei Steine die Torpfosten und der Kioskbesitzer der Schiedsrichter. Der Ruf zum Abendgebet war der Schlusspfiff.
+3602	Den Sommer hast du im Dorf verbracht und mit deinen Cousins auf dem Dreschplatz staubige Spiele ausgetragen.
+3603	Am Derbytag waren die Straßen leer; die ganze Nachbarschaft versammelte sich um einen einzigen Fernseher.
+3604	Du hast barfuß auf der Straße mit einem Ball aus Plastikflaschen gespielt. Dort hast du gelernt, den Ball am Fuß zu halten.
+3605	Stundenlang hast du Jugendlichen beim Fußballtennis am Strand zugesehen; der Ball berührte nie den Sand.
+3606	Jemand malte einen großen Fußballer an die Wand der Nachbarschaft. Jeden Morgen auf dem Schulweg hast du ihn gegrüßt.
+3607	Sonntags traf sich die ganze Nachbarschaft auf einem Platz ohne Rasen; der Grillrauch hörte bis zum Schlusspfiff nicht auf.
+3608	Jeden Samstagmorgen, bei Regen oder Sonne, hast du Vereinsspiele auf schlammigen Plätzen gespielt; deine Mutter brachte Tee in der Thermoskanne.
+3609	Der Trainer der Schulmannschaft war der Sportlehrer. Er zeigte dir deine erste Taktiktafel.
+3610	Du hast eine Dauerkarte bekommen; bei jedem Spiel saßt du auf demselben Platz mit demselben Schal.
+3611	Der Winter war lang und hart; Futsal in der Sporthalle schärfte deine Ballbehandlung.
+3612	Auf dem Betonplatz der Nachbarschaft hörte das Scheppern des Balls an den Eisentoren bis zur Dunkelheit nicht auf.
+3613	In der Abendkühle, als die Sonne unterging, begannen die Spiele auf Sandplätzen. Wenn das Flutlicht anging, wollte niemand nach Hause.
+3614	Bei den Spielen im Schulhof machten sogar die Lehrer mit.
+3615	In der Schule herrschte strenge Disziplin; nach dem Unterricht fegten alle den Platz, bevor das Training begann.
+3616	Du bist um Mitternacht aufgewacht, um europäischen Fußball zu schauen; am nächsten Morgen fielen dir in der Schule die Augen zu.
+3617	In der Schule entschieden sich alle für andere Sportarten, aber du hast den Fußball nie losgelassen.
+3618	Im Sommercamp machten sich College-Trainer Notizen über dich: „Dieser Junge ist anders“, sagten sie.
+3619	Als zu Hause der Strom ausfiel, hast du unter der Straßenlaterne jongliert.
+3620	Am Wochenende hast du deinem Vater auf dem Markt geholfen; in den ruhigen Stunden hast du zwischen den Ständen gekickt.
+3621	Als sich die Sohle deines Schuhs löste, hast du sie mit Klebeband festgeklebt. Deine Mitspieler lachten; du hast getroffen.
+3622	Mit dem Geld vom Brezelverkauf nach der Schule kauftest du dein erstes Trikotset.
+3623	Zu deinem Geburtstag haben sie im Garten einen kleinen Kunstrasenplatz gebaut; die ganze Klasse kam zum Spielen.
+3624	Im Sommer warst du in einem Fußballcamp im Ausland und hast zum ersten Mal mit ausländischen Kindern zusammengespielt.
+3625	Ein Privattrainer kommt zweimal pro Woche. „Talent kann man nicht kaufen“, sagt er und fordert dich hart.
+3626	Eines Nachts hast du geträumt, in einem vollen Stadion zu treffen. Als du aufwachtest, raste dein Herz noch.
+3627	Du hast einen Welpen adoptiert und nach deinem Lieblingsspieler benannt. Den Ball vor ihm zu schützen war das beste Dribbeltraining.
+3628	Du hast dir den Knöchel verstaucht; zwei Wochen ohne Ball fühlten sich wie zwei Jahre an.
+3629	Eine gebrauchte Spielkonsole machte in der Nachbarschaft die Runde; ihr habt euch abgewechselt, aber du bist immer im Taktikmenü hängen geblieben.
+3630	Nach einem Turnierspiel kam der gegnerische Trainer und schüttelte dir die Hand. In diesem Moment hast du dich als Teil von etwas Großem gefühlt.
+3631	Du hast deine erste Rote Karte bekommen. Auf dem Heimweg sagte dein Vater kein Wort; am nächsten Morgen sagte er: „Jeder macht Fehler.“
+3632	Kind der Straße
+3633	In der Nachbarschaft jagen alle einem Ball hinterher. Wer bringt dich zum Fußball?
+3634	Die Viertelsmannschaft, die der Ladenbesitzer gegründet hat
+3635	Teamgeist und Physis wachsen; du findest einen Freund in der Nachbarschaft.
+3636	Auf dem Schulhof mit den Freunden deines großen Bruders
+3637	Mit Älteren zu spielen fordert deine Technik.
+3638	Die alten Spielgeschichten deines Großvaters
+3639	Du lernst früh, das Spiel zu lesen, und rückst näher an deine Familie.
+3640	Sand und Straße
+3641	Fußball ist hier eine Sprache. Wo lernst du sie?
+3642	Barfuß auf der Straße
+3643	Die Technik wächst stark.
+3644	Fußballtennis und Strandspiele
+3645	Gleichgewicht, Kopfball und Physis wachsen.
+3646	Das Futsal-Team im Gemeindesaal
+3647	Passspiel und Entscheidungen auf engem Raum werden besser.
+3648	Harte Tage
+3649	Die Familie kommt kaum über die Runden. Was wird der Fußball für dich sein?
+3650	Eine Flucht: der Ball in jeder freien Minute
+3651	Dein Ehrgeiz wächst; die Technik wird besser.
+3652	Dem Vater auf dem Markt helfen, abends Fußball
+3653	Die Familienbande werden stärker; die Physis wächst.
+3654	Die kostenlose Schulmannschaft deines Lehrers
+3655	Bildung und Disziplin; das Passspiel wird besser.
+3656	Alles auf dem Silbertablett
+3657	Du hast jede Möglichkeit. Aber Leidenschaft kann man nicht kaufen.
+3658	Die U7 einer privaten Fußballakademie
+3659	Technik und Passspiel werden besser.
+3660	Mit dem Vater auf dem Platz im Garten
+3661	Die Bindung zu deinem Vater und dein Schuss werden besser.
+3662	Auf den Luxus pfeifen und beim Straßenkick mitmachen
+3663	Physis und Ehrgeiz wachsen; du findest Freunde in der Nachbarschaft.
+3664	Der Mann auf der Tribüne
+3665	Bei einem Turnier fiel dir ein Mann auf, der sich am Rand Notizen machte. Nach dem Spiel will er mit deiner Familie sprechen.
+3666	Zu dem Probetraining gehen, das er vorschlägt
+3667	Das Potenzial steigt; deine Familie ist erschöpft.
+3668	Mit der Familie beim Verein deiner Stadt bleiben
+3669	Er wird dein Kindheitsverein; Teamgeist.
+3670	Die Schule geht vor
+3671	Die Bildung wächst; die Entwicklung verlangsamt sich etwas.
+3672	Die Beiträge
+3673	Der Monatsbeitrag der Mannschaft ist gestiegen; zu Hause ist kein Geld da.
+3674	Mit dem Trainer reden und um ein Stipendium bitten
+3675	Dein Trainer glaubt an dich; Technik und Passspiel werden besser.
+3676	Nach der Schule arbeiten, um die Beiträge zu zahlen
+3677	Ehrgeiz und Physis wachsen; du wirst müde.
+3678	Zurück auf die Straße und allein trainieren
+3679	Die Technik wird besser, aber es fehlt an Disziplin.
+3680	Sommercamp
+3681	Du bist zum Sommercamp eines Großklubs eingeladen. Im selben Sommer will deine Familie in den Urlaub.
+3682	Ins Camp gehen
+3683	Technik und Tempo werden besser; die Scouts lernen dich kennen.
+3684	Mit der Familie in den Urlaub
+3685	Familienbande und Glück.
+3686	Nur die erste Woche im Camp
+3687	Ein bisschen von beidem.
+3688	Der Umzug
+3689	Dein Vater hat ein Jobangebot in einer anderen Stadt. Du müsstest vielleicht dein Team und deine Freunde verlassen.
+3690	Ziehen wir um; probieren wir die Akademie der neuen Stadt
+3691	Ein Neuanfang: die Entwicklung beschleunigt sich, aber du verlässt deine Freunde.
+3692	Ich bleibe bei Verwandten
+3693	Du bleibst bei deinem Team und deinen Freunden, entfernst dich aber von deiner Familie.
+3694	Papa soll das Angebot ablehnen
+3695	Alles bleibt, wie es ist; deine Familie bringt ein Opfer.
+3696	Virales Video
+3697	Ein Solotor von dir wurde online millionenfach angesehen. Das Telefon steht nicht still.
+3698	Das Akademieangebot des Großklubs annehmen
+3699	Die schnellste Entwicklung, riesige Erwartungen.
+3700	Einen Social-Media-Account eröffnen und berühmter werden
+3701	Der Ruhm wächst; die Konzentration könnte leiden.
+3702	Bescheiden bleiben und beim Heimatverein weiterarbeiten
+3703	Du bleibst auf dem Boden; dein Kindheitsverein ist dankbar.
+3704	Internat und Stipendium
+3705	Die Akademie eines Großklubs will dich mit Vollstipendium im Internat. Zu Hause brauchen sie dich aber auch zum Arbeiten.
+3706	Das Stipendium annehmen und die Familie mit dem ersten Gehalt unterstützen
+3707	Die Entwicklung beschleunigt sich; dein Ehrgeiz steigt enorm.
+3708	Zu Hause bleiben, für den Stadtverein spielen, am Wochenende arbeiten
+3709	Du unterstützt deine Familie; die Entwicklung verlangsamt sich.
+3710	Probetraining im Ausland
+3711	Ein europäischer Verein hat dich zu einem einwöchigen Probetraining eingeladen. Das Flugticket belastet das Familienbudget.
+3712	Hinfahren und zeigen, was du kannst
+3713	Dein Potenzial und dein Ruhm wachsen.
+3714	Jetzt nicht; erst hier wachsen
+3715	Dein Verein ist dankbar; ein besserer erster Vertrag.
+3716	Die Rivalenschule
+3717	Im Finale der Stadtmeisterschaft triffst du auf deine alte Rivalenschule. Dein Trainer will dich als Kapitän, aber dein bester Freund ist auch im Gespräch.
+3718	Das Kapitänsamt annehmen
+3719	Führung und Ruhm; dein Freund könnte gekränkt sein.
+3720	Die Binde deinem Freund geben
+3721	Freundschaft und Teamgeist.
+3722	Papas Job
+3723	Dein Vater hat seinen Job verloren. Ein Trainer sagt, er könne dir einen Teilzeitjob besorgen.
+3724	Arbeiten und Geld nach Hause bringen
+3725	Die Familienbande vertiefen sich; das Training leidet.
+3726	Voll auf Fußball konzentrieren; meine Familie wird es verstehen
+3727	Die Entwicklung geht weiter; Ehrgeiz und Druck wachsen.
+3728	Die Familienfirma
+3729	Dein Vater will, dass du den Fußball aufgibst und ein Praktikum in der Familienfirma machst. „Fußball ist ein Glücksspiel“, sagt er.
+3730	Ich gebe den Fußball nicht auf
+3731	Der Ehrgeiz wächst; mit deinem Vater wird es kühler.
+3732	Im Sommer Praktikum, im Winter Fußball
+3733	Bildung und Berufserfahrung; die Entwicklung verlangsamt sich etwas.
+3734	Das Feiertagsgeld von den Verwandten ist in deiner Tasche. Die Straße runter gibt es einen neuen Ball im Angebot.
+3735	Den Ball kaufen
+3736	Der Mutter geben; das Haus braucht es
+3737	Für das Fahrrad deines Geschwisters sparen
+3738	Den Kollegen deines Vaters fehlt einer beim Fünf-gegen-fünf. Sie rufen dich.
+3739	Mit den Erwachsenen spielen
+3740	Hausaufgaben fertig machen
+3741	Jemand aus der Nachbarschaft bietet „leichtes Geld“ an. Dein Straßentrainer wartet am Platz auf dich.
+3742	Zum Platz gehen
+3743	Was soll's, einmal probieren
+3744	Karnevalswoche. Die Viertelsmannschaft spielt kostümiert ein Straßenspiel.
+3745	Kostüm an und mitmachen
+3746	Das Training nicht verpassen
+3747	Die ganze Nacht hat es geschneit; die Plätze sind gesperrt.
+3748	Schneeballschlacht
+3749	Futsal in der Sporthalle
+3750	Mit dem Vater den Platz freischaufeln
+3751	Es ist Fastenmonat; trainiert wird nachts nach dem Abendessen. Tagsüber bist du in der Schule erschöpft.
+3752	Die Nachteinheiten weitermachen
+3753	Diesen Monat ausruhen
+3754	Der Highschool-Trainer will dich als Kicker fürs American-Football-Team. Ein Stipendium ist wahrscheinlich.
+3755	Den Fußball nicht aufgeben
+3756	Beides spielen
+3757	Deine Eltern wollen dich in die Abendpaukschule schicken. Es kollidiert mit dem Training.
+3758	In die Paukschule gehen
+3759	Zum Training gehen und den Eltern versprechen, dass die Noten nicht sinken
+3760	Ein Sandsturm hat das Turnier verschoben. Der Kapitän ruft alle in die Halle.
+3761	Zusatzarbeit in der Halle
+3762	Zu Hause bei der Familie
+3763	Die Akademie will, dass du einen Jahrgang höher spielst. Dort bekommst du weniger Spielzeit.
+3764	Annehmen und dich fordern
+3765	In deinem Jahrgang Kapitän bleiben
+3766	Die Älteren veranstalten ein Turnier auf dem Betonplatz; der Preis sind Fußballschuhe.
+3767	Mitmachen und um die Schuhe spielen
+3768	Schiedsrichter sein
+3769	Zum Geburtstag hast du eine teure Smartwatch und eine PlayStation bekommen. Deine Freunde warten am Platz.
+3770	Den ganzen Tag zocken
+3771	Freunde zu einem Spiel in den Garten einladen
+3772	Der Vermieter hat die Miete erhöht; ihr müsst vielleicht umziehen. Dein Vater hat viel im Kopf.
+3773	Mit dem Vater reden und ihn aufmuntern
+3774	Es auf dem Trainingsplatz rauslassen
+3775	Im Laden des Nachbarn arbeiten
+3776	Nach dem Training nahm dich dein Trainer zur Seite: „Du hast etwas, aber dein {0} ist schwach“, sagte er.
+3777	linker Fuß
+3778	Kopfballspiel
+3779	Spielübersicht
+3780	Rückwärtsarbeit
+3781	Jeden Tag eine halbe Stunde extra
+3782	Auf die Stärken konzentrieren
+3783	Man hat bemerkt, dass du die Tafel nicht siehst; du brauchst eine Brille. Kontaktlinsen oder Sportbrille auf dem Platz?
+3784	Sportbrille
+3785	Die Eltern um Kontaktlinsen anflehen
+3786	Du hast Ärger mit der Polizei bekommen; deine Familie war am Boden zerstört.
+3787	Du hast das Turnier gewonnen; die Schuhe gehören dir!
+3788	Du hast in {0} die Augen aufgeschlagen; dein erstes Zuhause war {1}.
+3789	Ein verschneiter Wintertag
+3790	Ein regnerischer Frühlingstag
+3791	Ein heißer Sommertag
+3792	Ein kühler Herbsttag
+3793	{0}. Du wurdest in {1} geboren. Deine Kindheit verbrachtest du {2}.
+3794	Gib zuerst den Namen deines Charakters ein
+3795	Gib Vor- und Nachnamen ein
+3796	🏒 Finger aufsetzen und zum Ziel ZIEHEN: der Stock wächst. Zu einem Mitspieler für einen Pass, zum Tor für einen Schuss, kurz ziehen zum Dribbeln. Langer Stock = harter Schuss. ⚠️ = Gegner fängt ab.
+3797	🎯 Elfmeter! Ziehe den Stock Richtung Tor, dann tippe auf den Ball. Tippe auf die Seite für Effet.
+3798	🎯 Freistoß: Ziehe den Stock Richtung Tor, dann tippe auf die Seite des Balls, damit er um die Mauer dreht. Oder zu einem Mitspieler ziehen.
+3799	Flanke kommt! Wenn sie deinen Kopf erreicht, ziehe den Stock Richtung Tor: Kopfball.
+3800	🎯 Kopfball! Ziehe den Stock zum Tor oder zu einem Mitspieler.
+3801	👟 zum Mitspieler ziehen = Pass
+3802	🎯 zum Tor ziehen = Schuss
+3803	💨 kurz ziehen = Dribbling
+3804	📏 lang = hart
+3805	⚠️ = wird abgefangen
+3806	🎯 Ziehe den Stock Richtung Tor.
+3807	👟 Ziehe den Stock zu einem Mitspieler oder zum Tor; kurz ziehen dribbelt.
+3808	SCHUSS
+3809	DRIBBLING
+3810	zu kurz
+3811	zu hart
+3812	gut
+3813	kein Ziel
+3814	😅 VERFEHLT
+3815	✨ GENAU MITTIG
+3816	🙂 VOM RAND
+3817	↩️ EFFET
+3818	↪️ EFFET
+3819	⬆️ HOCH
+3820	⬇️ FLACH
+3821	EFFET ↩️
+3822	Mitte = hart und genau · Je weiter außen, desto stärker der Effekt
+3823	HIERHIN LAUFEN
+3824	⚠️ Der Gegner dribbelt auf dich zu! ZIEHE deinen Spieler vor ihn, schneide ihm den Weg ab und tackle.
+3825	💥 BALL EROBERT
+3826	Tackling: du hast den Ball erobert!
+3827	😤 ÜBERLAUFEN
+3828	{0} ist deinem Tackling ausgewichen!
+3829	💥 UNSER BALL
+3830	⚡ Dein Ball! Deine Mitspieler starten: baue den Angriff auf.
+3831	🚩 ABSEITS
+3832	{0} stand nicht hinter der Abseitslinie
+3833	🏃 LAUFWEG ANGEWIESEN
+3834	{0} läuft bei deinem nächsten Zug dorthin. Laufwege übrig: {1}
+3835	{0} läuft bei deinem nächsten Zug dorthin.
+3836	🎯 Ziehe den Pfeil Richtung Tor.
+3837	👟 Ziehe den Pfeil Richtung Tor oder in den Raum; der nächste Mitspieler läuft hinein.
+3838	in den Lauf
+3839	🛡️ KOPFBALLDUELL
+3840	🎯 Elfmeter! Ziehe den Pfeil Richtung Tor (Länge = Kraft), dann tippe auf den Ball. Tippe auf die Seite für Effet.
+3841	🎯 Freistoß: Ziehe den Pfeil Richtung Tor, dann tippe auf die untere Seite des Balls: er steigt und dreht sich über die Mauer. Oder spiele ihn einem Mitspieler in den Lauf.
+3842	🏹 Finger aufsetzen und ZIEHEN: die Pfeilspitze ist das Ziel des Balls. Kurz ziehen = weich, lang ziehen = hart. Du kannst einem Mitspieler in den Lauf spielen. Tippe unten auf den Ball, um ihn hochzuheben, in die Mitte, um flach zu bleiben.
+3843	🏃 Berühre einen Mitspieler und ziehe: zeig ihm, wohin er laufen soll ({0}).
+3844	🏹 Pfeilspitze = Ziel
+3845	⬆️ unten tippen = hoch
+3846	💨 kurz = Dribbling
+3847	🏃 Mitspieler ziehen = Laufweg
+3848	⚽ FREIER BALL
+3849	🙌 DEIN BALL
+3850	🙌 UNSER BALL
+3851	{0} hat den freien Ball erobert
+3852	Der Ball ging ins Aus
+3853	😬 SCHWERER KONTAKT
+3854	🧤 PARIERT
+3855	Die Abwehr hat den Abpraller geklärt
+3856	🟨 FOUL
+3857	🟨 Foul von {0}
+3858	Foul! Weiter dein Ball, das Spiel läuft weiter.
+3859	Willkommen bei Miras FC
+3860	Dieses Spiel ist das ganze Leben eines Fußballers, von der Geburt bis zum Schlusspfiff.
+3861	Deine Entscheidungen prägen deine Karriere, deine Familie, dein Vermögen und das Erbe, das du hinterlässt.
+3862	Diese Anleitung erklärt alles Schritt für Schritt. Du kannst sie überspringen; im Menü kannst du sie jederzeit wieder öffnen.
+3863	1 · Erstelle deinen Charakter
+3864	Vor- und Nachname sind Pflicht. Wähle Geburts- und Heimatland, Stadt, Position, Spielstil und starken Fuß.
+3865	Die Lage deiner Familie (arm, Mittelschicht, wohlhabend) verändert deine Geschichte: Armut macht hungrig, Wohlstand öffnet Akademietüren.
+3866	Erfülle deinen Kindheitstraum und deine Vermächtnispunkte bekommen einen großen Bonus.
+3867	2 · Kindheit und Wendepunkte
+3868	Du gehst Jahr für Jahr voran. Deine Geschichte wird je nach Land und Familie anders geschrieben.
+3869	Mit 5, 9, 12 und 15 kommen große Entscheidungen (Wendepunkte). Der Text unter jeder Option sagt, was sich ändert.
+3870	Deine Antworten auf Ereignisse prägen deinen Charakter (Ehrgeiz, Treue, Familie, Geld).
+3871	3 · Dein erster Vertrag
+3872	Mit 16 machen Vereine Angebote. Achte auf Rolle (Stammspieler, Rotation, Ersatz), Gehalt und Laufzeit.
+3873	Am Verhandlungstisch kannst du Gehalt, Handgeld und Klauseln hochtreiben; übertreibst du, steigt der Verein aus.
+3874	Danach wählst du deine Rückennummer.
+3875	4 · Wöchentliche Energie
+3876	Jede Woche hast du Energie. Training, Erholung, Medien und Familie verbrauchen sie.
+3877	Training verbessert deine Eigenschaften, Erholung senkt das Verletzungsrisiko, Zusatzeinheiten mit Mitspielern steigern die CHEMIE.
+3878	Am Wochenende wird das Spiel ausgetragen; Form, Moral und Fitness beeinflussen deine Note.
+3879	5 · Spiel: Schlüsselszenen
+3880	Das Spiel läuft von selbst; du greifst nur in Schlüsselszenen ein.
+3881	Es gibt Angriffs-, Aufbau-, Konter-, Eins-gegen-eins-, Kopfball-, Freistoß-, Elfmeter- und Abwehrszenen.
+3882	Im Spielbildschirm beeinflusst deine Spielweise (defensiv / ausgewogen / offensiv), welche Szenen du bekommst, und deine Fitness.
+3883	6 · Passen und schießen: den Pfeil ziehen
+3884	Wenn du den Ball hast, pausiert das Spiel. Finger auf den Platz und ZIEHEN: ein Pfeil wächst aus deinem Spieler.
+3885	Die SPITZE des Pfeils ist das Ziel des Balls. Kurz ziehen ist weich und kurz, lang ziehen hart und weit.
+3886	Du kannst ihn einem Mitspieler IN DEN LAUF spielen; wer zuerst da ist, nimmt ihn. Reicht der Pfeil bis ins Tor, ist es ein Schuss.
+3887	Kurz ziehen dribbelt. Auf einen Mitspieler oder das Tor tippen ist ein schneller Pass oder Schuss.
+3888	7 · Auf den Ball tippen: Höhe und Effet
+3889	Beim Schuss fliegt ein großer Ball über den Bildschirm; tippe darauf.
+3890	MITTE: hart und genau, flach. UNTEN: hoch (je tiefer, desto höher). SEITE: Effet.
+3891	Tippe unten, wenn der Torwart weit vor dem Tor steht, um ihn zu überlupfen. Auch wenn du daneben tippst, geht der Ball, nur schwach.
+3892	8 · Risiken lesen
+3893	Beim Zielen erscheint ⚠️ über Gegnern, die den Pass abfangen könnten, und der Pfeil wird orange.
+3894	Die gelbe gestrichelte Linie ist die Abseitslinie. Steht dein Mitspieler beim Pass dahinter, ist es 🚩 Abseits.
+3895	Ein harter oder hoher Ball wird vielleicht nicht kontrolliert; wer am nächsten ist, gewinnt den freien Ball.
+3896	Pariert der Torwart, bekommst du vielleicht beim Abpraller eine zweite Chance.
+3897	9 · Zeig deinen Mitspielern Laufwege
+3898	Bei guter Chemie berühre einen Mitspieler und ziehe: ein blauer Pfeil zeigt, wohin er läuft.
+3899	Chemie 40 % → 1, 70 % → 2, 90 % → 3 Laufwege (🏃 oben links).

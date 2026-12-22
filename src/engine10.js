@@ -71,13 +71,13 @@ try { if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => { VOX.
 const VOICE_GOAL = { tr: ['Gol! Gol! Gol! {0}!', 'Ve gol! {0} attı!', 'İşte gol! {0}!'], en: ['Goal! Goal! {0}!', 'And it\'s in! {0} scores!', 'What a goal from {0}!'] };
 function vClean(t) {
   return String(t).replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}]/gu, '').replace(/\b\p{L}\.\s*/gu, '')
-    .replace(/\b(\p{Lu}{3,})\b/gu, w => w[0] + w.slice(1).toLocaleLowerCase(LANG === 'en' ? 'en' : 'tr')).replace(/\s+/g, ' ').trim();
+    .replace(/\b(\p{Lu}{3,})\b/gu, w => w[0] + w.slice(1).toLocaleLowerCase(locOf())).replace(/\s+/g, ' ').trim();
 }
 function speak(txt, pri) {
   if (!setOf('voice') || typeof window === 'undefined' || !window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') return;
   try {
     const ss = speechSynthesis; if (ss.speaking || ss.pending) { if (pri < 2) return; ss.cancel(); }
-    const u = new SpeechSynthesisUtterance(vClean(txt)); u.lang = LANG === 'en' ? 'en-GB' : 'tr-TR'; const v = voxVoice(); if (v) u.voice = v;
+    const u = new SpeechSynthesisUtterance(vClean(txt)); u.lang = (LANG_INFO[LANG] || LANG_INFO.tr)[2]; const v = voxVoice(); if (v) u.voice = v;
     u.rate = pri >= 2 ? 1.12 : 1.04; u.pitch = pri >= 2 ? 1.18 : 1; u.volume = cl(setOf('vol') / 100, 0, 1); ss.speak(u);
   } catch (e) { }
 }
@@ -331,7 +331,7 @@ drawScene = function () {
     if (k <= 0) { px += wds[i]; return; } x.save(); x.translate(px + wds[i] / 2, cy + by); x.scale(sc2, sc2); x.rotate(Math.sin(a * 3 + i) * .05); x.textAlign = 'center';
     x.lineWidth = Math.max(4, fs * .09); x.strokeStyle = 'rgba(10,14,12,.9)'; x.strokeText(c, 0, 0); const gg = x.createLinearGradient(0, -fs / 2, 0, fs / 2); gg.addColorStop(0, '#fff6c8'); gg.addColorStop(.5, '#ffe34d'); gg.addColorStop(1, '#e09a1a'); x.fillStyle = gg; x.fillText(c, 0, 0); x.restore(); px += wds[i]; });
   /* golcü, dakika, skor */
-  const sub = `⚽ ${s.min}' · ${s.cel.who.me ? g.name : short(s.cel.who.n)}`.toLocaleUpperCase(LANG === 'en' ? 'en' : 'tr'), sk = M ? `${M.sc[0]} – ${M.sc[1]}` : '';
+  const sub = `⚽ ${s.min}' · ${s.cel.who.me ? g.name : short(s.cel.who.n)}`.toLocaleUpperCase(locOf()), sk = M ? `${M.sc[0]} – ${M.sc[1]}` : '';
   const ka = cl((a - .6) / .3, 0, 1); x.globalAlpha = ka; x.font = '800 17px "Barlow Condensed",sans-serif'; x.textAlign = 'center'; const tw = x.measureText(sub).width + 28;
   x.fillStyle = 'rgba(8,12,10,.82)'; rr(x, W / 2 - tw / 2, cy + fs * .55, tw, 28, 14); x.fill(); x.fillStyle = '#fff'; x.fillText(sub, W / 2, cy + fs * .55 + 15);
   if (sk) { x.font = '900 22px "Barlow Condensed",sans-serif'; const sw = x.measureText(sk).width + 26; x.fillStyle = '#ffe34d'; rr(x, W / 2 - sw / 2, cy + fs * .55 + 36, sw, 30, 8); x.fill(); x.fillStyle = '#111'; x.fillText(sk, W / 2, cy + fs * .55 + 52); }
@@ -343,18 +343,18 @@ drawScene = function () {
 
 /* ---------- stüdyo spiker: önceden üretilmiş doğal ses replikleri (voxdata.js) ---------- */
 const VX = { buf: {}, cur: null, curPri: -1, last: {}, dec: {} };
-function vxKey(k, i) { return (LANG === 'en' ? 'en' : 'tr') + '|' + k + '|' + i; }
+function vxKey(k, i) { return LANG + '|' + k + '|' + i; }
 function vxDecode(k, i) {
   const key = vxKey(k, i); if (VX.buf[key]) return Promise.resolve(VX.buf[key]); if (VX.dec[key]) return VX.dec[key];
-  const L = typeof VOXDATA !== 'undefined' && VOXDATA[LANG === 'en' ? 'en' : 'tr'][k]; if (!L || !SND.ctx) return Promise.resolve(null);
+  const L = typeof VOXDATA !== 'undefined' && (VOXDATA[LANG] || {})[k]; if (!L || !SND.ctx) return Promise.resolve(null);
   const bin = atob(L[i]), u8 = new Uint8Array(bin.length); for (let j = 0; j < bin.length; j++) u8[j] = bin.charCodeAt(j);
   VX.dec[key] = new Promise(res => { try { SND.ctx.decodeAudioData(u8.buffer, b => { VX.buf[key] = b; res(b); }, () => res(null)); } catch (e) { res(null); } });
   return VX.dec[key];
 }
-function vxPreload() { if (typeof VOXDATA === 'undefined' || !SND.ctx || VX.pre === LANG) return; VX.pre = LANG; const D = VOXDATA[LANG === 'en' ? 'en' : 'tr']; Object.keys(D).forEach(k => D[k].forEach((_, i) => vxDecode(k, i))); }
+function vxPreload() { if (typeof VOXDATA === 'undefined' || !SND.ctx || VX.pre === LANG) return; VX.pre = LANG; const D = (VOXDATA[LANG] || {}); Object.keys(D).forEach(k => D[k].forEach((_, i) => vxDecode(k, i))); }
 function voiceSay(k, txt, pri) {
   if (!setOf('voice')) return; pri = pri == null ? 1 : pri;
-  const D = typeof VOXDATA !== 'undefined' ? VOXDATA[LANG === 'en' ? 'en' : 'tr'] : null, L = D && D[k];
+  const D = typeof VOXDATA !== 'undefined' ? (VOXDATA[LANG] || {}) : null, L = D && D[k];
   if (!L || !SND.ctx || SND.ctx.state !== 'running') return speak(txt, pri);
   if (VX.cur && pri < VX.curPri) return; if (VX.cur && pri <= VX.curPri && pri < 2) return;
   let i = Math.floor(Math.random() * L.length); if (L.length > 1 && i === VX.last[k]) i = (i + 1) % L.length; VX.last[k] = i;

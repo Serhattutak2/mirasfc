@@ -1,0 +1,650 @@
+0	Türkei
+1	England
+2	Spanien
+3	Deutschland
+4	Italien
+5	Frankreich
+6	Saudi-Arabien
+7	Tempo
+8	Passen
+9	Schuss
+10	Technik
+11	Verteidigung
+12	Physis
+13	Stürmer
+14	Mittelfeldspieler
+15	Verteidiger
+16	Torwart
+17	Jugend
+18	Ersatz
+19	Rotation
+20	Stammspieler
+21	Star
+22	J.:
+23	Europäischer Meisterpokal
+24	Europa League
+25	Europameisterschaft
+26	Copa Libertadores
+27	Copa Sudamericana
+28	Asiatische Champions League
+29	Asien-Pokal 2
+30	Asienmeisterschaft
+31	CONCACAF Champions Cup
+32	Leagues Cup
+33	Gold Cup
+34	Afrikanische Champions League
+35	Konföderationspokal
+36	Afrika-Cup
+37	1. Runde
+38	2. Runde
+39	Achtelfinale
+40	Viertelfinale
+41	Halbfinale
+42	Finale
+43	Pokal
+44	Gespielt (vor deiner Ankunft)
+45	Du bist mitten in der Saison gekommen und daher diese Saison nicht für Pokal oder Europa gemeldet.
+46	Liga
+47	Pokal
+48	Europa
+49	Gruppe
+50	Nationalmannschaft
+51	National
+52	Freundschaftsspiel
+53	Qualifikation
+54	Klar
+55	Bewölkt
+56	Regnerisch
+57	Windig
+58	Schnee
+59	Sehr heiß
+60	Neblig
+61	{0}-Meister: {1}
+62	{0} hat seine Karriere beendet.
+63	{0} hat den Verein nach Vertragsende verlassen.
+64	{0} wurde aus der Jugend hochgezogen (Trikot {1}, Potenzial {2}).
+65	Budget reicht nicht: {0} nötig, Budget {1}
+66	{0} verpflichtet ({1}). Neue Stärke {2}.
+67	{0} verkauft ({1}). Neue Stärke {2}.
+68	Sonstige Einnahmen
+69	Sonstige Ausgaben
+70	Wendepunkt 1/4 – Erste Liebe
+71	Wer bringt dir das Spiel bei, und wie? Diese Wahl prägt, wer du wirst.
+72	Jeden Abend mit Papa im Park
+73	Passen und Technik wachsen; die Bindung zu deinem Vater wird enger.
+74	Straßenfußball mit den Älteren
+75	Physis und Technik wachsen, und dein Hunger auch. Du findest einen Freund in der Nachbarschaft.
+76	Kindheit
+77	Den Star aus dem Fernsehen nachahmen
+78	Der Schuss wird besser; du bekommst ein Idol, dem du eines Tages begegnen könntest.
+79	Erst die Schule, wie Mama will
+80	Bildung wächst: später ein Vorteil als Trainer, im Geschäft und bei Verhandlungen.
+81	Wendepunkt 2/4 – Wo wirst du spielen?
+82	Du brauchst jetzt eine richtige Mannschaft.
+83	Kostenpflichtige Fußballschule
+84	Potenzial und Technik wachsen. Ein knappes Familienbudget wird es spüren.
+85	Die U10 meines Stadtvereins
+86	Regelmäßige Spiele und Teamgeist; er wird dein Kindheitsverein und vergisst dich nie.
+87	Frei auf der Straße bleiben
+88	Die Technik wächst stark, aber die Disziplin bleibt zurück.
+89	Zwei Sportarten, mit Leichtathletik
+90	Tempo und Ausdauer wachsen.
+91	Wendepunkt 3/4 – Die Tür zur Akademie
+92	Scouts haben dich beobachtet. Verschiedene Wege liegen vor dir.
+93	Akademie eines großen Vereins (Umzug, Leben im Internat)
+94	Schnellere Entwicklung und gute Chancen auf ein Angebot mit 16. Du bist weit weg von der Familie.
+95	Die Akademie meines Stadtvereins
+96	Viele Spiele; dein Kindheitsverein wartet auf dich.
+97	Schule und Familie zuerst, Fußball am Wochenende
+98	Langsamere Entwicklung; Bildung und Familienbande wachsen.
+99	Eine Akademie im Ausland
+100	Schnellste Entwicklung und Angebote aus diesem Land. Du bist sehr weit weg von zu Hause.
+101	Wendepunkt 4/4 – Ein Berater vor der Tür
+102	Ein redegewandter Berater im Anzug bietet deiner Familie einen Vorvertrag und Bargeld an.
+103	Unterschreiben (Geld sofort, du bekommst einen Berater)
+104	Du bekommst einen Berater (+Angebote), 8 % Provision. Du wirst geldorientierter.
+105	Als Familie ablehnen
+106	Eure Familienbande wachsen.
+107	Einem Anwalt zeigen, Bedingungen ändern
+108	Du bekommst einen Berater mit nur 5 % Provision.
+109	Wendepunkt 4/4 – Das Knie
+110	Dein Knie hat sich im Training verdreht. Der Arzt bietet zwei Wege an.
+111	Operation (schnelle Rückkehr, Risiko bleibender Schäden)
+112	40 % Risiko, dass deine Tempo-Obergrenze dauerhaft sinkt.
+113	Knie-OP: Tempo-Obergrenze gesenkt
+114	Die Operation hat geklappt, aber deine Tempo-Obergrenze ist gesunken.
+115	Die Operation hat ohne bleibende Schäden geklappt.
+116	Lange Reha
+117	Du verlierst ein Jahr, aber ohne bleibende Schäden. Du lernst Geduld.
+118	Durch den Schmerz spielen
+119	50 % Risiko bleibender Schäden.
+120	Chronisches Knie: Tempo- und Physis-Obergrenze gesenkt
+121	Dein Knieproblem ist chronisch geworden.
+122	Wendepunkt 4/4 – Sorgen zu Hause
+123	Jemand in deiner Familie ist schwer erkrankt. Zu Hause hat sich alles verändert.
+124	Fußballpause und für die Familie da sein
+125	Langsamere Entwicklung; die Familienbande vertiefen sich.
+126	Weiter trainieren, abends helfen
+127	Deine Gesundheit leidet; dein Hunger wächst.
+128	Verwandte um Hilfe bitten
+129	Die Last wird geteilt.
+130	Wendepunkt 4/4 – Zwei Anrufe
+131	Die U17-Nationalmannschaft hat dich nominiert. In derselben Woche ist das größte Turnier deines Vereins.
+132	Zur Nationalmannschaft
+133	Dein Ruhm wächst und die Scouts lernen dich kennen.
+134	Bei meinem Verein bleiben
+135	Dein Verein ist dankbar und macht dir mit 16 ein besseres Angebot.
+136	Wendepunkt 4/4 – Training bei den Profis
+137	Dein Jugendtrainer hat dich zum Profitraining eingeladen. Am selben Abend hat dein bester Freund Geburtstag.
+138	Zum Profitraining gehen und zeigen, was du kannst
+139	Der Verein merkt es sich; deine Rolle mit 16 könnte eine Stufe höher sein.
+140	Zum Geburtstag deines Freundes gehen
+141	Eure Freundschaft wächst; die Chance kommt wieder.
+142	Du bist der Akademie von {0} beigetreten.
+143	Dein Schuss beim Straßenkick hat das Fenster eines Nachbarn zerschlagen. Er schreit an der Tür.
+144	Klopfen und entschuldigen
+145	Weglaufen und verstecken
+146	Anbieten, mit dem Taschengeld zu zahlen
+147	Ein Freund verkauft seine alten Fußballschuhe, aber zu Hause ist das Geld knapp.
+148	Sparen und kaufen
+149	Deinen Vater fragen
+150	In alten Turnschuhen weitermachen
+151	Finale des Schulturniers. Ein Elfmeter in letzter Minute – der Ball gehört dir.
+152	Selbst schießen
+153	Du hast getroffen – der Pokal gehört euch!
+154	Du hast verschossen. Du konntest die ganze Nacht nicht schlafen.
+155	Deinem besten Freund überlassen
+156	Dein Geschwister will mit dir spielen, aber du kommst zu spät zum Training.
+157	Mit dem Geschwister spielen
+158	Zum Training gehen
+159	Es zum Training mitnehmen
+160	Eine lange Krankheit hielt dich zwei Monate vom Platz fern.
+161	Geduldig erholen
+162	Früher zurückkommen
+163	Im Bett Spiele schauen und Notizen machen
+164	Du fällst gleich in Mathe durch. Deine Lehrerin hat deinen Eltern geschrieben.
+165	Weniger trainieren, mehr lernen
+166	Auf Fußball konzentrieren
+167	Schummeln versuchen
+168	Du wurdest beim Schummeln erwischt; deine Eltern waren wütend.
+169	{0} spielt in deiner Stadt. Die Tickets sind sehr teuer.
+170	Mit deinem Vater hingehen
+171	Im Fernsehen schauen
+172	Stundenlang vor dem Hotel warten
+173	Dein Idol hat dein Trikot signiert. Du hast es nie wieder gewaschen.
+174	Ein zwei Jahre älterer Spieler hackt in der Akademie ständig auf dir herum.
+175	Dem Trainer sagen
+176	Auf dem Platz antworten
+177	Ignorieren
+178	Jemand aus deiner Klasse hat dir einen kleinen Zettel in die Tasche gesteckt.
+179	Zurückschreiben
+180	Fußball geht vor
+181	Dein Vater hat seinen Job verloren; zu Hause ist das Geld sehr knapp.
+182	Am Wochenende arbeiten
+183	Den Fußball nicht aufgeben
+184	Ein Scout hat dein Spiel gesehen und seine Karte dagelassen.
+185	Zum Probetraining gehen
+186	Du wurdest beim Probetraining aussortiert. Die Tür ist nicht zu, aber es wird schwerer.
+187	Jetzt nicht
+188	Dein Vater {0} kommt zu jedem Spiel, schreit aber in letzter Zeit Anweisungen vom Rand. Es ist dir peinlich.
+189	Mit ihm reden
+190	Nichts sagen
+191	Diesen Sommer gibt es die Chance auf ein privates Fußballcamp.
+192	Ins Camp fahren (kann die Familie belasten)
+193	Allein in der Nachbarschaft trainieren
+194	Dein bester Freund {0} zieht in eine andere Stadt.
+195	Ein Abschiedsspiel organisieren
+196	Versprechen zu schreiben
+197	Sich zurückziehen
+198	Dein Großvater liegt im Krankenhaus und will dich sehen, aber an dem Tag hast du ein Turnier.
+199	Zum Großvater gehen
+200	Dein Großvater hat dir eine alte Fußballgeschichte erzählt. Es war euer letztes Gespräch.
+201	Zum Turnier und abends besuchen
+202	Du hast es am Abend nicht geschafft. Dein Großvater ist in der Nacht gestorben.
+203	Du bist bergab vom Fahrrad gefallen; dein Arm ist eingegipst.
+204	Auch mit einem Arm jonglieren
+205	Ausruhen und lesen
+206	Dein Jugendtrainer will dich zum Kapitän machen, aber es gibt ältere Jungs im Team.
+207	Die Binde nehmen
+208	Einem der Älteren geben
+209	Das Lokalfernsehen will dich für eine Sendung „Stars von morgen“ interviewen.
+210	Begeistert zusagen
+211	Schüchtern ausweichen
+212	Du wurdest zu einem Straßenspiel um Geld eingeladen.
+213	Spielen und gewinnen
+214	Bei solchen Spielen mache ich nicht mit
+215	{0} hat Schokolade aus einem Laden gestohlen, als du dabei warst. Der Besitzer hat euch beide gesehen.
+216	Den Freund decken und weglaufen
+217	Am Abend kam der Ladenbesitzer zu euch nach Hause.
+218	Den Ladenbesitzer bezahlen
+219	Es gibt einen Sommerjob als Kellner in einem Teegarten.
+220	Arbeiten (Taschengeld + Disziplin)
+221	Den ganzen Sommer Fußball
+222	Mit der Familie in den Urlaub
+223	Auf dem Heimweg vom Training folgte dir im Regen ein durchnässter Welpe.
+224	Mit nach Hause nehmen und ihm einen Namen geben
+225	Du hast jetzt einen Hund: {0}.
+226	Auf der Straße lassen und Futter bringen
+227	Du hast {0} im Spiel geschubst; beide Teams gingen aufeinander los.
+228	Entschuldigen und Hände schütteln
+229	Nicht nachgeben
+230	Die Jungs im Internat wollen sich nachts rausschleichen.
+231	Mitgehen
+232	Ihr wurdet erwischt; der Trainer hat dich für einen Monat aussortiert.
+233	Im Zimmer bleiben
+234	Eine Lehrerin sagte: „Fußballer werden ist ein Traum – such dir einen richtigen Beruf.“
+235	Ich beweise ihr das Gegenteil
+236	Vielleicht hat sie recht; ich habe einen Plan B
+237	Deine Mutter will dich für einen Englisch-Abendkurs anmelden.
+238	Hingehen
+239	Das sind Trainingszeiten
+240	Der einzige Bolzplatz der Nachbarschaft soll ein Parkplatz werden. Die Kinder sammeln Unterschriften.
+241	Die Aktion anführen
+242	Der Platz ist gerettet! Die Nachbarschaft nennt dich „Kapitän“.
+243	Der Platz wurde trotzdem zerstört. Es war das erste Spiel, das du je verloren hast.
+244	Wir finden einen anderen Platz
+245	Dein Vater {0} wurde entlassen. Beim Abendessen spricht niemand.
+246	Den Vater umarmen und „wird schon“ sagen
+247	Ins Zimmer gehen und härter arbeiten
+248	Ein Vermittler verlangt Geld von deiner Familie und verspricht, dich zu einem großen Verein zu bringen.
+249	Ihm vertrauen und zahlen
+250	Der Vermittler ist verschwunden. Ihr wurdet betrogen.
+251	Der Vermittler hat dir wirklich ein Probetraining besorgt.
+252	Ihm die Tür zeigen
+253	Deine erste lange Auswärtsfahrt: 9 Stunden Bus.
+254	Mit dem Team die ganze Fahrt singen
+255	Schlafen und sich aufs Spiel vorbereiten
+256	Jahre später hast du deinen Schulschwarm {0} auf einer Hochzeit getroffen. {1} ist jetzt {2}.
+257	{0} hast du {1} kennengelernt. {2}; {3}
+258	Nach der Nummer fragen
+259	Einen Kaffee ausgeben, langsam angehen
+260	Du warst mit {0} Kaffee trinken, aber daraus wurde nichts.
+261	Karriere zuerst
+262	Dating
+263	Dein erstes Date mit {0}. Wohin geht ihr?
+264	Ein schickes Restaurant
+265	erstes Date in einem schicken Restaurant
+266	Ein langer Strandspaziergang
+267	ein langer Strandspaziergang
+268	Zu meinem Spiel einladen
+269	erstes Date auf der Tribüne
+270	Du und {0} seid seit {1} Jahren zusammen. Das Thema Heirat ist aufgekommen.
+271	Große Hochzeit ({0})
+272	Eine schlichte Zeremonie
+273	Ich bin noch nicht bereit
+274	du hast den Antrag verschoben
+275	Du und {0} sprecht über Kinder.
+276	Wir wollen ein Baby
+277	Entscheidung für ein Baby
+278	Jetzt nicht
+279	Der Sommer ist da. {0} will einen Urlaub planen.
+280	Eine Bucht an der Ägäis ({0})
+281	Urlaub in einer Ägäis-Bucht
+282	Städtetour durch Europa ({0})
+283	Städtetour durch Europa
+284	Diesen Sommer sind Trainingslager und Vorbereitung
+285	{0} hat ein großes Jobangebot in einer anderen Stadt. Wenn sie annimmt, seht ihr euch nur einmal pro Woche.
+286	Unterstützen; wir schaffen die Distanz
+287	du hast ihre Karriere unterstützt
+288	Bitten zu bleiben
+289	{0} kommt zum ersten Mal zum Essen zu deiner Familie.
+290	Zu Hause mit Mamas Küche
+291	ein warmer Abend mit deiner Familie
+292	ein angespannter Abend mit deiner Familie
+293	Deine Mutter mochte sie sehr.
+294	Es wurde angespannt, als mit deinem Vater über Politik gesprochen wurde.
+295	Im Restaurant, auf neutralem Boden
+296	ein Abend im Restaurant mit deiner Familie
+297	{0} hat Fan-Nachrichten an dich in den sozialen Medien gesehen und ist verärgert.
+298	Lass uns meine Konten gemeinsam verwalten
+299	Das gehört zu meinem Job
+300	Euer {1}. Jahr, du und {0}. Was machst du?
+301	Überraschungsgeschenk ({0})
+302	Überraschung zum {0}. Jahr
+303	Zurück an den Ort, wo wir uns kennengelernt haben
+304	ihr seid an den Ort zurückgekehrt, wo ihr euch kennengelernt habt
+305	Ich hab's vergessen …
+306	{0}: „Du bist nie zu Hause. Wann hast du mir zuletzt wirklich zugehört?“
+307	Du hast recht, ich ändere mich
+308	Für meine Karriere musst du das aushalten
+309	Ein Geschenk kaufen (teuer)
+310	Jemand im Nachtclub flirtet offen mit dir. Deine Partnerin ist nicht in der Stadt.
+311	Höflich weggehen
+312	Etwas trinken
+313	Fotos von euch beiden landen in der Boulevardpresse.
+314	Boulevard-Skandal
+315	eine Scheidung
+316	sich zu trennen
+317	{0} will jetzt {1}.
+318	Um eine letzte Chance bitten
+319	Eure Beziehung geht weiter, auch wenn es schwer ist.
+320	Lass uns eine Paartherapie machen
+321	Die Therapie hat geholfen.
+322	Akzeptieren
+323	Zwischen dir und {0} herrscht eisiges Schweigen. „So kann es nicht weitergehen“, sagte sie.
+324	Ihr eine ganze Woche schenken
+325	Lass uns reden; sie soll sagen, was sie will
+326	Das vergeht mit der Zeit
+327	{0} spielt in einem Schulspiel und wird dich auf der Tribüne suchen. Du hast an dem Tag einen wichtigen Termin.
+328	Zum Spiel gehen
+329	Zur Arbeit gehen
+330	{0} wurde zu einem Akademie-Probetraining eingeladen. Dazu kommt der Druck „wie der Vater, so das Kind“.
+331	Ich unterstütze, aber ohne Druck
+332	Schule zuerst
+333	Ich trainiere es selbst
+334	{0} hat sich in der Schule geprügelt; Kinder haben es als „Kind des berühmten Vaters“ verspottet.
+335	Einen langen Spaziergang machen
+336	Die Schule wechseln (Privatschule)
+337	Bestrafen
+338	{0} heiratet!
+339	Die Hochzeit bezahlen ({0})
+340	Eine bewegende Rede halten
+341	Dein Enkelkind ist geboren!
+342	Ins Krankenhaus eilen
+343	Ein Sparkonto als Geschenk eröffnen
+344	Deine Mutter
+345	Dein Vater
+346	{0} {1} liegt im Krankenhaus und muss operiert werden.
+347	Das beste Krankenhaus organisieren ({0})
+348	Jeden Tag da sein (Training verpassen)
+349	Meine Geschwister sollen sich kümmern
+350	Deine Mutter {0} ist allein, seit dein Vater gestorben ist.
+351	Sie zu dir holen (umziehen)
+352	Ein Haus in ihrer Nähe kaufen ({0})
+353	Öfter anrufen
+354	{0} heiratet. Die Hochzeit fällt auf einen Spieltag.
+355	Den Verein um Urlaub bitten und hingehen
+356	Ich kann nicht kommen, zahle aber die Hochzeit ({0})
+357	{0} will ein Geschäft gründen und bittet dich um 100 Tsd. €.
+358	Geben
+359	Das Geschäft deines Geschwisters lief an und es hat dir alles mit Zinsen zurückgezahlt.
+360	Als Partner einsteigen
+361	Partnerschaft mit dem Geschwister
+362	Ablehnen
+363	Dein Kindheitsfreund {0} heiratet und will dich als Trauzeugen.
+364	Trauzeuge sein
+365	Ein Geschenk schicken
+366	{0} steckt in Schwierigkeiten und bittet dich um ein Darlehen.
+367	Leihen ({0})
+368	Nein sagen
+369	{0} zahlt nicht zurück und geht nicht ans Telefon.
+370	Vergeben – Freundschaft zählt mehr als Geld
+371	Einem Anwalt übergeben
+372	Schreckliche Nachricht: {0} ist bei einem Autounfall gestorben.
+373	Bei der Beerdigung den Sarg tragen
+374	{0} wurde beigesetzt.
+375	Die Familie unterstützen
+376	Deine Gespräche mit Mitspieler {0} nach dem Training werden immer länger.
+377	Zum Familienessen einladen
+378	Team
+379	Arbeit und Privates trenne ich
+380	Der Trainer hat dich wieder auf die Bank gesetzt. Im Training habt ihr euch angestarrt.
+381	In sein Büro gehen und reden
+382	Der Trainer sagte, er gibt dir mehr Chancen.
+383	Bei der Presse beschweren
+384	Deine Worte machten Schlagzeilen; der Trainer war nicht erfreut.
+385	Schweigen und arbeiten
+386	Deine Mitspieler und der Trainer wollen dich als Kapitän von {0}.
+387	Die Binde mit Stolz tragen
+388	Du bist Kapitän von {0} geworden.
+389	Jemand Erfahrenerem überlassen
+390	Zwei Mitspieler streiten in der Kabine. Alle schauen dich an.
+391	Eingreifen und schlichten
+392	Dem Trainer überlassen
+393	Partei ergreifen
+394	Ein Mitspieler lädt dich unter der Woche in einen Nachtclub ein.
+395	Fotos deiner Partynacht landen in den sozialen Medien.
+396	Zu Hause bleiben
+397	Ein Fremder bietet dir viel Geld, damit du in einem Spiel „schlecht spielst“.
+398	Ablehnen und dem Verein melden
+399	Du hast den Manipulationsversuch gemeldet. Der Verband hat Ermittlungen eingeleitet.
+400	Ablehnen und schweigen
+401	Die Manipulation kam heraus: lange Sperre und Schande.
+402	Du wurdest zur Dopingkontrolle bestellt. Letzte Woche hast du Erkältungsmedizin genommen.
+403	Dem Arzt melden und den Beipackzettel abgeben
+404	Der Test war positiv; du bekommst 2 Monate Sperre.
+405	Nach einem Spiel hast du im Tunnel dein Kindheitsidol {0} getroffen. Er weiß, wer du bist!
+406	Um einen Trikottausch bitten
+407	Um Rat fragen
+408	Ihm das Trikot zeigen, das er dir als Kind signiert hat
+409	Ein Foto machen
+410	Die Presse vergleicht dich ständig mit {0}; im Moment liegt er vorn.
+411	Das Training verdoppeln
+412	Ich gehe meinen eigenen Weg
+413	{0} macht eine schwere Zeit durch und hat dich um Mitternacht angerufen.
+414	Zu ihm fahren
+415	Abstand halten
+416	{0} hat in einem Interview gegen dich gestichelt.
+417	Hart zurückschlagen
+418	Deine Aussage brachte dir eine Disziplinarstrafe ein.
+419	Ich antworte auf dem Platz
+420	Du schläfst schlecht und hast keine Freude an den Spielen. Der Vereinspsychologe schlägt ein Gespräch vor.
+421	Eine Therapie beginnen
+422	Ich bin stark, das geht vorbei
+423	Das Tief zeigte sich auf dem Platz.
+424	Um eine kurze Pause bitten
+425	Dein alter Verein will ein Abschiedsspiel für dich veranstalten.
+426	Zusagen und alte Freunde einladen
+427	Die Tribünen riefen beim Abschiedsspiel deinen Namen.
+428	Die Einnahmen spenden
+429	Ein großer Sportsender will ein Live-Interview.
+430	Offen und ehrlich sein
+431	Den Verein kritisieren
+432	Wegen eines alten Social-Media-Posts gibt es einen Shitstorm gegen dich.
+433	Entschuldigen
+434	Den Account löschen
+435	Eine Schulturnhalle in deinem Geburtsort {0} droht einzustürzen.
+436	Sie neu bauen ({0})
+437	Eine Spendenaktion starten
+438	Überspringen
+439	Nach einer Serie schlechter Ergebnisse stürmten Fans das Training.
+440	Rausgehen und reden
+441	Im Vereinsgebäude bleiben
+442	Eine Partei will, dass du in deiner Heimatstadt {0} als Bürgermeister kandidierst.
+443	Kandidieren
+444	Du wurdest zum Bürgermeister von {0} gewählt!
+445	Du hast die Wahl verloren.
+446	Ich bin Fußballer, kein Politiker
+447	Ein Energydrink
+448	Eine Uhrenmarke
+449	Ein Wettanbieter
+450	Eine Automarke
+451	Eine Bank
+452	{0} will dich als Gesicht seiner Kampagne ({1}).
+453	Werbevertrag: {0}.
+454	Das passt nicht zu meinen Werten
+455	Ein alter Freund sucht einen Partner, um eine Restaurantkette zu gründen.
+456	Partner werden (250 Tsd. €, als Firma hinzugefügt)
+457	Partnerschaft
+458	Ein Mitspieler prahlt, mit einer neuen Kryptowährung ein Vermögen gemacht zu haben.
+459	100 Tsd. € investieren
+460	Zu riskant, Finger weg
+461	Du wirst gedrängt, für ein sehr lukrativ wirkendes Immobilienprojekt zu unterschreiben.
+462	Unterschreiben (300 Tsd. €)
+463	Das Projekt war echt; du hast dein Geld mehr als verdoppelt.
+464	Das Projekt war ein Fake. Dein Geld ist weg.
+465	Nicht, bevor mein Anwalt es prüft
+466	Steuerprüfer kontrollieren dein Einkommen.
+467	Alles offenlegen
+468	Einen teuren Anwalt nehmen
+469	Du wurdest zu einer Strafe verurteilt, und es kam in die Nachrichten.
+470	Dein früherer Berater verklagt dich wegen unbezahlter Provision.
+471	Einigen und zahlen
+472	Vor Gericht kämpfen
+473	Du hast den Prozess gewonnen.
+474	Du hast den Prozess verloren.
+475	In einer Regennacht bist du zu schnell gefahren, dein Auto kam ins Schleudern.
+476	Bremsen!
+477	Du hattest einen Unfall; du fällst ein paar Wochen aus.
+478	Im letzten Moment gerettet. Dein Herz rast noch.
+479	Ab jetzt nehme ich einen Fahrer
+480	Ein Check-up zeigte hohes Cholesterin.
+481	Ich ändere mein Leben
+482	Wird schon
+483	Du bist mit Brustschmerzen aufgewacht und wurdest ins Krankenhaus gebracht.
+484	Bypass-Operation
+485	Die Operation verlief gut.
+486	Bei Medikamenten bleiben
+487	Du hattest einen Herzinfarkt und bist gestorben.
+488	Die Kinder/dein Partner wollen einen Hund adoptieren.
+489	Adoptieren wir
+490	Keine Haustiere im Haus
+491	Ein Fernsehsender will dich als Experten für Spiele.
+492	Zusagen (als Job hinzugefügt)
+493	Du arbeitest jetzt als TV-Experte.
+494	Ein Verlag will, dass du deine Lebensgeschichte schreibst.
+495	Schreiben
+496	Die Vergangenheit ruhen lassen
+497	Dein Kindheitsverein {0} will dich als Trainer zurück.
+498	Nach Hause kommen
+499	Danken und ablehnen
+500	Romantisch
+501	liebt kleine Überraschungen.
+502	Ruhig
+503	still und friedlich.
+504	Abenteuerlustig
+505	sehnt sich nach neuen Orten.
+506	Karriereorientiert
+507	entschlossen, im eigenen Beruf aufzusteigen.
+508	Eifersüchtig
+509	leidenschaftlich, aber etwas eifersüchtig.
+510	Architektin
+511	Anwältin
+512	Krankenschwester
+513	Lehrerin
+514	Grafikdesignerin
+515	Journalistin
+516	Tierärztin
+517	Ärztin
+518	Softwareentwicklerin
+519	Köchin
+520	Fotografin
+521	Physiotherapeutin
+522	Auf der Geburtstagsfeier eines Freundes
+523	Auf einer Wohltätigkeitsgala
+524	Im Fitnessstudio
+525	Aus Versehen am selben Cafétisch
+526	Auf einem Flug
+527	Auf der Hochzeit deines Geschwisters
+528	In einer Buchhandlung
+529	deinen Schulschwarm
+530	Du triffst dich jetzt mit {0}.
+531	Alter {0}: {1}
+532	zum ersten Mal
+533	Die U21 von {0} hat dich {1} nominiert. Auch der A-Trainer schaut zu.
+534	Der Nationaltrainer von {0} hat dich {1} nominiert.
+535	Zusagen
+536	Du bist zum ersten Mal zur A-Nationalmannschaft gereist!
+537	Verletzung vorschieben und im Verein ausruhen
+538	Rücktritt aus der Nationalmannschaft verkünden
+539	Du hast deinen Rücktritt aus der Nationalmannschaft verkündet.
+540	Gerade jetzt
+541	Kadernominierungen, aber noch kein Pflichtspiel.
+542	Du hast noch für keine Nationalmannschaft ein Pflichtspiel bestritten.
+543	Ein Anruf vom Fußballverband {0}: „{1} Wir würden uns freuen, wenn du unser Trikot trägst.“ {2}
+544	{0} wählen
+545	Die Wahl ist nach deinem ersten Pflichtspiel endgültig.
+546	Deine Nationalmannschaftswahl: {0}. {1}
+547	{0} hat sich für die Nationalmannschaft von {1} entschieden.
+548	Weiter auf {0} warten
+549	Diese Einladung kommt vielleicht nie wieder.
+550	Eine Sportzeitung schreibt, ein großer Verein beobachte dich. Mitspieler ziehen dich auf; die Fans sind nervös.
+551	Meine Treue zum Verein erklären
+552	Schweigen und das Interesse wachhalten
+553	Meinem Berater sagen, er soll die Gerüchte anheizen
+554	Deine Verletzung wird lang. Die Ärzte bieten zwei Möglichkeiten an.
+555	Operieren lassen und geduldig zurückkommen
+556	Mit Spritzen früh zurückkommen
+557	Die frühe Rückkehr hat dich teuer zu stehen bekommen; dein Körper ist nicht mehr derselbe.
+558	Eine Privatklinik im Ausland
+559	Privatklinik
+560	Schlechtes Spiel nach schlechtem Spiel. Pfiffe von den Rängen, Beleidigungen im Netz.
+561	Mit einem Sportpsychologen arbeiten
+562	Sportpsychologe
+563	Mit Extratraining antworten
+564	Handy aus und auf die Familie stützen
+565	Die halbe Saison ist vorbei und du hast kaum gespielt. Du stehst vor der Tür des Trainers.
+566	Klopfen und offen reden
+567	Der Trainer hat dir eine Chance versprochen.
+568	Trainer: „Zeig es mir im Training.“
+569	Um eine Leihe bitten
+570	Geduldig sein, weiterarbeiten
+571	Dein Geschwister {0} will auch Fußballer werden und möchte ein Probetraining in der Akademie deines Vereins.
+572	Keine Gefälligkeiten; es findet seinen eigenen Weg
+573	Ich ziehe ein paar Fäden
+574	{0} ist in die Akademie gekommen; in der Kabine wird getuschelt.
+575	Ich trainiere es selbst
+576	Dein Kind {0} ist zum ersten Mal im Stadion und rief vor dem Anpfiff: „Schieß eins für mich!“
+577	Ich widme ihm ein Tor
+578	das Tor, das sein Vater ihm gewidmet hat
+579	Mit in die Kabine nehmen
+580	Dein Berater {0} will mehr Provision, sonst konzentriert er sich auf einen anderen Spieler.
+581	Verhandeln
+582	Ihr habt euch in der Mitte getroffen.
+583	Dein Berater ist gekränkt.
+584	Trennen wir uns
+585	Du hast dich von deinem Berater getrennt.
+586	Du gehörst zu den Besten im Team, verdienst aber halb so viel wie die Stars. Zeit für ein Gespräch mit dem Vorstand.
+587	Gehaltserhöhung verlangen
+588	Der Vorstand hat eine Erhöhung genehmigt: dein neues Gehalt ist {0}.
+589	Der Vorstand hat deine Bitte abgelehnt.
+590	Bis Saisonende warten
+591	Ich trainiere nicht!
+592	Der Vorstand hat nachgegeben.
+593	Du wurdest kaltgestellt; die Fans haben sich gegen dich gewandt.
+594	Ein 18-jähriges Wunderkind ist gekommen. Er spielt deine Position und die Presse liebt ihn.
+595	Ihn unter deine Fittiche nehmen
+596	Ich gebe meinen Platz nicht her; ich arbeite härter
+597	Den Trainer daran erinnern, dass Erfahrung zählt
+598	Weil es deine letzte Saison sein könnte, haben die Fans von {0} eine riesige Choreo für dich gemacht.
+599	Den Tränen freien Lauf lassen
+600	Das Trikot in die Menge werfen
+601	arbeitete
+602	Dein Vater {0} ist in Rente gegangen. Jahrelang {1}. Wie dankst du ihm?
+603	Ihm ein Haus in der Heimat kaufen
+604	Ein Haus für Papa
+605	Ein langer gemeinsamer Urlaub
+606	Urlaub mit Papa
+607	Ein Anruf reicht
+608	Es ist Feiertag und die ganze Familie trifft sich bei deinen Eltern. Am selben Tag ist die Sponsorengala des Vereins.
+609	Die Familie geht vor
+610	Zur Sponsorengala gehen
+611	Sponsorengala
+612	Beides schaffen (anstrengend)
+613	{0} hat eine große Karrierechance, aber in einer anderen Stadt.
+614	Unterstützen; dann eben Fernbeziehung
+615	ist für die Karriere umgezogen, hat dich aber nie verlassen
+616	Bitten zu bleiben
+617	hat die Chance für dich ausgeschlagen
+618	Ich organisiere einen Wechsel dorthin
+619	Die Mutter von {0} möchte eine Weile bei euch wohnen.
+620	Unsere Tür steht offen
+621	Mieten wir ihr eine Wohnung in der Nähe
+622	Wohnung für die Schwiegermutter
+623	Auf keinen Fall
+624	Jahr {1} mit {0}. Wie feiert ihr?
+625	Sie dorthin bringen, wo wir uns kennengelernt haben
+626	ihr seid zum Jahrestag dorthin zurückgekehrt, wo ihr euch kennengelernt habt
+627	Ein teures Geschenk
+628	Geschenk zum Jahrestag
+629	Du hast es vergessen!
+630	du hast euren Jahrestag vergessen
+631	Bei deinem Geschwister {0} wurde eine schwere Krankheit festgestellt. Die Behandlung ist teuer.
+632	Alle Kosten übernehmen
+633	Behandlung des Geschwisters
+634	{0} ist genesen. „Ich verdanke dir mein Leben.“
+635	Trotz allem ist {0} gestorben.
+636	Das staatliche Krankenhaus reicht
+637	{0} ist gestorben; dein Bedauern ist nie verblasst.
+638	Deine Ex {0} hat geschrieben: „Ich vermisse dich.“
+639	Ignorieren und löschen
+640	Deiner Partnerin zeigen
+641	Nur ein Kaffee, was soll's?
+642	hat herausgefunden, dass du deine Ex getroffen hast
+643	{0} hat alles herausgefunden.
+644	Jahre sind ohne Kinder vergangen. Du und deine Frau sprecht über eine Adoption.
+645	Adoptieren wir
+646	Ein neues Kind ist in eure Familie gekommen.
+647	Versuchen wir eine Behandlung
+648	Kinderwunschbehandlung
+649	Die Behandlung hat diesmal nicht geklappt.

@@ -1,0 +1,139 @@
+🔭 Seni izleyen kulüpler ⇒ 🔭 Clubs watching you
+ilgi ⇒ interest
+Gözlemciler bazı maçlarında tribünde olacak. İyi oyna, ilgi artsın; ilgi %50'yi geçerse transfer döneminde kapını çalarlar. ⇒ Scouts will be in the stands at some of your matches. Play well to raise their interest; above 50% they'll come knocking in the transfer window.
+🔭 Tribünde {0} gözlemcisi var! ⇒ 🔭 A {0} scout is in the stands!
+{0} gözlemcilerinin raporundan sonra sana teklif yaptı. ⇒ {0} made you an offer after their scouts' report.
+Gözlemcileri seni izledi ⇒ Their scouts watched you
+Maça çık ⇒ Play matches
+Gol at ⇒ Score goals
+Gol + asist yap ⇒ Goals + assists
+İlk 11’de başla ⇒ Start in the XI
+Ortalama puan ⇒ Average rating
+🎯 Sezon hedeflerin ⇒ 🎯 Your season goals
+Her hedef: +8 🪙, ün ve moral. Üçü birden: hedef primi. ⇒ Each goal: +8 🪙, fame and morale. All three: a target bonus.
+🎯 Sezon hedefleri: {0}/3 tuttu ⇒ 🎯 Season goals: {0}/3 achieved
+hedef primi kazandın. ⇒ you earned the target bonus.
+Sezon hedefleri primi ⇒ Season targets bonus
+1 maç oyna ⇒ Play 1 match
+Gol ya da asist yap ⇒ Score or assist
+1 maç kazan ⇒ Win 1 match
+2 hafta tamamla ⇒ Complete 2 weeks
+Günün Pozisyonu’nu oyna ⇒ Play the Moment of the Day
+Özel antrenman yap ⇒ Do a special training
+📋 Günlük görevler ⇒ 📋 Daily tasks
+Her görev +5 🪙 ⇒ Each task +5 🪙
+üçü birden +10 🪙 ⇒ all three +10 🪙
+her gün yenilenir ⇒ new every day
+Günlük görev: {0} ⇒ Daily task: {0}
+Günün bütün görevleri ⇒ All of today's tasks
+Profesyonel kariyerindeki ilk golünü attın! ⇒ You scored the first goal of your pro career!
+Kariyerindeki {0}. golü attın! ⇒ You scored goal number {0} of your career!
+Profesyonel kariyerindeki ilk maçına çıktın! ⇒ You played the first match of your pro career!
+Kariyerinde {0}. maçına çıktın! ⇒ You played match number {0} of your career!
+Kariyerindeki ilk hat-trick! ⇒ The first hat-trick of your career!
+Avrupa kupalarındaki ilk golün! ⇒ Your first goal in European competition!
+Milli takım formasıyla ilk golün! ⇒ Your first goal for the national team!
+İlk kez 9+ maç puanı aldın! ⇒ Your first 9+ match rating!
+{0} kupasını kaldırdın! ⇒ You lifted the {0}!
+{0}. penaltı ⇒ Penalty {0}
+{0}: ✅ GOL ⇒ {0}: ✅ GOAL
+{0}: ❌ kaçtı ⇒ {0}: ❌ missed
+Maç berabere bitti: seri penaltılar! İlk penaltıyı sen kullanacaksın. ⇒ The match ended level: penalty shootout! You take the first kick.
+🔥 SON DAKİKA GOLÜ! ⇒ 🔥 LAST-MINUTE GOAL!
+🥅 SERİ PENALTILAR ⇒ 🥅 PENALTY SHOOTOUT
+⏱ SON DAKİKALAR ⇒ ⏱ FINAL MINUTES
+Maçın Adamı ⇒ Man of the Match
+Puan ⇒ Rating
+gol ⇒ goals
+asist ⇒ assists
+⭐ Maçın en iyi anların ⇒ ⭐ Your best moments of the match
+İzle ⇒ Watch
+{0} gözlemcisi raporunu yazdı. ⇒ The {0} scout has written his report.
+İzlenimleri olumlu. ⇒ He was impressed.
+Pek etkilenmedi. ⇒ He wasn't very impressed.
+Seni izlemeye devam edecek. ⇒ He'll keep watching you.
+Serbest vuruş antrenmanı ⇒ Free-kick training
+Barajın üstünden kaleye: falsoyu ver. ⇒ Over the wall and on target: add some curl.
+Hızlı hücum antrenmanı ⇒ Fast-break training
+Boş alana koş ve bitir. ⇒ Run into space and finish.
+Pas ve oyun kurma antrenmanı ⇒ Passing and build-up training
+Topu ileri taşı, doğru pası bul. ⇒ Carry the ball forward, find the right pass.
+Çalım antrenmanı ⇒ Dribbling training
+Bire birde rakibi geç. ⇒ Beat your man one-on-one.
+Savunma antrenmanı ⇒ Defending training
+Pas yolunu kes, topu kap. ⇒ Cut the passing lane, win the ball.
+Hava topu antrenmanı ⇒ Aerial training
+Ortaya yüksel, kafayı vur. ⇒ Rise to the cross and head it.
+🏋️ Haftanın özel antrenmanı ⇒ 🏋️ Special training of the week
+Başarırsan {0} normal antrenmanın üç katı gelişir. ⇒ Succeed and your {0} improves three times faster than normal training.
+Haftada bir kez, enerji harcamaz. ⇒ Once a week, costs no energy.
+✅ Bu haftaki antrenmanı başardın. ⇒ ✅ You nailed this week's training.
+☑️ Bu haftaki antrenmanı yaptın. ⇒ ☑️ You did this week's training.
+Gelecek hafta yenisi var. ⇒ A new one next week.
+Antrenmana çık ⇒ Start training
+🏋️ Antrenman ⇒ 🏋️ Training
+Antrenman açılamadı ⇒ Training couldn't start
+🏋️ Harika antrenman! {0} hızlı gelişiyor ⇒ 🏋️ Great session! {0} is improving fast
+🏋️ Antrenman bitti ⇒ 🏋️ Training done
+{0} biraz gelişti ⇒ {0} improved a little
+Maçtan sonra basın toplantısı. ⇒ Post-match press conference.
+Takım arkadaşlarımı öv ⇒ Praise my teammates
+“Daha iyisi gelecek” de ⇒ Say “the best is yet to come”
+Hocana ve taraftara teşekkür et ⇒ Thank the coach and the fans
+Kötü geçen maçın ardından mikrofonlar sana uzatıldı. ⇒ After a poor game, the microphones are pointed at you.
+Sorumluluğu üstlen ⇒ Take responsibility
+Hakemi suçla ⇒ Blame the referee
+Eleştirilere sert cevap ver ⇒ Hit back at the critics
+Sessiz kal, sahada konuşurum ⇒ Stay quiet, I'll talk on the pitch
+Disiplin cezası (hakem açıklaması) ⇒ Disciplinary fine (referee comments)
+Hakem hakkındaki sözlerin disiplin cezası getirdi. ⇒ Your comments about the referee earned you a disciplinary fine.
+Sert sözlerin ertesi gün manşet oldu; taraftar ikiye bölündü. ⇒ Your harsh words made the next day's headlines; the fans are split.
+Takım yeni kaptanını seçecek. Soyunma odasında gözler sana çevrildi. ⇒ The team is choosing a new captain. In the dressing room, all eyes turn to you.
+Aday ol ⇒ Stand for captain
+Tecrübeli ağabeye bırak ⇒ Leave it to the veteran
+Takım arkadaşların seni kaptan seçti. Pazubandı artık sende. ⇒ Your teammates elected you captain. The armband is yours.
+Kaptanlık seçimini kıl payı kaybettin. ⇒ You narrowly lost the captaincy vote.
+Antrenmanda bir takım arkadaşın sert bir müdahaleyle seni yere serdi. Soyunma odası gergin. ⇒ A teammate floored you with a hard tackle in training. The dressing room is tense.
+Üstüne yürü ⇒ Square up to him
+Sakin kal, hocaya anlat ⇒ Stay calm, tell the coach
+Akşam yemeğe çağır, barışın ⇒ Invite him to dinner and make peace
+Kulüp içi disiplin cezası ⇒ Internal club fine
+Antrenmandaki kavga yüzünden kulüp para cezası kesti. ⇒ The club fined you for the fight in training.
+Takım arkadaşıyla yemek ⇒ Dinner with a teammate
+Altyapıdan yeni gelen genç bir oyuncu, maçtan sonra senden tavsiye istedi. ⇒ A youngster just up from the academy asked you for advice after the match.
+Ona ağabeylik yap ⇒ Take him under your wing
+“Çok çalış” de ve geç ⇒ Say “work hard” and move on
+Genç bir takım arkadaşına ağabeylik yapmaya başladın. ⇒ You've started mentoring a young teammate.
+Takımın yıldızı antrenmanda sana pas atmıyor; yerini kapmandan korkuyor gibi. ⇒ The team's star won't pass to you in training; he seems afraid you'll take his place.
+Sahada cevap ver ⇒ Answer on the pitch
+Konuşup buzları erit ⇒ Talk it out and break the ice
+Hocaya şikâyet et ⇒ Complain to the coach
+Takım arkadaşının doğum günü var; soyunma odasında sürpriz pasta hazırlanıyor. ⇒ It's a teammate's birthday; a surprise cake is being prepared in the dressing room.
+Organizasyonu sen üstlen ⇒ Organise it yourself
+Sadece kutla ⇒ Just celebrate
+Doğum günü sürprizi ⇒ Birthday surprise
+🃏 Oyuncu kartın ⇒ 🃏 Your player card
+Genel gücün, özelliklerin ve kulübün tek kartta. Paylaş! ⇒ Your overall, attributes and club on one card. Share it!
+Kartı aç ⇒ Open card
+📤 Paylaş ⇒ 📤 Share
+Kulüpsüz ⇒ Free agent
+Oyuncu kartım ⇒ My player card
+Karta uzun basıp kaydedebilirsin ⇒ Long-press the card to save it
+Günlük görevler: her gün 3 küçük görev. Bitirince jeton kazanırsın. ⇒ Daily tasks: 3 small tasks every day. Finish them to earn coins.
+Sezon hedeflerin: sezon sonunda tutturduğun her hedef ödül getirir. ⇒ Your season goals: every goal you hit pays off at the end of the season.
+Seni izleyen kulüpler: gözlemciler bazı maçlarında tribünde. İlgi %50’yi geçerse teklif gelir. ⇒ Clubs watching you: scouts attend some of your matches. Above 50% interest, an offer comes.
+Haftanın özel antrenmanı: maçtaki vuruş ekranıyla oynanır. Başarırsan özelliğin hızlı gelişir. ⇒ Special training of the week: played with the match strike screen. Succeed and your attribute grows fast.
+Oyuncu kartın: genel gücünü ve özelliklerini gösteren paylaşılabilir kart. ⇒ Your player card: a shareable card with your overall and attributes.
+Oyun dilini değiştir ⇒ Change game language
+Çin ⇒ China
+Çin Süper Ligi ⇒ Chinese Super League
+Şanghay ⇒ Shanghai
+Pekin ⇒ Beijing
+Baban {0}, {1}; annen {2}, {3}. ⇒ Your father {0} is {1}; your mother {2} is {3}.
+Hayalin: {0}. ⇒ Your dream: to {0}.
+{0} gününde {1} dünyaya geldin. Çocukluğun {2} geçti. ⇒ {0} day. You were born in {1}. Your childhood was spent {2}.
+{0}'da, {1} büyüdün. ⇒ You grew up in {0}, {1}.
+{0}'de, {1} büyüdün. ⇒ You grew up in {0}, {1}.
+{0}'ta, {1} büyüdün. ⇒ You grew up in {0}, {1}.
+{0}'te, {1} büyüdün. ⇒ You grew up in {0}, {1}.
+İstanbul ⇒ Istanbul

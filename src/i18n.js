@@ -6,10 +6,16 @@
    ============================================================ */
 let LANG = 'tr';
 const I18N = { exact: new Map(), pats: [], cache: new Map() };
+/* v5.2: çok dil — her dilin sözlüğü Türkçe anahtarlıdır; eksik kalan EN'e düşer */
+const LANGS = ['tr', 'en', 'de', 'es', 'zh'];
+const LANG_INFO = { tr: ['🇹🇷', 'Türkçe', 'tr-TR'], en: ['🇬🇧', 'English', 'en-GB'], de: ['🇩🇪', 'Deutsch', 'de-DE'], es: ['🇪🇸', 'Español', 'es-ES'], zh: ['🇨🇳', '中文', 'zh-CN'] };
+function langDict() { const ex = { de: typeof DE_DICT !== 'undefined' ? DE_DICT : null, es: typeof ES_DICT !== 'undefined' ? ES_DICT : null, zh: typeof ZH_DICT !== 'undefined' ? ZH_DICT : null }[LANG]; return ex ? Object.assign({}, EN_DICT, ex) : EN_DICT; }
+const locOf = () => LANG === 'tr' ? 'tr' : LANG === 'zh' ? 'zh' : LANG;
 function i18nInit() {
-  if (I18N.ready || typeof EN_DICT === 'undefined') return; I18N.ready = 1;
-  for (const k in EN_DICT) {
-    const v = EN_DICT[k];
+  if (I18N.ready === LANG || typeof EN_DICT === 'undefined') return; I18N.ready = LANG; I18N.exact = new Map(); I18N.pats = []; I18N.cache.clear();
+  const DICT = langDict();
+  for (const k in DICT) {
+    const v = DICT[k];
     if (!/\{\d+\}/.test(k)) { I18N.exact.set(k, v); continue; }
     const parts = k.split(/(\{\d+\})/), lits = parts.filter((p, i) => i % 2 === 0), idx = parts.filter((p, i) => i % 2 === 1).map(p => +p.slice(1, -1));
     const re = new RegExp('^' + parts.map((p, i) => i % 2 ? '(.*?)' : p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('') + '$', 'sd');
@@ -21,9 +27,10 @@ function i18nInit() {
   }
   I18N.pats.sort((a, b) => b.len - a.len);
 }
-function setLang(l) { LANG = l === 'en' ? 'en' : 'tr'; try { acct().lang = LANG; acctSave(); } catch (e) { } document.documentElement.lang = LANG; I18N.cache.clear(); document.title = 'Miras FC: A Football Life'; i18nWatch(); }
-function initLang() { let l = null; try { l = acct().lang; } catch (e) { } if (!l) { const nl = (typeof navigator !== 'undefined' && (navigator.language || '')).toLowerCase(); l = nl.startsWith('tr') ? 'tr' : 'en'; } setLang(l); }
-const moneyEN = s => s.replace(/\/yıl\b/g, '/yr').replace(/%(\d+(?:[.,]\d+)?)/g, '$1%').replace(/(\d) Mr€/g, '$1 §B').replace(/(\d) M€/g, '$1 §M').replace(/(\d) B€/g, '$1 K€').replace(/§B/g, 'B€').replace(/§M/g, 'M€').replace(/(\d)B(?=[^a-zA-Z]|$)/g, '$1K').replace(/(\d)Mr(?=[^a-zA-Z]|$)/g, '$1B');
+function setLang(l) { LANG = LANGS.includes(l) ? l : 'tr'; try { acct().lang = LANG; acctSave(); } catch (e) { } document.documentElement.lang = LANG; I18N.cache.clear(); document.title = 'Miras FC: A Football Life'; i18nWatch(); }
+function initLang() { let l = null; try { l = acct().lang; } catch (e) { } if (!l) { const nl = (typeof navigator !== 'undefined' && (navigator.language || '')).toLowerCase(); l = nl.startsWith('tr') ? 'tr' : nl.startsWith('de') ? 'de' : nl.startsWith('es') ? 'es' : nl.startsWith('zh') ? 'zh' : 'en'; } setLang(l); }
+const YR = { en: '/yr', de: '/J.', es: '/año', zh: '/年' };
+const moneyEN = s => s.replace(/\/yıl\b/g, YR[LANG] || '/yr').replace(/%(\d+(?:[.,]\d+)?)/g, '$1%').replace(/(\d) Mr€/g, '$1 §B').replace(/(\d) M€/g, '$1 §M').replace(/(\d) B€/g, '$1 K€').replace(/§B/g, 'B€').replace(/§M/g, 'M€').replace(/(\d)B(?=[^a-zA-Z]|$)/g, '$1K').replace(/(\d)Mr(?=[^a-zA-Z]|$)/g, '$1B');
 const I18N_L = /[A-Za-zÇĞİÖŞÜçğıöşüâîû]/;
 /* yer tutucu bir kelimeyi ortadan bölmesin ("yıl" kalıbı "yıldızı" içinde eşleşmesin) */
 function i18nWordOK(t, m) {
@@ -62,13 +69,15 @@ function trPat(t, d) {
       return !(last ? p.seps : []).some(x => c.includes(x));
     });
     if (ok && i18nWordOK(t, m))
-      return p.v.replace(/\{(\d+)\}/g, (_, n) => { const j = p.idx.indexOf(+n); return j < 0 ? '' : tr1(m[j + 1], d + 1); });
+      return p.v.replace(/\{(\d+)\}/g, (_, n) => { const j = p.idx.indexOf(+n); return j < 0 ? '' : tr1(capStrip(m[j + 1]), d + 1); });
   }
   return null;
 }
 const TR_CH = /[A-Za-zÇĞİÖŞÜçğıöşü]/;
+/* yakalanan özel ismin Türkçe ekini at: "İstanbul'da" → "İstanbul" (yalnız çeviride) */
+const capStrip = c => { const m = /^(\p{Lu}[\p{L}.\-]*(?: \p{Lu}[\p{L}.\-]*){0,3})['’](?:d[ae]|t[ae]|d[ae]n|t[ae]n|y?[aeıiuü]|n?[ıiuü]n|y?l[ae]|l[ıiuü]|l[ae]r)$/u.exec(c); return m ? m[1] : c; };
 function tr1(s, depth) {
-  if (LANG !== 'en' || !s) return s; i18nInit();
+  if (LANG === 'tr' || !s) return s; i18nInit();
   const c = I18N.cache.get(s); if (c != null) return c;
   const d = depth || 0;
   const lead = s.match(/^\s*/)[0], trail = s.match(/\s*$/)[0], t = s.trim();
@@ -132,12 +141,12 @@ function trEl(root) {
   const els = [root, ...(root.querySelectorAll ? root.querySelectorAll('[placeholder],[aria-label],[title]') : [])];
   els.forEach(el => { ['placeholder', 'aria-label', 'title'].forEach(a => { if (el.hasAttribute && el.hasAttribute(a)) { const o = el.getAttribute(a), t = tr1(o); if (t !== o) el.setAttribute(a, t); } }); });
 }
-function i18nApply(root) { if (LANG !== 'en' || !root) return; trEl(root); }
+function i18nApply(root) { if (LANG === 'tr' || !root) return; trEl(root); }
 /* İngilizcede her yeni çizilen düğümü otomatik çevir (hangi kod yolundan gelirse gelsin) */
 let I18N_OBS = null;
 function i18nWatch() {
   if (typeof MutationObserver === 'undefined' || typeof document === 'undefined' || !document.body) return;
-  if (LANG !== 'en') { if (I18N_OBS) { I18N_OBS.disconnect(); I18N_OBS = null; } return; }
+  if (LANG === 'tr') { if (I18N_OBS) { I18N_OBS.disconnect(); I18N_OBS = null; } return; }
   if (I18N_OBS) return;
   I18N_OBS = new MutationObserver(ms => {
     for (const m of ms) {

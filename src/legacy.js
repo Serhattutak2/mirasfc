@@ -27,7 +27,7 @@ function defter(h) {
   const loc = /[aıou][^aeıioöuü]*$/.test(h.ct) ? 'da' : 'de';
   s.push(`${h.name}, ${h.ct}'${loc}, ${h.city} şehrinde ${FAMW[F.lv]} bir ailede doğdu. Babası ${F.father.n}, annesi ${F.mother.n}.`);
   if (h.acadClub) s.push(`Futbolu ${clubName(h.acadClub.n)} altyapısında öğrendi.`);
-  const q = h.qs || []; if (q.length) s.push('Çocukluğunda verdiği kararlar: ' + q.map(x => `${x.a} yaşında “${LANG === 'en' ? T(x.c).toLowerCase() : x.c.toLocaleLowerCase('tr')}”`).join(', ') + '.');
+  const q = h.qs || []; if (q.length) s.push('Çocukluğunda verdiği kararlar: ' + q.map(x => LANG !== 'tr' ? T(`${x.a} yaşında “${x.c}”`) : `${x.a} yaşında “${x.c.toLocaleLowerCase('tr')}”`).join(', ') + '.');
   if (!c.ap) s.push('Profesyonel futbolda forma giyemedi; hayatı sahanın dışında şekillendi.');
   else {
     s.push(`${c.ap} maçta ${c.g} gol, ${c.a} asist üretti${c.t ? `, ${c.t} lig şampiyonluğu yaşadı` : ''}.`);
@@ -46,7 +46,7 @@ function defter(h) {
   const vv = h.val, mx = ['am', 'sa', 'ai', 'pa'].reduce((a, b) => vv[b] > vv[a] ? b : a);
   s.push({ am: 'Onu tanıyanlar hırsını hatırlıyor.', sa: 'Sadakatiyle anılıyor.', ai: 'Önceliği hep ailesiydi.', pa: 'Kararlarında parayı hep yakından gözetti.' }[mx]);
   s.push(`Bıraktığı servet: ${fm(h === g ? wealth() : h._w || 0)}. Miras Puanı ${mp(h)} — ${mpT(mp(h))}.`);
-  return s.join(' ');
+  return (LANG === 'tr' ? s : s.map(x => T(x))).join(' ');
 }
 function copyDefter() { const t = 'Miras FC — ' + defter(); try { navigator.clipboard.writeText(t).then(() => toast('Kopyalandı'), () => toast('Kopyalanamadı; metni seçip kopyala')); } catch (e) { toast('Kopyalanamadı'); } }
 

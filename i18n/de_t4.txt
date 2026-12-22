@@ -1,0 +1,650 @@
+1950	Du hast den Viertelsverein wieder aufgebaut!
+1951	Spenden, aber nicht in die Führung einsteigen
+1952	Spende an den Lokalverein
+1953	Dein Amateurverein spielt in Liga {0}. Für den Aufstieg braucht es Investitionen.
+1954	In Platz und Anlagen investieren
+1955	Vereinsanlagen
+1956	Dein Viertelsverein ist aufgestiegen! (Liga {0})
+1957	Die Saison lief nicht gut; der Aufstieg muss warten.
+1958	Den Jungen eine Chance geben
+1959	Der Viertelsverein, den du gegründet hast, hat die Profiliga erreicht! Die Stadt will das Stadion nach dir benennen.
+1960	{0}-Stadion eröffnet.
+1961	Saisonbelohnung
+1962	Münzen
+1963	🎟 Pass
+1964	Ausgeben
+1965	Aussehen
+1966	Storys
+1967	Erfolge
+1968	Shop
+1969	Gratis verdienen
+1970	📺 Werbung ansehen
+1971	5 pro Tag · noch {0}
+1972	Erfolge, Saisonbelohnungen und der Karrierepass geben ebenfalls Münzen.
+1973	Münzpakete
+1974	Du bist Abonnent. Danke! ✨
+1975	Monatsabo
+1976	Miras-Club
+1977	Goldpass aktiv
+1978	Goldpass freischalten · {0}
+1979	Karrierepass · {0}
+1980	Stufe {1}/{2}
+1981	Spiele, Tore sowie abgeschlossene Wochen und Saisons bringen Pass-XP. Wird monatlich zurückgesetzt.
+1982	Starte zuerst ein Leben
+1983	Letzte Entscheidung:
+1984	Noch keine Entscheidung zum Rückgängigmachen
+1985	Mit Münzen
+1986	↶ Entscheidung rückgängig
+1987	Einmal pro Woche
+1988	🏥 Privatklinik
+1989	Halbiert die Verletzungsdauer
+1990	💾 Zusätzlicher Speicherplatz
+1991	Jetzt {4}/6
+1992	Scoutbericht (🪙20): zeigt am Verhandlungstisch die Grenzen des Vereins und im Leben-Tab das wahre Talent deines Kindes.
+1993	In Gebrauch
+1994	Im Besitz
+1995	Auswählen
+1996	Farbdesign
+1997	Spielfeld
+1998	✔ Im Besitz
+1999	Story-Pakete
+2000	Pakete gelten für alle Spielstände; Ereignisse fließen in deine Geschichte ein, wenn ihre Bedingungen erfüllt sind.
+2001	Erfolge · {0}/{1}
+2002	Abbrechen
+2003	Ja
+2004	Speichern
+2005	Ein Fehler ist aufgetreten:
+2006	Geschichte
+2007	Familie
+2008	Jahr
+2009	Woche
+2010	Trainer
+2011	Spielplan
+2012	Energie
+2013	Karriere
+2014	Finanzen
+2015	Mein Verein
+2016	{0} Jahre · {1}
+2017	{0} Jahre · Trainer · {1}
+2018	{0} Jahre · Im Ruhestand
+2019	· Vereinslos
+2020	{0} Jahre · {1}{2}
+2021	GES
+2022	ENERGIE
+2023	GELD
+2024	Unerwarteter Fehler
+2025	Zurück zum Start
+2026	Menü
+2027	Deines Sohnes
+2028	Deiner Tochter
+2029	Name: {0}
+2030	Fehler:
+2031	Ein Fußballleben von der Geburt bis zum Schlusspfiff. Was wirst du hinterlassen?
+2032	Miras-Münzen
+2033	Leer
+2034	Kindheit
+2035	Im Ruhestand
+2036	Trainer
+2037	Vereinslos
+2038	{0} Jahre · {1} · {2}
+2039	Starte ein neues Leben
+2040	Löschen
+2041	Neues Leben
+2042	Spielstand {0}
+2043	v2.2 · Vereins- und Spielernamen sind fiktive Anlehnungen. v1-Spielstände öffnen sich in dieser Version nicht.
+2044	Dieser Spielstand stammt aus einer alten Version.
+2045	Spielstand {0} endgültig löschen?
+2046	Flügelspieler
+2047	Falsche Neun
+2048	Box-to-Box
+2049	Zehner
+2050	Innenverteidiger
+2051	Außenverteidiger
+2052	Libero
+2053	Eine Vereinslegende werden
+2054	Für Europas Giganten spielen
+2055	Mit meinem Land einen Titel holen
+2056	Meine Familie reich machen
+2057	Deine Großmutter wurde in {0} geboren; jeden Sommer habt ihr dort Verwandte besucht. Deshalb hast du auch die Staatsbürgerschaft von {2}.
+2058	Dein Vater hat als junger Mann in {0} gearbeitet; die Familie hat Pässe von {2}.
+2059	Die Familie deiner Mutter stammt aus {0}; deine Staatsbürgerschaft von {1} ist noch gültig.
+2060	Dein Großvater hat einst für {0} gespielt; die Liebe der Familie zu {1} ist nie erloschen.
+2061	Deine Familie zog nach {0}, als du klein warst. Die Nationalteams beider Länder könnten dich wollen.
+2062	Zufällig
+2063	Wir sind einfach von hier
+2064	Oma kommt von dort
+2065	Papa hat dort gearbeitet
+2066	Mamas Familie
+2067	Opa war Nationalspieler
+2068	Rechts
+2069	Links
+2070	Beidfüßig (selten)
+2071	Groß und kräftig
+2072	Wendig
+2073	Arm
+2074	Mittelschicht
+2075	Wohlhabend
+2076	Ehrgeizig
+2077	Treu
+2078	Familienmensch
+2079	Geldorientiert
+2080	Lieblingsverein
+2081	Der Verein meiner Stadt
+2082	Neues Leben · 1/3 Identität
+2083	Erstelle deinen Charakter
+2084	Vor- und Nachname
+2085	Geburtsland
+2086	Land, in dem du aufwächst und zu spielen beginnst
+2087	Stadt
+2088	Der Verein deiner Stadt wird dein Kindheitsverein; eines Tages ruft er dich vielleicht heim.
+2089	Familienwurzeln
+2090	Bestimmtes Land wählen …
+2091	Wunsch-Nationalmannschaft
+2092	Entscheide ich später
+2093	2/3 Fußballer
+2094	Position
+2095	Spielstil
+2096	Starker Fuß
+2097	Körperbau
+2098	Stil und Körperbau bestimmen, welche Eigenschaften ab der Kindheit schneller wachsen.
+2099	3/3 Leben
+2100	Familiäre Lage
+2101	Armut macht hungrig, begrenzt aber die Chancen; eine wohlhabende Familie öffnet Türen zu guten Akademien.
+2102	Persönlichkeit
+2103	Kindheitstraum
+2104	Erfülle deinen Traum für einen großen Bonus an Vermächtnispunkten. Talent ist angeboren und in jedem Leben anders.
+2105	Leben beginnen
+2106	Zurück
+2107	Dein Vater hat als junger Mann in {0} gearbeitet und du wurdest dort geboren; du hast einen Pass von {2}.
+2108	Die Familie deiner Mutter ist vor Jahren aus {0} ausgewandert; deine Staatsbürgerschaft von {2} ist noch gültig.
+2109	Deine Großmutter stammt aus {0}; du bist mit Wiegenliedern in ihrer Sprache aufgewachsen.
+2110	Du wurdest in {0} geboren; deine Familie zog nach {2}, als du klein warst.
+2111	Zu Hause wurdest du empfangen von
+2112	.
+2113	Der Verein deiner Stadt: {0}.
+2114	Zu Hause sind alle für {0}.
+2115	Du bist in {0} aufgewachsen, {2}. Dein Vater {3} ist {4}; deine Mutter {5} ist {6}.{7}{8}{9} Dein Traum: {10}.
+2116	Nationalmannschaft
+2117	Ein Moment aus deinem Leben
+2118	Pressekonferenz
+2119	Kabine
+2120	Überraschendes Angebot
+2121	({2}, Stärke {3}) wollen dich sofort als Trainer. Gehalt {4}/J., {5} J., Transferbudget {6}. Sie zahlen deine Ausstiegsklausel.
+2122	Ich bleibe meinem Verein treu
+2123	{1} Jahre
+2124	16 werden
+2125	Das Jahr leben
+2126	Entwicklung
+2127	Lokale Akademie
+2128	Akademie eines Großklubs
+2129	Akademie im Ausland
+2130	In keiner Akademie
+2131	Deine Entwicklung
+2132	Potenzial: {1}{2} · {3}
+2133	Deine Geschichte
+2134	Letzte Entscheidung: {0}
+2135	↶ Rückgängig (🪙30)
+2136	Deine Profikarriere beginnt gleich.
+2137	Angebote ansehen
+2138	Woche überspringen
+2139	Karriere beenden
+2140	Vereinslos · {1} · Woche {2}
+2141	Du hast keinen Verein. Trainiere allein, um fit zu bleiben, oder nimm einen Job an; Angebote können jederzeit kommen.
+2142	Zuerst muss eine Entscheidung getroffen werden
+2143	Letzte Woche gingen {0}⚡ in die Erholung.
+2144	Ungenutzte Energie wird am Wochenende zu Erholung (je 10⚡ = +2 Fitness).{3}
+2145	Teamchemie
+2146	alles läuft 🔥
+2147	eine harte Saison, nichts klappt
+2148	läuft gut
+2149	etwas flach
+2150	Saisonstimmung: {0}
+2151	📺 Behandlung beschleunigen
+2152	🪙25 Privatklinik
+2153	Verletzt: {0} Wochen
+2154	Form
+2155	Kondition
+2156	Moral
+2157	Nicht im Kader
+2158	Startelf
+2159	Erwartet in der {0}'
+2160	· neutraler Platz
+2161	· Heimspiel
+2162	· Auswärts
+2163	· letzte Saison {0}
+2164	Stärke {8}
+2165	Stärke {11}{12}
+2166	Saison {0} · Woche {1}/{2}
+2167	Diese Woche kein Spiel. Konzentriere dich auf Training und Leben.
+2168	Woche starten
+2169	4 Wochen simulieren
+2170	Saison simulieren
+2171	Spiel ansehen
+2172	Spiele spielen
+2173	Schnelles Ergebnis
+2174	Spiel nicht gespielt.
+2175	Diese Woche keine Änderungen an den Eigenschaften; der Fortschritt baut sich auf.
+2176	Wochenbilanz
+2177	Nächste Woche
+2178	Ganze Tabelle
+2179	Team
+2180	TD
+2181	Rund um die Fußballwelt
+2182	Deine Wendepunkte
+2183	Dieses Jahr
+2184	Diese Woche
+2185	jedes Jahr
+2186	jede Woche
+2187	Im Ruhestand dauert jede Aktivität ein ganzes Jahr.
+2188	📺 Werbung ansehen +25⚡
+2189	🏋 Wachstum
+2190	⚖ Ausgewogen
+2191	❤ Familie
+2192	😴 Erholung
+2193	Haupttrainingsschwerpunkt
+2194	Deine Energie {0}
+2195	Energie lädt sich {4} auf. Du gibst sie für die Aufgaben unten aus; jede bringt etwas und kostet etwas.
+2196	Ungenutzte Energie wird zu Erholung
+2197	(je 10⚡ = +2 Fitness). Spiele kosten keine Energie, aber Fitness.{5}
+2198	Schnellplan · mit einem Tipp füllen
+2199	Plan für Simulationen
+2200	Im Ruhestand wird er am Jahresende automatisch erledigt.
+2201	Kurs {0}
+2202	Lektionen
+2203	Fortschritt mit der Aktion „Für deinen Kurs lernen“.{4}
+2204	Bleibende Spuren:
+2205	Eigenschaften
+2206	Potenzial: {1} · {2} Entwicklung · Altersfaktor ×{3}. Die dünne grüne Linie zeigt den Fortschritt zum nächsten Punkt.{4}
+2207	Kalender
+2208	Du hast gerade keinen Kalender.
+2209	Kein Kalender.
+2210	Saisonkalender · Liga, Pokal, Europa und Länderspiele
+2211	Aufstieg
+2212	{0} · nach Woche {1}
+2213	Abstieg
+2214	Weiter
+2215	Als Nächstes
+2216	· ausgeschieden
+2217	K.-o.-Runden: {0}{1}
+2218	{0} · Gruppe
+2219	Restlaufzeit
+2220	Vertragliche Rolle
+2221	(garantiert)
+2222	Tor-/Assistprämie
+2223	Bildrechte
+2224	Wöchentlich netto (nach Steuern)
+2225	· ausgeliehen (Stammverein:
+2226	· Akademie-Absolvent
+2227	Du bist Kapitän
+2228	Nein
+2229	Dein Vertrag
+2230	Wechselwunsch eingereicht
+2231	Wechselwunsch äußern
+2232	Ich will verliehen werden
+2233	Dein Verein{2}{3}
+2234	{5} · {6} · Teamstärke {7} · Anlagen {8}
+2235	Rückennummer
+2236	Jahre im Verein
+2237	Kapitänsamt
+2238	Marktwert
+2239	Teamchemie
+2240	Die Chemie wächst, je länger du bleibst, trainierst und spielst; jeder Wechsel setzt sie fast auf null zurück. Hohe Chemie steigert Leistung und Kapitänschancen.
+2241	Provision %
+2242	(Ruhm
+2243	Berater
+2244	Ein Berater bringt mehr und bessere Angebote, steigert dein Gehalt und spricht am Tisch für dich.
+2245	CL
+2246	EL
+2247	Torj.
+2248	WM
+2249	Kont.
+2250	Sp.
+2251	Ruhm
+2252	Saison für Saison
+2253	Saison
+2254	Verein
+2255	Rolle
+2256	Schnitt
+2257	Dein Geburtsland.
+2258	Endgültig
+2259	A-Nationalmannschaft
+2260	U21
+2261	Aus der Nationalmannschaft zurückgetreten
+2262	Nicht nominiert
+2263	Deine Wahl ist endgültig, da du ein Pflichtspiel bestritten hast.
+2264	Bis du ein Pflichtspiel für ein Land bestreitest, können dich andere Verbände einladen.
+2265	Länder, für die du spielen kannst
+2266	In die Nationalmannschaft zurückkehren
+2267	Turniere
+2268	A-Nationalmannschaft
+2269	{4} Spiele · {5} Tore
+2270	{6} Spiele · {7} Tore
+2271	Nominierungsschwelle
+2272	~{8} (du {9})
+2273	Stärke der Nationalmannschaft
+2274	Länderspiele sind in den Wochen 10, 20 und 31; bei einer Nominierung entscheidest du, ob du hinfährst. Die Spiele kannst du selbst spielen.
+2275	Dein Wunsch liegt schon auf dem Tisch
+2276	Du hast einen Wechselwunsch eingereicht.
+2277	Dieser Berater braucht Ruhm {0} (deiner: {1})
+2278	Du hast bei {0} unterschrieben.
+2279	{0}/{1} Einheiten · {2} {3}/{4}
+2280	Spezialfähigkeiten · {0}/{1}
+2281	Werden durch „Spezialtraining“ freigeschaltet; im Spiel machen sie wirklich etwas aus.
+2282	Akademie
+2283	Deine Vereinsstationen
+2284	↓ Zu den Profis von {0} hochgezogen
+2285	↓ Profikarriere bei {0} begonnen
+2286	heute
+2287	· jetzt hier
+2288	{5}–{6} · {7} Saisons · {8}{9}
+2289	Land
+2290	Stärke damals
+2291	Sp.
+2292	Der Balken zeigt den Anteil dieses Vereins an deinen Karriereeinsätzen.
+2293	· jetzt Freunde
+2294	Gesamt
+2295	Nationalspieler
+2296	⚔ Lebenslanger Rivale
+2297	Deine Bildung senkt die Kursgebühr.
+2298	{0} Lektionen
+2299	Lernen (⚡12)
+2300	Für {0} anmelden · {1}
+2301	Du hast die höchste Lizenz.
+2302	Trainerlizenz
+2303	Zahle die Kursgebühr und absolviere die Lektionen mit „Für deinen Kurs lernen“ (geht auch während der Spielerkarriere). Liga 3 braucht C, Liga 2 B, die höchste Liga A, Großklubs Pro.{1}
+2304	Freund
+2305	· verstorben
+2306	· seit {0} Wochen nicht gesehen
+2307	{1} · seit dem Alter von {2}{3}
+2308	Freunde treffen (⚡8)
+2309	Deine Freunde
+2310	Vernachlässigte Beziehungen verblassen mit der Zeit.
+2311	Alter
+2312	Bruder
+2313	Schwester
+2314	{1} Geschwister · {2} Jahre
+2315	Deine Familie · {0}
+2316	Wohnen und Lebensstil
+2317	· seit {0} Wochen nicht gesehen
+2318	Besuchen (⚡10)
+2319	Geschwister treffen (⚡6)
+2320	Familienunterstützung stoppen
+2321	Deiner Familie jährliche Unterstützung geben (
+2322	Eltern und Geschwister
+2323	Kennenlernen
+2324	Partnerin
+2325	Ehefrau
+2326	Deine Partnerin
+2327	· seit {0} Wochen keine Zeit zu zweit
+2328	· kennengelernt:
+2329	· jetzt Fernbeziehung
+2330	Beziehung in der Krise
+2331	Heiratsantrag
+2332	{1} · {2} J.{3}
+2333	Abendessen (⚡8)
+2334	Gemeinsam in den Urlaub ({7})
+2335	Ausgehen, neue Leute kennenlernen (⚡10)
+2336	Du bist gerade in keiner Beziehung.
+2337	Dein Sohn
+2338	Deine Tochter
+2339	(tatsächlich:
+2340	· in der Fußballschule
+2341	· seit {0} Wochen vernachlässigt
+2342	🔍 Scout (🪙20)
+2343	In der Fußballschule anmelden
+2344	Alles übergeben
+2345	{1} · {2} Jahre · Fußballtalent {3}{4}{5}
+2346	💬 Reden
+2347	Umbenennen
+2348	Zeit mit den Kindern (⚡8)
+2349	Partnerin und Kinder
+2350	(zahlt der Verein)
+2351	· Jahresmiete {0}{1}
+2352	· Unterhalt {0}/J.
+2353	Kaufen
+2354	Gratis
+2355	Dein Zuhause
+2356	Dienstwagen inklusive
+2357	Dein Auto
+2358	Sparsam
+2359	Normal
+2360	Luxus
+2361	Lebensstil
+2362	Deine jährlichen Ausgaben
+2363	Gesamt
+2364	−{2}/J.
+2365	{3} pro Woche. Die Ausgaben werden jede Woche vom Gehalt abgezogen.
+2366	Angestellt · entlassen
+2367	Einstellen
+2368	{1} · {2} im Jahr
+2369	Dein Personal
+2370	{1}/Schicht
+2371	Zur Arbeit (⚡{2})
+2372	Job kündigen
+2373	Du hast gerade keinen Job.
+2374	Du arbeitest hier
+2375	Bewerben
+2376	{1} pro Schicht · ⚡{2}
+2377	Stellenanzeigen
+2378	Als Profifußballer kannst du keinen anderen Job annehmen; du hast deine Firmen und Investitionen.
+2379	Gerade keine passenden Anzeigen.
+2380	Dein Job
+2381	Bildung
+2382	Bildungsniveau
+2383	Bildung hilft bei Verhandlungen, Kursgebühren und Jobchancen. Die Aktion „Für deinen Kurs lernen“ (ohne Lizenzkurs) erhöht deine Bildung.
+2384	Verlauf
+2385	Glück
+2386	Gesundheit
+2387	Ehrgeiz
+2388	Treue
+2389	Geld
+2390	Deine innere Welt
+2391	Deine Werte werden von deinen Entscheidungen geprägt und verändern die Ereignisse, die dir begegnen.
+2392	Der Urlaub kostet {0}; das kannst du dir nicht leisten
+2393	Ein Urlaub braucht mindestens 15 Energie
+2394	Urlaub
+2395	Du warst mit {0} im Urlaub.
+2396	Genieß den Urlaub!
+2397	{0} hat „Ja“ gesagt! Was für eine Hochzeit?
+2398	{0} sagt, sie sei noch nicht bereit.
+2399	Noch nicht …
+2400	Anmeldung von {0} in der Fußballschule
+2401	{0} hat mit der Fußballschule angefangen.
+2402	{0} ist in der Fußballschule
+2403	Übersicht
+2404	Portfolio
+2405	Immobilien
+2406	Firmen
+2407	Sponsoren
+2408	Verein kaufen
+2409	Eine Wirtschaftskrise läuft.
+2410	Du hast Schulden: 12 % Jahreszinsen laufen auf.
+2411	Nettovermögen
+2412	Bargeld
+2413	Dieses Jahr bisher
+2414	Bruttoeinkommen
+2415	Steuern
+2416	Ausgaben
+2417	… Miete
+2418	Noch keine Buchungen.
+2419	Buchungen
+2420	Jede Ausgabe und jede Einnahme wird sofort von deinem Bargeld abgezogen oder ihm gutgeschrieben. Nettovermögen ist Bargeld plus Investitionen, Immobilien, Firmen und dein Zuhause.
+2421	Ausgabenposten (jährlich)
+2422	Zuhause, Auto und Personal ändern
+2423	Einnahmen
+2424	Ausgaben
+2425	Investition
+2426	Netto
+2427	Deine Gewinn- und Verlustrechnung erscheint hier nach dem ersten Jahr.
+2428	Vergangene Jahre
+2429	Erbschaftssteuer ({1}): {2} %.
+2430	Recherchebonus dieses Jahr: +{0} % Rendite
+2431	{1} · erwartete Rendite ~{2} %
+2432	+10 % Bargeld
+2433	Auszahlen
+2434	Portfolio · Bargeld {0}
+2435	Gekauft für {1} · Mietrendite {2} % ({3}/J.)
+2436	Verkaufen
+2437	Du besitzt noch keine Immobilie.
+2438	Miete {1} % · Wertsteigerung ~{2} %
+2439	Deine Immobilien
+2440	Zum Verkauf · Bargeld {1}
+2441	Höchste Stufe
+2442	Ausbauen ·
+2443	{1} · Stufe {2}/5 · letztes Jahr {3}{4}
+2444	Marketing · {11}
+2445	Du besitzt noch keine Firma.
+2446	sehr hoch
+2447	hoch
+2448	niedrig
+2449	Gründen
+2450	Rendite ~{1} % · Risiko {2}
+2451	Deine Firmen · Bargeld {0}
+2452	„Firmenbesprechungen“ im Energie-Tab steigern die Jahresleistung deiner Firmen.
+2453	Ein Geschäft gründen
+2454	{0} · noch {1} J.
+2455	{2}/J.
+2456	Du hast keine aktiven Sponsorings.
+2457	{1} J.
+2458	Unterschreiben
+2459	Marken melden sich, wenn dein Ruhm wächst (Ruhm {0}; ~18 für ein erstes Angebot).
+2460	Deine Sponsorings
+2461	„Werbedreh“ im Energie-Tab bringt zusätzliche Sponsoreneinnahmen.
+2462	Angebote
+2463	{2} · {3} · Stärke {4}
+2464	Kein Verein passt zu deinem Budget. Der günstigste kostet etwa {0}.
+2465	Vereine zum Verkauf · Bargeld {0}
+2466	Nach dem Kauf eines Vereins steuerst du Kader, Trainer, Stadion, Akademie und Transfers im Tab „Mein Verein“. Im Ruhestand kannst du das Team selbst trainieren.
+2467	· letzte Spiele {0}
+2468	{1} (du)
+2469	jetzt · Saison {2}
+2470	Deine Trainerkarriere
+2471	Ruf
+2472	Weltrangliste:
+2473	· Lizenz {3}{4}
+2474	Der Ruf steigt mit erreichten Zielen, Titeln und Aufstiegen und sinkt mit Abstiegen und Entlassungen. Großklubs schauen nur auf hoch bewertete Trainer.
+2475	Gerade beobachtet dich kein Verein genau. Gute Ergebnisse und Ruf steigern das Interesse.
+2476	Markt · Vereine, die dich beobachten
+2477	Vereine mit Interesse über 75 können ein Angebot machen. Das Interesse wird monatlich aktualisiert und sinkt nach schlechten Phasen.
+2478	Dein Trainerberater
+2479	Ein Berater beschleunigt das Interesse, holt dir ein höheres Gehalt und bekommt einen Anteil davon.
+2480	Keine freien Stellen passen zu deiner Lizenz.
+2481	Freie Stellen · {0}
+2482	Bis zu 3 Bewerbungen pro Jahr. Deine Chance hängt von Ruf und Berater ab. Übrig: {2}.
+2483	verletzt {0} Wo.
+2484	· {0} Sp. {1} Tore
+2485	auf der Transferliste
+2486	Vertrag läuft aus
+2487	{7} J. · Pot. {8} · {9}/J. · {10} J.{11}{12}{13}{14}
+2488	★ echter Spieler · goldene Zeile: Startelf · ⨯ nicht berücksichtigt · € verkaufen · ✎ Vertrag verlängern. Gehaltssumme {1}/J.
+2489	{1} · {2} Jahre · jetzt {3} · Potenzial {4}{5}
+2490	Zu den Profis hochziehen
+2491	Die diesjährigen Akademietalente wurden bereits hochgezogen oder sind noch nicht da. Jedes Jahr kommen neue Talente.
+2492	🟢 Transferfenster offen
+2493	🔴 Transferfenster geschlossen (offen in Woche 1-4 und 22-25). Du kannst trotzdem Spieler zum Verkauf anbieten.
+2494	{2} · {3} Jahre · Wertung {4} · {5} · Gehalt {6}
+2495	Verpflichten
+2496	Keine passenden Spieler auf dem Markt.
+2497	{0} · Budget {1}
+2498	Du besitzt keinen Verein.
+2499	Verein nicht gefunden.
+2500	Dein Verein · seit {2} J. in deinem Besitz
+2501	{4} · {5} · Stärke {6}{7} · Trainer: {8}
+2502	Vereinskasse
+2503	Letztes Jahr
+2504	Wert
+2505	Fans
+2506	Kasse
+2507	Kader
+2508	Transfers
+2509	Stadion
+2510	Du trainierst das Team; Kader, Transfers und Akademie findest du im Trainer-Tab.
+2511	Zum Trainer-Tab
+2512	{1} % deines Bargelds überweisen
+2513	25 % der Kasse entnehmen
+2514	Geld in der Vereinskasse finanziert Transfers, Akademie und Stadion.
+2515	Pos.
+2516	TV + Prämien
+2517	Tickets
+2518	Gehalt
+2519	Die Bilanz erscheint hier nach der ersten Saison.
+2520	Jahresbilanz
+2521	Spielergehälter {1}/J.
+2522	Verein verkaufen ({0})
+2523	Formation
+2524	Kader · {1} Spieler
+2525	Du trainierst das Team.
+2526	Qualität {1} · {2}/J.
+2527	Du hast keinen Trainer; das Team wird sich schwertun.
+2528	Ich trainiere das Team selbst
+2529	Nach dem Ende deiner Spielerkarriere kannst du das Team selbst trainieren.
+2530	{1} Jahre · {2} · Qualität {3}
+2531	{4}/J.
+2532	Einstellen
+2533	Kandidaten
+2534	Ein guter Trainer macht das Team stärker. Den aktuellen zu entlassen kostet ein halbes Jahresgehalt als Abfindung.
+2535	Transfermarkt
+2536	Akademie ausbauen ·
+2537	Akademie · Stufe {0}/5
+2538	Höhere Stufen erhöhen das Potenzial der jährlichen Talente.
+2539	Talente dieses Jahres
+2540	Stadion ausbauen ·
+2541	Niedrig
+2542	Hoch
+2543	Stadion · {0}
+2544	Erhöht Ticket- und Sponsoreneinnahmen.
+2545	Ticketpreis
+2546	{0} · {1} J.
+2547	· die Fans werden reagieren
+2548	{1} J.{2}
+2549	{3}/J.
+2550	Trikotsponsor
+2551	· dein Kindheitsverein
+2552	{4} · {5} · Stärke {6}{7}
+2553	{8}/J.
+2554	Laufzeit
+2555	{9} J.
+2556	Erwartung
+2557	~Platz {11}
+2558	Abfindung bei Entlassung
+2559	{13} % des Restgehalts
+2560	Jobangebote
+2561	Nach einem Job suchen
+2562	Deine Lizenz, dein Ruhm und deine Trainerbilanz entscheiden, welche Vereine anrufen.
+2563	Angebote aktualisieren
+2564	Traineranfragen kommen nach dem Ende deiner Spielerkarriere. Die Lizenz kannst du schon jetzt machen.
+2565	Deine Trainerstationen
+2566	Taktik
+2567	Stab
+2568	· dein eigener Verein
+2569	{0}/{1} Siege
+2570	noch keine Spiele
+2571	mehr Punkte nötig
+2572	Ziel erreicht
+2573	Ultimatum: {1} in {0} Spielen
+2574	Die Gegner durchschauen dein Spiel: ändere die Taktik.
+2575	Trainer · Saison {2}{3}
+2576	{5} · Stärke {6} · {7} · {8} · {9}
+2577	Vertrauen des Vorstands
+2578	Müdigkeit
+2579	Saisonziele
+2580	Ziele können sich während der Saison ändern: läuft es gut, legt der Vorstand die Latte höher; verstärkst du den Kader, steigen die Erwartungen.
+2581	Der Verein gehört dir
+2582	Zurücktreten
+2583	Starten
+2584	Abfindung
+2585	Den Vorstand um mehr Budget bitten
+2586	Vereinskasse (diese Saison)
+2587	Spiel-/Pokal-/Ticketeinnahmen
+2588	Gehälter des Stabs (jährlich)
+2589	Spielergehälter (jährlich)
+2590	Die Hälfte der Einnahmen geht ins Transferbudget. Eine Platzierungsprämie kommt am Saisonende.
+2591	Deine Saisons bei diesem Verein
+2592	Kader · {0} Spieler · {1}
+2593	Niedrig
+2594	Hoch
+2595	Leicht
+2596	Schwer
+2597	Die Formation legt die Startelf fest; Spieler auf fremden Positionen leisten weniger.
+2598	Spielstil
+2599	Trainingsbelastung

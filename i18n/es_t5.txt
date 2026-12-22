@@ -1,0 +1,650 @@
+2600	El entrenamiento duro desarrolla a los jóvenes pero causa lesiones; el suave quita la fatiga.
+2601	Mejor
+2602	Mejorar
+2603	Contratar
+2604	{1} · nivel {2}/3
+2605	Cuerpo técnico · presupuesto {0}
+2606	Los sueldos del cuerpo técnico salen del presupuesto del club cada semana: {1} al año. Contratar cuesta una prima única.
+2607	Hay {0} jugadores en la lista.
+2608	Ventas
+2609	Vende con el € junto a un jugador en la pestaña Plantilla. Con el mercado cerrado, el jugador queda en la lista y se vende al abrirse.{1}
+2610	Ir a la plantilla
+2611	Promesas de la cantera
+2612	Un director de cantera (Cuerpo técnico) mejora la calidad de las promesas.
+2613	{0}/{1} · Semana {2}/{3}
+2614	Esta semana no hay partido.
+2615	4 semanas
+2616	Terminar la temporada
+2617	Dirigir el partido
+2618	Objetivos · confianza {0}
+2619	Todos los detalles
+2620	Aún no hay goles.
+2621	Descanso
+2622	Motivar
+2623	Suele funcionar
+2624	Mantener la calma, confiar en el plan
+2625	Efecto pequeño pero seguro
+2626	Criticar con dureza
+2627	Gran efecto o salir mal
+2628	Hacer un cambio
+2629	Táctica de la segunda parte
+2630	Empezar la segunda parte
+2631	¡Ganasteis!
+2632	Empate.
+2633	Perdisteis.
+2634	Trabajo:
+2635	(ingresos anuales abonados)
+2636	No tienes trabajo.
+2637	· Licencia:
+2638	Entrenar
+2639	Saltar el año
+2640	{1} · retiro
+2641	Tienes {2}. Puedes dedicar tu tiempo a tu familia, tus negocios y otras facetas del fútbol.
+2642	✔ conseguido (+150)
+2643	aún no conseguido
+2644	Tu sueño de infancia:
+2645	{1} años · talento futbolístico {2} · vínculo {3}
+2646	Ceder el legado y continuar
+2647	Antes de morir puedes cederlo todo a un hijo y seguir como él. Impuesto de sucesiones {0} %.
+2648	Puedes ceder el legado a un hijo cuando te retires o pasados los 35.
+2649	Aún no tienes hijos. Sin heredero, la historia acaba contigo.
+2650	Ceder el legado
+2651	⋮ generaciones intermedias
+2652	PJ,
+2653	temporadas como entrenador
+2654	títulos
+2655	Generación {1} · {2}
+2656	{3}{4} años · {5}{6}{7}{8}
+2657	Árbol familiar · generación {0}
+2658	Generación {2} · {3}
+2659	en curso
+2660	Puntos de Legado
+2661	Legado futbolístico
+2662	Legado humano
+2663	Legado económico
+2664	Libro del Legado
+2665	Copiar texto
+2666	Seguir como él
+2667	Tu heredero sigue con tu fortuna, tus negocios, tus inmuebles y tu club. Impuesto de sucesiones: {0} %.
+2668	No dejaste hijos. La historia acaba aquí.
+2669	Pitido final
+2670	¿Quién hereda?
+2671	Volver al menú
+2672	Tu primer contrato profesional
+2673	Ofertas para agente libre
+2674	Ofertas de traspaso
+2675	Renovación de contrato
+2676	Ofertas de cesión
+2677	Inversor rico
+2678	Tu club de la infancia
+2679	Tu club de cantera
+2680	Cesión
+2681	Tu club actual
+2682	Tu contrato actual · {2}
+2683	Si cambias de club, tu química empieza casi en cero.
+2684	Sigue igual (
+2685	Aportación del club cesionario
+2686	Casa
+2687	Coche
+2688	Mesa de negociación
+2689	{5} · {6} · fuerza {7}{8}
+2690	{13} años
+2691	Minutos
+2692	Prima por partido
+2693	Casa / coche
+2694	Instalaciones
+2695	Ahora mismo no tienes ofertas formales.
+2696	Me quedo en mi club
+2697	Rechazar la renovación
+2698	No aceptar ninguna por ahora
+2699	{1} ofertas sobre la mesa
+2700	Media {2} · {3} años · {4}. Tu rol depende de la diferencia entre la fuerza del club y tu nivel. En la mesa puedes negociar cada punto por separado.
+2701	está contigo.
+2702	No tienes representante; estás solo.
+2703	Seria
+2704	Tensa
+2705	A punto de romperse
+2706	límite ≈ {0}
+2707	Oferta: {1}{2}
+2708	🔍 Informe del ojeador: ver los límites (🪙20)
+2709	Firmar el acuerdo
+2710	📺 Ver un anuncio: tu representante hace una última llamada
+2711	Volver a las ofertas
+2712	Que hable mi representante
+2713	Hacer la oferta
+2714	Aceptar la primera oferta
+2715	Levantarse e irse
+2716	Mesa de negociación · ronda {2}
+2717	Frente a ti: el director deportivo {5}. {6}
+2718	Ambiente en la mesa
+2719	Exigencias
+2720	No conoces los límites del club: lo que pidas es tu riesgo. Si aprietas demasiado se agota la paciencia y se levantan. Lee con atención las palabras del director deportivo.
+2721	Lo que se dijo
+2722	Dorsal
+2723	Elige un número libre o pide el de alguien (puede que te lo dé si tu rol y tu fama son altos; si no, baja un poco la química).
+2724	Te han convocado con la selección
+2725	El seleccionador de {2} te ha incluido en la lista para {3}. En lugar de descansar este verano, jugarás el torneo.
+2726	Quiero descansar
+2727	Temporada completada
+2728	Nota media
+2729	Ingresos brutos anuales {0}, impuestos {1}, gastos {2}, resultado de inversiones {3}{4}.
+2730	Recompensa de temporada 🪙 {0}
+2731	Cobrar
+2732	📺 Duplicarla
+2733	Fin de temporada · {0}/{1}
+2734	Ahora tienes {6}.
+2735	Eliminado: {0}
+2736	🏆 ¡Campeones!
+2737	Oferta: {1}
+2738	Firmar el contrato
+2739	Volver
+2740	Negociación de entrenador · ronda {2}
+2741	{5} · fuerza {6} · se espera ~{7}.º
+2742	No conoces el límite de la directiva; cuánto aprietas es decisión tuya.
+2743	Brasil
+2744	Argentina
+2745	Grecia
+2746	Serbia
+2747	Croacia
+2748	Japón
+2749	Corea del Sur
+2750	EE. UU.
+2751	México
+2752	Egipto
+2753	Marruecos
+2754	Países Bajos
+2755	Portugal
+2756	Bélgica
+2757	Dinamarca
+2758	Suiza
+2759	Austria
+2760	Polonia
+2761	Suecia
+2762	Noruega
+2763	Ucrania
+2764	Escocia
+2765	Chequia
+2766	Colombia
+2767	Ecuador
+2768	Chile
+2769	Nigeria
+2770	Australia
+2771	Canadá
+2772	Argelia
+2773	Ghana
+2774	Irán
+2775	Catar
+2776	Costa Rica
+2777	Costa de Marfil
+2778	Túnez
+2779	Süper Lig
+2780	1. Lig
+2781	2. Lig
+2782	Premier League
+2783	Pro League
+2784	J1 League
+2785	K League 1
+2786	Londres
+2787	El Cairo
+2788	Belgrado
+2789	Riad
+2790	Atenas
+2791	Salónica
+2792	Milán
+2793	Turín
+2794	Casablanca
+2795	Yeda
+2796	Múnich
+2797	Marsella
+2798	Mónaco
+2799	El Pireo
+2800	Seúl
+2801	Hiroshima
+2802	Estrasburgo
+2803	Tánger
+2804	Tetuán
+2805	Suez
+2806	Tabuk
+2807	Jobar
+2808	Nápoles
+2809	Florencia
+2810	Génova
+2811	Sevilla
+2812	Colonia
+2813	Yo
+2814	arquitecta
+2815	En casa te esperaba {0}.
+2816	En casa te esperaban {0} y {1}.
+2817	Paquete de historias {0}
+2818	Tema {0}
+2819	Recompensa diaria
+2820	día {0}
+2821	Primer amor
+2822	{0} años
+2823	Fuerza del equipo {0}
+2824	Instalaciones {0}
+2825	Comprar {0}
+2826	Semana {0}
+2827	casa
+2828	fuera
+2829	{0} temporadas
+2830	(fama {0})
+2831	Progreso
+2832	Trabajo
+2833	Factor de edad ×{0}.
+2834	Factor de edad ×{0}
+2835	La fina línea verde muestra el progreso hasta el siguiente punto.
+2836	Fortuna dejada: {0}.
+2837	Puntos de Legado {0} — {1}.
+2838	Dar ayuda anual a tu familia ({0})
+2839	Desarrollo {0}
+2840	{0} PJ {1} goles
+2841	{0} subido
+2842	Faltan {0} puntos
+2843	¿Tomar tú mismo las riendas de {0} como entrenador?
+2844	Secuelas permanentes: {0}
+2845	Secuelas permanentes
+2846	{0} · {1} años: {2}
+2847	prima de fichaje {0}
+2848	Te casaste con {0}. La boda por todo lo alto costó {1}.
+2849	Te casaste con {0}. La ceremonia sencilla costó {1}.
+2850	{0} PJ, {1} goles, {2} títulos
+2851	{0} temporadas como entrenador
+2852	Dueño de {0}
+2853	Contratar abogado y contable
+2854	Mundial {0}
+2855	Eurocopa {0}
+2856	ninguno
+2857	Balón nuestro
+2858	Balón suyo
+2859	El portero la atrapa
+2860	El portero despeja
+2861	Fuera de la portería
+2862	¡Balón recuperado!
+2863	cedido (club de origen: {0})
+2864	alquiler anual {0}
+2865	mantenimiento {0}/año
+2866	Estás lesionado ({0} semanas).
+2867	{0} – {1}: comienza el partido.
+2868	la temporada pasada {0}.º
+2869	sin verse desde hace {0} semanas
+2870	descuidado desde hace {0} semanas
+2871	Presupuesto {0}
+2872	Aun así puedes poner jugadores a la venta.
+2873	valoración {0}
+2874	{0} goles
+2875	1 gol
+2876	Partido de grupo {0}: {1}
+2877	Copa {0}
+2878	Licencia: {0}
+2879	Licencia
+2880	{0} está contigo.
+2881	os conocisteis: {0}
+2882	¿Dónde jugarás?
+2883	La puerta de la cantera
+2884	Entrenar con el primer equipo
+2885	{0} % (fama {1})
+2886	Hablaste con {0}: «{1}»
+2887	Tu trabajo: {0} (ingresos anuales abonados)
+2888	acomodada
+2889	Prensa
+2890	Decisión de selección
+2891	{0} temporadas como entrenador, {1} títulos
+2892	A la barrera
+2893	{0} al año
+2894	Momento clave {0}
+2895	{0} reducido para siempre
+2896	alquiler anual {0} (lo paga el club)
+2897	Entrenador: {0}
+2898	Balón perdido
+2899	{0} PJ, {1} goles
+2900	Fichado: {0}
+2901	Contratar un psicólogo deportivo
+2902	Contratar un chef privado / dietista
+2903	Contratación: {0}
+2904	El representante a la puerta
+2905	La rodilla
+2906	El peso en casa
+2907	Dos llamadas
+2908	{0}.º puesto
+2909	Descanso
+2910	Retírate como jugador antes de hacerte entrenador
+2911	Te has retirado como jugador; ya no llegan ofertas de jugador
+2912	Las reuniones con el representante son para tu etapa de jugador
+2913	p. ej. {0}
+2914	1 temporada
+2915	1 año
+2916	El país donde creciste.
+2917	El país donde creciste y empezaste a jugar.
+2918	Has llegado al nivel de selección y puedes jugar con más de un país. ¿Qué camiseta quieres vestir? La elección será definitiva tras tu primer partido oficial.
+2919	Vestir la camiseta de {0}
+2920	Decisión de selección: {0}.
+2921	Aún no lo decido
+2922	No jugarás en este parón; te volverán a preguntar en el siguiente.
+2923	{0} Fuerza {1} · umbral de convocatoria ~{2}
+2924	Tienes que decidir tu selección
+2925	¡Contraataque!
+2926	El atacante va hacia ti. TEMPORIZA para quedarte delante y frenarlo; haz la ENTRADA en el momento justo parando el medidor en el verde. La PLANCHA llega más lejos pero arriesga falta.
+2927	Penalti: elige tu esquina y para el medidor en el verde. El portero no llega a las esquinas, pero podrías fallar el tiro.
+2928	Falta: tira directo (con rosca por encima de la barrera), centra al área o juega en corto.
+2929	¡Llega un centro! Elige la esquina para tu cabezazo y para el medidor en el verde cuando llegue el balón.
+2930	Tienes el balón y el juego está en pausa. Toca a un compañero (pase), la portería (tiro) o una flecha (regate). Los porcentajes son tu probabilidad de éxito.
+2931	OCASIÓN DESPERDICIADA
+2932	La defensa se organizó
+2933	Tirar a puerta
+2934	Elige objetivo y para el medidor
+2935	Al área para un cabezazo
+2936	Volver a construir
+2937	Tirar
+2938	Toca la portería, para el medidor
+2939	Hacia delante, peligroso
+2940	Hacia atrás, seguro
+2941	En horizontal
+2942	Regatear
+2943	{0} delante de ti
+2944	Espacio por delante
+2945	Vaselina
+2946	Portero adelantado, por encima de él
+2947	Toca un punto de la portería (o elige una esquina abajo).
+2948	PASE INTERCEPTADO
+2949	{0} lo cortó
+2950	El pase se fue desviado
+2951	¡{0} la pone desde la banda!
+2952	¡Llega un centro! Elige tu esquina y para el medidor cuando llegue el balón.
+2953	⚽ ¡GOL! {0} — tu asistencia
+2954	PARA EL PORTERO
+2955	El portero paró el disparo de {0}
+2956	{0} te la devolvió. ¡Te toca!
+2957	{0} perdió el balón
+2958	¡{0} superado!
+2959	¡Falta! ¡El árbitro señala el punto de penalti!
+2960	¡Falta! Has provocado una falta.
+2961	Se te escapó el balón
+2962	¡Vaselina! El portero no pudo hacer nada
+2963	POR ENCIMA DEL LARGUERO
+2964	La vaselina se fue por poco
+2965	⚽ ¡GOL! {0} de cabeza — tu asistencia
+2966	DESPEJADO
+2967	Buen centro, pero el cabezazo se fue fuera
+2968	Llega el balón… ¡para el medidor en el VERDE!
+2969	¡Para el medidor en el VERDE!
+2970	¡Momento perfecto!
+2971	Buen golpeo.
+2972	A destiempo…
+2973	¡De cabeza!
+2974	Penalti marcado
+2975	¡De falta!
+2976	¡A la escuadra!
+2977	Al fondo de la red
+2978	BLOQUEADO
+2979	Un defensa se interpuso
+2980	Al palo
+2981	El ataque se ralentizó y el equipo se colocó
+2982	Entrada
+2983	Para el medidor en el verde
+2984	Plancha
+2985	Más alcance, riesgo de falta
+2986	Temporizar
+2987	Quedarse delante, frenarlo
+2988	Acercarse y cerrarle el paso
+2989	Cortar la línea de pase: {0}
+2990	Deja aislado al poseedor
+2991	Para el medidor en el VERDE: ¡entra ya!
+2992	¡Pase! Ahora el balón lo tiene {0}.
+2993	Tu temporización funcionó; un compañero recuperó el balón
+2994	DISPARO BLOQUEADO
+2995	Te tiraste al suelo para tapar
+2996	{0} no perdonó
+2997	¡ENTRADA EN PLANCHA!
+2998	Lo despejaste
+2999	Momento perfecto
+3000	Justo a tiempo
+3001	Demasiado tarde, falta
+3002	¡Te han superado!
+3003	TOCA UN PUNTO DE LA PORTERÍA
+3004	TOCA: ¡ENTRADA!
+3005	TOCA: ¡TIRA!
+3006	Esquina izquierda
+3007	Centro
+3008	Esquina derecha
+3009	¡ENTRADA!
+3010	¡TIRA!
+3011	Cómo se juega: cuando tienes el balón, el juego se detiene. Toca una opción (pase, tiro, regate); los porcentajes son tus probabilidades. En tiros y entradas, para el medidor en la zona verde. Cuanto más fuerte el rival, más estrecha es la zona verde.
+3012	Juego por bandas
+3013	Ataca con centros y subidas por las bandas.
+3014	Balón largo
+3015	Juega balones largos a la espalda de la defensa.
+3016	Presión alta
+3017	Quiere recuperar arriba y terminar rápido.
+3018	Contraataque
+3019	Se repliega y sale rápido tras recuperar.
+3020	Posesión
+3021	Pases pacientes que ralentizan el juego.
+3022	Aparca el autobús
+3023	Se encierra atrás y juega al empate.
+3024	Atrás
+3025	Banda izquierda
+3026	Centro
+3027	Banda derecha
+3028	Línea defensiva
+3029	Presión
+3030	Estilo: {0} — {1}
+3031	Consejo: {0} → {1}
+3032	Evita: {0} → {1}
+3033	Zona débil: {0}
+3034	Zona débil: {0} · Hombre peligroso: {1} ({2})
+3035	Mejora a tu analista de partidos para ver más (Cuerpo técnico).
+3036	Contrata un analista de partidos para ver las debilidades del rival (Cuerpo técnico).
+3037	Plan de partido · {0}
+3038	Plan de partido
+3039	Foco de ataque
+3040	Marcaje individual a {0}
+3041	✓ Marcaje individual a {0}
+3042	Familiaridad táctica {0} · Entrenamiento: {1}
+3043	Valoración del plan: {0}
+3044	👍 encaja con este rival
+3045	⚠ arriesgado
+3046	neutro
+3047	Trabajo táctico
+3048	La familiaridad táctica sube rápido
+3049	Menos fatiga y menos lesiones
+3050	Balón parado
+3051	Goles de córner y falta
+3052	Definición
+3053	Mejor rendimiento ofensivo
+3054	Orden defensivo
+3055	Encajar menos goles
+3056	Foco en la cantera
+3057	Los sub-21 progresan más rápido
+3058	Entrenamiento: {0}
+3059	Programa de entrenamiento semanal
+3060	Familiaridad táctica
+3061	Cambiar de táctica baja la familiaridad; el trabajo táctico la sube rápido. Una familiaridad alta hace que el equipo ejecute bien el plan.
+3062	Líder
+3063	Sensible
+3064	Profesional
+3065	Rebelde
+3066	Elogiar
+3067	Mostrar confianza
+3068	Criticar
+3069	Exigir más
+3070	Prometer minutos
+3071	Al menos 3 partidos en 6 semanas
+3072	Nombrar capitán
+3073	Que lidere el equipo
+3074	{0} · ⚡3
+3075	Ya hablaste con {0} esta semana
+3076	Una charla requiere 3⚡
+3077	se lo tomó muy bien
+3078	se lo tomó bien
+3079	se sintió dolido
+3080	{0} está molesto por perder el brazalete.
+3081	y fue a la prensa
+3082	Hablaste con {0} ({1}): {2}.
+3083	Cumpliste tu promesa de minutos a {0}.
+3084	Incumpliste tu promesa a {0}; la confianza del vestuario se resiente.
+3085	Charla individual
+3086	· Capitán
+3087	Promesa de minutos: {1} partidos más en {0} semanas.
+3088	La personalidad marca la reacción: los sensibles no aguantan la crítica y los líderes unen el vestuario como capitanes. Si rompes una promesa, la confianza se resiente.
+3089	Usa 💬 para una charla individual: elogio, crítica, promesa de minutos o capitanía.
+3090	Primero la cantera
+3091	Alinear canteranos genera confianza
+3092	Fútbol ofensivo
+3093	Las victorias con muchos goles generan confianza
+3094	Disciplina financiera
+3095	Importa no pasarse del presupuesto salarial
+3096	Éxito inmediato
+3097	Los resultados lo son todo: victorias y derrotas pesan mucho
+3098	Filosofía de la directiva de {0}: {1}.
+3099	Filosofía de la directiva:
+3100	Tu puesto está a salvo.
+3101	La directiva te observa.
+3102	⚠ El banquillo empieza a quemar.
+3103	🔥 Estás al borde de la destitución.
+3104	Terminó la cesión de {0}; volvió a su club.
+3105	Campeón {0}
+3106	Entrenador del Año {0}
+3107	Premio al Entrenador del Año
+3108	{0} fue elegido Entrenador del Año.
+3109	🎖 ¡Te eligieron Entrenador del Año!
+3110	Ya pujaste por este jugador esta semana
+3111	No hay presupuesto suficiente: se necesitan {0}
+3112	{0} rechazó tu puja de {2} por {1}.
+3113	{0} dijo que no; quieren más
+3114	{0} no quiso fichar por tu club.
+3115	{0} rechazó tu oferta
+3116	¡{0} fichado!
+3117	Ya pediste la cesión de este jugador esta temporada
+3118	{0} no lo cede
+3119	{0} rechazó tu petición de cesión de {1}.
+3120	{0} llega cedido hasta final de temporada (pagas la mitad de su sueldo).
+3121	{0} se va cedido a {1}.
+3122	{0} cedido
+3123	Negociación de traspaso
+3124	Precio pedido {0} · sueldo pedido {1}/año · presupuesto {2}
+3125	Oferta de traspaso × sueldo
+3126	{0} · sueldo {1} %
+3127	club {0} % · jugador {1} %
+3128	Pedirlo cedido hasta final de temporada
+3129	Puedes pujar una vez por semana por cada jugador. Un traspaso bajo echa atrás al club; un sueldo bajo, al jugador.
+3130	🔴 Mercado cerrado (abierto en las semanas 1-4 y 22-25)
+3131	Hablar
+3132	¡Arriba!
+3133	Guardar el balón, calma
+3134	Usar las bandas
+3135	Ir al choque
+3136	Encenderlos
+3137	Comienza el partido. {0}
+3138	Comienza el partido.
+3139	Tu plan encaja contra el rival ({0} buenas decisiones).
+3140	Tu plan puede favorecer al rival.
+3141	Mandáis; los tenéis encerrados en su campo.
+3142	¡Un disparo rozó el palo!
+3143	El portero salvó en el último segundo.
+3144	Dominasteis el centro del campo.
+3145	El rival está presionando.
+3146	Tu portero hizo dos grandes paradas.
+3147	La defensa pasó un mal rato.
+3148	El partido está atascado en el centro del campo.
+3149	🟥 ¡Tarjeta roja! Os quedáis con 10.
+3150	🟨 Amarilla; tu jugador debe tener cuidado.
+3151	🟥 ¡Roja para ellos! Tenéis un hombre más.
+3152	🚑 ¡{0} se ha lesionado! Tienes que hacer un cambio.
+3153	Se han ido al ataque y dejan espacios atrás.
+3154	No quedan cambios
+3155	🔁 Entra {0} por {1}.
+3156	Descanso: {0}-{1}
+3157	Final: {0}-{1}
+3158	Final: {0}-{1}{2}
+3159	Tú
+3160	Ellos
+3161	{0} jugadores
+3162	Inercia
+3163	{0} · Presión {1} · Línea {2} · Cambios {3}/{4}
+3164	Charla del descanso
+3165	¡Lesión! El lesionado está seleccionado; mete a un suplente.
+3166	Indicación desde la banda
+3167	Indicación desde la banda · {0}
+3168	🔁 Cambio ({0}/{1})
+3169	Cambios · {0}/{1}
+3170	No hay suplentes
+3171	Entra:
+3172	Jugar 15 minutos
+3173	Hasta el final
+3174	Dirigir el partido (en directo)
+3175	La Federación de Fútbol de {0} te ofreció el cargo de seleccionador.
+3176	¡Eres el nuevo seleccionador de {0}!
+3177	Nuevo seleccionador de {0}: {1}
+3178	cargo de seleccionador
+3179	¿Quieres dejar el cargo de seleccionador?
+3180	Dejaste el cargo de seleccionador de {0}.
+3181	Sueldo de seleccionador
+3182	Selección de {0}: {1} V, {2} E, {3} D en clasificación y amistosos.
+3183	¡Empieza {0}! Dirige el torneo desde la pestaña Entrenador.
+3184	La federación de {0} prescindió de ti.
+3185	destituido de la selección
+3186	Tu contrato con {0} terminó.
+3187	La federación de {0} amplió tu contrato 4 años.
+3188	Partido de grupo {0}: {1} {2}-{3} {4}
+3189	¡Terminasteis {0}.º del grupo y estáis en octavos!
+3190	Terminasteis {0}.º del grupo y estáis eliminados.
+3191	Cuartos de final
+3192	Semifinal
+3193	Eliminados en {0}
+3194	CAMPEONES
+3195	¡{0} gana {2} con {1}!
+3196	{0}: {1}.
+3197	Termina primero el torneo de selecciones
+3198	Oferta de selección
+3199	La federación de {0} te quiere como seleccionador. Sueldo {1}/año, 4 años. Fuerza del equipo {2}.
+3200	federación te quiere como seleccionador. Sueldo {0}/año, 4 años. Fuerza del equipo {1}.
+3201	Seleccionador
+3202	Confianza de la federación
+3203	Partidos
+3204	{0} V {1} E {2} D
+3205	Contrato
+3206	{0} años · {1}/año
+3207	Dejar el cargo
+3208	Experiencia
+3209	Juventud
+3210	Enfoque de la convocatoria
+3211	Siguiente: {0}
+3212	Partido de grupo {0} · {1}
+3213	Defender
+3214	Jugar equilibrado
+3215	Ir al ataque
+3216	Simular el torneo
+3217	Resultado: {0}
+3218	Vitrina
+3219	Copa América
+3220	Copa Oro
+3221	Copa Continental
+3222	La federación de {0} te quiere como entrenador.
+3223	Ha empezado {0}; dirigirás a tu equipo.
+3224	Ir a la gestión
+3225	Ahora entrenas a {0}
+3226	Puedes tener como máximo {0} clubes
+3227	Ya eres dueño de este club
+3228	¿Comprar {0} por {1}? Se unirá a tu grupo de clubes.
+3229	¡Compraste {0}! Tu grupo tiene ahora {1} clubes.
+3230	Tu grupo tiene ahora {0} clubes.
+3231	¿Vender {0}? Tu parte es {1}; se devolverá el préstamo bancario de {2}.
+3232	¿Vender {0}? Tu parte es {1}.
+3233	¿Vender {0}? Tu parte es {1}. Tu cargo de entrenador también termina.
+3234	Vendiste {0} (recibiste {1}).
+3235	Gana dinero, gasta poco, evita deudas
+3236	Equilibra crecimiento y finanzas
+3237	Ambicioso
+3238	Gasta para triunfar, asume riesgos
+3239	Enfocado en la cantera
+3240	Invierte en cantera, instalaciones y futuro
+3241	Exfutbolista
+3242	Banquero
+3243	Experto en marketing
+3244	Director deportivo
+3245	Consejero delegado de {0}: {1} ({2}, calidad {3}). Piloto automático activado.
+3246	Prescindiste de {0}.
+3247	Contrata primero a un consejero delegado
+3248	Piloto automático activado: el consejero delegado dirigirá el club
+3249	Piloto automático desactivado: las decisiones son tuyas

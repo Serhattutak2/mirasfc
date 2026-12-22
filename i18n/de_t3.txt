@@ -1,0 +1,650 @@
+1300	📺 Werbung ansehen und die Chance wiederholen
+1301	Weiter
+1302	Angriffschance
+1303	Allein vor dem Tor!
+1304	Spielaufbau
+1305	Flanke kommt
+1306	Freistoß
+1307	Elfmeter
+1308	Gegner greift an
+1309	Abpfiff
+1310	· i. E. {0}-{1}
+1311	Der Schiedsrichter hat gepfiffen.
+1312	Rutschiger Platz: der Ball rutscht auf nassem Rasen und ist schwerer zu kontrollieren.
+1313	Schnee: der Ball bleibt schnell liegen und springt flach. Flachpässe bleiben kurz.
+1314	Wind treibt den Ball in der Luft ab; achte auf den Pfeil oben rechts.
+1315	Hitze: die Spieler werden in der zweiten Halbzeit langsamer und ermüden schnell.
+1316	Nebel: weite Sicht ist schwierig.
+1317	Deine Note
+1318	Tore
+1319	Vorlagen
+1320	Gewonnene Zweikämpfe
+1321	Du hast {5} Minuten gespielt.
+1322	Du hast in diesem Spiel nicht gespielt.
+1323	Spielbericht
+1324	Du sitzt auf der Bank. Du kommst in der {0}. Minute rein.
+1325	Du spielst in diesem Spiel nicht
+1326	So spielst du: drücke irgendwo auf den Platz und ziehe in die gewünschte Schussrichtung; Richtung und Länge des Pfeils zeigen den Schuss, loslassen schießt. Ziehe im Bogen für Effet. Kurzes Ziehen legt den Ball vor. „Hoch“ hebt den Ball. Mit Ball läuft die Zeit langsamer, aber Gegner rücken näher.
+1327	Nächste Chance · {0}' · {1}
+1328	Restliche {2} Chancen simulieren
+1329	Spiel beenden
+1330	Du sitzt auf der Bank.
+1331	Du stehst in der Startelf.
+1332	{0} – {1}: Anstoß. {2}
+1333	Festgeld
+1334	Wenig Rendite, kein Risiko
+1335	Investmentfonds
+1336	Mittleres Risiko, ausgewogen
+1337	Aktien
+1338	Hohe Rendite, schwankend
+1339	Krypto
+1340	Sehr riskant
+1341	Wohnung
+1342	Wohnung in Wohnanlage
+1343	Villa
+1344	Büroetage
+1345	Grundstück
+1346	Boutique-Hotel
+1347	Restaurantkette
+1348	Gastronomie
+1349	Sportbekleidungsmarke
+1350	Baufirma
+1351	Bau
+1352	Tech-Start-up
+1353	Tech
+1354	Fußballakademie
+1355	Fußballakademie
+1356	Medienagentur
+1357	Café und Sportsbar
+1358	Café
+1359	Elternhaus
+1360	Du wohnst bei deinen Eltern.
+1361	Gemietetes Apartment
+1362	Klein, aber deins.
+1363	Gemietete Wohnung
+1364	Zwei Zimmer, Balkon.
+1365	Gemietete Luxuswohnung
+1366	Concierge, Fitnessraum, Pool.
+1367	Gemietete Villa
+1368	Garten, Meerblick.
+1369	Eigene Wohnung
+1370	Keine Miete mehr.
+1371	Einfamilienhaus
+1372	Die Kinder spielen im Garten Fußball.
+1373	Pool und Sicherheitsdienst.
+1374	Herrenhaus
+1375	Einer Legende würdig.
+1376	Öffentliche Verkehrsmittel
+1377	Gebrauchtwagen
+1378	Mittelklassewagen
+1379	Luxusauto
+1380	Supersportwagen
+1381	Personal Trainer
+1382	Trainingsgewinne +15 %
+1383	Privatkoch / Ernährungsberater
+1384	Fitnesserholung +, Gesundheit +
+1385	Dämpft Moraleinbrüche
+1386	Anwalt und Steuerberater
+1387	Steuer −3 %, Schutz vor Klagen
+1388	Sicherheitsdienst und Fahrer
+1389	Ruhm +, weniger Unfälle
+1390	Miete (zahlt der Verein)
+1391	Miete
+1392	Unterhalt und Nebenkosten
+1393	Freizeit, Shopping, Urlaub
+1394	Hilfe für Familie und Verwandte
+1395	Lebensmittel und Alltag
+1396	Rechnungen (Strom, Wasser, Internet)
+1397	Benzin (Dienstwagen)
+1398	Autoversicherung und Benzin
+1399	Schule der Kinder ({0})
+1400	Fußballschule der Kinder
+1401	Monatliche Unterstützung für die Familie
+1402	Schuldzinsen
+1403	Das Elternhaus ist weg
+1404	Nicht genug Geld: {0} nötig (altes Zuhause wert {1}, Bargeld {2})
+1405	Zuhause: {0}
+1406	Du hast {0} bezahlt.
+1407	Du hast dein altes Zuhause für {0} verkauft.
+1408	Jahresmiete {0}.
+1409	Du bist umgezogen: {0}.{1}{2}{3}
+1410	Neues Zuhause: {0}
+1411	Nicht genug Geld: {0} nötig
+1412	Auto: {0}
+1413	Neues Auto: {0}.
+1414	Dafür bist du nicht berühmt genug
+1415	Für die Einstellung brauchst du {0}
+1416	einstellen
+1417	{0}: −{1} jetzt, {2} pro Jahr
+1418	{0} entlassen
+1419	Du hast einen {0} eingestellt ({1} pro Jahr).
+1420	Du hast dich von deinem {0} getrennt.
+1421	Sparsamer Lebensstil
+1422	Normaler Lebensstil
+1423	Luxuriöser Lebensstil
+1424	Du unterstützt deine Familie jetzt mit {0} pro Jahr.
+1425	Kein Bargeld zum Investieren
+1426	Investition: {0}
+1427	{0}: du hast {1} investiert.
+1428	{0} investiert
+1429	Hier ist nichts investiert
+1430	Auszahlung: {0}
+1431	{0} ausgezahlt: {1}.
+1432	{0} zurück aufs Konto
+1433	Immobilienkauf: {0}
+1434	Du hast eine {0} gekauft ({1}).
+1435	{0} gehört dir
+1436	{0} für {1} verkaufen?
+1437	Immobilienverkauf: {0}
+1438	{0} verkauft.
+1439	Du hast eine Firma gegründet
+1440	In dieser Branche hast du schon eine Firma
+1441	Du kannst höchstens 5 Firmen führen
+1442	Nicht genug Geld: {0} nötig, Bargeld {1}
+1443	Firma gegründet: {0}
+1444	{0} {1} gegründet
+1445	Die Firma ist auf Maximalstufe
+1446	Ausbau braucht {0}, Bargeld {1}
+1447	Firmenausbau: {0}
+1448	{0} ist gewachsen: Stufe {1}.
+1449	{0} → Stufe {1}
+1450	Dieses Jahr läuft schon eine Kampagne
+1451	Eine Kampagne braucht {0}
+1452	Werbekampagne: {0}
+1453	Du hast eine Werbekampagne für {0} gestartet ({1}).
+1454	Kampagne gestartet
+1455	Firmenverkauf: {0}
+1456	Du kannst höchstens 4 Sponsoren haben
+1457	Sponsoring: {0}, {1} pro Jahr, {2} Jahre.
+1458	Vertrag mit {0} unterschrieben
+1459	Weltwirtschaftskrise: die Märkte beben.
+1460	Eine Wirtschaftskrise hat begonnen. Investitionen und Firmen haben es schwer.
+1461	Ein Talent von {0} ist Profi geworden.
+1462	{0} ist pleite.
+1463	Miet-, Firmen- und Sponsoreneinnahmen (nach Steuern)
+1464	Du hast Schulden ({0}). Zinsen laufen; überlege, Vermögen zu verkaufen.
+1465	Kleine Tribünen
+1466	Renoviertes Stadion
+1467	Moderne Arena
+1468	Smartes Stadion
+1469	Legendäre Arena
+1470	Du besitzt schon einen Verein; verkaufe ihn zuerst
+1471	{0} für {1} kaufen?
+1472	Vereinskauf: {0}
+1473	Du hast {0} gekauft!
+1474	{0} hat einen neuen Besitzer: {1}
+1475	Kein Bargeld zum Überweisen
+1476	Überweisung in die Vereinskasse
+1477	Du hast {0} in deinen Verein gesteckt.
+1478	{0} in die Vereinskasse
+1479	Die Vereinskasse ist leer
+1480	Entnahme aus der Vereinskasse
+1481	Du hast {0} aus der Vereinskasse genommen. Die Fans sind unzufrieden.
+1482	{0} in deine Tasche
+1483	Die Akademie ist auf Maximalstufe
+1484	Vereinsbudget zu niedrig: {0} nötig
+1485	Die Akademie von {0} hat Stufe {1} erreicht.
+1486	Akademiestufe {0}
+1487	Das Stadion ist schon legendär
+1488	Stadioninvestition: {0} ({1}).
+1489	Billige Tickets: Fans glücklich
+1490	Normale Tickets
+1491	Teure Tickets: mehr Einnahmen, Fans murren
+1492	Wettanbieter
+1493	Bis zum Ende des aktuellen Vertrags kannst du keinen neuen Sponsor holen
+1494	Trikotsponsor von {0}: {1} ({2} pro Jahr, {3} Jahre).
+1495	Sponsor: {0}
+1496	Offensiv
+1497	Defensiv
+1498	Setzt auf Jugend
+1499	Diszipliniert
+1500	Du trainierst die Mannschaft selbst
+1501	Budget zu niedrig: Abfindung {0} + Vorschuss {1}
+1502	{0} wurde entlassen (Abfindung {1}).
+1503	Neuer Trainer: {0} ({1}, Qualität {2}). {3} pro Jahr.
+1504	{0} hat den neuen Trainer vorgestellt: {1}
+1505	{0} hat angefangen
+1506	Vor dem Karriereende kannst du dein eigenes Team nicht trainieren
+1507	Du trainierst schon ein Team
+1508	wird entlassen.
+1509	Ohne Lizenz brauchst du eine Sondergenehmigung des Verbands.
+1510	Selbst Trainer von {0} werden? {1}{2}
+1511	{0} ist gegangen; du trainierst das Team.
+1512	Transferfenster geschlossen (offen in Woche 1-4 und 22-25)
+1513	Von der Liste genommen
+1514	Auf der Transferliste; wird verkauft, wenn das Fenster öffnet
+1515	{0} verkaufen? (geschätzt {1})
+1516	{0} eingenommen
+1517	Vertrag wird verlängert
+1518	Verlängerung abgesagt
+1519	Formation {0} · Stärke {1}
+1520	Dein Traineramt endet auch.
+1521	{0} für {1} verkaufen?{2}
+1522	Verein verkauft
+1523	Vereinsverkauf
+1524	Du hast {0} für {1} verkauft.
+1525	Dein Verein {0} ist aufgestiegen!
+1526	Dein Verein {0} ist abgestiegen.
+1527	Dein Verein {0} ist Meister!
+1528	Du hast die Schulden des Vereins beglichen
+1529	Du hast die Vereinsschulden selbst bezahlt ({0}).
+1530	Der Verein war verschuldet; die besten Spieler wurden verkauft.
+1531	Dein Verein {0}: {1}{2}, Jahresergebnis {3}{4}, Kasse {5}.
+1532	Offensiv
+1533	Viele Tore, viele Gegentore
+1534	Wägt Risiko ab
+1535	Bus parken
+1536	Wenige Tore, geringes Risiko
+1537	Konter
+1538	Effektiv gegen starke Teams
+1539	Hohes Pressing
+1540	Effektiv, aber ermüdend
+1541	Ballbesitz
+1542	Braucht einen technischen Kader
+1543	Co-Trainer
+1544	Teamstärke +
+1545	Spielanalyst
+1546	Teamstärke +, Gegneranalyse
+1547	Physio-Team
+1548	Weniger und kürzere Verletzungen
+1549	Torwarttrainer
+1550	Torwartentwicklung +
+1551	Scoutingnetz
+1552	Bessere Spieler auf dem Markt
+1553	Akademieleiter
+1554	Talentiertere Akademiejahrgänge
+1555	Du hast die höchste Lizenz
+1556	Du machst schon einen Kurs
+1557	Kursgebühr {0}, Bargeld {1}
+1558	{0} Kursgebühr
+1559	Du hast dich für den Kurs {0} angemeldet ({1}). {2} Lektionen nötig; nimm sie im Energie-Tab.
+1560	Kurs {0} begonnen
+1561	🎓 Du hast die Lizenz {0} erworben!
+1562	Lizenz {0} erworben
+1563	Du brauchst zuerst die UEFA-C-Lizenz
+1564	Derzeit keine passenden Traineranfragen.
+1565	Keine Angebote; du brauchst Ruhm und eine Lizenz
+1566	{0} hat dir den Trainerposten angeboten.
+1567	Zu einem anderen Verein gewechselt
+1568	Du bist der neue Trainer von {0} ({1}). Gehalt {2}/J., {3} J.
+1569	{0} hat den neuen Trainer vorgestellt: {1}
+1570	Trainerabfindung
+1571	Du hast eine Abfindung erhalten: {0}.
+1572	Meister werden
+1573	Aufsteigen (Top 3)
+1574	Abstieg vermeiden
+1575	Unter die Top {0}
+1576	Pokal-Halbfinale
+1577	Pokal-Achtelfinale
+1578	Europäisches Viertelfinale erreichen
+1579	Die europäische Gruppenphase überstehen
+1580	Mindestens 1 Akademiespieler hochziehen
+1581	Im Gehaltsbudget bleiben
+1582	Gewonnen
+1583	Noch dabei ·
+1584	Raus ·
+1585	Ausgeschieden
+1586	erhöht
+1587	Der Vorstand hat den guten Lauf gesehen und die Messlatte höher gelegt.
+1588	Der Vorstand hat das Ziel gesenkt, aber seine Geduld wird dünn.
+1589	Vorstand: „Das Ziel hat sich nicht geändert; wir erwarten die Wende.“
+1590	Der Vorstand ist mit dem Fortschritt zufrieden.
+1591	Halbzeitbilanz der Saison: {0}
+1592	Formation: {0} · Stärke {1}
+1593	Taktik: {0}
+1594	Wenig Rotation: die Besten spielen und ermüden
+1595	Ausgewogene Rotation
+1596	Viel Rotation: frisch, aber schwächer
+1597	Leichtes Training
+1598	Normales Training
+1599	Hartes Training
+1600	{0} aus dem Kader gestrichen
+1601	{0} zurück im Kader
+1602	Du hast schon den besten Stab
+1603	{0} Stufe {1}: Ablöse {2}, Jahresgehalt {3} aus dem Budget.
+1604	{0} → Stufe {1} · −{2} · −{3}/J.
+1605	Das Vereinsbudget ist im Minus; der Vorstand ist mit den Ausgaben unzufrieden.
+1606	{0} steht auf der Transferliste; er wird verkauft, wenn das Fenster öffnet.
+1607	Auf der Transferliste
+1608	Für {0} verkauft
+1609	{0} hat einen Spieler für {1} verkauft.
+1610	{0}: Vertrag wird verlängert (+10 % Gehalt)
+1611	Du hast diese Saison schon um Budget gebeten
+1612	Der Vorstand hat zusätzliches Transferbudget gegeben: {0}.
+1613	+{0} Budget
+1614	Der Vorstand hat zusätzliches Budget abgelehnt; das Verhältnis ist angespannt.
+1615	Anfrage abgelehnt
+1616	Der Kader ist stärker; die Erwartungen des Vorstands auch.
+1617	Der Vorstand hat das Ziel erhöht
+1618	Ein Journalist fragt nach der Disziplinlosigkeit deines Starspielers.
+1619	Ich schütze meinen Spieler
+1620	Regeln gelten für alle gleich
+1621	Der Präsident hat deine Transfers öffentlich kritisiert.
+1622	Öffentlich antworten
+1623	Hinter verschlossenen Türen reden
+1624	Fans haben am Trainingsgelände ein Banner aufgehängt: „Keine Taktik, keine Seele!“
+1625	Zurück zum Angriffsfußball
+1626	Ich bleibe meiner Linie treu
+1627	Der gegnerische Trainer nannte dich „Glückspilz“.
+1628	Wir antworten auf dem Platz
+1629	Zurückschießen
+1630	Du wirst nach dem Schiedsrichter gefragt; ein klarer Elfmeter wurde nicht gegeben.
+1631	Den Schiedsrichter kritisieren (Strafrisiko)
+1632	Verbandsstrafe
+1633	Der Verband hat eine Strafe verhängt.
+1634	Kein Kommentar
+1635	Ein Akademiejunge ist Stadtgespräch. „Wann bekommt er seine Chance?“
+1636	Er ist bald bei den Profis
+1637	Wir überstürzen nichts
+1638	Presse: {0} → {1}
+1639	Hartes Training: {0} fällt {1} Wochen verletzt aus.
+1640	Überraschendes Angebot: {0} will dich.
+1641	Der Vorstand von {0} hat dich entlassen.
+1642	{0} hat sich von {1} getrennt.
+1643	Entlassen
+1644	Du hast das Angebot von {0} angenommen; dein alter Verein bekam eine Ablöse.
+1645	Du hast {0} abgesagt. Der Vorstand schätzt deine Treue.
+1646	{0} hat sich im Spiel verletzt ({1} Wochen).
+1647	Du hast das Ultimatum des Vorstands bestanden; das Vertrauen ist zurück.
+1648	Die Kabine brennt!
+1649	Die Ansprache ging nach hinten los; die Spieler sind angespannt.
+1650	Du bist ruhig geblieben; das Team hält sich an den Plan.
+1651	Die Kabinenpredigt hat gewirkt!
+1652	Die harten Worte haben einige Spieler verärgert.
+1653	Zweite Halbzeit: {0}
+1654	Frische Beine sind gekommen.
+1655	Ihr seid {0} geworden.
+1656	🏆 MEISTER!
+1657	Ligameister!
+1658	Meisterprämie
+1659	Meisterprämie {0}.
+1660	Das Team ist aufgestiegen!
+1661	Titel oder Aufstieg
+1662	Ihr seid abgestiegen.
+1663	Abstieg
+1664	Platzierungsprämie {0} geht ins Budget.
+1665	knapp am Abstieg vorbei
+1666	Ziele: {0} %
+1667	Trainersaison: {0}
+1668	Der Vorstand hat deinen Vertrag aufgelöst.
+1669	Vertrag aufgelöst
+1670	Dein Vertrag wurde um {0} Jahre verlängert, neues Gehalt {1}.
+1671	Dein Vertrag ist ausgelaufen; der Vorstand hat ihn nicht verlängert.
+1672	Vertrag beendet
+1673	Willst du wirklich zurücktreten? Du bekommst keine Abfindung.
+1674	Du bist bei {0} zurückgetreten.
+1675	Zurücktreten
+1676	Der Vorstand hat getagt: „Wir wollen mindestens 4 Punkte aus den nächsten 3 Spielen, sonst trennen wir uns.“
+1677	Verstanden, ich drehe es
+1678	{0} (Wertung {1}) ist mit seiner Spielzeit unzufrieden und kurz davor, zur Presse zu gehen.
+1679	Ich stelle ihn auf (Versprechen)
+1680	Er muss sich seinen Platz verdienen
+1681	Auf die Transferliste setzen
+1682	{0} sagt, sein Vertrag laufe bald aus, und will 30 % mehr (jetzt {1}/J.).
+1683	Erhöhung geben, 3 Jahre verlängern
+1684	10 % anbieten
+1685	Ablehnen; er kann gehen, wenn er will
+1686	{0} kam zu spät zum Training und hat mit dem Kapitän gestritten.
+1687	Geldstrafe
+1688	Aus dem Kader streichen (1 Woche)
+1689	{0} wurde ein Stammplatz versprochen.
+1690	{0} sagte der Presse: „Der Trainer vertraut mir nicht.“
+1691	{0} steht auf der Transferliste.
+1692	{0} hat für 3 weitere Jahre unterschrieben.
+1693	{0} bleibt mit 10 % mehr Gehalt.
+1694	{0} lachte über das Angebot; er geht zum Saisonende.
+1695	Keine Einigung mit {0}.
+1696	Transferbudget
+1697	Abfindung (Rest deines Gehalts)
+1698	Wir wollen dich wirklich.
+1699	Unser Angebot steht, Trainer.
+1700	Der Präsident setzte sich: „{0}“
+1701	Präsident: „Okay, Trainer, wir sind uns einig.“
+1702	Präsident: „Wir nehmen jemand anderen.“
+1703	Diese Bedingungen würden den Verein ruinieren.
+1704	Wir liegen weit auseinander, Trainer.
+1705	Komm uns etwas entgegen.
+1706	Ein, zwei Punkte sind schwierig für uns.
+1707	Präsident: „{0} Wir haben unser Gegenangebot aufgeschrieben.“
+1708	Kein Berater
+1709	Trainerberater
+1710	Internationaler Superagent
+1711	gestiegen
+1712	gesunken
+1713	Dein Ruf ist {0} ({1}{2}): {3}.
+1714	{0} beobachtet dich seit einer Weile und hat ein offizielles Angebot gemacht.
+1715	Dieser Berater braucht Ruf {0} (deiner: {1})
+1716	Du arbeitest jetzt mit {0} ({1} % deines Gehalts).
+1717	Du hast dich von deinem Trainerberater getrennt.
+1718	Du kannst dich dieses Jahr höchstens auf 3 Stellen bewerben
+1719	{0} gefiel deine Bewerbung und bot dir einen Vertrag an.
+1720	Angebot erhalten!
+1721	{0} hat einen anderen Kandidaten eingestellt.
+1722	Abgelehnt (deine Chance lag bei ~{0} %)
+1723	Ligaprämie
+1724	Tickets + Ligaprämie
+1725	Pokalrundenprämie
+1726	Europapokalprämie
+1727	Vorstand: „Um die Finanzen zu entlasten, muss unser wertvollster Spieler {0} verkauft werden.“
+1728	Einverstanden, wir verkaufen
+1729	Nein, er ist der Star des Teams
+1730	Um eine weitere Saison bitten
+1731	Der Vorstand beschwert sich über die Gehälter: „Senk die Gehaltssumme um 10 %.“
+1732	Zwei teure Reservisten freistellen
+1733	Unmöglich
+1734	Mein eigenes Gehalt um 10 % kürzen
+1735	Der Präsident will Akademiespieler: „Diese Saison müssen mindestens zwei Junge spielen.“
+1736	Ich verspreche es
+1737	Dafür ist der Kader nicht bereit
+1738	Die Sponsoren wollen Ehrgeiz. Präsident: „Heben wir das Ziel um einen Platz an, und das Budget auch.“
+1739	Annehmen (Budget +, Ziel +)
+1740	Das aktuelle Ziel behalten
+1741	Fangruppen sind mit den jüngsten Ergebnissen unzufrieden; auf den Rängen wird protestiert.
+1742	Die Fans treffen und sich entschuldigen
+1743	Star
+1744	Auf Wunsch des Vorstands wurde {0} für {1} verkauft.
+1745	{0} ist im gegenseitigen Einvernehmen gegangen.
+1746	2 Akademiespieler hochziehen
+1747	Legende
+1748	Respektiert
+1749	Gewöhnlich
+1750	Vergessen
+1751	{0} wurde in {3}, {1}, geboren – Familie: {4}. Vater: {5}; Mutter: {6}.
+1752	Lernte das Spiel in der Akademie von {0}.
+1753	Entscheidungen der Kindheit:
+1754	mit {0}: „{1}“
+1755	Spielte nie als Profi; das Leben nahm abseits des Platzes Gestalt an.
+1756	, gewann {0} Meistertitel
+1757	Erzielte {1} Tore und {2} Vorlagen in {0} Spielen{3}.
+1758	Ein Ein-Verein-Spieler: {0}.
+1759	Erster Verein {0}, letzter Verein {1}; spielte für {2} Vereine.
+1760	{0} nationale(r) Pokal(e)
+1761	{0} Meisterpokal(e)
+1762	{0} Europa-League-Titel
+1763	{0} Ballon-d'Or-Auszeichnungen
+1764	{0} Goldene Schuhe
+1765	Trophäenschrank:
+1766	Gewann die Weltmeisterschaft.
+1767	Wurde Kontinentalmeister.
+1768	Bestritt {0} Länderspiele und erzielte {1} Länderspieltore.{2}
+1769	Schwerster Moment, mit {0}: {1}.
+1770	am Ende stellte ihn die Geschichte höher
+1771	er stand meist in seinem Schatten
+1772	, stand ihm aber an seinem schwersten Tag bei
+1773	Sein Leben lang wurde er mit {0} verglichen; {1}{2}.
+1774	gewann einen Titel
+1775	Nach der Karriere war er {0} Saisons Trainer{1}.
+1776	Wurde Besitzer von {0}.
+1777	Gegründete Firmen: {0}.
+1778	{1} Jahre mit {0} verheiratet.
+1779	Hinterließ {0} Kinder: {1}.
+1780	Hinterließ keine Kinder.
+1781	Wer ihn kannte, erinnert sich an seinen Hunger.
+1782	In Erinnerung für seine Treue.
+1783	Die Familie ging immer vor.
+1784	Hatte das Geld immer genau im Blick.
+1785	Hinterlassenes Vermögen: {0}. Vermächtnispunkte {1} – {2}.
+1786	Miras FC –
+1787	Kopiert
+1788	Kopieren nicht möglich; markiere den Text und kopiere ihn
+1789	Kopieren nicht möglich
+1790	hat alles übergeben
+1791	ist gestorben
+1792	{0} {1}. Erbe: {2}. Erbschaftssteuer: {3}.
+1793	Von der Familie geerbter Verein: {0}.
+1794	Zu spät für Fußball; du kümmerst dich um das Familienerbe.
+1795	Zum Übergeben musst du im Ruhestand oder über 35 sein
+1796	, der Verein
+1797	Alles an {0} übergeben und als diese Person weiterspielen? {2} verlässt die Geschichte; Vermögen, Firmen{3} gehen an den Erben (Erbschaftssteuer fällig).
+1798	{0} hat alles an {1} übergeben und sich in ein ruhiges Leben zurückgezogen.
+1799	{0} Münzen nötig (du hast {1}). Verdiene mehr im Shop.
+1800	Tagesbelohnung · Tag {0}
+1801	Tagesbelohnung · Tag {0}/7
+1802	Melde dich täglich an, damit deine Serie wächst. Großer Preis an Tag 7!
+1803	🪙 {2} abholen
+1804	📺 Ansehen, doppelt bekommen
+1805	Erster Vertrag
+1806	Unterschreibe deinen ersten Profivertrag
+1807	Erstes Tor
+1808	Erziele dein erstes Profitor
+1809	Torschütze
+1810	100 Karrieretore
+1811	Legendärer Stürmer
+1812	300 Karrieretore
+1813	Veteran
+1814	300 Pflichtspiele
+1815	Gewinne eine Meisterschaft
+1816	Stemme einen Pokal
+1817	Gewinne einen nationalen Pokal
+1818	Europas Spitze
+1819	Gewinne den Meisterpokal
+1820	Nationalspieler
+1821	Spiele für deine Nationalmannschaft
+1822	Weltmeister
+1823	Gewinne die Weltmeisterschaft
+1824	Ballon d'Or
+1825	Gewinne den Ballon d'Or
+1826	Kapitän
+1827	Trage die Kapitänsbinde
+1828	Lebenspartner
+1829	Heirate
+1830	Elternteil
+1831	Bekomme ein Kind
+1832	Großfamilie
+1833	Bekomme 3 Kinder
+1834	Unternehmer
+1835	Gründe eine Firma
+1836	Millionär
+1837	Erreiche ein Vermögen von 10 Mio. €
+1838	Präsident
+1839	Kaufe einen Verein
+1840	Trainer in Ausbildung
+1841	Erwirb die UEFA-C-Lizenz
+1842	Pro-Lizenz
+1843	Erwirb die UEFA-Pro-Lizenz
+1844	Mann an der Seitenlinie
+1845	Werde Trainer
+1846	Meistertrainer
+1847	Gewinne als Trainer eine Liga
+1848	Vermächtnis
+1849	Gib dein Erbe an dein Kind weiter
+1850	Dynastie
+1851	Erreiche die 5. Generation
+1852	Traum erfüllt
+1853	Erfülle deinen Kindheitstraum
+1854	Wohltäter
+1855	Tue 3 gute Taten
+1856	2400 Vermächtnispunkte
+1857	Ausland
+1858	Spiele für einen Verein im Ausland
+1859	Heimkehr
+1860	Spiele für deinen Kindheitsverein
+1861	Weltspitze
+1862	Top 10 der Trainerrangliste
+1863	🏆 Erfolg: {0} (+{1} Münzen)
+1864	🎟 Karrierepass Stufe {0}!
+1865	Diese Stufe hast du noch nicht erreicht
+1866	Schon abgeholt
+1867	Die Goldspur braucht einen Goldpass
+1868	+ Design
+1869	🎟 Belohnung abgeholt: 🪙 {0}{1}
+1870	Belohnungswerbung
+1871	Werbung
+1872	Sekunden …
+1873	Fertig
+1874	Belohnung abholen
+1875	{0} · Test
+1876	In der echten App erscheint hier eine Werbung.
+1877	Du hast die heutigen Werbebelohnungen verbraucht (5/5)
+1878	Werbebelohnung ({0}/5)
+1879	Du hast die Energie-Werbung dieser Woche schon genutzt
+1880	⚡ +25 Energie
+1881	Behandlung beschleunigt: {0} Wochen
+1882	Dein Berater hat ein letztes Mal angerufen; der Verein kam an den Tisch zurück.
+1883	100 Münzen
+1884	550 Münzen
+1885	1.200 Münzen
+1886	Am beliebtesten
+1887	2.500 Münzen
+1888	Goldpass (diesen Monat)
+1889	Miras-Club (monatlich)
+1890	Keine Zwangswerbung · 150 Münzen im Monat · +3 Speicherplätze
+1891	Diese Webversion hat keine echten Zahlungen. Testkauf machen? (Es wird nichts berechnet.)
+1892	Testen
+1893	Danke! {0} wurde deinem Konto gutgeschrieben
+1894	Unterschrift:
+1895	Keine Entscheidung zum Rückgängigmachen
+1896	Entscheidung rückgängig machen
+1897	Entscheidung rückgängig gemacht
+1898	Einmal pro Woche
+1899	+25 Energie
+1900	Du bist nicht verletzt
+1901	Schnelle Behandlung
+1902	Scoutbericht
+1903	Höchstens 6 Speicherplätze
+1904	Zusätzlicher Speicherplatz
+1905	Gold (Standard)
+1906	Mitternachtsblau
+1907	Smaragd
+1908	Purpurnacht
+1909	Klassischer Rasen
+1910	Retro (alter Fernseher)
+1911	Flutlichtspiel
+1912	Design
+1913	Fern der Heimat
+1914	Einsamkeit, Sprache, Kulturschock und Heimweh im Ausland
+1915	Skandal
+1916	Wettvorwürfe, Pressestürme, Prozesse und Kämpfe um den Ruf
+1917	Vereinsgründer
+1918	Gründe einen Amateurverein von null und führe ihn durch die Ligen
+1919	Dieses Paket hast du schon
+1920	Story-Paket
+1921	📖 Story-Paket {0} freigeschaltet.
+1922	Dein erster Winter in {0}. Du sprichst die Sprache nicht und verstehst die Witze in der Kabine nicht.
+1923	Abends einen Sprachkurs machen
+1924	Mit Spielern aus der Heimat abhängen
+1925	Deine Mutter weint am Telefon: „Wann kommst du nach Hause?“
+1926	Meine Familie herholen
+1927	Umzug der Familie
+1928	In der Winterpause fliege ich heim
+1929	Du wurdest auf der Straße rassistisch beleidigt. Die Presse ist voll davon.
+1930	Gesicht der Kampagne werden
+1931	Schweigen und nach Hause gehen
+1932	Eine Wettbande bietet dir viel Geld für eine Gelbe Karte.
+1933	Zur Polizei gehen
+1934	{0} hat einen Manipulationsversuch gemeldet.
+1935	Bestechung
+1936	Dein Name tauchte in den Manipulationsermittlungen auf; du bekamst 2 Jahre Sperre.
+1937	So tun, als hättest du nichts gehört
+1938	Ein alter Freund hat einer Zeitung eine verdrehte Version einer alten Geschichte verkauft.
+1939	Klagen und die Wahrheit sagen
+1940	Der Prozess zog sich hin und dein Name wurde beschmutzt.
+1941	Mit dem Freund unter vier Augen reden
+1942	In den Büchern deines Vereins wurden Unregelmäßigkeiten gefunden; die Staatsanwaltschaft ermittelt.
+1943	Voll kooperieren
+1944	Mit Anwälten vertuschen
+1945	Anwälte
+1946	Die Presse hat die Dokumente veröffentlicht.
+1947	Der Amateurverein in deinem alten Viertel steht vor dem Aus. Du könntest ihn übernehmen und neu aufbauen.
+1948	Den Verein gründen und Präsident werden
+1949	Gründung des Amateurvereins

@@ -121,14 +121,14 @@ function cardCanvas(e) {
   x.fillStyle = gold; x.font = `700 34px ${D}`; x.textBaseline = 'alphabetic'; x.fillText('MIRAS FC · A FOOTBALL LIFE', 72, 108);
   x.fillStyle = mut; x.font = `500 30px ${B}`; x.fillText(T('Miras Kartı'), 72, 150);
   /* isim */
-  x.fillStyle = tx; cardFit(x, e.n.toLocaleUpperCase(LANG === 'en' ? 'en' : 'tr'), W - 144, 128, 700, D); x.fillText(e.n.toLocaleUpperCase(LANG === 'en' ? 'en' : 'tr'), 72, 300);
+  x.fillStyle = tx; cardFit(x, e.n.toLocaleUpperCase(locOf()), W - 144, 128, 700, D); x.fillText(e.n.toLocaleUpperCase(locOf()), 72, 300);
   x.fillStyle = mut; x.font = `500 34px ${B}`;
   const sub = [T(e.ct), `${e.y0}–${e.y1}`, T(`${e.age} yaş`), POSN[e.pos] ? T(POSN[e.pos]) : '', e.gen > 1 ? T(`${e.gen}. kuşak`) : ""].filter(Boolean).join(' · ');
   cardFit(x, sub, W - 144, 34, 500, B); x.fillText(sub, 72, 352);
   /* Miras Puanı */
   x.fillStyle = gold; x.font = `700 230px ${D}`; x.fillText(String(e.mp), 64, 590);
   const mpw = x.measureText(String(e.mp)).width;
-  x.fillStyle = tx; x.font = `700 58px ${D}`; x.fillText(T(e.tier).toLocaleUpperCase(LANG === 'en' ? 'en' : 'tr'), 64 + mpw + 28, 520);
+  x.fillStyle = tx; x.font = `700 58px ${D}`; x.fillText(T(e.tier).toLocaleUpperCase(locOf()), 64 + mpw + 28, 520);
   x.fillStyle = mut; x.font = `500 30px ${B}`; x.fillText(T('Miras Puanı'), 64 + mpw + 30, 568);
   /* üç miras çubuğu */
   const parts = [['Futbol mirası', e.parts.foot], ['İnsan mirası', e.parts.human], ['Para mirası', e.parts.money]], mx = Math.max(1, e.mp);
@@ -143,7 +143,7 @@ function cardCanvas(e) {
     const cx = 72 + (i % 3) * 320, cy = 880 + Math.floor(i / 3) * 150;
     x.fillStyle = 'rgba(255,255,255,.04)'; x.fillRect(cx, cy, 296, 128); x.strokeStyle = '#2c3d35'; x.lineWidth = 2; x.strokeRect(cx + 1, cy + 1, 294, 126);
     x.fillStyle = tx; cardFit(x, String(v), 260, 66, 700, D); x.fillText(String(v), cx + 22, cy + 72);
-    x.fillStyle = mut; x.font = `500 26px ${B}`; x.fillText(T(t).toLocaleUpperCase(LANG === 'en' ? 'en' : 'tr'), cx + 22, cy + 110);
+    x.fillStyle = mut; x.font = `500 26px ${B}`; x.fillText(T(t).toLocaleUpperCase(locOf()), cx + 22, cy + 110);
   });
   /* öne çıkanlar ve kulüpler */
   const ep = hallEpitaph(e).map(s => T(s)).join(' · ');

@@ -1,0 +1,650 @@
+3900	Steigere die Chemie mit „Zusatzeinheit mit Mitspielern“ und durch Spiele.
+3901	10 · Verteidigen
+3902	Wenn ein Gegner passen will, zeigt eine rote gestrichelte Linie den Passweg.
+3903	ZIEHE deinen Spieler in den Passweg oder tippe darauf; der grüne Ring „HIERHIN LAUFEN“ ist die beste Stelle.
+3904	Dribbelt er auf dich zu, stell dich vor ihn: Tacklings von vorn klappen besser. Eroberst du den Ball, dreht sich das Feld: du greifst an.
+3905	11 · Geld und Leben
+3906	Im Finanzen-Tab verwaltest du Zuhause, Auto, Personal, Investitionen, Immobilien und Firmen.
+3907	Die Ausgaben wachsen mit dem Einkommen; schlechte Investitionen können dich ruinieren.
+3908	Wächst dein Vermögen genug, kannst du einen Verein kaufen und eine Vereinsgruppe aufbauen.
+3909	12 · Nach dem Fußball
+3910	Nach dem Karriereende kannst du Trainer, Vereinsbesitzer werden oder einen Job annehmen.
+3911	Als Trainer steuerst du Matchplan, Training, Transfers und Livespiele.
+3912	Als Besitzer kannst du einen Geschäftsführer einstellen und den Autopiloten einschalten.
+3913	13 · Vermächtnis
+3914	Wenn dein Leben endet, übergibst du das Erbe deinem Sohn und spielst als er weiter.
+3915	Die erste Übergabe vom Gründer an den Sohn ist gratis; spätere Generationen brauchen für diesen Spielstand ein Vermächtnispaket.
+3916	Deine Vermächtnispunkte kombinieren dein fußballerisches, menschliches und finanzielles Erbe.
+3917	14 · Münzen und Shop
+3918	Mit Vermächtnismünzen kannst du eine Entscheidung rückgängig machen, Energie und Behandlung kaufen und das Aussehen ändern.
+3919	Ein paar Münzen verdienst du durch tägliche Logins, Erfolge und Werbung.
+3920	Zum Gewinnen brauchst du nie Geld; Münzen sparen nur Zeit und bieten Komfort.
+3921	Du bist bereit!
+3922	Tippe im Menü auf einen leeren Platz, um ein neues Leben zu beginnen.
+3923	Diese Anleitung kannst du jederzeit mit dem Knopf „📘 Anleitung“ im Menü wieder öffnen.
+3924	Anleitung · {0}/{1}
+3925	Anleitung überspringen ✕
+3926	← Zurück
+3927	Weiter →
+3928	Los geht's ⚽
+3929	Du kannst die Anleitung im Menü wieder öffnen
+3930	📘 Anleitung
+3931	ℹ️ Über
+3932	Produzent
+3933	Entwicklerstudio
+3934	Vereins- und Spielernamen sind Fiktion, inspiriert von echten.
+3935	Deine erste Szene!
+3936	🏹 Finger auf den Platz und ZIEHEN: die Pfeilspitze ist das Ziel des Balls.
+3937	📏 Kurz ziehen = weich · lang ziehen = hart.
+3938	👟 Spiele einem Mitspieler in den Lauf · ⚽ bis ins Tor = Schuss.
+3939	🎯 Auf den Ball tippen: Mitte = flach, unten = hoch, Seite = Effet.
+3940	⚠️ markiert Pässe, die abgefangen werden können · 🚩 gelbe Linie = Abseits.
+3941	Verstanden, los geht's
+3942	Produzent: {0} · {1}
+3943	{0} zieht ab!
+3944	Und der Schuss … {0}!
+3945	{0} prüft den Torwart!
+3946	Da kommt der Schuss, {0}!
+3947	{0} versucht es aus der Distanz!
+3948	Ein Hammer aus der Ferne, {0}!
+3949	{0} zieht von außerhalb des Strafraums ab!
+3950	{0} lupft ihn über den Torwart!
+3951	TOOOR! {0} lässt das Netz zappeln!
+3952	Und er ist drin! Die Tribünen stehen, {0}!
+3953	Herrlich! {0} schiebt ihn ins Netz!
+3954	Der Torwart ist machtlos, Tor für {0}!
+3955	Der Torwart hält im letzten Moment!
+3956	Was für eine Parade!
+3957	Der Torwart streckt sich und hält!
+3958	Starke Hände vom Torwart!
+3959	An den Pfosten! Er springt zurück!
+3960	Unglaublich! Pfosten!
+3961	Knapp daneben.
+3962	Der geht ins Aus.
+3963	Nicht aufs Tor.
+3964	Über die Latte!
+3965	Der landet auf der Tribüne!
+3966	{0} findet {1}.
+3967	{1} hat den Ball.
+3968	{0} hat den Ball.
+3969	{0} spielt ab, {1} nimmt an.
+3970	Ein ruhiger Pass, {1} am Ball.
+3971	Ein ruhiger Pass, {0} am Ball.
+3972	Toller Pass! {0} zerlegt die Abwehr.
+3973	Was für ein Pass! {0} öffnet das Spiel.
+3974	{0} spielt einen Laserpass!
+3975	{0} treibt den Ball.
+3976	{0} läuft in den freien Raum.
+3977	{0} stößt nach vorn.
+3978	Abgefangen, die Abwehr hat es gelesen.
+3979	Sie gehen dazwischen, Ballverlust.
+3980	Grätsche, Ballverlust!
+3981	Die Abwehr nimmt ihm den Ball ab.
+3982	Die Fahne ist oben, Abseits!
+3983	Der Linienrichter sagt Abseits.
+3984	Foul! Der Schiedsrichter pfeift.
+3985	Harter Einsatz, der Schiedsrichter unterbricht.
+3986	Schlechte Ballannahme, er verspringt ihm!
+3987	Der erste Kontakt lässt ihn im Stich!
+3988	Freier Ball! Wer ist zuerst da?
+3989	Wir haben ihn zurück!
+3990	Ball erobert, jetzt kommt der Angriff!
+3991	Der Schuss wird geblockt!
+3992	Der Verteidiger wirft sich dazwischen!
+3993	Die Abwehr gewinnt den Ball in der Luft.
+3994	Schöne Passstafette, {0} in Folge!
+3995	Die Spieler werden langsam müde.
+3996	Die Beine werden schwer.
+3997	Der Torwart stürmt heraus und verkürzt den Winkel!
+3998	Der Platz ist nass, der Ball rutscht.
+3999	Der Ball ist träge auf dem verschneiten Platz.
+4000	Der Wind spielt mit den hohen Bällen.
+4001	Sehen wir uns das Tor noch einmal an …
+4002	Hier ist die Wiederholung …
+4003	🔁 WIEDERHOLUNG · ZEITLUPE
+4004	Zum Überspringen tippen
+4005	🔊 Ton
+4006	🔇 Ton aus
+4007	🔊 Ton an
+4008	🔁 Torwiederholung. Tippe aufs Feld zum Überspringen.
+4009	🔋 Müdigkeit: spät im Spiel bremst dich niedrige Fitness.
+4010	Livespiel
+4011	Der Kommentator begleitet jede Szene, und die Tribüne steht auf, wenn du dich dem Tor näherst. Den Ton schaltest du mit 🔊 im Spielbildschirm.
+4012	Nach einem Tor werden die letzten Sekunden in Zeitlupe wiederholt; tippe aufs Feld zum Überspringen.
+4013	Im Eins-gegen-eins kommt der Torwart heraus: tippe unter den Ball, um ihn zu überlupfen.
+4014	🔋 Spät im Spiel bremst dich niedrige Fitness. Regen lässt den Ball rutschen, Schnee bremst ihn, Wind trägt hohe Bälle.
+4015	⚙️ Einstellungen
+4016	Schließen ✕
+4017	Ton
+4018	Soundeffekte
+4019	Schüsse, Pfiff, Netz, Pfosten
+4020	Publikum
+4021	Stadionrauschen, Applaus, Torjubel
+4022	Kommentatorstimme
+4023	Kommentiert das Spiel laut (in der Spielsprache)
+4024	Lautstärke
+4025	🔈 Ton testen
+4026	Spiel
+4027	Kommentartext
+4028	Eine Kommentarzeile unter dem Spielfeld
+4029	Torjubel
+4030	Die Kamera zoomt auf den Torschützen, das Team jubelt
+4031	Torwiederholung
+4032	Zeitlupe nach einem Tor
+4033	Sprache
+4034	Der Kommentator spricht die Spielsprache. Kein Ton? Dreh die Lautstärke am Handy auf.
+4035	OK
+4036	🎉 Torjubel! Tippe aufs Feld zum Überspringen.
+4037	TOR!
+4038	Der Kommentator spricht die Spielsprache. Töne schaltest du unter ⚙️ Einstellungen ein oder aus.
+4039	Nach einem Tor zoomt die Kamera auf den Torschützen und das Team jubelt, dann folgt eine Zeitlupe. Tippe aufs Feld zum Überspringen.
+4040	Der Kommentator begleitet jede Szene in der Spielsprache, und die Tribüne steht auf, wenn du dich dem Tor näherst. Töne schaltest du unter ⚙️ Einstellungen ein oder aus.
+4041	🏛 Ruhmeshalle
+4042	Ruhmeshalle
+4043	Abgeschlossene Leben
+4044	Jedes Leben wird hier eingetragen, wenn es endet oder du dein Erbe übergibst. Es bleibt in der Halle, auch wenn du Spielstände löschst.
+4045	← Zurück zum Menü
+4046	Die Halle ist noch leer.
+4047	Dein erstes Leben bekommt hier seinen Platz, wenn der Schlusspfiff ertönt.
+4048	Rekorde
+4049	Meiste Vermächtnispunkte
+4050	Bester Torschütze
+4051	Meiste Titel
+4052	Meiste Länderspiele
+4053	Größtes Vermögen
+4054	Längste Dynastie
+4055	{0} Titel
+4056	{0} Spiele
+4057	Generation {0}
+4058	Vereine: {0}
+4059	Vermächtniskarte
+4060	🖼 Vermächtniskarte
+4061	Aus der Halle entfernen
+4062	Dieses Leben aus der Ruhmeshalle entfernen?
+4063	Entfernen
+4064	Klappt Teilen nicht, halte die Karte gedrückt, um sie in den Fotos zu speichern.
+4065	📤 Teilen
+4066	⬇ Herunterladen
+4067	Mach aus deiner Lebensgeschichte eine teilbare Bildkarte.
+4068	🖼 Karte erstellen
+4069	Halle öffnen
+4070	{0} Leben
+4071	1 Leben
+4072	Noch leer
+4073	Ganz oben: {0} · {1} ({2})
+4074	Deine abgeschlossenen Leben werden hier ausgestellt.
+4075	{0}× Weltmeister
+4076	Weltmeister
+4077	Ballon-d'Or-Gewinner
+4078	{0}× Europapokalsieger
+4079	Europapokalsieger
+4080	Kontinentalmeister
+4081	{0} Meistertitel
+4082	{0} Titel als Cheftrainer
+4083	Kindheitstraum erfüllt
+4084	Eine Karriere mit {0} Spielen
+4085	Ein Leben abseits des Platzes geprägt
+4086	Vermögen
+4087	Was wirst du hinterlassen?
+4088	Das Erbe meines Fußballlebens
+4089	Karte heruntergeladen
+4090	Herunterladen nicht möglich; halte die Karte gedrückt, um sie zu speichern
+4091	Die Karte konnte auf diesem Gerät nicht gezeichnet werden
+4092	Titel
+4093	Länderspiele
+4094	1 Titel
+4095	Im Trophäenschrank: {0}.
+4096	Entscheidungen der Kindheit: {0}.
+4097	Nach der Spielerkarriere war er {0} Saisons Trainer und gewann {1} Titel.
+4098	Du hast den Verein verlassen, daher ist das Kapitänsangebot verfallen.
+4099	{0} ist zurück am Tisch: „Eine letzte Chance, lass uns vernünftig sein.“
+4100	Du hast seit {0} Wochen nicht gespielt; deine Schärfe und Kraft lassen nach.
+4101	Seit {0} Wochen keine Spielzeit: deine Stärke sinkt
+4102	{0} hat sich schwer verletzt: {1}.
+4103	{0} hat sich wegen Müdigkeit verletzt ({1} Wochen). Du musst rotieren.
+4104	Fehlender Spielrhythmus: {0} Wochen
+4105	Du hast dich verletzt ({0}): ein Muskelfaserriss. Etwa {1} Monate Pause.
+4106	Du bist von der Verletzung zurück, aber dir fehlt der Spielrhythmus. Es dauert etwa {0} Wochen, bis du dein altes Niveau erreichst.
+4107	Dank des medizinischen Teams bist du früher genesen.
+4108	Durchbruchssaison! Dein Spiel hat dieses Jahr ein ganz neues Niveau erreicht.
+4109	Später Höhepunkt: Erfahrung zeigt sich in deinem Spiel, du bist diese Saison besser denn je.
+4110	Du hast dir das Kreuzband gerissen
+4111	Meniskusriss
+4112	Knochenbruch
+4113	Achillessehnenverletzung
+4114	Schwere Verletzung {0}! {1}. Du fällst etwa ein Jahr aus; dein {2} ist gesunken.
+4115	Schwere Verletzung {0}! {1}. Du fällst etwa {2} Monate aus; dein {3} ist gesunken.
+4116	{0} spricht nicht mit dir. Nimmst du dir keine Zeit, wird der Abstand größer.
+4117	Mit {0} läuft es sehr schlecht (Bindung {1}). Verbringe zuerst Zeit miteinander.
+4118	Gegneranalyse und Videositzung
+4119	Taktische Vertrautheit +, schärferer Matchplan
+4120	Arbeit an der Taktiktafel
+4121	Taktische Vertrautheit ++
+4122	Einzelgespräche mit Spielern
+4123	Kabinenharmonie +
+4124	Dem Kader einen Ruhetag geben
+4125	Müdigkeit −, Harmonie +, taktische Vertrautheit −
+4126	Zusatzeinheiten für die Jungen
+4127	Junge Spieler entwickeln sich, Müdigkeit +
+4128	Akademiespiele schauen
+4129	Vielleicht entdeckst du ein verstecktes Talent
+4130	Den Vorstand treffen
+4131	Vertrauen des Vorstands +
+4132	Ruf +, die Kabine wird manchmal angespannt
+4133	Trainerseminar
+4134	Ruf +, taktische Vertrautheit +
+4135	Strategiebesprechung mit dem Stab
+4136	Müdigkeit −, Verletzungsrisiko −
+4137	Zusatzeinheiten: {0} entwickeln sich weiter.
+4138	{0} ist dir in der Akademie aufgefallen; du hast ihn ins Profitraining geholt.
+4139	Du hast die Akademiespiele gesehen; noch sticht niemand heraus.
+4140	Deine Worte auf der Pressekonferenz wurden in der Kabine falsch verstanden.
+4141	Junger Trainer
+4142	Vielversprechend
+4143	Erfahren
+4144	Taktikmeister
+4145	Wertung
+4146	Siegquote
+4147	Letzte 5
+4148	Frische
+4149	Taktiktafel · {0}
+4150	Tippen: Spielerkarte · farbiger Punkt = Moral · orangefarbener Ring = falsche Position
+4151	Potenzial
+4152	Spiele diese Saison
+4153	💬 Einzelgespräch
+4154	€ Verkaufen
+4155	🎤 Pressekonferenz
+4156	🎤 Pressekonferenz beendet
+4157	Trainer, wenn Sie dieses Spiel nicht gewinnen, ist Ihr Job in Gefahr?
+4158	Ich liebe Druck, wir gewinnen.
+4159	Mein Job ist der Prozess, nicht das Ergebnis.
+4160	Darauf antworte ich nicht.
+4161	Haben Sie einen besonderen Plan für ihren Starspieler?
+4162	Wir haben daran gearbeitet, ihn zu stoppen.
+4163	Wir konzentrieren uns auf unser Spiel.
+4164	Ich halte ihn für überschätzt.
+4165	Es heißt, in der Kabine herrsche Unruhe.
+4166	Mein Team ist eine Familie, es gibt kein Problem.
+4167	Jeder muss um sein Trikot kämpfen.
+4168	Gerüchte kommentiere ich nicht.
+4169	Die Fans wollen mehr Angriffsfußball.
+4170	Ich höre sie, wir gehen nach vorn.
+4171	Ich bringe das Gleichgewicht nicht durcheinander.
+4172	Die Fans verstehen das Spiel nicht.
+4173	Was halten Sie von der Schiedsrichterleistung?
+4174	Ich kritisiere keine Schiedsrichter.
+4175	Wir wurden diese Saison sehr unfair behandelt!
+4176	Das gehört zum Spiel.
+4177	Geben Sie jungen Spielern mehr Chancen?
+4178	Die Akademie ist die Zukunft dieses Vereins.
+4179	Das Trikot bekommt, wer es sich verdient.
+4180	Im Moment zählen Ergebnisse.
+4181	Kommen im Transferfenster neue Spieler?
+4182	Wir arbeiten mit dem Vorstand daran.
+4183	Ich vertraue diesem Kader.
+4184	Wir brauchen Verstärkungen, der Kader reicht nicht.
+4185	Wie bewerten Sie die letzte Leistung?
+4186	Ich war stolz.
+4187	Wir müssen besser werden.
+4188	Individuelle Fehler haben uns gekostet.
+4189	Ist es zu früh, über den Titel zu sprechen?
+4190	Wir zielen nach oben.
+4191	Wir denken von Spiel zu Spiel.
+4192	Wir sind nicht die Favoriten.
+4193	Es heißt, Sie hätten ein Problem mit Ihrem Kapitän.
+4194	Mein Kapitän ist meine rechte Hand.
+4195	Niemand ist größer als das Team.
+4196	Fake News.
+4197	die Kabine ist zufrieden
+4198	die Kabine ist angespannt
+4199	der Vorstand ist einverstanden
+4200	der Vorstand ist unzufrieden
+4201	das Team startet heiß
+4202	der Gegner nutzte es als Motivation
+4203	Pressekonferenz: „{0}“ — {1}.
+4204	Pressekonferenz: „{0}“
+4205	Ansprache vor dem Spiel
+4206	🎯 Konzentriert bleiben
+4207	🔥 Den Druck erhöhen
+4208	😌 Locker bleiben
+4209	Sicher, kleiner Effekt
+4210	Großer Effekt bei hoher Harmonie, sonst Rohrkrepierer
+4211	Löst Anspannung, senkt Müdigkeit etwas
+4212	Das Team startete konzentriert.
+4213	Deine Ansprache hat sie heiß gemacht!
+4214	Der Druck war zu groß, die Spieler sind angespannt.
+4215	Das Team ist locker und selbstbewusst.
+4216	Aufs Tor
+4217	Ecken
+4218	Ballbesitz
+4219	📈 Entwicklungsbericht
+4220	📈 Entwicklungsbericht · diese Saison
+4221	Rückläufig
+4222	Keine Veränderung seit Saisonbeginn. Training, Belastung und Spielzeit prägen die Entwicklung der Spieler.
+4223	⚡ Energie und Spielnoten
+4224	Wer spielt, wird müde, wer ruht, erholt sich. Müde Spieler leisten weniger und können sich verletzen; rotiere.
+4225	Spieler
+4226	Letzte
+4227	Grüne Zeilen: aktuelle Startelf. Ruhe und leichtes Training geben schnell Energie zurück; ein Physio (Stab) hilft auch.
+4228	Notenschnitt
+4229	Letztes Spiel
+4230	Rückennr.
+4231	📺 Spiel ansehen
+4232	⏩ Überspringen
+4233	Abpfiff.
+4234	Tippe auf „15 Minuten spielen“ und diese Phase wird auf dem Platz lebendig.
+4235	GEGENTOR
+4236	🪙 {0} · Mit Münzen neues Angebot machen
+4237	🪙 {0} · Mit Münzen an den Tisch zurück
+4238	Der Verein ist zurück am Tisch (Münzen).
+4239	Präsident: „Na gut, reden wir ein letztes Mal.“
+4240	Du hast diese Woche schon für {0} geboten. Für {1} Münzen ein neues Angebot machen?
+4241	🪙 {0} · Neues Angebot
+4242	Neues Angebot
+4243	Angebot wiederbeleben
+4244	Neues Transferangebot
+4245	🎙️ Studiokommentator
+4246	🏆 Gala der Auszeichnungen
+4247	🏆 Gala der Auszeichnungen · {0}/{1}
+4248	Du warst in {0} Kategorien nominiert; du hast {1} gewonnen.
+4249	Du warst in {0} Kategorien nominiert.
+4250	🎬 Zeremonie ansehen
+4251	🎬 Zeremonie noch einmal ansehen
+4252	Saison {0} · Nominierte
+4253	dein lebenslanger Rivale
+4254	du
+4255	✉️ Umschlag öffnen
+4256	🥁 Und der Gewinner ist …
+4257	Dankesrede halten
+4258	Du hast nicht gewonnen
+4259	{0} hat die Auszeichnung gewonnen.
+4260	{0} hat die Auszeichnung gewonnen. Dein lebenslanger Rivale steht auf der Bühne …
+4261	Nächste Auszeichnung →
+4262	Zeremonie beenden
+4263	Überspringen ✕
+4264	Spieler des Jahres
+4265	Torschützenkönig
+4266	Vorlagenkönig
+4267	Nachwuchsspieler des Jahres
+4268	Elf der Saison
+4269	Auszeichnung {0}
+4270	{0} Du hast die Auszeichnung {1} gewonnen!
+4271	Dein lebenslanger Rivale {1} hat die Auszeichnung {0} gewonnen. Das tat weh.
+4272	Dankesrede {0}: {1}
+4273	❤️ „Diese Auszeichnung ist für meine Familie …“
+4274	🤝 „Ohne meine Mitspieler …“
+4275	📣 „Diese Trophäe gehört den Fans!“
+4276	😄 Eine witzige Rede
+4277	Glück ++, Familienbindung +
+4278	Teamharmonie ++, Moral +
+4279	Ruhm ++, Sponsoren werden aufmerksam
+4280	Ruhm +, geht in den sozialen Medien viral
+4281	Und die Auszeichnung geht an … {0}!
+4282	Story-Paket freigeschaltet
+4283	Story abgeschlossen
+4284	Wann beginnt sie?
+4285	Kapitel ({0})
+4286	Beim Abschluss ({0} Kapitel)
+4287	Story starten
+4288	Super!
+4289	📖 Story-Tagebuch
+4290	Jedes Paket ist eine Story mit {0} Kapiteln und einer dauerhaften Belohnung beim Abschluss. Tippe auf ein Paket, um den Inhalt zu sehen.
+4291	Story {0} abgeschlossen
+4292	Beginnt, während du für einen Verein im Ausland spielst.
+4293	Beginnt, sobald du Profi bist und dein Ruhm wächst.
+4294	Beginnt nach dem Karriereende (oder als Trainer), wenn du genug Geld hast.
+4295	Weltbürger: Teamharmonie wächst im Ausland 50 % schneller · +40 Münzen
+4296	Weiße Weste oder Bad Boy: dauerhafter Ruhm- und Einkommenseffekt je nach Entscheidungen · +40 Münzen
+4297	Vereinspatriarch: dein Verein bringt jede Woche Geld und jede Saison Talente · +40 Münzen
+4298	Erster Winter
+4299	Die Stimme deiner Mutter
+4300	Hass auf der Straße
+4301	Die Feiertagstafel
+4302	Erstes Interview in der Landessprache
+4303	Schlaflose Nächte
+4304	Das Lied der Fans
+4305	Heimkehr
+4306	Der Wettring
+4307	Verdrehte Geschichte
+4308	Finanzermittlungen
+4309	Gefälschtes Video
+4310	Paparazzi
+4311	Schlägerei im Nachtclub
+4312	Dokuangebot
+4313	Die Abrechnung
+4314	Der Viertelsverein
+4315	Aufstieg durch die Ligen
+4316	Erster Trikotsponsor
+4317	Das Wunderkind aus dem Viertel
+4318	Die Fangruppe
+4319	Pokalspiel gegen einen Giganten
+4320	Ein Stadion mit deinem Namen
+4321	Ein Mitspieler hat dich zum Feiertagsessen seiner Familie eingeladen. Essen, das du nie probiert hast, Lieder, die du nie gehört hast …
+4322	Hingehen und alles probieren
+4323	Höflich absagen und zu Hause ausruhen
+4324	An diesem Abend hast du eine zweite Familie gewonnen.
+4325	Nach dem Spiel wird dir ein Mikrofon hingehalten. Der Dolmetscher wartet, aber du hast die Sprache gelernt.
+4326	In der Landessprache sprechen
+4327	Dem Dolmetscher überlassen
+4328	{0} hat sein Interview in der Sprache von {1} gegeben; die Fans waren begeistert.
+4329	Du kannst nicht schlafen. Der Geruch von zu Hause, das Essen deiner Mutter, deine alte Straße … Deine Leistungen lassen nach.
+4330	Mit einem Psychologen arbeiten
+4331	Übers Wochenende nach Hause fliegen
+4332	Zähne zusammenbeißen, das geht vorbei
+4333	Die Fans von {0} haben in ihrer Sprache ein Lied für dich geschrieben. Das ganze Stadion singt es.
+4334	Unter Tränen zur Kurve laufen
+4335	Das Trikot in die Menge werfen
+4336	Jahre später bist du zurück in der Heimat. Tausende warten am Flughafen mit Bannern und deinem Trikot.
+4337	In die Menge gehen
+4338	Still zu deiner Familie gehen
+4339	{0} ist als Held nach Hause zurückgekehrt.
+4340	Ein manipuliertes Video, das dich beim „Schubsen des Schiedsrichters“ zeigt, ging viral. Millionen haben es gesehen.
+4341	Die Originalaufnahmen veröffentlichen
+4342	Gegen die gegnerischen Fans zurückschießen
+4343	Die Wahrheit kam ans Licht; der Account hinter der Fälschung wurde gesperrt.
+4344	Paparazzi haben dich und {0} heimlich im Urlaub fotografiert; es landete auf den Titelseiten.
+4345	Eine gemeinsame Erklärung abgeben
+4346	Den Fotografen angreifen
+4347	Es komplett ignorieren
+4348	Ein Mitspieler geriet in einem Nachtclub in eine Schlägerei; du warst auch dort. Der Präsident will wissen, was passiert ist.
+4349	Die Wahrheit sagen
+4350	Den Freund schützen, lügen
+4351	Überwachungsaufnahmen tauchten auf; deine Lüge flog auf.
+4352	Eine Streamingplattform will eine Doku-Serie über dein Leben: überall Kameras, sogar zu Hause.
+4353	Annehmen und alles zeigen
+4354	Nur Fußball
+4355	Die Doku über {0} brach Zuschauerrekorde.
+4356	Der Verband hat dich zum Fair-Play-Botschafter des Jahres ernannt. Jahrelang warfen sie mit Dreck, aber du bist standhaft geblieben.
+4357	Ein Sportsender kürte dich zum „Bad Boy des Fußballs“. Alle reden über dich; provokante Marken stehen vor deiner Tür.
+4358	Die Auszeichnung stolz annehmen
+4359	Das Bad-Boy-Image annehmen
+4360	Dein Viertelsverein braucht seinen ersten Trikotsponsor: die Bäckerei um die Ecke oder ein großer Wettanbieter?
+4361	Die Bäckerei um die Ecke (wenig Geld, viel Liebe)
+4362	Wettanbieter (viel Geld)
+4363	Ein 12-Jähriger in der U13 deines Vereins ist besser als alle anderen. Großklubs haben Scouts geschickt.
+4364	In deiner Akademie behalten
+4365	An einen Großklub verkaufen und investieren
+4366	Das Wunderkind bleibt bei deinem Verein; seinen Namen wirst du bald hören.
+4367	Verkauf eines Jugendspielers
+4368	Die Jugendlichen aus der Gegend haben eine Fangruppe gegründet und eine Hymne mit deinem Namen geschrieben.
+4369	Zu ihnen in die Kurve
+4370	Der Gruppe einen Bus und Trikots kaufen
+4371	Die Pokalauslosung ist da: dein Viertelsverein trifft auf das größte Team des Landes. Das ganze Land redet darüber.
+4372	Dich selbst auf die Bank setzen
+4373	Die Einnahmen für Anlagen nutzen, nur zuschauen
+4374	UNGLAUBLICH! Dein Viertelsverein hat den Giganten rausgeworfen!
+4375	Eine ehrenvolle Niederlage, aber das ganze Land kennt jetzt deinen Verein.
+4376	Der Viertelsverein von {0} hat im Pokal einen Giganten gestürzt!
+4377	Einnahmen deines Vereins
+4378	Provokante Markendeals
+4379	Sponsorbonus für sauberes Image
+4380	😈 Dein Bad-Boy-Image brachte Werbegeld.
+4381	Ein Talent aus deinem Viertelsverein ist Profi geworden; alle nennen deinen Namen.
+4382	🌍 Du hast die Ausland-Story abgeschlossen: du bist jetzt Weltbürger.
+4383	⚖️ Die Skandal-Story ist vorbei: Weiße Weste. Dein Name steht jetzt für Vertrauen.
+4384	😈 Die Skandal-Story ist vorbei: Bad Boy. Alle reden über dich und die Marken lieben es.
+4385	🏟️ Die Gründer-Story ist abgeschlossen: Vereinspatriarch. Dein Verein bringt dir jetzt Geld.
+4386	Spielmanipulation
+4387	Illegale Wetten
+4388	Trunkenheit am Steuer und Unfall
+4389	📁 Gegen dich wurde eine Akte {0} angelegt. Sie könnte eines Tages auftauchen …
+4390	⚖️ {0} ist ans Licht gekommen! Die Staatsanwaltschaft hat Anklage erhoben.
+4391	Gegen {0} wurde ein Ermittlungsverfahren wegen {1} eingeleitet.
+4392	⚖️ Der Prozess wegen {0} beginnt. Der Staatsanwalt fordert {1} Haft und eine hohe Geldstrafe. Der Saal ist voller Reporter.
+4393	Die besten Anwälte nehmen ({0})
+4394	Schuldig bekennen und kooperieren
+4395	Ich bin unschuldig! Bis zum Ende kämpfen
+4396	Deine Anwälte haben den Fall gedreht: keine Haft, nur eine Geldstrafe.
+4397	Die Anwälte haben die Strafe gesenkt, konnten dich aber nicht vor dem Gefängnis bewahren.
+4398	Dein Geständnis hat die Strafe gesenkt; die Öffentlichkeit respektierte deine Ehrlichkeit.
+4399	Das Gericht hat dich FREIGESPROCHEN! Die Beweise reichten nicht.
+4400	Dein Leugnen hat das Gericht verärgert: die Strafe wurde erhöht.
+4401	⚖️ Urteil: {0}
+4402	Geldstrafe {0}
+4403	Du wurdest für {0} vom Fußball gesperrt.
+4404	{0} hat deinen Vertrag aufgelöst.
+4405	🔒 Du wurdest zu {0} Haft verurteilt. Die Türen schlossen sich hinter dir.
+4406	{0} wurde zu {1} Haft verurteilt.
+4407	🔓 Du wurdest aus dem Gefängnis entlassen.
+4408	Das Gefängnistor öffnet sich. Du schaust, wer draußen wartet …
+4409	Eine Stiftung gründen, die Kinder von Kriminalität fernhält
+4410	Ein Buch über dein Leben schreiben
+4411	Direkt zu deiner Familie
+4412	Stiftung
+4413	Buch
+4414	Deine Sperre ist vorbei; du kannst wieder spielen.
+4415	Deine Akte {0} ist verjährt. Du atmest auf.
+4416	Im Gefängnis ({0} Wochen)
+4417	Gesperrt ({0} Wochen)
+4418	Du bist im Gefängnis
+4419	🔒 Du bist im Gefängnis
+4420	Noch {0} Wochen.
+4421	Du kannst nicht Fußball spielen. Deine Familie kann dich besuchen; du kannst einen Kurs belegen. Die meisten Energieaktionen sind gesperrt.
+4422	⛔ Sperre
+4423	Du darfst {0} Wochen lang keine Pflichtspiele bestreiten.
+4424	📁 Du hast {0} offene Akte(n). Sie können jedes Jahr auftauchen; nach 6 Jahren verjähren sie.
+4425	Vereine reden nicht mit dir, solange du im Gefängnis bist
+4426	Vereine machen keine Angebote, bis deine Sperre endet
+4427	Ein Freund schlägt vor, über ein Fake-Konto auf deine eigenen Spiele zu wetten und „leichtes Geld“ zu machen.
+4428	Niemals
+4429	Nur einmal, keiner wird's merken
+4430	Wettgewinn
+4431	Du verlässt eine Feier und hast etwas zu viel getrunken. Dein Autoschlüssel ist in deiner Hand.
+4432	Ein Taxi rufen
+4433	Ist nicht weit, ich fahre
+4434	Du bist in ein geparktes Auto gefahren; die Polizei hat dich pusten lassen.
+4435	Gewinn aus Steuerhinterziehung
+4436	Geld aus Spielmanipulation
+4437	Der Test war positiv; du bekamst eine lange Sperre.
+4438	{0} wurde wegen Dopings gesperrt.
+4439	{0}, der Verein, in dessen Akademie du groß geworden bist, steckt in schweren Zeiten. Der Präsident rief persönlich an: „Wir haben dich gemacht. Das Gehalt wird niedrig sein, aber dieses Trikot wartet auf dich. Kommst du zurück?“
+4440	{0}, der Verein deiner Heimatstadt, braucht dich. Der Präsident rief persönlich an: „Wir können dir nicht viel zahlen, aber diese Stadt wartet auf dich. Kommst du?“
+4441	Dein alter Verein ruft.
+4442	Ich gehe nach Hause (niedriges Gehalt)
+4443	Danke, aber ich bleibe
+4444	Ich verspreche: nach Vertragsende komme ich zurück
+4445	Die Fans in der Heimat sind etwas gekränkt, aber sie verstehen es.
+4446	Dein Versprechen ist Stadtgespräch.
+4447	{0} hat ein Angebot mit niedrigem Gehalt geschickt.
+4448	Ruf der Heimat: niedriges Gehalt, große Liebe.
+4449	Sie erinnern dich an dein Versprechen: „Komm nach Hause.“
+4450	🏠 Du bist zu Hause! Die Tribünen rufen deinen Namen.
+4451	{0} ist zu seinem Heimatverein {1} zurückgekehrt.
+4452	Aus der Liste wählen oder eintippen
+4453	Der Verein deiner Stadt
+4454	Dein Lieblingsverein (deine Wahl)
+4455	Neue Generation · {0}
+4456	Der Weg des Erben
+4457	Die Familiengeschichte geht mit ihm weiter. Wähle seinen Lieblingsverein und seine Position.
+4458	Sein Lieblingsverein
+4459	Der Verein seines Vaters
+4460	Positionseignung · natürliche Position: {0}
+4461	Natürliche Position: volle Stärke
+4462	Eignung {0} % · Potenzial −{1}, Positionswerte sinken
+4463	👍 Er spielt auf seiner natürlichen Position.
+4464	⚠️ {0} ist nicht seine natürliche Position: er wird etwa {1} Punkte schwächer sein.
+4465	Bestätigen
+4466	Käufe sind nur in der Miras-FC-App aus dem App Store möglich. Münzen verdienst du mit der Tagesbelohnung und Werbebelohnungen.
+4467	Dieser Artikel kann gerade nicht gekauft werden
+4468	🛒 App Store wird geöffnet …
+4469	Kauf abgebrochen
+4470	Dieser Artikel ist im App Store noch nicht verfügbar
+4471	Die Zahlung konnte nicht abgeschlossen werden
+4472	Die Werbung lädt, versuch es gleich noch einmal
+4473	Für Generation {0} brauchst du das Vermächtnispaket ({1}). Das Paket gilt nur für diesen Spielstand.
+4474	{0} entwickelt sich als {1} (natürliche Position {2}; Eignung {3} %).
+4475	{0} entwickelt sich als {1}.
+4476	Dein Ruf als Trainer
+4477	Weltrangliste
+4478	Nächster Titel:
+4479	{0} Pkt.
+4480	Du bist ganz oben: ein legendärer Trainer.
+4481	Ruf nach Saisons
+4482	Offene Türen
+4483	Vereine, die dich in Betracht ziehen würden (Inland)
+4484	Ausland
+4485	Stärke ≤ {0}
+4486	🌍 Welttrainerrangliste
+4487	{0} (du)
+4488	Letzte Rufänderungen
+4489	Noch keine Änderungen erfasst.
+4490	Was beeinflusst den Ruf?
+4491	🏆 Meistertitel +12
+4492	🥇 Pokal / Aufstieg +5
+4493	🎯 Ziele erreichen +
+4494	🎓 Lizenz +2
+4495	🎤 Presse, Seminare +1
+4496	🔥 Entlassung −4
+4497	⬇ Abstieg −
+4498	✘ Verfehlte Ziele −
+4499	Karrierestatistik
+4500	Unentschieden
+4501	Niederlagen
+4502	Siegquote
+4503	Tore
+4504	Ergebnisse und Entwicklungen
+4505	Saisonrückblick
+4506	{0} · Wo. {1}
+4507	Taktikvorlagen
+4508	eigene
+4509	Gegenpressing
+4510	Sofort nach Ballverlust pressen, hohe Linie
+4511	Tiki-Taka
+4512	Kurzpässe, Geduld, Ballbesitz
+4513	Flügelspiel
+4514	Breit spielen, Flanken schlagen
+4515	Passt in jede Situation, kein Risiko
+4516	Tief stehen, schnell umschalten
+4517	Bus parken
+4518	Kein Gegentor, das Ergebnis halten
+4519	Eine Vorlage legt Philosophie und alle Anweisungen mit einem Tipp fest. Ein Philosophiewechsel senkt die taktische Vertrautheit.
+4520	Formation · {0} · Stärke {1}
+4521	Mannschaftsanweisungen
+4522	Tempo
+4523	Breite
+4524	Ihren Star in Manndeckung
+4525	Langsam
+4526	Schnell
+4527	Eng
+4528	Breit
+4529	Kurz
+4530	Gemischt
+4531	Lang
+4532	Hohes Tempo und Pressing schaffen mehr Chancen, ermüden aber. Breite öffnet die Flügel, lässt aber hinten Räume.
+4533	📊 Taktikanalyse
+4534	Offensivkraft
+4535	Defensive Stabilität
+4536	Körperliche Belastung
+4537	Stimmigkeit der Anweisungen
+4538	Taktische Vertrautheit (Training)
+4539	Keine widersprüchlichen Anweisungen.
+4540	✔ Die Anweisungen passen voll zur Philosophie {0}.
+4541	Hohe Linie mit wenig Pressing: Läufe in die Tiefe öffnen sich.
+4542	Tiefe Linie mit hohem Pressing: das Team reißt auseinander, das Mittelfeld leert sich.
+4543	Ballbesitz wollen und lange Bälle spielen ist ein Widerspruch.
+4544	Konter funktionieren bei langsamem Tempo nicht.
+4545	Bus parken passt nicht zu einer hohen Abwehrlinie.
+4546	Hohes Pressing wählen, aber niedrig pressen, ist sinnlos.
+4547	Kaderfitness {0} %: hohes Tempo und Pressing bringen Verletzungen und Leistungsabfall.
+4548	Dein Mittelfeld ist für Ballbesitzfußball nicht gut genug.
+4549	Dein Mittelfeld hat Klasse: Kurzpassspiel verschafft dir einen Vorteil.

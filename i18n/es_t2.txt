@@ -1,0 +1,650 @@
+650	Con nosotros dos basta
+651	{0} está en plena crisis adolescente: llega tarde y te da portazos.
+652	Una charla tranquila
+653	Llevarlo a un partido
+654	¡{0} aprobó el examen de acceso a la universidad! También hay una escuela en el extranjero.
+655	Pagaré la escuela en el extranjero
+656	Universidad en el extranjero
+657	Estudiar aquí y quedarse cerca
+658	¡Fútbol, no estudios!
+659	{0}: «¡Ese es tu sueño, no el mío!»
+660	{0} quiere montar una empresa y te pide capital.
+661	Invertir
+662	La empresa de tu hijo
+663	Empresa conjunta con {0}
+664	¡La empresa de {0} despegó!
+665	La empresa de {0} no ha quebrado, pero tampoco da beneficios.
+666	Primero enséñame un plan de negocio
+667	Que gane su propio dinero
+668	Tu nieto pasa el fin de semana contigo. Jugáis con el balón en el jardín: tiene un talento sorprendente.
+669	Le enseñaré todos mis trucos
+670	Deja que el niño sea niño
+671	El colegio de tu antiguo barrio te invita a dar una charla.
+672	Ir y jugar al fútbol con los niños
+673	Construir un gimnasio para el colegio
+674	Gimnasio escolar
+675	Tengo la agenda llena
+676	El ayuntamiento quiere levantarte una estatua por tus servicios al fútbol.
+677	Es un honor
+678	Se inauguró una estatua de {0}.
+679	Que el dinero vaya a los colegios
+680	Una plataforma de streaming quiere hacer un documental sobre tu vida, incluida tu vida privada.
+681	Lo contaré todo
+682	Derechos del documental
+683	Solo la parte futbolística
+684	No lo quiero
+685	Una gran catástrofe golpeó tu país. Miles de personas se han quedado sin hogar.
+686	Donar gran parte de mi fortuna
+687	Donación por la catástrofe
+688	Ir allí como voluntario
+689	Publicar apoyo en redes sociales
+690	Los paparazzi te pillaron saliendo de fiesta; una foto salió en portada.
+691	Tomárselo a risa
+692	Demandar
+693	Abogado
+694	Indemnización
+695	Desaparecer un tiempo
+696	¡El boleto de lotería que compraste en broma con un amigo ganó el bote!
+697	Repartir a medias
+698	Lotería (mitad)
+699	Yo compré el boleto, todo es mío
+700	Lotería
+701	Una promotora te ofrece pisos sobre plano en una nueva urbanización a mitad de precio.
+702	Comprar dos pisos
+703	Piso sobre plano
+704	Piso en urbanización (sobre plano)
+705	El proyecto se terminó y los pisos se revalorizaron.
+706	La promotora quebró; tu dinero se ha perdido.
+707	Demasiado arriesgado, no
+708	Tu asesor sugiere una sociedad pantalla en un paraíso fiscal para evitar impuestos.
+709	Ni hablar
+710	Hacerlo
+711	Evasión fiscal
+712	Multa fiscal
+713	Te juzgaron por evasión fiscal; la multa y el daño a tu imagen fueron enormes.
+714	{0} fue acusado de evasión fiscal.
+715	Tu médico te recomienda un chequeo completo.
+716	Hacerse un chequeo completo
+717	Chequeo
+718	Un problema detectado a tiempo se trató con éxito.
+719	No hace falta, estoy bien
+720	La molestia que ignoraste empeoró.
+721	Los días de jubilado son largos. Deberías buscar una nueva afición.
+722	Pesca y naturaleza
+723	Entrenar al equipo del barrio
+724	Golf y círculos de negocios
+725	Club de golf
+726	{0} organiza un partido de leyendas y te ha invitado.
+727	¡A desempolvar las botas!
+728	Te rompiste un músculo en el partido; la juventud ha pasado.
+729	Verlo desde la grada
+730	Una editorial quiere tus memorias.
+731	Una historia de vida sincera
+732	Memorias
+733	Confesiones escandalosas (superventas)
+734	Tu abogado te aconseja hacer testamento. Hay celos entre tus hijos.
+735	Repartirlo a partes iguales
+736	Premiar al que más ha dado
+737	La mayor parte a una fundación
+738	Es el aniversario de la muerte de uno de tus padres. Tienes el corazón encogido.
+739	Visitar la tumba
+740	Crear una beca con su nombre
+741	Fundación de becas
+742	Tres partidos sin ganar. En la rueda de prensa: «¿Va a dimitir?»
+743	«Arreglaré este equipo»
+744	Culpar a los jugadores
+745	Culpar a los árbitros
+746	Multa de la federación
+747	Vieron a tu jugador estrella en una discoteca; el partido es en dos días.
+748	Apartarlo
+749	Multarlo, que juegue
+750	El presidente del eterno rival te invitó a cenar en secreto.
+751	Ir y escuchar
+752	La reunión se filtró a la prensa; la directiva está furiosa.
+753	Rechazar y avisar a la directiva
+754	Un joven entrenador quiere aprender a tu lado y dice que algún día te deberá mucho.
+755	Tomarlo bajo mi protección
+756	No tengo tiempo
+757	Penaltis en la final del torneo escolar. El entrenador pregunta quién tira el último.
+758	¡Lo tiro yo!
+759	¡Marcaste: tu colegio es campeón!
+760	Fallaste; esa noche no dormiste, pero aprendiste algo.
+761	Que lo tire mi amigo
+762	Te torciste el tobillo en un partido callejero. Mañana hay una prueba importante.
+763	Ir pese al dolor
+764	La lesión dejó secuelas.
+765	Descansar y esperar a la siguiente prueba
+766	Tu tía llegó del extranjero con una camiseta oficial para ti. Tu primo también la quiere a toda costa.
+767	Darle la camiseta
+768	¡Es mía!
+769	Podrías entrar en un equipo de fútbol sala este invierno; enseña a decidir rápido en espacios reducidos.
+770	Este invierno me centraré en los estudios
+771	Tu hermano mayor {0} quiere despertarte cada mañana para salir a correr.
+772	Vale, corramos juntos
+773	¡No me despiertes!
+774	Te rompiste la pierna en un partido del colegio. Meses sin fútbol.
+775	Volcarse en la fisioterapia
+776	Pasar el tiempo con libros
+777	¡Te eligieron para salir de la mano en el partido de {0}! ¿De quién cogerás la mano?
+778	Del capitán
+779	Del máximo goleador
+780	Vacaciones de verano: ¿en el pueblo de los abuelos o en la escuela de verano de la ciudad?
+781	Pueblo: correr por el campo, bañarse en el arroyo
+782	Campus de fútbol de verano en la ciudad
+783	En el colegio todos juegan al fútbol, pero mi profe dice que debo estudiar. ¿Qué hago?
+784	Primero los deberes, luego el fútbol
+785	Vale… ¿pero jugamos juntos los fines de semana?
+786	No dejes el fútbol, tienes talento
+787	¡Bien! ¡Voy a ser igual que tú!
+788	Equilibra las dos cosas
+789	Lo intentaré. ¿Me haces un horario?
+790	Alguien del colegio no para de empujarme. ¿Le devuelvo el golpe?
+791	Díselo a tu profesora
+792	Se lo dije y ahora me deja en paz. Gracias.
+793	Defiéndete, pero no empieces peleas
+794	¡Me planté y se echó atrás!
+795	Iré al colegio y hablaré con ellos
+796	¡Todos alucinaron cuando viniste! Ahora me dejan en paz.
+797	Todos mis amigos son de otro equipo. ¿De qué equipo debería ser?
+798	Del equipo en el que juego
+799	¡Llevaré tu camiseta al colegio!
+800	El equipo del abuelo: tradición familiar
+801	¡El abuelo se puso tan contento!
+802	Elige tú mismo
+803	Entonces encontraré mi propio equipo.
+804	La cantera de un club me invitó a una prueba, pero está en otra ciudad y viviría en una residencia.
+805	Ve: es tu oportunidad
+806	Tengo miedo, pero iré. ¿Me llamarás cada noche?
+807	Aún eres joven, espera
+808	Quizá el año que viene… Seguramente tienes razón.
+809	Te entrenaré aquí
+810	¡Tú haces las carreras de la mañana y yo los tiros!
+811	Mis notas son malas… ¿Te vas a enfadar?
+812	No me enfado, estudiemos juntos
+813	¿De verdad? Entonces empecemos por matemáticas.
+814	Te quito el móvil
+815	Da igual, está el fútbol
+816	¡Eres el mejor!
+817	Me gusta alguien del colegio. ¿Cómo se lo digo?
+818	Sé sincero, sé tú mismo
+819	¡Se lo dije y yo también le gusto!
+820	Me rechazó, pero creo que hice lo correcto.
+821	Primero sed amigos
+822	Tiene sentido. Me senté a su lado en el recreo.
+823	¿Amor, a tu edad? Céntrate en los estudios
+824	Nunca me entiendes.
+825	Un representante no para de llamar ofreciendo un precontrato y dinero. ¿Firmo?
+826	Hablemos con mi representante
+827	Vale, leamos el contrato juntos.
+828	Sin prisas, espera a los 18
+829	¿Y si otros clubes me fichan antes?
+830	Firma, no pierdas la oportunidad
+831	Adelanto del representante de tu hijo
+832	¡He firmado! ¡Mi primer dinero!
+833	No sé qué hacer con mi vida. ¿Fútbol, universidad, otra cosa?
+834	Sé futbolista, yo te ayudo
+835	No creo tener suficiente talento… pero lo intentaré.
+836	¡Seguiré tus pasos!
+837	Estudiar es lo más seguro
+838	Estudiaré ingeniería; quizá un día dirija tu empresa.
+839	Sigue a tu corazón
+840	¡Quiero hacer música!
+841	¡Montaré mi propio negocio!
+842	Lo pensaré, pero gracias por apoyarme.
+843	Tengo algunas deudas… ¿Me das algo de dinero?
+844	Te lo doy, pero es la última vez
+845	Préstamo a tu hijo
+846	Te prometo que no volverá a pasar.
+847	No, lo resolverás tú
+848	Vale… encontré trabajo, lo pagaré yo.
+849	Te enseñaré a llevar un presupuesto
+850	Hicimos una hoja de cálculo; por primera vez veo en qué gasto.
+851	Quiero casarme. ¿Puedo traerla a cenar para que os conozcáis?
+852	Claro, bienvenida a la familia
+853	¡Le encantaste! ¿Darás un discurso en la boda?
+854	No os precipitéis
+855	Lo entiendo, pero ya lo hemos decidido.
+856	Deberías bajar el ritmo. ¿Por qué no pasas más tiempo con nosotros?
+857	Tienes razón, primero la familia
+858	¡Ahora los desayunos de domingo son en tu casa!
+859	Todavía tengo trabajo
+860	Vale, pero cuídate.
+861	{0} aún es muy pequeño; podéis jugar juntos
+862	Ya hablasteis esta semana
+863	Una charla requiere 6⚡
+864	Tuviste una buena charla con {0}
+865	Hablaste con {0}: «{1}» → {2}: «{3}»
+866	Cerrar
+867	Una charla cuesta 6⚡. Tus consejos marcan el camino de tu hijo y vuestro vínculo.
+868	{0} · {1} años
+869	Buscar nuevo club
+870	Trae ofertas en un mercado de fichajes; si no, tantea clubes
+871	Te consiguió nuevas ofertas como jugador libre.
+872	Hizo llamadas; hay ofertas sobre la mesa.
+873	Habló con clubes; habrá movimiento cuando abra el mercado.
+874	Negociar el sueldo con tu club
+875	Puede conseguirte un aumento si te va bien
+876	Primero necesitas un club.
+877	Convenció a la directiva: tu nuevo sueldo es {0}.
+878	La directiva no contempla un aumento por ahora.
+879	Buscar patrocinador
+880	Un acuerdo con una marca, si eres lo bastante famoso
+881	Aún no eres lo bastante conocido para las marcas.
+882	Organizó una reunión con una marca; mira en Finanzas > Patrocinio.
+883	Pulir tu imagen en la prensa
+884	Crece la fama, pero los compañeros podrían tener celos
+885	Organizó unas entrevistas y un buen reportaje.
+886	Primero tienes que firmar con un representante
+887	Una reunión requiere 6⚡
+888	Ya te reuniste con tu representante esta semana
+889	Tu representante {0}: {1}
+890	Tu representante · {0}
+891	Relación
+892	Comisión {3} %. Podéis reuniros una vez por semana (6⚡).
+893	albañil
+894	limpiadora
+895	conductor de microbús
+896	trabajadora textil
+897	funcionario municipal
+898	maestra de primaria
+899	dueño de una pequeña ferretería
+900	enfermera de hospital
+901	dueño de una constructora
+902	en una chabola de una habitación a las afueras
+903	en el sótano de un viejo bloque de pisos
+904	en un edificio de tres plantas en un barrio tranquilo
+905	en un chalé con jardín
+906	en una gran villa en la mejor zona de la ciudad
+907	muy pobre
+908	de pocos ingresos
+909	de clase media
+910	acomodada
+911	Precoz
+912	Tardío
+913	Constante
+914	Irregular
+915	Te hiciste muy amigo de {0}.
+916	Diste tus primeros pasos en la alfombra del salón, sin soltar una pelota de plástico.
+917	Con un año gateabas detrás de todo lo que rodaba. Tu madre lo llamaba «fiebre del balón».
+918	Tu abuelo te regaló un pequeño balón de cuero. Hasta le pusiste nombre.
+919	Por cansado que estuviera, tu padre {0} nunca se acostaba sin rodar un balón contigo.
+920	Tu profesora de la guardería decía que, mientras los demás jugaban con juguetes, tú siempre perseguías un balón fuera.
+921	Por primera vez chutaste un balón contra una pared e intentaste controlarlo. Así durante horas.
+922	del club de la ciudad
+923	A hombros de tu padre fuiste a tu primer partido de {0}. El rugido de la grada llenó tus sueños esa noche.
+924	Viste un gran partido en la tele del bar; todos saltaban en cada gol y tú gritabas con ellos.
+925	Empezaste primaria. Al sonar el timbre del recreo, siempre eras el primero en salir.
+926	Cada tarde, después del trabajo, tu padre {0} se pasa el balón contigo en el parque y repite: «usa también la izquierda».
+927	Los mayores ya te ponen de jugador de campo, no de portero. Tus rodillas nunca están sin costras.
+928	Un póster de {0} cuelga en tu pared; ensayas su celebración frente al espejo.
+929	Tu madre {0} sonríe al ver tus notas. Cumpliste tu promesa de «primero el colegio».
+930	Tú y {0} hacéis porterías con dos piedras y jugáis hasta que oscurece.
+931	Marcaste tu primer gol en el torneo del barrio y corriste todo el campo.
+932	Te convertiste en el que elige los equipos en el patio.
+933	No tenías botas; jugabas con zapatillas de goma con agujeros en la punta. Tu madre las remendaba por la noche.
+934	Por tu cumpleaños te regalaron tus primeras botas de verdad. Durmieron una semana junto a tu cama.
+935	Tu entrenador en la escuela de fútbol se fijó en tu técnica y te hace entrenar con los mayores.
+936	Tu primer partido fuera con el alevín de {0}. De vuelta todos cantaban en el autobús: habíais ganado.
+937	Los trucos que aprendiste en la calle se hicieron leyenda. «A ese no hay quien le quite el balón», dicen.
+938	Ganaste los 100 metros del colegio de calle. Tu profe de educación física insiste en el atletismo.
+939	En un torneo te enfrentaste a {0}, un chico de tu edad. Él marcó dos y tú uno. Vuestros caminos seguirán cruzándose.
+940	Todo el verano estuviste fuera con un balón de sol a sol.
+941	Tu primer invierno en la residencia de {0} fue duro. Contuviste las lágrimas al oír a tu madre por teléfono, pero fuiste el primero en salir al entrenamiento de la mañana.
+942	En la academia de {0} aprendiste a tomar notas de entrenamiento en otro idioma. Hiciste tu primer chiste en el vestuario y todos se rieron.
+943	Juegas partidos de liga los fines de semana con la cantera de {0}. Tu familia siempre está en el mismo sitio, bajo la misma manta.
+944	solo
+945	Eres capitán del equipo del colegio. Los fines de semana haces trabajo extra en el parque {0}.
+946	Creciste diez centímetros en un verano. Te duelen las rodillas, pero eres más rápido.
+947	En el espejo tu infancia se va borrando. Tu entrenador dice: «Ahora aprende a leer el juego».
+948	Cumpliste dieciséis. El fútbol profesional llama a la puerta.
+949	Pasaron las estaciones; el balón siempre estuvo en tus pies.
+950	Pasó otro año entre el colegio, la casa y el campo.
+951	Este año sobre todo te pasaste el balón contra una pared; la pared nunca se cansó.
+952	Con tus hermanos
+953	Con tus amigos
+954	{0} jugaste al fútbol en la calle las tardes de verano.
+955	En los últimos años estuvisteis unidos; al menos queda ese consuelo.
+956	Te pesan las palabras que no dijiste.
+957	{0} {1} falleció. {2}
+958	padre
+959	Un día triste para {0}: {2} falleció.
+960	lo hicisteis oficial
+961	Tú y {0} sois oficialmente pareja.
+962	Lo de {0} se fue apagando sin más.
+963	Tu compañera de vida {0} falleció.
+964	Tu viejo amigo {0} falleció.
+965	Boda
+966	una boda por todo lo alto
+967	una ceremonia sencilla
+968	Boda por todo lo alto
+969	Ceremonia sencilla
+970	Te casaste con {0}. {1} costó {2}.
+971	{0} se casó.
+972	Un hijo
+973	Una hija
+974	¡Ha nacido {0}!
+975	Llamaste a tu hijo {0}.
+976	Divorcio: pensión y reparto de bienes
+977	Te divorciaste de {0}. Pensión y reparto de bienes: {1}.
+978	Tú y {0} rompisteis.
+979	Repartidor
+980	Camarero
+981	Dependiente de tienda de deportes
+982	Entrenador de cantera
+983	Comentarista de TV
+984	Asesor del club
+985	Trabajo de oficina
+986	Nuevo trabajo: {0}.
+987	Dejaste tu trabajo de {0}.
+988	En tu ciudad hay un chico que compite contigo en todo: {0}.
+989	Tu rival {0} ganó el título con {1}.
+990	Tu rival {0} se hizo profesional: {1}.
+991	Tu rival {0} fichó por {1} ({2}).
+992	Tu rival {0} se retiró.
+993	Sin representante
+994	Representante local
+995	Superagente
+996	Ahora mismo ningún club te quiere cedido
+997	Pediste una cesión, pero ningún club se interesó.
+998	La afición no te perdonó fácilmente la marcha.
+999	Prima de fichaje
+1000	cedido
+1001	de la cantera al primer equipo
+1002	primer contrato
+1003	empezó una nueva vida contigo en {0}
+1004	empezó una relación a distancia
+1005	{0} no se mudó contigo a {1}; empezó una relación a distancia.
+1006	Renovaste tu contrato
+1007	Te fuiste cedido
+1008	Firmaste
+1009	· {0}/año · {1} años
+1010	· prima de fichaje
+1011	Volviste a tu club de la infancia. La ciudad lo celebró como una fiesta.
+1012	Ya estás cedido
+1013	Las cesiones son para jóvenes (23 años o menos)
+1014	Eres titular; el club no te deja salir
+1015	Ya lo pediste esta temporada
+1016	El club rechazó tu petición de cesión: «Queremos verte aquí».
+1017	El club rechazó tu petición de cesión
+1018	El club aceptó cederte; hay ofertas sobre la mesa.
+1019	{0} no quiso ceder su dorsal
+1020	{0} te dio el dorsal {1}.
+1021	Tu dorsal: {0}.
+1022	Por ahora no has aceptado ninguna oferta. Eres agente libre.
+1023	Rechazaste la renovación del contrato.
+1024	Entrenamiento
+1025	Sprints y agilidad
+1026	Pase y visión de juego
+1027	Tiro y definición
+1028	Técnica y regate
+1029	Defensa y colocación
+1030	Fuerza y resistencia
+1031	Mejora {0}, forma física −4
+1032	Análisis del rival y vídeo
+1033	Forma +, química +
+1034	Trabajo extra con compañeros
+1035	Química ++
+1036	Recuperación
+1037	Fisio y masaje
+1038	Forma física +12
+1039	Acostarse pronto, móvil apagado
+1040	Forma física +8, felicidad +
+1041	Vida
+1042	Cena con tu pareja
+1043	Relación +, felicidad +
+1044	Pasar tiempo con los hijos
+1045	Vínculo con los hijos +
+1046	Visitar a tus padres
+1047	Vínculo familiar +
+1048	Ver a tus hermanos
+1049	Vínculo fraternal +
+1050	Quedar con amigos
+1051	Amistad +, felicidad +
+1052	Salir y conocer gente
+1053	Posibilidad de romance
+1054	Visitar a niños en el hospital
+1055	Fama +, felicidad +
+1056	Ir a trabajar: {0}
+1057	Gana {0}
+1058	Reuniones de empresa
+1059	Rendimiento de la empresa +
+1060	Estudio de inversiones
+1061	Rentabilidad de la cartera +
+1062	Estudiar para tu curso
+1063	Progreso de {0}
+1064	Formación +
+1065	Medios
+1066	Publicación en redes
+1067	Fama +
+1068	Dar una entrevista
+1069	Fama ++
+1070	Rodaje de anuncio
+1071	Ingresos por patrocinio
+1072	Firma de autógrafos
+1073	Moral +, química +
+1074	Especialista en faltas
+1075	Tus disparos tienen más efecto
+1076	Práctica de balón parado y efecto
+1077	Rematador
+1078	Más precisión dentro del área
+1079	Definición ante la portería
+1080	Disparo lejano
+1081	Más precisión desde fuera del área
+1082	Práctica de tiro lejano
+1083	Peligro aéreo
+1084	Cabezazos precisos y potentes
+1085	Práctica de cabeceo y salto
+1086	Organizador
+1087	Pases más precisos
+1088	Práctica de pase largo y al hueco
+1089	Primer control
+1090	Controlas balones fuertes con facilidad
+1091	Práctica de control
+1092	Regateador
+1093	Superas entradas con más facilidad
+1094	Práctica de regate uno contra uno
+1095	Recuperador
+1096	Tus entradas salen bien más a menudo
+1097	Práctica de anticipación y entrada
+1098	Sangre fría
+1099	No te tiembla el pulso en los penaltis
+1100	Práctica de penaltis
+1101	Entrenamiento especial
+1102	✔ {0} (otra vez: {1} +)
+1103	Hacia {0}: {1}/{2} · {3} al menos {4}
+1104	✨ ¡Nuevo rasgo especial: {0}! {1}.
+1105	Has alcanzado el límite de este periodo
+1106	No hay energía suficiente (se necesitan {0}, quedan {1})
+1107	No hay dinero suficiente
+1108	✨ ¡Nueva habilidad: {0}!
+1109	Equilibrado
+1110	{0}: {1} tareas hechas · quedan {2}⚡
+1111	No queda nada por hacer en este plan
+1112	Tu lesión ha sanado; vuelves a entrenar con el equipo.
+1113	Lesión grave: {0} reducido para siempre
+1114	¡Lesión grave: {0}! Tu {1} nunca volverá a ser igual. Baja de {2} semanas.
+1115	Estás lesionado ({0}), baja de {1} semanas.
+1116	Sueldo (club de origen) + complemento de cesión
+1117	Sueldo (tras impuestos y representante)
+1118	Sueldo de entrenador
+1119	Gastos de vida (alquiler, facturas…)
+1120	Estás lesionado ({0} semanas)
+1121	Estás sancionado (tarjeta roja)
+1122	Estás cansado; empiezas en el banquillo
+1123	Descanso por fatiga
+1124	Estás en el banquillo
+1125	Estás en el juvenil; no en la plantilla del primer equipo
+1126	El entrenador te dejó fuera de la convocatoria
+1127	Tu rol en la plantilla subió: {0}.
+1128	Tu rol en la plantilla bajó: {0}.
+1129	No se cumple el rol prometido en el contrato; la moral está baja.
+1130	🏆 ¡{0} CAMPEÓN!
+1131	Terminasteis la liga en {0}.º lugar.
+1132	¡Tu equipo ascendió!
+1133	Tu equipo descendió.
+1134	🥇 ¡El Balón de Oro es tuyo!
+1135	⭐ Te eligieron mejor jugador de la liga.
+1136	👟 Fuiste el máximo goleador ({0} goles).
+1137	Esta temporada estuviste en la forma de tu vida.
+1138	Esta temporada no salió nada bien.
+1139	Tu cesión terminó; vuelves a {0}.
+1140	vuelta de cesión
+1141	Prima de fidelidad
+1142	Prima de fidelidad: {0}.
+1143	Tu contrato con {0} terminó. Eres agente libre.
+1144	Tu contrato con {0} expiró.
+1145	Colgaste las botas a los 40.
+1146	Falleciste.
+1147	Te retiraste. Último club: {0}.
+1148	Gastos de vida anuales
+1149	Ingresos por trabajo
+1150	Eliminados en octavos
+1151	Eliminados en cuartos
+1152	Eliminados en semifinales
+1153	Finalista
+1154	Mundial
+1155	{0} no se clasificó para {1} {2}.
+1156	Te retiraste de la convocatoria de {0}.
+1157	¡Estás en la convocatoria de {0} para {1}!
+1158	Partido de grupo {0}
+1159	(pen. {0}-{1})
+1160	· tu nota {0}{1}
+1161	Eliminados en la fase de grupos
+1162	Campeones
+1163	🏆 ¡{0} GANA {1}! Tu país sale a la calle.
+1164	{0} {1} ganador: {2}
+1165	Sueldo anual
+1166	Duración del contrato
+1167	años
+1168	Rol garantizado
+1169	Prima por partido
+1170	Prima por gol / asistencia
+1171	Cláusula de rescisión
+1172	Casa del club
+1173	Sí
+1174	No
+1175	Coche del club
+1176	Parte de derechos de imagen
+1177	Prima de fidelidad (fin de contrato)
+1178	Tenemos dinero, pero no somos tontos.
+1179	De verdad te queremos.
+1180	Nuestra oferta está sobre la mesa.
+1181	{0} se sentó: «{1}»
+1182	Tu representante tomó la palabra y llevó la negociación.
+1183	{0}: «Trato hecho. ¡Bienvenido!»
+1184	{0} cerró la carpeta: «Con estas condiciones no podemos seguir».
+1185	El club se retiró.
+1186	paquete total
+1187	Estas exigencias no son realistas.
+1188	Estamos muy lejos.
+1189	Tenemos otros candidatos.
+1190	Estas cifras nos aprietan.
+1191	Tienes que dar un paso atrás.
+1192	No puedo venderle esto a la directiva.
+1193	Estamos cerca, pero no del todo.
+1194	Cede un poco más.
+1195	No estamos de acuerdo en uno o dos puntos.
+1196	{0}: «{1} Hemos puesto nuestra contraoferta sobre la mesa».
+1197	Estás defendiendo. Tu jugador sigue al rival automáticamente; toca para moverlo donde quieras. ENTRADA cuando el balón sale del pie del rival. La ENTRADA EN PLANCHA llega más lejos pero arriesga falta.
+1198	Penalti: arrastra hacia una esquina. Arrastrar mucho da potencia pero poca precisión; el portero se tirará a un lado.
+1199	Falta: arrastra en curva alrededor de la barrera (efecto) o usa «Por alto» para pasarla. También puedes centrar a un compañero en el área.
+1200	¡Llega un centro! Mientras el balón está en el aire, arrastra hacia la portería: cabecearás o rematarás de volea al llegar. El momento es clave.
+1201	Tienes el balón y el juego está en pausa. Arrastra y suelta: la dirección y longitud de la flecha marcan el golpeo. Apunta a un compañero para un pase automático. Un arrastre corto adelanta el balón y el juego sigue un momento.
+1202	¡{0} está solo!
+1203	SIGUE EL ATAQUE
+1204	{0} guardó el balón
+1205	BALÓN PERDIDO
+1206	BALÓN SUYO
+1207	{0} hizo la entrada
+1208	{0} recuperó el balón
+1209	¡Pase! Ahora {0} es peligroso.
+1210	FUERA DE JUEGO
+1211	Tú
+1212	{0} estaba pasado
+1213	⚽ Gol de {0}
+1214	GOL ENCAJADO
+1215	No pudiste bloquear el disparo
+1216	El portero no llegó
+1217	(al palo)
+1218	⚽ ¡GOL! {0}{1}
+1219	¡GOL!
+1220	¡Entra tras tocar el palo!
+1221	— tu asistencia
+1222	Asistencia: {0}
+1223	{0} marcó
+1224	PARADA
+1225	Peligro superado
+1226	BALÓN DEL PORTERO
+1227	Buen disparo, pero el portero estaba ahí
+1228	Directo al portero
+1229	PELIGRO SUPERADO
+1230	El balón salió del campo
+1231	EL PORTERO DESPEJA
+1232	Gran parada, a córner
+1233	¡AL PALO!
+1234	FUERA
+1235	DESVIADO
+1236	Al palo y fuera
+1237	Por encima del larguero
+1238	Fuera de la portería
+1239	¡BALÓN RECUPERADO!
+1240	BALÓN NUESTRO
+1241	Entrada limpia
+1242	{0} se llevó el balón
+1243	Despejado
+1244	A LA BARRERA
+1245	OCASIÓN TERMINADA
+1246	Gran parada
+1247	Bloqueado por la barrera
+1248	Balón suelto
+1249	Juego detenido
+1250	Pase: {0}
+1251	Golpeo preparado: lo darás cuando llegue el balón.
+1252	Conduciendo el balón…
+1253	¡Despeje en plancha!
+1254	🟥 ¡Tarjeta roja! 2 partidos de sanción.
+1255	⚽ Gol de penalti: {0}
+1256	PENALTI
+1257	Falta; penalti marcado
+1258	Penalti parado
+1259	TARJETA ROJA
+1260	TARJETA AMARILLA
+1261	Entrada temeraria
+1262	Entrada por detrás
+1263	¡Fallaste! Recupera.
+1264	Entraste en plancha, pero estabas demasiado lejos.
+1265	Demasiado lejos: acércate primero.
+1266	GOL
+1267	APUNTA
+1268	⏸ TU JUGADA
+1269	CÁMARA LENTA
+1270	POR ALTO
+1271	PASE
+1272	CONTROL
+1273	DEMASIADO FUERTE
+1274	POTENCIA
+1275	VIENTO
+1276	TÚ
+1277	⚽ Gol de {0}: {1}
+1278	Descanso: {0} {1}-{2} {3}
+1279	¡Saliste al campo!
+1280	— ¡ganasteis!
+1281	— estáis eliminados.
+1282	Penaltis: {0}-{1} {2}
+1283	⚽ ¡GOL! {0}
+1284	⚽ Gol de {0} (participaste en la jugada)
+1285	⚽ ¡Gol! Asistencia: {0}
+1286	Fallaste el penalti.
+1287	🏆 ¡Ganasteis {0}!
+1288	{0}: {1} cayó ante {3} en {2}.
+1289	{0}: terminasteis {1}.º del grupo y estáis en octavos.
+1290	{0}: terminasteis {1}.º del grupo y estáis eliminados.
+1291	{0}: caísteis en {1}.
+1292	Has jugado un partido oficial con {0}; ya no puedes cambiar de selección.
+1293	Primas por partido y gol
+1294	en el partido
+1295	Prima por victoria
+1296	ENTRADA
+1297	PLANCHA
+1298	⬆ Por alto (activo)
+1299	⬆ Por alto

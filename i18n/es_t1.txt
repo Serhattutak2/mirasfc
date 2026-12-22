@@ -1,0 +1,650 @@
+0	Turquía
+1	Inglaterra
+2	España
+3	Alemania
+4	Italia
+5	Francia
+6	Arabia Saudí
+7	Ritmo
+8	Pase
+9	Tiro
+10	Técnica
+11	Defensa
+12	Físico
+13	Delantero
+14	Centrocampista
+15	Defensa
+16	Portero
+17	Juvenil
+18	Suplente
+19	Rotación
+20	Titular
+21	Estrella
+22	años:
+23	Copa de Europa
+24	Europa League
+25	Eurocopa
+26	Copa Libertadores
+27	Copa Sudamericana
+28	Liga de Campeones de Asia
+29	Copa de Asia 2
+30	Copa Asiática
+31	Copa de Campeones CONCACAF
+32	Leagues Cup
+33	Copa Oro
+34	Liga de Campeones de África
+35	Copa Confederación
+36	Copa África
+37	1.ª ronda
+38	2.ª ronda
+39	Octavos de final
+40	Cuartos de final
+41	Semifinal
+42	Final
+43	Copa
+44	Jugado (antes de tu llegada)
+45	Llegaste a mitad de temporada, así que no estás inscrito en la copa ni en Europa esta temporada.
+46	Liga
+47	Copa
+48	Europa
+49	Grupo
+50	Selección nacional
+51	Selección
+52	Amistoso
+53	Clasificación
+54	Despejado
+55	Nublado
+56	Lluvioso
+57	Ventoso
+58	Nieve
+59	Mucho calor
+60	Niebla
+61	Campeón de {0}: {1}
+62	{0} se retiró del fútbol.
+63	{0} dejó el club al terminar su contrato.
+64	{0} subió desde la cantera (dorsal {1}, potencial {2}).
+65	No hay presupuesto: se necesitan {0}, presupuesto {1}
+66	{0} fichado ({1}). Nueva fuerza {2}.
+67	{0} vendido ({1}). Nueva fuerza {2}.
+68	Otros ingresos
+69	Otros gastos
+70	Momento clave 1/4 – Primer amor
+71	¿Quién te enseñará el juego, y cómo? Esta elección marca quién serás.
+72	Cada tarde en el parque con papá
+73	Mejoran el pase y la técnica; tu vínculo con tu padre se hace más fuerte.
+74	Partidos en la calle con los mayores
+75	Mejoran el físico y la técnica, y también tu hambre. Haces un amigo en el barrio.
+76	infancia
+77	Imitar a la estrella de la tele
+78	Mejora tu tiro; tienes un ídolo al que quizá algún día te enfrentes.
+79	Primero el colegio, como quiere mamá
+80	Crece tu formación: una ventaja después como entrenador, en negocios y negociaciones.
+81	Momento clave 2/4 – ¿Dónde jugarás?
+82	Ahora necesitas un equipo de verdad.
+83	Escuela de fútbol de pago
+84	Crecen el potencial y la técnica. Un presupuesto familiar justo lo notará.
+85	El alevín del club de mi ciudad
+86	Partidos regulares y espíritu de equipo; será tu club de la infancia y nunca te olvidará.
+87	Seguir libre en la calle
+88	La técnica crece mucho, pero la disciplina se queda atrás.
+89	Dos deportes, con atletismo
+90	Crecen el ritmo y la resistencia.
+91	Momento clave 3/4 – La puerta de la cantera
+92	Los ojeadores te han visto. Hay distintos caminos por delante.
+93	La cantera de un gran club (cambiar de ciudad, vivir en la residencia)
+94	Desarrollo más rápido y buenas opciones de una oferta suya a los 16. Estarás lejos de tu familia.
+95	La cantera del club de mi ciudad
+96	Muchos partidos; tu club de la infancia te espera.
+97	Colegio y familia primero, fútbol el fin de semana
+98	Desarrollo más lento; crecen la formación y los lazos familiares.
+99	Una academia en el extranjero
+100	El desarrollo más rápido y ofertas de ese país. Estarás muy lejos de casa.
+101	Momento clave 4/4 – Un representante a la puerta
+102	Un representante de traje y mucha labia ofrece a tu familia un precontrato y dinero por adelantado.
+103	Firmar (dinero ya, tienes representante)
+104	Tienes representante (+ofertas), 8 % de comisión. Te vuelves más interesado por el dinero.
+105	Rechazar en familia
+106	Crece tu vínculo familiar.
+107	Enseñárselo a un abogado y cambiar las condiciones
+108	Tienes representante con una comisión baja del 5 %.
+109	Momento clave 4/4 – La rodilla
+110	Te torciste la rodilla en un entrenamiento. El médico ofrece dos caminos.
+111	Operación (vuelta rápida, riesgo de daño permanente)
+112	40 % de riesgo de que tu techo de ritmo baje para siempre.
+113	Operación de rodilla: techo de ritmo reducido
+114	La operación salió bien, pero tu techo de ritmo bajó.
+115	La operación salió bien y sin daños permanentes.
+116	Rehabilitación larga
+117	Pierdes un año, pero sin daños permanentes. Aprendes paciencia.
+118	Jugar con dolor
+119	50 % de riesgo de daño permanente.
+120	Rodilla crónica: techos de ritmo y físico reducidos
+121	Tu problema de rodilla se volvió crónico.
+122	Momento clave 4/4 – Problemas en casa
+123	Alguien de tu familia enfermó gravemente. Todo cambió en casa.
+124	Parar el fútbol y cuidar de la familia
+125	Desarrollo más lento; los lazos familiares se refuerzan.
+126	Seguir entrenando y ayudar por la noche
+127	Tu salud se resiente; crece tu hambre.
+128	Pedir ayuda a los familiares
+129	La carga se reparte.
+130	Momento clave 4/4 – Dos llamadas
+131	La selección sub-17 te ha convocado. Esa misma semana es el torneo más importante de tu club.
+132	Ir con la selección
+133	Crece tu fama y los ojeadores te conocen.
+134	Quedarme con mi club
+135	Tu club te lo agradece y te hará una oferta mejor a los 16.
+136	Momento clave 4/4 – Entrenar con el primer equipo
+137	Tu entrenador de cantera te invitó a entrenar con el primer equipo. Esa misma tarde es el cumpleaños de tu mejor amigo.
+138	Ir al entrenamiento del primer equipo y lucirte
+139	El club toma nota; tu rol a los 16 podría ser un nivel más alto.
+140	Ir al cumpleaños de tu amigo
+141	Vuestra amistad crece; la oportunidad volverá.
+142	Entraste en la cantera de {0}.
+143	Tu disparo en un partido callejero rompió la ventana de un vecino. Está gritando en la puerta.
+144	Llamar y pedir perdón
+145	Huir y esconderte
+146	Ofrecer pagar con tu paga
+147	Un amigo vende sus botas viejas, pero en casa el dinero escasea.
+148	Ahorrar y comprarlas
+149	Pedírselo a tu padre
+150	Seguir con zapatillas viejas
+151	Final del torneo escolar. Penalti en el último minuto: el balón es tuyo.
+152	Tirarlo tú
+153	¡Marcaste: la copa es vuestra!
+154	Fallaste. No pudiste dormir en toda la noche.
+155	Dárselo a tu mejor amigo
+156	Tu hermano quiere jugar contigo, pero llegarás tarde al entrenamiento.
+157	Jugar con tu hermano
+158	Ir al entrenamiento
+159	Llevarlo también al entrenamiento
+160	Una larga enfermedad te tuvo dos meses sin jugar.
+161	Recuperarte con paciencia
+162	Volver antes
+163	Ver partidos en la cama y tomar notas
+164	Estás a punto de suspender matemáticas. Tu profesora escribió a tus padres.
+165	Entrenar menos, estudiar más
+166	Centrarse en el fútbol
+167	Intentar copiar
+168	Te pillaron copiando; tus padres se enfadaron mucho.
+169	{0} juega en tu ciudad. Las entradas son carísimas.
+170	Ir con tu padre
+171	Verlo en la tele
+172	Esperar horas fuera del hotel
+173	Tu ídolo te firmó la camiseta. Nunca más la lavaste.
+174	Un jugador dos años mayor no deja de meterse contigo en la cantera.
+175	Decírselo al entrenador
+176	Responder en el campo
+177	Ignorarlo
+178	Alguien de tu clase te metió una notita en la mochila.
+179	Contestar
+180	Primero el fútbol
+181	Tu padre perdió su trabajo; en casa el dinero escasea mucho.
+182	Trabajar los fines de semana
+183	No dejar el fútbol
+184	Un ojeador vio tu partido y te dejó su tarjeta.
+185	Ir a la prueba
+186	No pasaste la prueba. La puerta no está cerrada, pero será más difícil.
+187	Ahora no
+188	Tu padre {0} viene a todos los partidos, pero últimamente grita instrucciones desde la banda. Te da vergüenza.
+189	Hablar con él
+190	No decir nada
+191	Hay la opción de ir a un campus de fútbol privado este verano.
+192	Ir al campus (puede apretar a la familia)
+193	Entrenar solo en el barrio
+194	Tu mejor amigo {0} se muda a otra ciudad.
+195	Organizar un partido de despedida
+196	Prometer escribir
+197	Encerrarte en ti mismo
+198	Tu abuelo está en el hospital y quiere verte, pero ese día tienes torneo.
+199	Ir con tu abuelo
+200	Tu abuelo te contó una vieja historia de fútbol. Fue vuestra última conversación.
+201	Ir al torneo y visitarlo por la tarde
+202	No llegaste esa tarde. Tu abuelo murió esa noche.
+203	Te caíste de la bici bajando una cuesta; tienes el brazo escayolado.
+204	Hacer toques aunque sea con un brazo
+205	Descansar y leer
+206	Tu entrenador de cantera quiere hacerte capitán, pero hay chicos mayores en el equipo.
+207	Coger el brazalete
+208	Dárselo a uno de los mayores
+209	La tele local quiere entrevistarte para un programa de «estrellas del mañana».
+210	Aceptar ilusionado
+211	Esquivarlo con timidez
+212	Te invitaron a un partido callejero con dinero de por medio.
+213	Jugar y ganar
+214	Yo no juego a eso
+215	{0} robó chocolate en una tienda cuando estabas con él. El dueño os vio a los dos.
+216	Cubrir a tu amigo y huir
+217	Esa tarde el tendero vino a tu casa.
+218	Pagar al tendero
+219	Hay un trabajo de verano de camarero en una terraza de té.
+220	Trabajar (paga + disciplina)
+221	Fútbol todo el verano
+222	Irse de vacaciones con la familia
+223	Volviendo del entrenamiento, un cachorro empapado te siguió bajo la lluvia.
+224	Llevarlo a casa y ponerle nombre
+225	Ahora tienes perro: {0}.
+226	Dejarlo en la calle y llevarle comida
+227	Empujaste a {0} en un partido; los dos equipos se enzarzaron.
+228	Pedir perdón y dar la mano
+229	No echarse atrás
+230	Los chicos de la residencia planean escaparse por la noche.
+231	Ir con ellos
+232	Os pillaron; el entrenador te apartó un mes.
+233	Quedarte en tu habitación
+234	Una profesora dijo: «Ser futbolista es un sueño: elige una profesión de verdad».
+235	Le demostraré que se equivoca
+236	Quizá tenga razón; tendré un plan B
+237	Tu madre quiere apuntarte a clases de inglés por la tarde.
+238	Ir
+239	Son horas de entrenamiento
+240	El único campo de tierra del barrio va a ser un aparcamiento. Los niños están recogiendo firmas.
+241	Liderar la campaña
+242	¡El campo se ha salvado! El barrio te llama «capitán».
+243	El campo fue destruido igualmente. Fue el primer partido que perdiste en tu vida.
+244	Encontraremos otro campo
+245	Despidieron a tu padre {0}. Nadie habla en la cena.
+246	Abrazar a tu padre y decir «todo irá bien»
+247	Ir a tu cuarto y trabajar más
+248	Un intermediario pide dinero a tu familia y promete llevarte a un gran club.
+249	Confiar y pagar
+250	El intermediario desapareció. Os estafaron.
+251	El intermediario de verdad te consiguió una prueba.
+252	Enseñarle la puerta
+253	Tu primer viaje largo: 9 horas de autobús.
+254	Cantar con el equipo todo el camino
+255	Dormir y prepararte para el partido
+256	Años después te encontraste en una boda con tu amor del colegio, {0}. {1} ahora es {2}.
+257	{0} conociste a {1}. {2}; {3}
+258	Pedir su número
+259	Invitar a un café, sin prisas
+260	Tomaste un café con {0}, pero no salió nada.
+261	Primero la carrera
+262	citas
+263	Tu primera cita con {0}. ¿Adónde vais?
+264	Un restaurante elegante
+265	primera cita en un restaurante elegante
+266	Un largo paseo por la playa
+267	un largo paseo por la playa
+268	Invitarla a mi partido
+269	primera cita en la grada
+270	Tú y {0} lleváis {1} años juntos. Ha salido el tema de la boda.
+271	Boda por todo lo alto ({0})
+272	Una ceremonia sencilla
+273	Aún no estoy preparado
+274	aplazaste la propuesta
+275	Tú y {0} habláis de tener hijos.
+276	Queremos un bebé
+277	decidir tener un bebé
+278	Ahora no
+279	Llega el verano. {0} quiere planear unas vacaciones.
+280	Una cala en el Egeo ({0})
+281	vacaciones en una cala del Egeo
+282	Ruta por ciudades europeas ({0})
+283	ruta por ciudades europeas
+284	Este verano hay concentración y pretemporada
+285	{0} tiene una gran oferta de trabajo en otra ciudad. Si la acepta, solo os veréis una vez por semana.
+286	Apoyarla; llevaremos la distancia
+287	apoyaste su carrera
+288	Pedirle que se quede
+289	{0} viene a cenar con tu familia por primera vez.
+290	En casa, con la comida de mamá
+291	una velada cálida con tu familia
+292	una velada tensa con tu familia
+293	A tu madre le encantó.
+294	Hubo tensión cuando salió la política con tu padre.
+295	En un restaurante, terreno neutral
+296	una velada en un restaurante con tu familia
+297	{0} vio mensajes de fans en tus redes sociales y se molestó.
+298	Llevemos mis cuentas juntos
+299	Es parte de mi trabajo
+300	Vuestro año {1}, tú y {0}. ¿Qué haces?
+301	Regalo sorpresa ({0})
+302	sorpresa del año {0}
+303	Volver al lugar donde nos conocimos
+304	volvisteis al lugar donde os conocisteis
+305	Se me olvidó…
+306	{0}: «Nunca estás en casa. ¿Cuándo fue la última vez que me escuchaste de verdad?»
+307	Tienes razón, cambiaré
+308	Por mi carrera tienes que aguantarlo
+309	Comprar un regalo (caro)
+310	Alguien en una discoteca coquetea contigo descaradamente. Tu pareja está fuera de la ciudad.
+311	Retirarte con educación
+312	Tomar una copa
+313	Las fotos de los dos salieron en la prensa rosa.
+314	escándalo en la prensa rosa
+315	el divorcio
+316	romper
+317	{0} ahora quiere {1}.
+318	Pedir una última oportunidad
+319	Vuestra relación sigue, aunque cueste.
+320	Probemos terapia de pareja
+321	La terapia funcionó.
+322	Aceptar
+323	Hay un silencio frío entre tú y {0}. «Así no podemos seguir», dijo.
+324	Dedicarle una semana entera
+325	Hablemos; que diga lo que quiere
+326	Se pasará con el tiempo
+327	{0} juega un partido del colegio y te buscará en la grada. Ese día tienes un asunto importante.
+328	Ir al partido
+329	Ir a trabajar
+330	{0} ha sido invitado a una prueba de cantera. También estará la presión de «de tal palo, tal astilla».
+331	Lo apoyaré, pero sin presión
+332	Primero el colegio
+333	Lo entrenaré yo mismo
+334	{0} se peleó en el colegio; se burlaban llamándolo «el hijo del famoso».
+335	Darle un largo paseo
+336	Cambiar de colegio (privado)
+337	Castigarlo
+338	¡{0} se casa!
+339	Pagar la boda ({0})
+340	Dar un discurso emotivo
+341	¡Ha nacido tu nieto!
+342	Correr al hospital
+343	Abrirle una cuenta de ahorros como regalo
+344	Tu madre
+345	Tu padre
+346	{0} {1} está en el hospital y necesita una operación.
+347	Conseguir el mejor hospital ({0})
+348	Estar allí cada día (perderse entrenamientos)
+349	Que se encarguen mis hermanos
+350	Tu madre {0} está sola desde que murió tu padre.
+351	Llevarla a vivir contigo (mudarse)
+352	Comprar una casa cerca de ella ({0})
+353	Llamar más a menudo
+354	{0} se casa. La boda cae en día de partido.
+355	Pedir permiso al club e ir
+356	No puedo ir, pero pago la boda ({0})
+357	{0} quiere montar un negocio y te pide 100 mil €.
+358	Dárselo
+359	El negocio de tu hermano despegó y te devolvió el dinero con intereses.
+360	Entrar como socio
+361	Sociedad con tu hermano
+362	Rechazar
+363	Tu amigo de la infancia {0} se casa y te quiere de padrino.
+364	Ser el padrino
+365	Enviar un regalo
+366	{0} está en apuros y te pide un préstamo.
+367	Prestarlo ({0})
+368	Decir que no
+369	{0} no te devuelve el dinero y no coge el teléfono.
+370	Perdonar: la amistad vale más que el dinero
+371	Dejarlo en manos de un abogado
+372	Noticia terrible: {0} murió en un accidente de coche.
+373	Llevar el féretro en el funeral
+374	{0} fue enterrado.
+375	Apoyar a la familia
+376	Tus charlas con tu compañero {0} después del entrenamiento son cada vez más largas.
+377	Invitarlo a una cena familiar
+378	equipo
+379	Separo el trabajo y la vida privada
+380	El entrenador te dejó otra vez en el banquillo. En el entrenamiento os cruzasteis la mirada.
+381	Ir a su despacho y hablar
+382	El entrenador dijo que te daría más oportunidades.
+383	Quejarse a la prensa
+384	Tus palabras fueron titulares; al entrenador no le gustó.
+385	Callar y trabajar
+386	Tus compañeros y el entrenador quieren que seas el capitán de {0}.
+387	Llevar el brazalete con orgullo
+388	Eres el capitán de {0}.
+389	Dejarlo a alguien con más experiencia
+390	Dos compañeros se pelean en el vestuario. Todos te miran.
+391	Intervenir y poner paz
+392	Dejarlo al entrenador
+393	Tomar partido
+394	Un compañero te invita a una discoteca entre semana.
+395	Las fotos de tu noche de fiesta salieron en redes.
+396	Quedarte en casa
+397	Un desconocido te ofrece mucho dinero por «jugar mal» un partido.
+398	Rechazar y avisar al club
+399	Denunciaste el intento de amaño. La federación abrió una investigación.
+400	Rechazar y callar
+401	El amaño salió a la luz: larga sanción y deshonra.
+402	Te han llamado a un control antidopaje. La semana pasada tomaste un antigripal.
+403	Declararlo al médico y entregar el prospecto
+404	El control dio positivo; te sancionan 2 meses.
+405	Tras un partido te encontraste en el túnel con tu ídolo de la infancia, {0}. ¡Sabe quién eres!
+406	Pedirle cambiar las camisetas
+407	Pedirle consejo
+408	Enseñarle la camiseta que te firmó de niño
+409	Hacerse una foto
+410	La prensa no para de compararte con {0}; ahora mismo va por delante.
+411	Doblar el entrenamiento
+412	Seguiré mi propio camino
+413	{0} está pasando una mala racha y te llamó a medianoche.
+414	Ir con él
+415	Mantener la distancia
+416	{0} te lanzó una pulla en una entrevista.
+417	Contestar con dureza
+418	Tus declaraciones te costaron una multa disciplinaria.
+419	Responderé en el campo
+420	Duermes mal y no disfrutas de los partidos. El psicólogo del club propone una charla.
+421	Empezar terapia
+422	Soy fuerte, ya pasará
+423	El bajón se notó en el campo.
+424	Pedir un breve descanso
+425	Tu antiguo club quiere organizarte un partido homenaje.
+426	Aceptar e invitar a viejos amigos
+427	En el homenaje la grada coreó tu nombre.
+428	Donar la recaudación
+429	Una gran cadena deportiva quiere una entrevista en directo.
+430	Ser abierto y sincero
+431	Criticar al club
+432	Te están linchando por una vieja publicación en redes.
+433	Pedir perdón
+434	Borrar la cuenta
+435	Un gimnasio escolar de tu ciudad natal, {0}, está a punto de derrumbarse.
+436	Reconstruirlo ({0})
+437	Iniciar una recaudación
+438	Pasar
+439	Tras una racha de malos resultados, los aficionados irrumpieron en el entrenamiento.
+440	Salir y hablar
+441	Quedarse dentro del edificio del club
+442	Un partido quiere que te presentes a alcalde de tu ciudad natal, {0}.
+443	Presentarse
+444	¡Te eligieron alcalde de {0}!
+445	Perdiste las elecciones.
+446	Soy hombre de fútbol, no político
+447	Una bebida energética
+448	Una marca de relojes
+449	Una casa de apuestas
+450	Una marca de coches
+451	Un banco
+452	{0} te quiere como imagen de su campaña ({1}).
+453	Contrato publicitario: {0}.
+454	No encaja con mis valores
+455	Un viejo amigo busca socio para montar una cadena de restaurantes.
+456	Hacerse socio (250 mil €, añadido como empresa)
+457	Sociedad
+458	Un compañero presume de haber hecho una fortuna con una nueva criptomoneda.
+459	Invertir 100 mil €
+460	Demasiado arriesgado, mejor no
+461	Te presionan para firmar un proyecto inmobiliario que parece muy rentable.
+462	Firmar (300 mil €)
+463	El proyecto era real; más que duplicaste tu dinero.
+464	El proyecto era falso. Tu dinero se ha esfumado.
+465	No sin que lo revise mi abogado
+466	Hacienda está revisando tus ingresos.
+467	Enseñarlo todo
+468	Contratar a un abogado caro
+469	Te multaron y salió en las noticias.
+470	Tu antiguo representante te demanda por comisiones impagadas.
+471	Llegar a un acuerdo y pagar
+472	Pelear en los tribunales
+473	Ganaste el juicio.
+474	Perdiste el juicio.
+475	Conduciendo rápido una noche de lluvia, tu coche patinó.
+476	¡Frena!
+477	Tuviste un accidente; estarás de baja unas semanas.
+478	Lo salvaste en el último momento. Aún tienes el corazón a mil.
+479	A partir de ahora tendré chófer
+480	Un chequeo mostró colesterol alto.
+481	Cambiaré de vida
+482	Todo irá bien
+483	Te despertaste con dolor en el pecho y te llevaron de urgencia al hospital.
+484	Operarse de un bypass
+485	La operación fue bien.
+486	Seguir con medicación
+487	Sufriste un infarto y moriste.
+488	Los niños/tu pareja quieren adoptar un perro.
+489	Adoptemos
+490	Nada de mascotas en casa
+491	Una cadena de televisión te quiere como comentarista.
+492	Aceptar (añadido como trabajo)
+493	Empezaste a trabajar como comentarista.
+494	Una editorial quiere que escribas la historia de tu vida.
+495	Escribirla
+496	Dejar el pasado atrás
+497	Tu club de la infancia, {0}, te quiere de vuelta como entrenador.
+498	Volver a casa
+499	Agradecer y rechazar
+500	Romántica
+501	le encantan las pequeñas sorpresas.
+502	Tranquila
+503	callada y serena.
+504	Aventurera
+505	sueña con conocer sitios nuevos.
+506	Ambiciosa
+507	decidida a progresar en su profesión.
+508	Celosa
+509	apasionada, pero algo celosa.
+510	arquitecta
+511	abogada
+512	enfermera
+513	profesora
+514	diseñadora gráfica
+515	periodista
+516	veterinaria
+517	médica
+518	desarrolladora de software
+519	cocinera
+520	fotógrafa
+521	fisioterapeuta
+522	En el cumpleaños de un amigo
+523	En una gala benéfica
+524	En el gimnasio
+525	Sentados por error en la misma mesa de un café
+526	En un vuelo
+527	En la boda de tu hermano
+528	En una librería
+529	tu amor del colegio
+530	Empezaste a salir con {0}.
+531	{0} años: {1}
+532	por primera vez
+533	La sub-21 de {0} te convocó {1}. El seleccionador absoluto también estará mirando.
+534	El seleccionador de {0} te convocó {1}.
+535	Ir
+536	¡Fuiste por primera vez con la selección absoluta!
+537	Poner una lesión como excusa y descansar en mi club
+538	Anunciar mi retirada de la selección
+539	Anunciaste tu retirada de la selección.
+540	Ahora mismo
+541	convocatorias, pero aún sin partido oficial.
+542	Aún no has jugado un partido oficial con ninguna selección.
+543	Una llamada de la Federación de Fútbol de {0}: «{1} Nos encantaría que vistieras nuestra camiseta.» {2}
+544	Elegir {0}
+545	La elección es definitiva tras tu primer partido oficial.
+546	Tu selección: {0}. {1}
+547	{0} eligió la selección de {1}.
+548	Seguir esperando a {0}
+549	Puede que esta invitación no vuelva nunca.
+550	Un diario deportivo dice que un gran club te sigue. Los compañeros te pican; la afición está nerviosa.
+551	Declarar mi lealtad al club
+552	Callar y mantener vivo el interés
+553	Decirle a mi representante que avive los rumores
+554	Tu lesión será larga. Los médicos ofrecen dos opciones.
+555	Operarse y volver con paciencia
+556	Volver antes con infiltraciones
+557	La vuelta precipitada te salió cara; tu cuerpo ya no es el mismo.
+558	Una clínica privada en el extranjero
+559	Clínica privada
+560	Mal partido tras mal partido. Pitos en la grada, insultos en redes.
+561	Trabajar con un psicólogo deportivo
+562	Psicólogo deportivo
+563	Responder con entrenamiento extra
+564	Apagar el móvil y apoyarse en la familia
+565	Ha pasado media temporada y apenas has jugado. Estás en la puerta del entrenador.
+566	Llamar y hablar claro
+567	El entrenador te prometió una oportunidad.
+568	Entrenador: «Demuéstramelo en los entrenamientos».
+569	Pedir una cesión
+570	Paciencia, seguir trabajando
+571	Tu hermano {0} también quiere ser futbolista y quiere una prueba en la cantera de tu club.
+572	Sin favores; que encuentre su camino
+573	Moveré algunos hilos
+574	{0} entró en la cantera; en el vestuario se cuchichea.
+575	Lo entrenaré yo mismo
+576	Tu hijo {0} está en la grada por primera vez y gritó antes del pitido inicial: «¡Marca uno para mí!».
+577	Le dedicaré un gol
+578	el gol que su padre le dedicó
+579	Llevarlo al vestuario
+580	Tu representante {0} quiere más comisión o se centrará en otro jugador.
+581	Negociar
+582	Llegasteis a un punto medio.
+583	Tu representante se siente dolido.
+584	Separemos nuestros caminos
+585	Rompiste con tu representante.
+586	Eres de los mejores del equipo, pero cobras la mitad que las estrellas. Toca hablar con la directiva.
+587	Pedir un aumento
+588	La directiva aprobó un aumento: tu nuevo sueldo es {0}.
+589	La directiva rechazó tu petición.
+590	Esperar a final de temporada
+591	¡No entreno!
+592	La directiva cedió.
+593	Te apartaron; la afición se puso en tu contra.
+594	Ha llegado un prodigio de 18 años. Juega en tu posición y la prensa lo adora.
+595	Tomarlo bajo tu protección
+596	No cederé mi sitio; trabajaré más
+597	Recordar al entrenador que la experiencia cuenta
+598	Pensando que podría ser tu última temporada, la afición de {0} te hizo un tifo gigante.
+599	Dejar correr las lágrimas
+600	Lanzar tu camiseta a la grada
+601	trabajó
+602	Tu padre {0} se ha jubilado. Durante años {1}. ¿Cómo se lo agradecerás?
+603	Comprarle una casa en el pueblo
+604	Una casa para papá
+605	Unas largas vacaciones juntos
+606	Vacaciones con papá
+607	Con una llamada basta
+608	Es día festivo y toda la familia se reúne en casa de tus padres. Ese mismo día es la gala de patrocinadores del club.
+609	La familia es lo primero
+610	Ir a la gala de patrocinadores
+611	Gala de patrocinadores
+612	Llegar a las dos (agotador)
+613	{0} tiene una gran oportunidad profesional, pero en otra ciudad.
+614	Apoyarla; será a distancia
+615	se mudó por su carrera pero nunca te dejó
+616	Pedirle que se quede
+617	rechazó la oportunidad por ti
+618	Me buscaré un traspaso allí
+619	La madre de {0} quiere vivir con vosotros una temporada.
+620	Nuestra puerta está abierta
+621	Alquilémosle un piso cerca
+622	Piso para la suegra
+623	Ni hablar
+624	Año {1} con {0}. ¿Cómo lo celebraréis?
+625	Llevarla donde nos conocimos
+626	volvisteis al lugar donde os conocisteis por vuestro aniversario
+627	Un regalo caro
+628	Regalo de aniversario
+629	¡Se te olvidó!
+630	olvidaste vuestro aniversario
+631	A tu hermano {0} le diagnosticaron una enfermedad grave. El tratamiento es caro.
+632	Pagar todos los gastos
+633	Tratamiento del hermano
+634	{0} se recuperó. «Te debo la vida».
+635	Pese a todo, {0} falleció.
+636	Con el hospital público basta
+637	{0} falleció; tu remordimiento nunca se fue.
+638	Tu ex {0} te escribió: «Te echo de menos».
+639	Ignorar y borrar
+640	Enseñárselo a tu pareja
+641	Solo un café, ¿qué daño hace?
+642	descubrió que viste a tu ex
+643	{0} lo descubrió todo.
+644	Han pasado años sin hijos. Tú y tu esposa habláis de adoptar.
+645	Adoptemos
+646	Un nuevo hijo llegó a vuestra familia.
+647	Probemos un tratamiento
+648	Tratamiento de fertilidad
+649	Esta vez el tratamiento no funcionó.

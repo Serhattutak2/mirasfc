@@ -13,7 +13,7 @@ const ARCS = { erken: 'Erken patlayan', gec: 'Geç açılan', istikrarli: 'İsti
 function mkFamily() {
   const lv = R(1, 5);
   const f = { lv, father: { n: P(FN_M), age: R(24, 38), alive: 1, rel: 60 }, mother: { n: P(FN_F), age: R(22, 35), alive: 1, rel: 65 }, sibs: [], partner: null, kids: [], ex: [], grand: 0 };
-  for (let i = R(0, 2); i > 0; i--) { const gg = Math.random() < .5 ? 'E' : 'K'; f.sibs.push({ n: P(gg === 'E' ? KID_M : KID_F), g: gg, age: R(-6, 8), rel: 60 }); }
+  for (let i = R(0, 2); i > 0; i--) { const gg = Math.random() < .5 ? 'E' : 'K'; const pool = (gg === 'E' ? KID_M : KID_F).filter(n => !f.sibs.some(x => x.n === n)); f.sibs.push({ n: P(pool.length ? pool : (gg === 'E' ? KID_M : KID_F)), g: gg, age: R(-6, 8), rel: 60 }); }
   return f;
 }
 /* Yetenek dağılımı: her oyun farklı; bazen zayıf, bazen dahi */

@@ -1,0 +1,650 @@
+3900	Sube la química con «Trabajo extra con compañeros» y jugando partidos.
+3901	10 · Defender
+3902	Cuando un rival va a pasar, una línea roja discontinua muestra la línea de pase.
+3903	ARRASTRA a tu jugador a la línea o tócala; el anillo verde «CORRE AQUÍ» es el mejor sitio.
+3904	Si viene regateando hacia ti, ponte delante: las entradas de frente funcionan mejor. Si recuperas el balón, el campo gira: pasas al ataque.
+3905	11 · Dinero y vida
+3906	En la pestaña Finanzas gestionas tu casa, coche, personal, inversiones, inmuebles y negocios.
+3907	Los gastos crecen con los ingresos; las malas inversiones pueden arruinarte.
+3908	Si tu fortuna crece lo suficiente, puedes comprar un club y formar un grupo de clubes.
+3909	12 · Después del fútbol
+3910	Al retirarte puedes ser entrenador, dueño de un club o aceptar un trabajo.
+3911	Como entrenador controlas el plan de partido, el entrenamiento, los fichajes y los partidos en directo.
+3912	Como dueño puedes contratar a un consejero delegado y activar el piloto automático.
+3913	13 · Legado
+3914	Cuando tu vida acaba, cedes el legado a tu hijo y sigues como él.
+3915	El primer relevo del fundador al hijo es gratis; las siguientes generaciones necesitan un Paquete Legado para esa partida.
+3916	Tu puntuación de Legado combina tu legado futbolístico, humano y económico.
+3917	14 · Monedas y tienda
+3918	Con las Monedas de Legado puedes deshacer una decisión, comprar energía y tratamiento y cambiar el aspecto.
+3919	Ganas algunas monedas con el inicio de sesión diario, los logros y viendo anuncios.
+3920	Nunca necesitas dinero para ganar; las monedas solo ahorran tiempo y dan comodidad.
+3921	¡Estás listo!
+3922	Toca una ranura vacía del menú para empezar una nueva vida.
+3923	Puedes volver a abrir este tutorial cuando quieras con el botón «📘 Tutorial» del menú.
+3924	Tutorial · {0}/{1}
+3925	Saltar tutorial ✕
+3926	← Atrás
+3927	Siguiente →
+3928	¡A jugar! ⚽
+3929	Puedes volver a abrir el tutorial desde el menú
+3930	📘 Tutorial
+3931	ℹ️ Acerca de
+3932	Productor
+3933	Estudio desarrollador
+3934	Los nombres de clubes y jugadores son ficción inspirada en los reales.
+3935	¡Tu primera jugada!
+3936	🏹 Pon el dedo en el campo y TIRA: la punta de la flecha es adonde va el balón.
+3937	📏 Tirón corto = suave · tirón largo = fuerte.
+3938	👟 Ponla al espacio de un compañero · ⚽ llega a la portería para tirar.
+3939	🎯 Toca el balón: centro = raso, abajo = por alto, lateral = efecto.
+3940	⚠️ marca los pases que pueden cortar · 🚩 línea amarilla = fuera de juego.
+3941	Entendido, a jugar
+3942	Productor: {0} · {1}
+3943	¡Dispara {0}!
+3944	Y el disparo... ¡{0}!
+3945	¡{0} prueba al portero!
+3946	¡Ahí va el disparo, {0}!
+3947	¡{0} lo intenta desde lejos!
+3948	¡Un misil desde lejos, {0}!
+3949	¡{0} dispara desde fuera del área!
+3950	¡{0} se la pica por encima al portero!
+3951	¡GOOOL! ¡{0} revienta la red!
+3952	¡Y entra! ¡La grada en pie, {0}!
+3953	¡Magnífico! ¡{0} la manda a la red!
+3954	El portero no puede hacer nada, ¡gol de {0}!
+3955	¡El portero la saca en el último momento!
+3956	¡Qué parada!
+3957	¡El portero se estira y para!
+3958	¡Grandes manos del portero!
+3959	¡Al palo! ¡Y sale rebotada!
+3960	¡Increíble! ¡Al palo!
+3961	Por poco fuera.
+3962	Se va fuera.
+3963	Fuera de la portería.
+3964	¡Por encima del larguero!
+3965	¡Esa ha ido a la grada!
+3966	{0} encuentra a {1}.
+3967	{1} tiene el balón.
+3968	{0} tiene el balón.
+3969	{0} la juega, {1} controla.
+3970	Pase tranquilo, {1} con el balón.
+3971	Pase tranquilo, {0} con el balón.
+3972	¡Gran pase! {0} rompe la defensa.
+3973	¡Qué pase! {0} abre el juego.
+3974	¡{0} mete un pase láser!
+3975	{0} conduce el balón.
+3976	{0} busca el espacio.
+3977	{0} avanza.
+3978	Interceptado, la defensa lo leyó.
+3979	Se anticipan, balón perdido.
+3980	¡Entrada en plancha, balón perdido!
+3981	La defensa se la quita.
+3982	¡Bandera arriba, fuera de juego!
+3983	El asistente señala fuera de juego.
+3984	¡Falta! El árbitro pita.
+3985	Entrada dura, el árbitro detiene el juego.
+3986	¡Mal control, se le escapa!
+3987	¡El primer control lo traiciona!
+3988	¡Balón suelto! ¿Quién llega primero?
+3989	¡La hemos recuperado!
+3990	Balón recuperado, ¡allá va el ataque!
+3991	¡El disparo es bloqueado!
+3992	¡El defensa se lanza delante!
+3993	La defensa gana el balón aéreo.
+3994	Bonito toque, ¡{0} seguidos!
+3995	Los jugadores empiezan a cansarse.
+3996	Las piernas pesan.
+3997	¡El portero sale a tapar el ángulo!
+3998	El campo está mojado, el balón patina.
+3999	El balón va lento sobre el campo nevado.
+4000	El viento juega con los balones altos.
+4001	Veamos otra vez ese gol...
+4002	Aquí está la repetición...
+4003	🔁 REPETICIÓN · CÁMARA LENTA
+4004	Toca para saltar
+4005	🔊 Sonido
+4006	🔇 Sonido desactivado
+4007	🔊 Sonido activado
+4008	🔁 Repetición del gol. Toca el campo para saltar.
+4009	🔋 Fatiga: al final del partido, la baja forma física te frena.
+4010	Partido en directo
+4011	El narrador canta cada jugada y la grada se levanta al acercarte a la portería. Activa o desactiva el sonido con el botón 🔊 de la pantalla del partido.
+4012	Tras un gol, los últimos segundos se repiten a cámara lenta; toca el campo para saltar.
+4013	En el mano a mano el portero sale: toca bajo el balón para picársela.
+4014	🔋 Al final del partido, la baja forma física te frena. La lluvia hace patinar el balón, la nieve lo frena y el viento desvía los balones altos.
+4015	⚙️ Ajustes
+4016	Cerrar ✕
+4017	Sonido
+4018	Efectos de sonido
+4019	Golpeos, silbato, red, palo
+4020	Ambiente de la grada
+4021	Murmullo del estadio, aplausos, rugido del gol
+4022	Voz del narrador
+4023	Narra el partido en voz alta (en el idioma del juego)
+4024	Volumen
+4025	🔈 Probar sonido
+4026	Partido
+4027	Texto del narrador
+4028	Una línea de comentario bajo el campo
+4029	Celebración del gol
+4030	La cámara se acerca al goleador, el equipo lo celebra
+4031	Repetición del gol
+4032	Cámara lenta tras un gol
+4033	Idioma
+4034	El narrador habla el idioma del juego. ¿Sin sonido? Sube el volumen del móvil.
+4035	OK
+4036	🎉 ¡Celebración del gol! Toca el campo para saltar.
+4037	¡GOL!
+4038	El narrador habla el idioma del juego. Activa o desactiva los sonidos en ⚙️ Ajustes.
+4039	Tras un gol la cámara se acerca al goleador y el equipo lo celebra; luego viene una repetición a cámara lenta. Toca el campo para saltar.
+4040	El narrador canta cada jugada en el idioma del juego y la grada se levanta al acercarte a la portería. Activa o desactiva los sonidos en ⚙️ Ajustes.
+4041	🏛 Salón del Legado
+4042	Salón del Legado
+4043	Vidas terminadas
+4044	Cada vida se escribe aquí cuando termina o cuando cedes tu legado. Sigue en el Salón aunque borres tus partidas.
+4045	← Volver al menú
+4046	El Salón aún está vacío.
+4047	Tu primera vida ocupará su lugar aquí cuando suene el pitido final.
+4048	Récords
+4049	Más Puntos de Legado
+4050	Máximo goleador
+4051	Más títulos
+4052	Más partidos internacionales
+4053	Mayor fortuna
+4054	Dinastía más larga
+4055	{0} títulos
+4056	{0} partidos
+4057	generación {0}
+4058	Clubes: {0}
+4059	Tarjeta del Legado
+4060	🖼 Tarjeta del Legado
+4061	Quitar del Salón
+4062	¿Quitar esta vida del Salón del Legado?
+4063	Quitar
+4064	Si Compartir no funciona, mantén pulsada la tarjeta para guardarla en tus fotos.
+4065	📤 Compartir
+4066	⬇ Descargar
+4067	Convierte la historia de tu vida en una tarjeta para compartir.
+4068	🖼 Crear tarjeta
+4069	Abrir el Salón
+4070	{0} vidas
+4071	1 vida
+4072	Aún vacío
+4073	En lo más alto: {0} · {1} ({2})
+4074	Aquí se exhibirán tus vidas terminadas.
+4075	{0}× campeón del mundo
+4076	Campeón del mundo
+4077	Ganador del Balón de Oro
+4078	{0}× campeón de Europa
+4079	Campeón de Europa
+4080	Campeón continental
+4081	{0} ligas
+4082	{0} títulos como primer entrenador
+4083	Cumplió su sueño de infancia
+4084	Una carrera de {0} partidos
+4085	Una vida forjada fuera del campo
+4086	Patrimonio
+4087	¿Qué dejarás atrás?
+4088	El legado de mi vida en el fútbol
+4089	Tarjeta descargada
+4090	No se pudo descargar; mantén pulsada la tarjeta para guardarla
+4091	No se pudo dibujar la tarjeta en este dispositivo
+4092	Títulos
+4093	Internacionalidades
+4094	1 título
+4095	En la vitrina: {0}.
+4096	Decisiones de infancia: {0}.
+4097	Tras retirarse, entrenó {0} temporadas y ganó {1} títulos.
+4098	Dejaste el club, así que la oferta de capitanía caducó.
+4099	{0} vuelve a la mesa: «Una última oportunidad, seamos razonables».
+4100	Llevas {0} semanas sin jugar; tu chispa y tu fuerza empiezan a apagarse.
+4101	Sin minutos desde hace {0} semanas: tu fuerza baja
+4102	{0} sufrió una lesión grave: {1}.
+4103	{0} se lesionó por fatiga ({1} semanas). Tienes que rotar.
+4104	Sin ritmo de partido: {0} semanas
+4105	Te lesionaste ({0}): una rotura muscular. Baja de unos {1} meses.
+4106	Has vuelto de la lesión pero te falta ritmo. Tardarás unas {0} semanas en recuperar tu nivel.
+4107	Gracias al equipo médico te recuperaste antes.
+4108	¡Temporada de explosión! Tu juego subió a otro nivel este año.
+4109	Madurez tardía: la experiencia se nota en tu juego, esta temporada estás mejor que nunca.
+4110	Te rompiste el ligamento cruzado
+4111	Rotura de menisco
+4112	Fractura ósea
+4113	Lesión en el tendón de Aquiles
+4114	¡Lesión grave {0}! {1}. Estarás de baja cerca de un año; tu {2} bajó.
+4115	¡Lesión grave {0}! {1}. Estarás de baja unos {2} meses; tu {3} bajó.
+4116	{0} no te habla. Si no le dedicas tiempo, la distancia crecerá.
+4117	Las cosas con {0} van muy mal (vínculo {1}). Primero pasa tiempo con esa persona.
+4118	Análisis del rival y sesión de vídeo
+4119	Familiaridad táctica +, plan de partido más afinado
+4120	Trabajo en la pizarra táctica
+4121	Familiaridad táctica ++
+4122	Charlas individuales con jugadores
+4123	Armonía del vestuario +
+4124	Dar un día de descanso a la plantilla
+4125	Fatiga −, armonía +, familiaridad táctica −
+4126	Sesiones extra para los jóvenes
+4127	Los jóvenes progresan, fatiga +
+4128	Ver partidos de la cantera
+4129	Quizá descubras un talento oculto
+4130	Reunirse con la directiva
+4131	Confianza de la directiva +
+4132	Reputación +, el vestuario a veces se tensa
+4133	Seminario de entrenadores
+4134	Reputación +, familiaridad táctica +
+4135	Reunión de estrategia con el cuerpo técnico
+4136	Fatiga −, riesgo de lesión −
+4137	Sesiones extra: {0} siguen mejorando.
+4138	{0} te llamó la atención en la cantera; lo subiste a entrenar con el primer equipo.
+4139	Viste los partidos de la cantera; aún no destaca nadie.
+4140	Tus palabras en la rueda de prensa se malinterpretaron en el vestuario.
+4141	Entrenador joven
+4142	Prometedor
+4143	Experimentado
+4144	Maestro táctico
+4145	Valoración
+4146	% de victorias
+4147	Últimos 5
+4148	Frescura
+4149	Pizarra táctica · {0}
+4150	Toca: ficha del jugador · punto de color = moral · anillo naranja = fuera de posición
+4151	Potencial
+4152	Partidos esta temporada
+4153	💬 Charla individual
+4154	€ Vender
+4155	🎤 Rueda de prensa
+4156	🎤 Rueda de prensa terminada
+4157	Míster, si no gana este partido, ¿peligra su puesto?
+4158	Me encanta la presión, ganaremos.
+4159	Mi trabajo es el proceso, no el resultado.
+4160	No voy a contestar a eso.
+4161	¿Tiene un plan especial para su estrella?
+4162	Hemos trabajado para pararlo.
+4163	Nos centramos en nuestro juego.
+4164	Creo que está sobrevalorado.
+4165	Se dice que hay malestar en el vestuario.
+4166	Mi equipo es una familia, no hay ningún problema.
+4167	Todos tienen que pelear por su camiseta.
+4168	No comento rumores.
+4169	La afición quiere un fútbol más ofensivo.
+4170	La escucho, iremos hacia delante.
+4171	No voy a romper el equilibrio.
+4172	La afición no entiende el juego.
+4173	¿Qué opina del arbitraje?
+4174	No critico a los árbitros.
+4175	¡Esta temporada nos han tratado muy injustamente!
+4176	Forma parte del juego.
+4177	¿Dará más oportunidades a los jóvenes?
+4178	La cantera es el futuro de este club.
+4179	La camiseta es para quien se la gane.
+4180	Ahora mismo importan los resultados.
+4181	¿Llegarán nuevos jugadores en el mercado?
+4182	Lo estamos trabajando con la directiva.
+4183	Confío en esta plantilla.
+4184	Necesitamos refuerzos, la plantilla no da para más.
+4185	¿Cómo valora la última actuación?
+4186	Me sentí orgulloso.
+4187	Tenemos que mejorar.
+4188	Los errores individuales nos costaron caros.
+4189	¿Es pronto para hablar del título?
+4190	Aspiramos a lo más alto.
+4191	Vamos partido a partido.
+4192	No somos los favoritos.
+4193	Se dice que tiene un problema con su capitán.
+4194	Mi capitán es mi mano derecha.
+4195	Nadie está por encima del equipo.
+4196	Noticias falsas.
+4197	el vestuario está contento
+4198	el vestuario está tenso
+4199	la directiva lo aprobó
+4200	la directiva está descontenta
+4201	el equipo saldrá enchufado
+4202	el rival lo usó como motivación
+4203	Rueda de prensa: «{0}» — {1}.
+4204	Rueda de prensa: «{0}»
+4205	Charla previa al partido
+4206	🎯 Mantener la concentración
+4207	🔥 Meter presión
+4208	😌 Mantener la calma
+4209	Seguro, efecto pequeño
+4210	Gran efecto con mucha armonía; si no, sale mal
+4211	Relaja la tensión, reduce un poco la fatiga
+4212	El equipo salió concentrado.
+4213	¡Tu charla los encendió!
+4214	La presión fue excesiva, los jugadores están tensos.
+4215	El equipo está relajado y confiado.
+4216	A puerta
+4217	Córners
+4218	Posesión
+4219	📈 Informe de progreso
+4220	📈 Informe de progreso · esta temporada
+4221	En declive
+4222	Sin cambios desde el inicio de temporada. El entrenamiento, la carga y los minutos marcan el desarrollo de los jugadores.
+4223	⚡ Energía y notas de los partidos
+4224	Los que juegan se cansan y los que descansan se recuperan. Los jugadores cansados rinden peor y pueden lesionarse; rota.
+4225	Jugador
+4226	Último
+4227	Filas verdes: once inicial actual. El descanso y el entrenamiento suave devuelven energía rápido; un fisio (Cuerpo técnico) también ayuda.
+4228	Nota media
+4229	Último partido
+4230	Dorsal
+4231	📺 Ver el partido
+4232	⏩ Saltar
+4233	Final del partido.
+4234	Toca «Jugar 15 minutos» y este tramo cobrará vida en el campo.
+4235	GOL EN CONTRA
+4236	🪙 {0} · Hacer una nueva oferta con monedas
+4237	🪙 {0} · Volver a la mesa con monedas
+4238	El club vuelve a la mesa (monedas).
+4239	Presidente: «Está bien, hablemos una última vez».
+4240	Ya pujaste por {0} esta semana. ¿Hacer una nueva oferta por {1} monedas?
+4241	🪙 {0} · Nueva oferta
+4242	Nueva oferta
+4243	Reactivar la oferta
+4244	Nueva oferta de traspaso
+4245	🎙️ Narrador de estudio
+4246	🏆 Gala de premios
+4247	🏆 Gala de premios · {0}/{1}
+4248	Estabas nominado en {0} categorías; ganaste {1}.
+4249	Estabas nominado en {0} categorías.
+4250	🎬 Ver la ceremonia
+4251	🎬 Volver a ver la ceremonia
+4252	Temporada {0} · nominados
+4253	tu rival de toda la vida
+4254	tú
+4255	✉️ Abrir el sobre
+4256	🥁 Y el ganador es…
+4257	Dar tu discurso
+4258	No ganaste
+4259	{0} ganó el premio.
+4260	{0} ganó el premio. Tu rival de toda la vida está en el escenario…
+4261	Siguiente premio →
+4262	Terminar la ceremonia
+4263	Saltar ✕
+4264	Jugador del Año
+4265	Máximo Goleador
+4266	Rey de las Asistencias
+4267	Mejor Joven del Año
+4268	Once de la Temporada
+4269	Premio {0}
+4270	{0} ¡Ganaste el premio {1}!
+4271	Tu rival de toda la vida, {1}, ganó el premio {0}. Eso dolió.
+4272	Discurso por {0}: {1}
+4273	❤️ «Este premio es para mi familia…»
+4274	🤝 «Sin mis compañeros…»
+4275	📣 «¡Este trofeo es de la afición!»
+4276	😄 Un discurso ingenioso
+4277	Felicidad ++, vínculo familiar +
+4278	Armonía del equipo ++, moral +
+4279	Fama ++, los patrocinadores se fijan
+4280	Fama +, se hace viral en redes
+4281	Y el premio es para... ¡{0}!
+4282	Paquete de historias desbloqueado
+4283	Historia completada
+4284	¿Cuándo empieza?
+4285	Capítulos ({0})
+4286	Al completarla ({0} capítulos)
+4287	Empezar la historia
+4288	¡Genial!
+4289	📖 Diario de historias
+4290	Cada paquete es una historia de {0} capítulos con una recompensa permanente al completarla. Toca un paquete para ver qué contiene.
+4291	Historia {0} completada
+4292	Empieza mientras juegas en un club del extranjero.
+4293	Empieza cuando te haces profesional y crece tu fama.
+4294	Empieza tras retirarte (o como entrenador) si tienes dinero suficiente.
+4295	Ciudadano del Mundo: la armonía del equipo crece un 50 % más rápido en el extranjero · +40 monedas
+4296	Expediente limpio o Chico malo: efecto permanente de fama e ingresos según tus decisiones · +40 monedas
+4297	Patriarca del club: tu club genera dinero cada semana y talento cada temporada · +40 monedas
+4298	Primer invierno
+4299	La voz de tu madre
+4300	Odio en la calle
+4301	La mesa de fiesta
+4302	Primera entrevista en el idioma local
+4303	Noches sin dormir
+4304	El cántico de la afición
+4305	Regreso a casa
+4306	La red de apuestas
+4307	Historia retorcida
+4308	Investigación financiera
+4309	Vídeo falso
+4310	Paparazzi
+4311	Pelea en una discoteca
+4312	Oferta de documental
+4313	El ajuste de cuentas
+4314	El club del barrio
+4315	Subiendo de categoría
+4316	Primer patrocinador de camiseta
+4317	El prodigio del barrio
+4318	La peña
+4319	Copa contra un gigante
+4320	Un estadio con tu nombre
+4321	Un compañero te invitó a la cena familiar de una fiesta. Comida que nunca has probado, canciones que nunca has oído…
+4322	Ir y probarlo todo
+4323	Declinar con educación y descansar en casa
+4324	Esa noche ganaste otra familia.
+4325	Tras el partido te ponen un micrófono delante. El intérprete espera, pero tú ya has aprendido el idioma.
+4326	Hablar en el idioma local
+4327	Dejárselo al intérprete
+4328	{0} dio su entrevista en el idioma de {1}; a la afición le encantó.
+4329	No puedes dormir. El olor de casa, la comida de tu madre, tu antigua calle… Tu rendimiento baja.
+4330	Trabajar con un psicólogo
+4331	Volar a casa el fin de semana
+4332	Apretar los dientes, ya pasará
+4333	La afición de {0} te escribió un cántico en su idioma. Lo canta todo el estadio.
+4334	Correr hacia la grada entre lágrimas
+4335	Lanzar tu camiseta a la grada
+4336	Años después vuelves a casa. Miles de personas esperan en el aeropuerto con pancartas y tu camiseta.
+4337	Meterte entre la multitud
+4338	Irte en silencio con tu familia
+4339	{0} volvió a casa como un héroe.
+4340	Un vídeo manipulado en el que «empujas al árbitro» se hizo viral. Lo vieron millones.
+4341	Publicar las imágenes originales
+4342	Contestar a la afición rival
+4343	Salió la verdad; cerraron la cuenta que difundió el bulo.
+4344	Los paparazzi os fotografiaron en secreto a ti y a {0} de vacaciones; salió en las portadas.
+4345	Hacer un comunicado conjunto
+4346	Atacar al fotógrafo
+4347	Ignorarlo por completo
+4348	Un compañero se peleó en una discoteca; tú también estabas. El presidente quiere saber qué pasó.
+4349	Decir la verdad
+4350	Proteger a tu amigo, mentir
+4351	Salieron las imágenes de las cámaras; tu mentira quedó al descubierto.
+4352	Una plataforma de streaming quiere una serie documental sobre tu vida: cámaras por todas partes, incluso en casa.
+4353	Aceptar y enseñarlo todo
+4354	Solo fútbol
+4355	El documental sobre {0} batió récords de audiencia.
+4356	La federación te nombró embajador del Juego Limpio del año. Te echaron barro durante años, pero aguantaste.
+4357	Un canal deportivo te coronó «chico malo del fútbol». Todo el mundo habla de ti; las marcas atrevidas llaman a tu puerta.
+4358	Aceptar el premio con orgullo
+4359	Abrazar la imagen de chico malo
+4360	El club de tu barrio necesita su primer patrocinador de camiseta: ¿la panadería del barrio o una gran casa de apuestas?
+4361	La panadería del barrio (poco dinero, mucho cariño)
+4362	Casa de apuestas (mucho dinero)
+4363	Un chaval de 12 años del infantil de tu club está por encima de todos. Los grandes han enviado ojeadores.
+4364	Mantenerlo en tu cantera
+4365	Venderlo a un grande e invertir
+4366	El prodigio se queda en tu club; pronto oirás su nombre.
+4367	Venta de un canterano
+4368	Los jóvenes del barrio fundaron una peña y escribieron un himno con tu nombre.
+4369	Unirte a ellos en la grada
+4370	Comprarle a la peña un autobús y camisetas
+4371	Sale el sorteo de copa: el club de tu barrio se enfrenta al equipo más grande del país. Todo el país habla de ello.
+4372	Sentarte tú mismo en el banquillo
+4373	Usar los ingresos en instalaciones y solo mirar
+4374	¡INCREÍBLE! ¡El club de tu barrio eliminó al gigante!
+4375	Una derrota honrosa, pero ahora todo el país conoce a tu club.
+4376	¡El club de barrio de {0} tumbó a un gigante en la copa!
+4377	Ingresos de tu club
+4378	Contratos con marcas atrevidas
+4379	Bonus de patrocinio por imagen limpia
+4380	😈 Tu imagen de chico malo trajo dinero publicitario.
+4381	Un chaval del club de tu barrio se hizo profesional; todos mencionan tu nombre.
+4382	🌍 Completaste la historia En el extranjero: ahora eres Ciudadano del Mundo.
+4383	⚖️ La historia del Escándalo terminó: Expediente limpio. Tu nombre ahora significa confianza.
+4384	😈 La historia del Escándalo terminó: Chico malo. Todos hablan de ti y a las marcas les encanta.
+4385	🏟️ La historia del Fundador está completa: Patriarca del club. Tu club ahora te da dinero.
+4386	Amaño de partidos
+4387	Apuestas ilegales
+4388	Conducir ebrio y accidente
+4389	📁 Se abrió un expediente de {0} contra ti. Puede salir a la luz algún día…
+4390	⚖️ ¡Salió a la luz lo de {0}! La fiscalía ha presentado cargos.
+4391	Se ha abierto una investigación por {1} contra {0}.
+4392	⚖️ Empieza el juicio por {0}. El fiscal pide {1} de prisión y una fuerte multa. La sala está llena de periodistas.
+4393	Contratar a los mejores abogados ({0})
+4394	Declararse culpable y colaborar
+4395	¡Soy inocente! Luchar hasta el final
+4396	Tus abogados le dieron la vuelta al caso: sin prisión, solo multa.
+4397	Los abogados rebajaron la pena, pero no pudieron evitar la prisión.
+4398	Tu confesión rebajó la pena; la gente respetó tu honestidad.
+4399	¡El tribunal te ABSOLVIÓ! Las pruebas no bastaban.
+4400	Tu negativa enfadó al tribunal: la pena aumentó.
+4401	⚖️ Sentencia: {0}
+4402	multa de {0}
+4403	Te han inhabilitado para el fútbol durante {0}.
+4404	{0} rescindió tu contrato.
+4405	🔒 Te condenaron a {0} de prisión. Las puertas se cerraron tras de ti.
+4406	{0} fue condenado a {1} de prisión.
+4407	🔓 Has salido de prisión.
+4408	Se abre la puerta de la prisión. Miras quién te espera fuera…
+4409	Crear una fundación que aleje a los niños del delito
+4410	Escribir un libro sobre tu vida
+4411	Ir directo con tu familia
+4412	Fundación
+4413	Libro
+4414	Tu sanción ha terminado; puedes volver a jugar.
+4415	Tu expediente de {0} prescribió. Respiras aliviado.
+4416	En prisión ({0} semanas)
+4417	Sancionado ({0} semanas)
+4418	Estás en prisión
+4419	🔒 Estás en prisión
+4420	Quedan {0} semanas.
+4421	No puedes jugar al fútbol. Tu familia puede visitarte; puedes hacer un curso. La mayoría de acciones de energía están bloqueadas.
+4422	⛔ Sanción
+4423	No puedes jugar partidos oficiales durante {0} semanas.
+4424	📁 Tienes {0} expediente(s) abierto(s). Pueden salir a la luz cualquier año; prescriben a los 6 años.
+4425	Los clubes no hablan contigo mientras estás en prisión
+4426	Los clubes no harán ofertas hasta que acabe tu sanción
+4427	Un amigo te propone ganar «dinero fácil» apostando a tus propios partidos con una cuenta falsa.
+4428	Jamás
+4429	Solo una vez, nadie se enterará
+4430	Ganancias de apuestas
+4431	Sales de una celebración; has bebido demasiado. Tienes las llaves del coche en la mano.
+4432	Llamar a un taxi
+4433	Está cerca, conduzco yo
+4434	Chocaste con un coche aparcado; la policía te hizo soplar.
+4435	Ganancia por evasión fiscal
+4436	Dinero del amaño
+4437	El control dio positivo; te cayó una larga sanción.
+4438	{0} fue sancionado por dopaje.
+4439	{0}, el club en cuya cantera creciste, pasa por momentos difíciles. El presidente llamó en persona: «Te hicimos nosotros. El sueldo será bajo, pero esta camiseta te espera. ¿Vuelves?»
+4440	{0}, el club de tu ciudad natal, te necesita. El presidente llamó en persona: «No podemos pagarte mucho, pero esta ciudad te espera. ¿Vienes?»
+4441	Tu antiguo club te llama.
+4442	Vuelvo a casa (sueldo bajo)
+4443	Gracias, pero me quedo
+4444	Lo prometo: volveré cuando acabe mi contrato
+4445	La afición de tu ciudad está algo dolida, pero lo entiende.
+4446	Tu promesa es la comidilla de la ciudad.
+4447	{0} envió una oferta de sueldo bajo.
+4448	La llamada de casa: sueldo bajo, mucho cariño.
+4449	Te recuerdan tu promesa: «Vuelve a casa».
+4450	🏠 ¡Estás en casa! La grada corea tu nombre.
+4451	{0} volvió al club de su ciudad, {1}.
+4452	Elige de la lista o escribe
+4453	El club de tu ciudad
+4454	Tu equipo (tú eliges)
+4455	Nueva generación · {0}
+4456	El camino del heredero
+4457	La historia familiar sigue con él. Elige el equipo del que es y su posición.
+4458	Su equipo
+4459	El equipo de su padre
+4460	Encaje en la posición · posición natural: {0}
+4461	Posición natural: fuerza completa
+4462	Encaje {0} % · potencial −{1}, bajan los atributos de la posición
+4463	👍 Jugará en su posición natural.
+4464	⚠️ {0} no es su posición natural: será unos {1} puntos más flojo.
+4465	Confirmar
+4466	Las compras solo están disponibles en la app Miras FC del App Store. Puedes ganar monedas con la recompensa diaria y los anuncios con recompensa.
+4467	Ahora mismo no se puede comprar este artículo
+4468	🛒 Abriendo el App Store…
+4469	Compra cancelada
+4470	Este artículo aún no está disponible en el App Store
+4471	No se pudo completar el pago
+4472	El anuncio está cargando, inténtalo en un momento
+4473	Para seguir a la generación {0} necesitas el Paquete Legado ({1}). El paquete solo vale para esta partida.
+4474	{0} se desarrollará como {1} (posición natural {2}; encaje {3} %).
+4475	{0} se desarrollará como {1}.
+4476	Tu reputación como entrenador
+4477	Ranking mundial
+4478	Siguiente título:
+4479	{0} pts
+4480	Estás en lo más alto: un entrenador legendario.
+4481	Reputación por temporada
+4482	Puertas abiertas
+4483	Clubes que te tendrían en cuenta (nacionales)
+4484	En el extranjero
+4485	fuerza ≤ {0}
+4486	🌍 Ranking mundial de entrenadores
+4487	{0} (tú)
+4488	Cambios recientes de reputación
+4489	Aún no hay cambios registrados.
+4490	¿Qué afecta a la reputación?
+4491	🏆 Liga +12
+4492	🥇 Copa / ascenso +5
+4493	🎯 Cumplir objetivos +
+4494	🎓 Licencia +2
+4495	🎤 Prensa, seminarios +1
+4496	🔥 Destitución −4
+4497	⬇ Descenso −
+4498	✘ Objetivos fallados −
+4499	Estadísticas de carrera
+4500	Empates
+4501	Derrotas
+4502	% de victorias
+4503	Goles
+4504	Resultados y novedades
+4505	Balance de la temporada
+4506	{0} · sem. {1}
+4507	Plantillas tácticas
+4508	personalizada
+4509	Gegenpress
+4510	Presión tras pérdida, línea alta
+4511	Tiki-taka
+4512	Pase corto, paciencia, posesión
+4513	Juego por bandas
+4514	Abrir el campo, llover centros
+4515	Sirve para todo, sin riesgo
+4516	Replegar, salir rápido
+4517	Autobús
+4518	No encajar, proteger el resultado
+4519	Una plantilla fija tu filosofía y todas las instrucciones con un toque. Cambiar de filosofía baja la familiaridad táctica.
+4520	Formación · {0} · fuerza {1}
+4521	Instrucciones de equipo
+4522	Ritmo
+4523	Amplitud
+4524	Marcaje individual a su estrella
+4525	Lento
+4526	Rápido
+4527	Estrecho
+4528	Amplio
+4529	Corto
+4530	Mixto
+4531	Largo
+4532	El ritmo alto y la presión generan más ocasiones pero cansan. La amplitud abre las bandas pero deja espacios atrás.
+4533	📊 Análisis táctico
+4534	Poder ofensivo
+4535	Solidez defensiva
+4536	Carga física
+4537	Coherencia de instrucciones
+4538	Familiaridad táctica (entrenamiento)
+4539	No hay instrucciones contradictorias.
+4540	✔ Las instrucciones encajan del todo con la filosofía {0}.
+4541	Línea alta con poca presión: se abren los desmarques a la espalda.
+4542	Línea baja con presión alta: el equipo se parte y el centro del campo se vacía.
+4543	Querer la posesión jugando en largo es una contradicción.
+4544	El contraataque no funciona con un ritmo lento.
+4545	Aparcar el autobús choca con una línea defensiva alta.
+4546	Elegir presión alta pero presionar poco no tiene sentido.
+4547	Forma física de la plantilla {0} %: el ritmo alto y la presión traen lesiones y bajones.
+4548	Tu centro del campo no es lo bastante bueno para jugar a la posesión.
+4549	Tu centro del campo tiene clase: el pase corto te da ventaja.

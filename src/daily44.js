@@ -39,7 +39,7 @@ function dpStart() {
   const x = dpToday(), myId = myClubId();
   const pool = (g.w[g.club.ct] || []).flat().filter(c => c.id !== myId);
   const opp = pool.length ? pool[dpDayNum() % pool.length] : null; if (!opp) return toast('Rakip bulunamadı');
-  const info = { oid: opp.id, home: 1, comp: '⚡ Günün Pozisyonu', round: new Date().toLocaleDateString(typeof LANG !== 'undefined' && LANG === 'en' ? 'en-GB' : 'tr-TR', { day: 'numeric', month: 'long' }) };
+  const info = { oid: opp.id, home: 1, comp: '⚡ Günün Pozisyonu', round: new Date().toLocaleDateString(typeof LANG !== 'undefined' && (LANG_INFO[LANG] || LANG_INFO.tr)[2], { day: 'numeric', month: 'long' }) };
   try {
     M = mkMatch(null, info, { start: 1, off: 90 });
   } catch (e) { M = null; return toast('Pozisyon açılamadı'); }

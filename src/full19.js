@@ -24,7 +24,7 @@
   const owned = () => { const A = acct(); return !!(A.full || A.sub); };
   const trialDays = () => { const A = acct(); return !owned() && A.trialUntil && Date.now() < A.trialUntil ? Math.max(1, Math.ceil((A.trialUntil - Date.now()) / 864e5)) : 0; };
   const proSeasons = x => (x = x || g) && x.seasons ? x.seasons.length : 0;
-  const fullPrice = () => IAPST.prices.full || (LANG === 'en' ? '$2.99' : '99,99 ₺');
+  const fullPrice = () => IAPST.prices.full || (LANG === 'tr' ? '99,99 ₺' : '$2.99');
   window.fullPrice19 = fullPrice;
 
   /* ---------- açılış: eski oyuncular ---------- */
@@ -206,7 +206,7 @@
   const _mk = mk;
   mk = function () {
     const r = _mk.apply(this, arguments);
-    if (g && g.phase === 'child' && g.age < 1) childAsk();
+    setTimeout(() => { if (g && g.phase === 'child' && g.age < 1 && scr === 'game') childAsk(); }, 0);
     return r;
   };
   function childAsk() {
@@ -297,6 +297,7 @@
     shop: [['.card.shoph', 'Mağaza sekmeleri: Jeton, Bilet, Harca, Görünüm, Paketler ve Başarımlar.'],
       ['.card.fullc', 'Tam Sürüm: tek seferlik satın alma. Jeton paketi ya da abonelik yok.']],
   };
+  window.GUIDE19 = GUIDE;
   function guideKey() {
     if (typeof scr === 'undefined') return '';
     if (scr === 'menu') return 'menu';
@@ -342,6 +343,7 @@
     <p class="gd-t">${esc(s[1])}</p><div class="gd-a"><button class="lnk" onclick="guideEnd19(1)">Rehberi kapat</button><button class="btn" onclick="guideNext19()">${last ? 'Anladım ✓' : 'İleri →'}</button></div></div>`;
     if (typeof i18nApply === 'function') i18nApply(ov);
   }
+  window.guideRefresh19 = () => { try { if (GD.on) guideShow(); } catch (e) { } };
   function guideNext() { GD.i++; if (GD.i >= GD.steps.length) return guideEnd(0); guideShow(); }
   function guideEnd(all) {
     const ov = document.getElementById('guide'); if (ov) { ov.hidden = true; ov.innerHTML = ''; }

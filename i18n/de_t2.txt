@@ -1,0 +1,650 @@
+650	Wir beide reichen
+651	{0} steckt in der Pubertätskrise: kommt spät nach Hause und knallt dir die Türen vor der Nase zu.
+652	Ein ruhiges Gespräch
+653	Zu einem Spiel mitnehmen
+654	{0} hat die Uni-Prüfung bestanden! Es gibt auch eine Schule im Ausland.
+655	Ich bezahle die Schule im Ausland
+656	Studium im Ausland
+657	Hier studieren und in der Nähe bleiben
+658	Fußball, nicht Schule!
+659	{0}: „Das ist dein Traum, nicht meiner!“
+660	{0} will eine Firma gründen und bittet dich um Startkapital.
+661	Investieren
+662	Firma deines Kindes
+663	Gemeinsame Firma mit {0}
+664	Die Firma von {0} ist durchgestartet!
+665	Die Firma von {0} ist nicht pleite, aber auch nicht profitabel.
+666	Zeig mir erst einen Businessplan
+667	Es soll sein eigenes Geld verdienen
+668	Dein Enkelkind ist übers Wochenende da. Ihr kickt im Garten – es ist erstaunlich begabt.
+669	Ich bringe ihm alle meine Tricks bei
+670	Lass das Kind Kind sein
+671	Die Grundschule in deinem alten Viertel lädt dich zu einem Vortrag ein.
+672	Hingehen und mit den Kindern Fußball spielen
+673	Der Schule eine Turnhalle bauen
+674	Schulturnhalle
+675	Mein Terminkalender ist voll
+676	Die Stadt will dir für deine Verdienste um den Fußball eine Statue errichten.
+677	Es ist mir eine Ehre
+678	Eine Statue von {0} wurde enthüllt.
+679	Das Geld soll an Schulen gehen
+680	Eine Streamingplattform will eine Doku über dein Leben drehen – inklusive Privatleben.
+681	Ich erzähle alles
+682	Doku-Tantiemen
+683	Nur der Fußballteil
+684	Das will ich nicht
+685	Eine große Katastrophe hat dein Land getroffen. Tausende sind obdachlos.
+686	Einen großen Teil meines Vermögens spenden
+687	Katastrophenspende
+688	Hinfahren und helfen
+689	In den sozialen Medien Unterstützung posten
+690	Paparazzi haben dich nach einer Partynacht erwischt; ein Foto war auf der Titelseite.
+691	Darüber lachen
+692	Klagen
+693	Anwalt
+694	Schadenersatz
+695	Eine Weile untertauchen
+696	Das Lotterielos, das du zum Spaß mit einem Freund gekauft hast, hat den Jackpot geknackt!
+697	Fifty-fifty teilen
+698	Lotterie (Hälfte)
+699	Ich habe das Los gekauft, alles gehört mir
+700	Lotterie
+701	Ein Bauträger bietet dir Wohnungen in einem Neubauprojekt zum halben Preis an.
+702	Zwei Wohnungen kaufen
+703	Wohnung im Bau
+704	Neubauwohnung (im Bau)
+705	Das Projekt wurde fertig und die Wohnungen gewannen an Wert.
+706	Der Bauträger ist pleite; dein Geld ist weg.
+707	Zu riskant, nein
+708	Dein Berater schlägt eine Briefkastenfirma im Ausland vor, um Steuern zu sparen.
+709	Auf keinen Fall
+710	Machen
+711	Steuerhinterziehung
+712	Steuerstrafe
+713	Du wurdest wegen Steuerhinterziehung verurteilt; Strafe und Imageschaden waren schwer.
+714	{0} wurde wegen Steuerhinterziehung angeklagt.
+715	Dein Arzt empfiehlt einen kompletten Check-up.
+716	Kompletten Check-up machen
+717	Check-up
+718	Ein früh erkanntes Problem wurde erfolgreich behandelt.
+719	Nicht nötig, mir geht's gut
+720	Die Beschwerden, die du ignoriert hast, wurden schlimmer.
+721	Die Tage im Ruhestand sind lang. Du solltest dir ein neues Hobby suchen.
+722	Angeln und Natur
+723	Die örtliche Mannschaft trainieren
+724	Golf und Geschäftskreise
+725	Golfclub
+726	{0} veranstaltet ein Legendenspiel und hat dich eingeladen.
+727	Die Schuhe abstauben!
+728	Du hast dir im Spiel einen Muskelfaserriss zugezogen; die Jugend ist vorbei.
+729	Von der Tribüne zuschauen
+730	Ein Verlag will deine Memoiren.
+731	Eine ehrliche Lebensgeschichte
+732	Memoiren
+733	Skandalöse Geständnisse (Bestseller)
+734	Dein Anwalt rät dir, ein Testament zu machen. Unter deinen Kindern gibt es Eifersucht.
+735	Gleichmäßig aufteilen
+736	Den belohnen, der am meisten gegeben hat
+737	Das meiste an eine Stiftung
+738	Heute ist der Todestag eines Elternteils. Dein Herz ist schwer.
+739	Das Grab besuchen
+740	Ein Stipendium in seinem Namen gründen
+741	Stipendienstiftung
+742	Drei Spiele ohne Sieg. Auf der Pressekonferenz: „Treten Sie zurück?“
+743	„Ich bringe dieses Team in Ordnung“
+744	Die Spieler beschuldigen
+745	Die Schiedsrichter beschuldigen
+746	Verbandsstrafe
+747	Dein Starspieler wurde in einem Nachtclub gesehen; das Spiel ist in zwei Tagen.
+748	Aus dem Kader streichen
+749	Strafe zahlen lassen, spielen lassen
+750	Der Präsident des Erzrivalen hat dich heimlich zum Essen eingeladen.
+751	Hingehen und zuhören
+752	Das Treffen ist an die Presse gelangt; der Vorstand tobt.
+753	Ablehnen und dem Vorstand sagen
+754	Ein junger Trainer will von dir lernen und sagt, er werde dir eines Tages viel verdanken.
+755	Ihn unter meine Fittiche nehmen
+756	Ich habe keine Zeit
+757	Elfmeterschießen im Finale des Schulturniers. Der Trainer fragt, wer den letzten schießt.
+758	Ich schieße!
+759	Du hast getroffen – deine Schule ist Meister!
+760	Du hast verschossen; du konntest nachts nicht schlafen, aber du hast etwas gelernt.
+761	Meinen Freund schießen lassen
+762	Du hast dir beim Straßenkick den Knöchel verdreht. Morgen ist ein wichtiges Probetraining.
+763	Trotz Schmerzen hingehen
+764	Die Verletzung hat Spuren hinterlassen.
+765	Ausruhen und auf das nächste Probetraining warten
+766	Deine Tante kam aus dem Ausland mit einem Originaltrikot für dich. Dein Cousin will es auch unbedingt.
+767	Ihm das Trikot geben
+768	Das gehört mir!
+769	Du könntest im Winter in ein Futsal-Team; dort lernt man schnelle Entscheidungen auf engem Raum.
+770	Ich konzentriere mich diesen Winter auf die Schule
+771	Dein älteres Geschwister {0} will dich jeden Morgen zum Laufen wecken.
+772	Okay, laufen wir zusammen
+773	Weck mich nicht!
+774	Du hast dir im Schulspiel das Bein gebrochen. Monatelang kein Fußball.
+775	Voll in die Physio stürzen
+776	Die Zeit mit Büchern verbringen
+777	Du wurdest als Einlaufkind beim Spiel von {0} ausgewählt! Wessen Hand nimmst du?
+778	Die des Kapitäns
+779	Die des Torjägers
+780	Sommerferien: im Dorf der Großeltern oder Sommerschule in der Stadt?
+781	Dorf: über Felder rennen, im Bach schwimmen
+782	Sommer-Fußballcamp in der Stadt
+783	In der Schule spielen alle Fußball, aber meine Lehrerin sagt, ich soll lernen. Was soll ich tun?
+784	Erst Hausaufgaben, dann Fußball
+785	Okay … aber spielen wir am Wochenende zusammen?
+786	Gib den Fußball nicht auf, du hast Talent
+787	Juhu! Ich werde genau wie du!
+788	Beides ins Gleichgewicht bringen
+789	Ich versuch's. Machst du mir einen Plan?
+790	Jemand in der Schule schubst mich ständig. Soll ich zurückschlagen?
+791	Sag es deiner Lehrerin
+792	Ich hab's ihr gesagt und jetzt lässt er mich in Ruhe. Danke.
+793	Wehr dich, aber fang keinen Streit an
+794	Ich bin standhaft geblieben und er hat nachgegeben!
+795	Ich komme in die Schule und rede mit ihnen
+796	Alle waren baff, als du kamst! Jetzt lassen sie mich in Ruhe.
+797	Meine Freunde sind alle für ein anderes Team. Für welches Team soll ich sein?
+798	Das Team, für das ich spiele
+799	Ich trage dein Trikot in der Schule!
+800	Opas Team – Familientradition
+801	Opa hat sich so gefreut!
+802	Such es dir selbst aus
+803	Dann finde ich mein eigenes Team.
+804	Die Akademie eines Vereins hat mich zum Probetraining eingeladen, aber sie ist in einer anderen Stadt und ich müsste ins Internat.
+805	Geh – das ist deine Chance
+806	Ich hab Angst, aber ich gehe. Rufst du mich jeden Abend an?
+807	Du bist noch jung, warte
+808	Vielleicht nächstes Jahr … Du hast wohl recht.
+809	Ich trainiere dich hier
+810	Du übernimmst das Morgenlaufen, ich das Schießen!
+811	Mein Zeugnis ist schlecht … Bist du jetzt böse?
+812	Ich bin nicht böse, lernen wir zusammen
+813	Echt? Dann fangen wir mit Mathe an.
+814	Ich nehme dir das Handy weg
+815	Egal, es gibt ja Fußball
+816	Du bist der Beste!
+817	Ich mag jemanden in der Schule. Wie sag ich es ihr?
+818	Sei ehrlich, sei du selbst
+819	Ich hab's gesagt und sie mag mich auch!
+820	Ich habe einen Korb bekommen, aber ich glaube, es war richtig.
+821	Erst Freunde werden
+822	Macht Sinn. Ich habe mich in der Pause neben sie gesetzt.
+823	Liebe, in deinem Alter? Kümmere dich um die Schule
+824	Du verstehst mich nie.
+825	Ein Berater ruft ständig an und bietet einen Vorvertrag und Geld. Soll ich unterschreiben?
+826	Reden wir mit meinem Berater
+827	Okay, lesen wir den Vertrag zusammen.
+828	Nichts überstürzen, warte bis 18
+829	Aber was, wenn andere Vereine mich schnappen?
+830	Unterschreib, lass die Chance nicht liegen
+831	Vorschuss vom Berater des Kindes
+832	Ich habe unterschrieben! Mein erstes Geld!
+833	Ich weiß nicht, was ich mit meinem Leben anfangen soll. Fußball, Uni, etwas anderes?
+834	Werde Fußballer, ich helfe dir
+835	Ich glaube nicht, dass ich genug Talent habe … aber ich versuch's.
+836	Ich trete in deine Fußstapfen!
+837	Studieren ist das Sicherste
+838	Ich studiere Ingenieurwesen; vielleicht leite ich eines Tages deine Firma.
+839	Folge deinem Herzen
+840	Ich will Musik machen!
+841	Ich gründe mein eigenes Geschäft!
+842	Ich denke darüber nach, aber danke für deine Unterstützung.
+843	Ich habe ein paar Schulden … Kannst du mir Geld geben?
+844	Ich gebe es dir, aber das ist das letzte Mal
+845	Darlehen an dein Kind
+846	Ich verspreche, es kommt nicht wieder vor.
+847	Nein, das regelst du selbst
+848	Okay … ich habe einen Job gefunden und zahle es selbst.
+849	Ich bringe dir bei, ein Budget zu führen
+850	Wir haben eine Tabelle gemacht; zum ersten Mal sehe ich, was ich ausgebe.
+851	Ich will heiraten. Darf ich sie zum Essen mitbringen, damit ihr euch kennenlernt?
+852	Natürlich, willkommen in der Familie
+853	Sie mochte dich sehr! Hältst du auf der Hochzeit eine Rede?
+854	Nichts überstürzen
+855	Ich verstehe, aber wir haben uns entschieden.
+856	Du solltest kürzertreten. Warum verbringst du nicht mehr Zeit mit uns?
+857	Du hast recht, Familie zuerst
+858	Das Sonntagsfrühstück ist jetzt bei dir!
+859	Ich habe noch zu tun
+860	Okay, aber pass auf dich auf.
+861	{0} ist noch sehr klein; ihr könnt zusammen spielen
+862	Ihr habt diese Woche schon geredet
+863	Ein Gespräch braucht 6⚡
+864	Du hattest ein schönes Gespräch mit {0}
+865	Du hast mit {0} geredet: „{1}“ → {2}: „{3}“
+866	Schließen
+867	Ein Gespräch kostet 6⚡. Dein Rat prägt den Weg deines Kindes und eure Bindung.
+868	{0} · {1} Jahre
+869	Neuen Verein finden
+870	Bringt Angebote in einer Transferphase; sonst hört er sich bei Vereinen um
+871	Er hat dir als vereinslosem Spieler neue Angebote vorgelegt.
+872	Er hat telefoniert; Angebote liegen auf dem Tisch.
+873	Er hat mit Vereinen gesprochen; wenn das Fenster aufgeht, tut sich was.
+874	Gehaltsgespräch mit deinem Verein
+875	Kann dir eine Erhöhung holen, wenn es gut läuft
+876	Du brauchst zuerst einen Verein.
+877	Er hat den Vorstand überzeugt: dein neues Gehalt ist {0}.
+878	Der Vorstand denkt derzeit nicht an eine Erhöhung.
+879	Sponsor finden
+880	Ein Markendeal, wenn du bekannt genug bist
+881	Du bist für Marken noch nicht bekannt genug.
+882	Er hat ein Treffen mit einer Marke vereinbart; sieh unter Finanzen > Sponsor nach.
+883	Dein Image in der Presse aufpolieren
+884	Der Ruhm wächst, aber Mitspieler könnten neidisch werden
+885	Er hat ein paar Interviews und eine schöne Reportage organisiert.
+886	Du musst zuerst bei einem Berater unterschreiben
+887	Ein Treffen braucht 6⚡
+888	Du hast deinen Berater diese Woche schon getroffen
+889	Dein Berater {0}: {1}
+890	Dein Berater · {0}
+891	Beziehung
+892	Provision {3} %. Ihr könnt euch einmal pro Woche treffen (6⚡).
+893	Bauarbeiter
+894	Putzfrau
+895	Kleinbusfahrer
+896	Textilarbeiterin
+897	Angestellter bei der Stadt
+898	Grundschullehrerin
+899	Besitzer eines kleinen Eisenwarenladens
+900	Krankenschwester im Krankenhaus
+901	Besitzer einer Baufirma
+902	in einer Einzimmerhütte am Stadtrand
+903	im Keller eines alten Wohnblocks
+904	in einem dreistöckigen Haus in einem ruhigen Viertel
+905	in einem Einfamilienhaus mit Garten
+906	in einer großen Villa im besten Viertel der Stadt
+907	sehr arm
+908	geringes Einkommen
+909	Mittelschicht
+910	wohlhabend
+911	Frühstarter
+912	Spätzünder
+913	Konstant
+914	Auf und ab
+915	Du hast dich mit {0} eng angefreundet.
+916	Deine ersten Schritte machtest du auf dem Wohnzimmerteppich, ohne den Plastikball loszulassen.
+917	Mit einem Jahr bist du allem hinterhergekrabbelt, was rollte. Deine Mutter nannte es „Ballfieber“.
+918	Dein Großvater schenkte dir einen kleinen Lederball. Du hast ihm sogar einen Namen gegeben.
+919	So müde er auch war, dein Vater {0} ging nie ins Bett, ohne mit dir einen Ball zu rollen.
+920	Deine Kindergärtnerin sagte, während andere Kinder mit Spielzeug spielten, warst du immer draußen hinter einem Ball her.
+921	Zum ersten Mal hast du einen Ball gegen eine Wand geschossen und versucht, ihn anzunehmen. Das ging stundenlang.
+922	des Stadtvereins
+923	Auf den Schultern deines Vaters gingst du zu deinem ersten Spiel von {0}. Der Lärm der Fans erfüllte in der Nacht deine Träume.
+924	Du hast im Café ein großes Spiel im Fernsehen gesehen; bei jedem Tor sprangen alle auf und du hast mitgeschrien.
+925	Du kamst in die Grundschule. Wenn die Pausenglocke klingelte, warst du immer als Erster draußen.
+926	Jeden Abend nach der Arbeit passt dein Vater {0} mit dir im Park und wiederholt: „Nimm auch den linken Fuß.“
+927	Die Älteren stellen dich jetzt ins Feld, nicht mehr ins Tor. Deine Knie sind nie ohne Schorf.
+928	Ein Poster von {0} hängt an deiner Wand; vor dem Spiegel übst du seinen Torjubel.
+929	Deine Mutter {0} lächelt über dein Zeugnis. Du hast dein „Schule zuerst“-Versprechen gehalten.
+930	Du und {0} baut aus zwei Steinen ein Tor und spielt bis zur Dunkelheit.
+931	Du hast im Viertelturnier dein erstes Tor geschossen und bist über den ganzen Platz gerannt.
+932	Du bist derjenige geworden, der auf dem Schulhof die Teams wählt.
+933	Du hattest keine Fußballschuhe; du spieltest in Gummischuhen mit Löchern an den Zehen. Deine Mutter flickte sie nachts.
+934	Zu deinem Geburtstag bekamst du deine ersten echten Fußballschuhe. Eine Woche lang schliefen sie neben deinem Bett.
+935	Dein Trainer in der Fußballschule hat deine Technik bemerkt und lässt dich mit den Älteren trainieren.
+936	Dein erstes Auswärtsspiel mit der U10 von {0}. Auf der Heimfahrt sangen alle im Bus – ihr hattet gewonnen.
+937	Die Tricks, die du auf der Straße gelernt hast, wurden legendär. „Dem nimmst du den Ball nicht ab“, sagen sie.
+938	Du hast den 100-Meter-Lauf der Schule haushoch gewonnen. Dein Sportlehrer besteht auf Leichtathletik.
+939	Du bist bei einem Turnier auf {0} getroffen, einen gleichaltrigen Jungen. Er schoss zwei Tore, du eins. Eure Wege werden sich weiter kreuzen.
+940	Den ganzen Sommer warst du von früh bis spät mit einem Ball draußen.
+941	Dein erster Winter im Internat von {0} war hart. Als du deine Mutter am Telefon hörtest, hast du die Tränen unterdrückt, aber du warst als Erster beim Morgentraining.
+942	In der Akademie von {0} hast du gelernt, Trainingsnotizen in einer Fremdsprache zu machen. Du hast deinen ersten Witz in der Kabine gemacht und alle lachten.
+943	Am Wochenende spielst du Ligaspiele für die Akademie von {0}. Deine Familie sitzt immer am selben Platz, unter derselben Decke.
+944	allein
+945	Du bist Kapitän der Schulmannschaft. Am Wochenende machst du {0} Zusatzarbeit im Park.
+946	Du bist in einem Sommer zehn Zentimeter gewachsen. Deine Knie schmerzen, aber du bist schneller.
+947	Im Spiegel verblasst langsam deine Kindheit. Dein Trainer sagt: „Jetzt lerne, das Spiel zu lesen.“
+948	Du bist sechzehn geworden. Der Profifußball steht vor der Tür.
+949	Die Jahreszeiten vergingen; der Ball war immer an deinem Fuß.
+950	Wieder verging ein Jahr zwischen Schule, Zuhause und Platz.
+951	Dieses Jahr hast du vor allem gegen eine Wand gepasst; die Wand wurde nie müde.
+952	Mit deinen Geschwistern
+953	Mit deinen Freunden
+954	{0} hast du an Sommerabenden Straßenfußball gespielt.
+955	In den letzten Jahren wart ihr euch nah; wenigstens das tröstet.
+956	Ungesagte Worte lasten auf dir.
+957	{0} {1} ist gestorben. {2}
+958	Vater
+959	Ein trauriger Tag für {0}: {2} ist gestorben.
+960	ihr habt es offiziell gemacht
+961	Du und {0} seid offiziell ein Paar.
+962	Mit {0} ist es leise auseinandergegangen.
+963	Deine Lebenspartnerin {0} ist gestorben.
+964	Dein alter Freund {0} ist gestorben.
+965	Hochzeit
+966	eine prunkvolle Hochzeit
+967	eine schlichte Zeremonie
+968	Prunkvolle Hochzeit
+969	Schlichte Zeremonie
+970	Du hast {0} geheiratet. {1} kostete {2}.
+971	{0} hat geheiratet.
+972	Ein Sohn
+973	Eine Tochter
+974	{0} ist geboren!
+975	Du hast dein Kind {0} genannt.
+976	Scheidung: Unterhalt und Vermögensteilung
+977	Du hast dich von {0} scheiden lassen. Unterhalt und Vermögensteilung: {1}.
+978	Du und {0} habt euch getrennt.
+979	Kurier
+980	Kellner
+981	Verkäufer im Sportgeschäft
+982	Akademietrainer
+983	TV-Experte
+984	Vereinsberater
+985	Bürojob
+986	Neuer Job: {0}.
+987	Du hast deinen Job als {0} gekündigt.
+988	In deiner Stadt gibt es einen Jungen, der sich in allem mit dir misst: {0}.
+989	Dein Rivale {0} wurde mit {1} Meister.
+990	Dein Rivale {0} ist Profi geworden: {1}.
+991	Dein Rivale {0} ist zu {1} gewechselt ({2}).
+992	Dein Rivale {0} hat seine Karriere beendet.
+993	Kein Berater
+994	Lokaler Berater
+995	Topberater
+996	Derzeit will dich kein Verein ausleihen
+997	Du wolltest verliehen werden, aber kein Verein hatte Interesse.
+998	Die Fans haben dir deinen Abschied nicht so leicht verziehen.
+999	Handgeld
+1000	auf Leihbasis
+1001	von der Akademie zu den Profis
+1002	erster Vertrag
+1003	hat mit dir ein neues Leben in {0} begonnen
+1004	eine Fernbeziehung begann
+1005	{0} ist nicht mit dir nach {1} gezogen; eine Fernbeziehung begann.
+1006	Du hast deinen Vertrag verlängert
+1007	Du wurdest verliehen
+1008	Du hast unterschrieben
+1009	· {0}/J. · {1} J.
+1010	· Handgeld
+1011	Du bist zu deinem Kindheitsverein zurückgekehrt. Die Stadt feierte wie an einem Feiertag.
+1012	Du bist schon verliehen
+1013	Leihanfragen gibt es nur für junge Spieler (23 und jünger)
+1014	Du bist Stammspieler; der Verein lässt dich nicht gehen
+1015	Du hast diese Saison schon gefragt
+1016	Der Verein hat deine Leihanfrage abgelehnt: „Wir wollen dich hier sehen.“
+1017	Der Verein hat deine Leihanfrage abgelehnt
+1018	Der Verein ist mit einer Leihe einverstanden; Angebote liegen auf dem Tisch.
+1019	{0} wollte seine Nummer nicht hergeben
+1020	{0} hat dir die Nummer {1} gegeben.
+1021	Deine Rückennummer: {0}.
+1022	Du hast vorerst kein Angebot angenommen. Du bist vereinslos.
+1023	Du hast die Vertragsverlängerung abgelehnt.
+1024	Training
+1025	Sprints und Beweglichkeit
+1026	Passspiel und Spielübersicht
+1027	Schuss und Abschluss
+1028	Ballgefühl und Dribbling
+1029	Verteidigung und Stellungsspiel
+1030	Kraft und Ausdauer
+1031	{0} verbessert sich, Fitness −4
+1032	Gegner- und Videoanalyse
+1033	Form +, Teamchemie +
+1034	Zusatzeinheit mit Mitspielern
+1035	Teamchemie ++
+1036	Regeneration
+1037	Physio und Massage
+1038	Fitness +12
+1039	Früh ins Bett, Handy aus
+1040	Fitness +8, Glück +
+1041	Leben
+1042	Abendessen mit deiner Partnerin
+1043	Beziehung +, Glück +
+1044	Zeit mit den Kindern
+1045	Bindung zu den Kindern +
+1046	Die Eltern besuchen
+1047	Familienbindung +
+1048	Die Geschwister treffen
+1049	Geschwisterbindung +
+1050	Freunde treffen
+1051	Freundschaft +, Glück +
+1052	Ausgehen und neue Leute kennenlernen
+1053	Chance auf Romantik
+1054	Kinder im Krankenhaus besuchen
+1055	Ruhm +, Glück +
+1056	Zur Arbeit: {0}
+1057	Bringt {0}
+1058	Firmenbesprechungen
+1059	Firmenleistung +
+1060	Investmentrecherche
+1061	Portfoliorendite +
+1062	Für deinen Kurs lernen
+1063	{0} Fortschritt
+1064	Bildung +
+1065	Medien
+1066	Social-Media-Post
+1067	Ruhm +
+1068	Ein Interview geben
+1069	Ruhm ++
+1070	Werbedreh
+1071	Sponsoreneinnahmen
+1072	Autogrammstunde
+1073	Moral +, Teamchemie +
+1074	Freistoßspezialist
+1075	Deine Schüsse drehen sich stärker
+1076	Standards und Effet üben
+1077	Vollstrecker
+1078	Bessere Präzision im Strafraum
+1079	Abschluss vor dem Tor
+1080	Fernschuss
+1081	Bessere Präzision von außerhalb des Strafraums
+1082	Fernschüsse üben
+1083	Kopfballstark
+1084	Präzise, kraftvolle Kopfbälle
+1085	Kopfball und Sprungkraft üben
+1086	Spielmacher
+1087	Genauere Pässe
+1088	Lange Bälle und Steilpässe üben
+1089	Erster Kontakt
+1090	Du kontrollierst harte Bälle mühelos
+1091	Ballkontrolle üben
+1092	Dribbler
+1093	Du gehst leichter an Zweikämpfen vorbei
+1094	Eins-gegen-eins-Dribbling üben
+1095	Balleroberer
+1096	Deine Tacklings gelingen öfter
+1097	Timing und Tackling üben
+1098	Eiskalt
+1099	Bei Elfmetern zuckst du nicht
+1100	Elfmeter üben
+1101	Spezialtraining
+1102	✔ {0} (nochmal: {1} +)
+1103	Auf dem Weg zu {0}: {1}/{2} · {3} mindestens {4}
+1104	✨ Neue Spezialfähigkeit: {0}! {1}.
+1105	Du hast das Limit für diesen Zeitraum erreicht
+1106	Nicht genug Energie ({0} nötig, {1} übrig)
+1107	Nicht genug Geld
+1108	✨ Neue Fähigkeit: {0}!
+1109	Ausgewogen
+1110	{0}: {1} Aufgaben erledigt · {2}⚡ übrig
+1111	Für diesen Plan gibt es nichts mehr zu tun
+1112	Deine Verletzung ist verheilt; du trainierst wieder mit dem Team.
+1113	Schwere Verletzung: {0} dauerhaft reduziert
+1114	Schwere Verletzung: {0}! Deine {1} wird nie mehr dieselbe sein. {2} Wochen Pause.
+1115	Du bist verletzt ({0}), {1} Wochen Pause.
+1116	Gehalt (Stammverein) + Leihzuschuss
+1117	Gehalt (nach Steuern und Berater)
+1118	Trainergehalt
+1119	Lebenshaltungskosten (Miete, Rechnungen …)
+1120	Du bist verletzt ({0} Wochen)
+1121	Du bist gesperrt (Rote Karte)
+1122	Du bist müde; du startest auf der Bank
+1123	Wegen Müdigkeit geschont
+1124	Du sitzt auf der Bank
+1125	Du bist in der Jugend; nicht im Profikader
+1126	Der Trainer hat dich nicht in den Kader berufen
+1127	Deine Kaderrolle ist gestiegen: {0}.
+1128	Deine Kaderrolle ist gesunken: {0}.
+1129	Die im Vertrag versprochene Rolle wird nicht gegeben; die Moral ist niedrig.
+1130	🏆 {0} MEISTER!
+1131	Ihr habt die Liga auf Platz {0} beendet.
+1132	Dein Team ist aufgestiegen!
+1133	Dein Team ist abgestiegen.
+1134	🥇 Der Ballon d'Or gehört dir!
+1135	⭐ Du wurdest zum besten Spieler der Liga gewählt.
+1136	👟 Du wurdest Torschützenkönig ({0} Tore).
+1137	Diese Saison warst du in der Form deines Lebens.
+1138	Diese Saison lief gar nichts.
+1139	Deine Leihe ist vorbei; du bist zurück bei {0}.
+1140	Rückkehr von der Leihe
+1141	Treueprämie
+1142	Treueprämie: {0}.
+1143	Dein Vertrag mit {0} ist ausgelaufen. Du bist vereinslos.
+1144	Dein Vertrag mit {0} ist ausgelaufen.
+1145	Mit 40 hast du die Schuhe an den Nagel gehängt.
+1146	Du bist gestorben.
+1147	Du hast deine Karriere beendet. Letzter Verein: {0}.
+1148	Jährliche Lebenshaltungskosten
+1149	Einkommen aus Job
+1150	Aus im Achtelfinale
+1151	Aus im Viertelfinale
+1152	Aus im Halbfinale
+1153	Finalist
+1154	Weltmeisterschaft
+1155	{0} hat die Qualifikation für {1} {2} verpasst.
+1156	Du hast dich aus dem Kader für {0} zurückgezogen.
+1157	Du bist im Kader von {0} für {1}!
+1158	Gruppenspiel {0}
+1159	(i. E. {0}-{1})
+1160	· deine Note {0}{1}
+1161	Aus in der Gruppenphase
+1162	Meister
+1163	🏆 {0} GEWINNT {1}! Dein Land feiert auf den Straßen.
+1164	{0} {1} Sieger: {2}
+1165	Jahresgehalt
+1166	Vertragslaufzeit
+1167	J.
+1168	Garantierte Rolle
+1169	Einsatzprämie
+1170	Tor-/Assistprämie
+1171	Ausstiegsklausel
+1172	Vereinswohnung
+1173	Ja
+1174	Nein
+1175	Dienstwagen
+1176	Anteil an Bildrechten
+1177	Treueprämie (Vertragsende)
+1178	Wir haben Geld, aber wir sind keine Narren.
+1179	Wir wollen dich wirklich.
+1180	Unser Angebot liegt auf dem Tisch.
+1181	{0} setzte sich: „{1}“
+1182	Dein Berater ergriff das Wort und führte die Verhandlungen.
+1183	{0}: „Abgemacht. Willkommen an Bord!“
+1184	{0} schloss die Akte: „Mit diesen Bedingungen geht es nicht weiter.“
+1185	Der Verein ist ausgestiegen.
+1186	Gesamtpaket
+1187	Diese Forderungen sind unrealistisch.
+1188	Wir liegen weit auseinander.
+1189	Wir haben andere Kandidaten.
+1190	Diese Zahlen sind eine Belastung für uns.
+1191	Du musst einen Schritt zurück machen.
+1192	Das kann ich dem Vorstand nicht verkaufen.
+1193	Wir sind nah dran, aber noch nicht da.
+1194	Geh noch etwas runter.
+1195	Bei ein, zwei Punkten sind wir uns uneinig.
+1196	{0}: „{1} Wir haben unser Gegenangebot vorgelegt.“
+1197	Du verteidigst. Dein Spieler verfolgt den Gegner automatisch; tippe, um ihn dorthin zu bewegen, wo du willst. TACKLING, wenn der Ball den Fuß des Gegners verlässt. GRÄTSCHE reicht weiter, riskiert aber ein Foul.
+1198	Elfmeter: in eine Ecke ziehen. Langes Ziehen ist hart, aber ungenau; der Torwart springt in eine Ecke.
+1199	Freistoß: im Bogen um die Mauer ziehen (Effet) oder mit „Hoch“ darüber. Du kannst auch zu einem Mitspieler im Strafraum flanken.
+1200	Flanke kommt! Solange der Ball in der Luft ist, Richtung Tor ziehen: du köpfst oder nimmst ihn volley, wenn er ankommt. Timing zählt.
+1201	Du hast den Ball und das Spiel pausiert. Ziehen und loslassen: Richtung und Länge des Pfeils bestimmen den Schuss. Zeig auf einen Mitspieler für einen automatischen Pass. Kurzes Ziehen legt dir den Ball vor und das Spiel läuft kurz weiter.
+1202	{0} ist frei!
+1203	ANGRIFF LÄUFT
+1204	{0} hat den Ball gehalten
+1205	BALL VERLOREN
+1206	GEGNERBALL
+1207	{0} hat getackelt
+1208	{0} hat den Ball erobert
+1209	Pass! Jetzt wird {0} gefährlich.
+1210	ABSEITS
+1211	Du
+1212	{0} stand hinter der Linie
+1213	⚽ Tor von {0}
+1214	GEGENTOR
+1215	Du konntest den Schuss nicht blocken
+1216	Der Torwart kam nicht ran
+1217	(vom Pfosten)
+1218	⚽ TOR! {0}{1}
+1219	TOR!
+1220	Vom Pfosten rein!
+1221	— deine Vorlage
+1222	Vorlage: {0}
+1223	{0} hat getroffen
+1224	GEHALTEN
+1225	Gefahr gebannt
+1226	TORWARTBALL
+1227	Guter Schuss, aber der Torwart war da
+1228	Genau auf den Torwart
+1229	GEFAHR GEBANNT
+1230	Der Ball ging ins Aus
+1231	TORWART PARIERT
+1232	Tolle Parade, zur Seite abgewehrt
+1233	PFOSTEN!
+1234	AUS
+1235	DANEBEN
+1236	Vom Pfosten ins Aus
+1237	Über die Latte
+1238	Nicht aufs Tor
+1239	BALL EROBERT!
+1240	UNSER BALL
+1241	Sauberes Tackling
+1242	{0} hat den Ball genommen
+1243	Geklärt
+1244	IN DIE MAUER
+1245	CHANCE VORBEI
+1246	Tolle Parade
+1247	Von der Mauer geblockt
+1248	Freier Ball
+1249	Spiel unterbrochen
+1250	Pass: {0}
+1251	Schuss gesetzt: du triffst ihn, wenn der Ball ankommt.
+1252	Mit dem Ball unterwegs …
+1253	Rettende Grätsche!
+1254	🟥 Rote Karte! 2 Spiele gesperrt.
+1255	⚽ Elfmetertor: {0}
+1256	ELFMETER
+1257	Foul; Elfmeter verwandelt
+1258	Elfmeter gehalten
+1259	ROTE KARTE
+1260	GELBE KARTE
+1261	Rücksichtslose Grätsche
+1262	Foul von hinten
+1263	Verpasst! Zurück!
+1264	Du bist reingegrätscht, warst aber zu weit weg.
+1265	Zu weit: erst näher ran.
+1266	TOR
+1267	ZIELEN
+1268	⏸ DEIN ZUG
+1269	ZEITLUPE
+1270	HOCH
+1271	PASS
+1272	BALLKONTAKT
+1273	ZU HART
+1274	KRAFT
+1275	WIND
+1276	DU
+1277	⚽ Tor von {0}: {1}
+1278	Halbzeit: {0} {1}-{2} {3}
+1279	Du bist eingewechselt!
+1280	— ihr habt gewonnen!
+1281	— ihr seid raus.
+1282	Elfmeterschießen: {0}-{1} {2}
+1283	⚽ TOR! {0}
+1284	⚽ Tor von {0} (du warst am Angriff beteiligt)
+1285	⚽ Tor! Vorlage: {0}
+1286	Du hast den Elfmeter verschossen.
+1287	🏆 Ihr habt {0} gewonnen!
+1288	{0}: {1} ist im {2} gegen {3} ausgeschieden.
+1289	{0}: Gruppenplatz {1}, ihr steht im Achtelfinale.
+1290	{0}: Gruppenplatz {1}, ihr seid raus.
+1291	{0}: ihr seid im {1} ausgeschieden.
+1292	Du hast ein Pflichtspiel für {0} bestritten; du kannst die Nationalmannschaft nicht mehr wechseln.
+1293	Einsatz- und Torprämien
+1294	im Spiel
+1295	Siegprämie
+1296	TACKLING
+1297	GRÄTSCHE
+1298	⬆ Hoch (an)
+1299	⬆ Hoch

@@ -29,7 +29,7 @@
 }
 const FILM = { W: 1080, H: 1920 };
 function filmFrames(e) {
-  const fm = e.fm || {}, U = s => s.toLocaleUpperCase(LANG === 'en' ? 'en' : 'tr'), F = [];
+  const fm = e.fm || {}, U = s => s.toLocaleUpperCase(locOf()), F = [];
   const yrs = n => T(`${n} yaş`);
   F.push({ k: 'BÖLÜM 1', t: U(e.n), s: [`${e.y0} · ${e.city ? T(e.city) + ', ' : ''}${T(e.ct)}`, T('Bir futbol hayatı başlıyor.')], big: String(e.y0) });
   if (fm.f) F.push({ k: 'BÖLÜM 2', t: U(T('İlk imza')), s: [clubName(fm.f.n), `${fm.f.y}${fm.f.how === 'kiralık' ? ' · ' + T('kiralık') : ''}`, T('Hayalin kâğıda döküldüğü gün.')], big: String(fm.f.y) });
@@ -76,7 +76,7 @@ function filmCanvas(e, fr, i, n) {
   x.textAlign = 'right'; x.fillStyle = mut; x.font = `500 32px ${B}`; x.fillText(T('Geriye ne bırakacaksın?'), W - 80, H - 90); x.textAlign = 'left';
   return cv;
 }
-function U44(s) { return String(s).toLocaleUpperCase(LANG === 'en' ? 'en' : 'tr'); }
+function U44(s) { return String(s).toLocaleUpperCase(locOf()); }
 function wrap44(x, s, maxW, font) { x.font = font; const w = String(s).split(' '), out = []; let cur = ''; for (const t of w) { const n2 = cur ? cur + ' ' + t : t; if (x.measureText(n2).width > maxW && cur) { out.push(cur); cur = t; } else cur = n2; } if (cur) out.push(cur); return out.slice(0, 3); }
 
 let FILMURLS = [], FILMI = 0, FILME = null;

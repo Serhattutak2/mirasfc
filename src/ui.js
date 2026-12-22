@@ -188,7 +188,7 @@ function mk() {
   g.nats.forEach(n => g.story.unshift({ a: 0, t: n.why }));
   if (Math.random() < .4) addFriend('çocukluk', 65);
   const opening = P([`${city}'${loc(city)}, ${HOME[g.fam.lv]} büyüdün.`, `Gözlerini ${city}'${loc(city)} açtın; ilk evin ${HOME[g.fam.lv]} idi.`, `${P(['Karlı bir kış', 'Yağmurlu bir bahar', 'Sıcak bir yaz', 'Serin bir sonbahar'])} gününde ${city}'${loc(city)} dünyaya geldin. Çocukluğun ${HOME[g.fam.lv]} geçti.`]);
-  const txt = `${opening} Baban ${g.fam.father.n} ${JOBS[g.fam.lv][0]}, annen ${g.fam.mother.n} ${JOBS[g.fam.lv][1]}.${g.fam.sibs.filter(s => s.age > 0).length ? ' Seni evde ' + g.fam.sibs.filter(s => s.age > 0).map(s => s.n).join(' ve ') + ' karşıladı.' : ''}${hc ? ` Şehrin takımı ${clubName(hc.n)}.` : ''}${g.favClub && club(g.favClub) ? ` Evde herkes ${clubName(club(g.favClub).n)} tutuyor.` : ''} Hayalin: ${DREAMS[g.dream].toLocaleLowerCase('tr')}.`;
+  const txt = `${opening} Baban ${g.fam.father.n}, ${JOBS[g.fam.lv][0]}; annen ${g.fam.mother.n}, ${JOBS[g.fam.lv][1]}.${g.fam.sibs.filter(s => s.age > 0).length ? ' Seni evde ' + g.fam.sibs.filter(s => s.age > 0).map(s => s.n).join(' ve ') + ' karşıladı.' : ''}${hc ? ` Şehrin takımı ${clubName(hc.n)}.` : ''}${g.favClub && club(g.favClub) ? ` Evde herkes ${clubName(club(g.favClub).n)} tutuyor.` : ''} Hayalin: ${DREAMS[g.dream].toLocaleLowerCase('tr')}.`;
   g.story.unshift({ a: 0, t: txt }); L(txt);
   scr = 'game'; tab = 'home'; sv(); draw();
 }
@@ -349,7 +349,7 @@ function ntCard() {
   const opts = [{ ct: g.ct, why: 'Doğduğun ülke.' }].concat(g.nats || []);
   return `<div class="card"><div class="eyebrow">Milli takım</div><div class="row-b"><div>${kit(...(NTCOL[nc] || ['#333', '#fff']))}<b class="h3">${esc(nc)}</b>${g.ntLock ? ' <span class="tag r3">Kesin</span>' : ''}</div><span class="m">${lv === 'A' ? 'A takım seviyesindesin' : lv === 'U21' ? 'U21 seviyesindesin' : g.ntRet ? 'Milli takımı bıraktın' : 'Kadro dışı'}</span></div>
   <div class="kvs"><div class="kv"><span>A takım</span><b>${g.nat.caps} maç · ${g.nat.g} gol</b></div><div class="kv"><span>U21</span><b>${g.nat.u21 || 0} maç · ${g.nat.u21g || 0} gol</b></div><div class="kv"><span>Seçilme eşiği</span><b>~${Math.round(nd)} (sen ${v})</b></div><div class="kv"><span>Milli takım gücü</span><b>${Math.round(ntStr(nc))}</b></div></div>
-  ${opts.length > 1 ? `<div class="eyebrow">Oynayabileceğin ülkeler</div>${opts.map(o => `<div class="kv"><span>${esc(o.ct)}${o.ct === nc ? ' ✓' : ''}</span><b class="m">${esc(o.why)}</b></div>`).join('')}<div class="m">${g.ntLock ? 'Resmi maça çıktığın için seçimin kesinleşti.' : 'Bir ülkeyle resmi maça çıkana kadar diğer federasyonlar seni davet edebilir.'}</div>` : ''}
+  ${opts.length > 1 ? `<div class="eyebrow">Oynayabileceğin ülkeler</div>${opts.map(o => `<div class="kv"><span><span>${esc(o.ct)}</span>${o.ct === nc ? ' ✓' : ''}</span><b class="m">${esc(o.why)}</b></div>`).join('')}<div class="m">${g.ntLock ? 'Resmi maça çıktığın için seçimin kesinleşti.' : 'Bir ülkeyle resmi maça çıkana kadar diğer federasyonlar seni davet edebilir.'}</div>` : ''}
   ${g.ntRet && g.phase === 'pro' && g.age < 35 ? `<button class="btn ghost" onclick="g.ntRet=0;L('Milli takıma dönüş kapısını açtın.');sv();draw()">Milli takıma dön</button>` : ''}
   ${g.trh.length ? `<div class="eyebrow">Turnuvalar</div>${g.trh.slice(0, 6).map(x => `<div class="kv"><span>${x.y} ${esc(x.n)}</span><b>${esc(x.r)}</b></div>`).join('')}` : ''}<div class="m">Milli maçlar 10, 20 ve 31. haftalarda oynanır; çağrıldığında katılıp katılmamak senin kararın. Maçları kendin oynayabilirsin.</div></div>`;
 }
@@ -466,7 +466,7 @@ function coachCareerCard() {
   const rep = cRep(), rk = cwRank(), top = ensureCW().slice().sort((a, b) => b.r - a.r).slice(0, 5), C = g.coach;
   const H = (g.cHist || []).slice(0, 8);
   return `<div class="card"><div class="eyebrow">Antrenörlük kariyerin</div>
-  <div class="prow"><span>İtibar</span>${bar(rep, 100)}<b>${rep}</b></div><div class="m">Dünya sıralaması: <b class="gold">${rk}.</b> · Lisans ${LIC[g.lic || 0]}${C ? ` · son maçlar ${(C.f5 || []).map(x => LANG === 'en' ? (x === 3 ? 'W' : x === 1 ? 'D' : 'L') : (x === 3 ? 'G' : x === 1 ? 'B' : 'M')).join(' ') || '—'}` : ''}</div>
+  <div class="prow"><span>İtibar</span>${bar(rep, 100)}<b>${rep}</b></div><div class="m">Dünya sıralaması: <b class="gold">${rk}.</b> · Lisans ${LIC[g.lic || 0]}${C ? ` · son maçlar ${(C.f5 || []).map(x => LANG !== 'tr' ? [...({ en: 'WDL', de: 'SUN', es: 'GEP', zh: '胜平负' }[LANG] || 'WDL')][x === 3 ? 0 : x === 1 ? 1 : 2] : (x === 3 ? 'G' : x === 1 ? 'B' : 'M')).join(' ') || '—'}` : ''}</div>
   <div class="rank">${top.map((c, i) => `<div><span>${i + 1}.</span><b>${esc(c.nw ? c.n : alter(c.n))}</b><em>${c.r}</em></div>`).join('')}${rk > 5 ? `<div class="me"><span>${rk}.</span><b>${esc(g.name)} (sen)</b><em>${rep}</em></div>` : ''}</div>
   <div class="m">İtibar; hedefleri tutturmak, kupa ve terfiyle yükselir, küme düşme ve kovulmayla düşer. Büyük kulüpler yalnızca yüksek itibarlı hocalara bakar.</div>
   ${H.length || C ? `<div class="eyebrow">Geçmiş</div>${C ? `<div class="kv"><span>${C.start}– · ${esc(clubName(C.n))}</span><b>şu an · ${C.s + 1}. sezon</b></div>` : ''}${H.map(x => `<div class="kv"><span>${x.y} · ${esc(clubName(x.n))}</span><b>${esc(x.r)}</b></div>`).join('')}` : ''}</div>`;
