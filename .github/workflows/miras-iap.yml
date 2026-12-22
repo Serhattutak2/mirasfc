@@ -1,0 +1,32 @@
+# Miras FC: "Tam Sürüm" satın alma ürününü App Store Connect'te kurar (inceleme gönderimi yapmaz).
+# Günlük: Releases > ci-logs > miras-iap.txt
+name: Miras IAP
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  iap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      KID: ${{ secrets.ASC_KEY_ID }}
+      ISS: ${{ secrets.ASC_ISSUER_ID }}
+      P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install --quiet pyjwt cryptography
+      - name: Çalıştır
+        run: |
+          set -o pipefail
+          python3 tools/miras_iap.py 2>&1 | tee "$RUNNER_TEMP/log.txt"
+      - name: Günlüğü yayınla
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f "$RUNNER_TEMP/log.txt" ] || exit 0
+          cp "$RUNNER_TEMP/log.txt" miras-iap.txt
+          gh release upload ci-logs miras-iap.txt --clobber
