@@ -391,6 +391,18 @@ tr.clk{cursor:pointer}
 .doc .chips button{color:#3a2614;border-color:#7a4a1666;background:#ffffff70}.doc .chips button.on{background:var(--brass);color:#1d1108;border-color:var(--brass)}
 .fac.krl small em,.fac.ult small em{color:#ff8a78;font-style:normal}
 
+/* ===== sade arka plan ===== */
+#bgfx{background:linear-gradient(180deg,#17120f 0%,#100c0a 45%,#0b0908 100%)!important}
+#bgfx .l,#bgfx .bk,#bgfx .sweep,#bgfx .glow2{display:none!important}
+#bgfx .glow{inset:-20% -20% auto!important;height:55%!important;opacity:.35!important;background:radial-gradient(60% 60% at 50% 0%,color-mix(in srgb,var(--c1,#a72412) 55%,transparent),transparent 72%)!important}
+#bgfx .noise{opacity:.04!important}
+
+.scd{margin:12px 0;border-radius:14px;background:var(--card);border:1px solid #d2ab5533;padding:0 14px}
+.scd summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;cursor:pointer}.scd summary::-webkit-details-marker{display:none}
+.scd summary b{font-family:Oswald;font-weight:500;color:var(--brass);font-size:16px}.scd summary span{color:var(--mute);font-size:13px;text-align:right}
+.scd summary::after{content:"▾";color:var(--brass);transition:transform .2s}.scd[open] summary::after{transform:rotate(180deg)}.scd[open]{padding-bottom:12px}
+.lnp.v2{display:block;width:100%;height:auto;margin:10px 0;border-radius:16px;box-shadow:0 14px 30px #0008}
+
 
 body::before,body::after{content:none!important}
 #bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:#0c0705;transition:background .6s}
@@ -1474,14 +1486,14 @@ function renderPanels(){renderKadro();renderTransfer();renderKulup();renderLig()
 
 // ---- Kadro
 function lineupSVG(){const xi=bestXI(),pts=formPts(diz()),byPos={KL:[],DF:[],OS:[],FV:[]};xi.forEach(p=>byPos[p.pos].push(p));
-  const order=[...byPos.KL,...byPos.DF,...byPos.OS,...byPos.FV],k=me().k;
-  return `<svg viewBox="0 0 360 310" class="stad lnp"><defs><pattern id="lmw" width="30" height="250" patternUnits="userSpaceOnUse"><rect width="15" height="250" fill="#1c7a48"/><rect x="15" width="15" height="250" fill="#22874f"/></pattern><radialGradient id="llt" cx=".5" cy=".5" r=".7"><stop offset="0" stop-color="#fff6d0" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient></defs>
-  <rect x="2" y="2" width="356" height="306" rx="10" fill="url(#lmw)"/><rect x="2" y="2" width="356" height="306" rx="10" fill="url(#llt)"/>
-  <g stroke="#ffffffaa" fill="none" stroke-width="1.2"><rect x="10" y="10" width="340" height="290"/><path d="M180 10v290"/><circle cx="180" cy="155" r="28"/><rect x="10" y="95" width="46" height="120"/><rect x="304" y="95" width="46" height="120"/><path d="M56 134A22 22 0 0 1 56 176M304 134A22 22 0 0 0 304 176"/></g>
-  ${order.map((p,i)=>{const[x,y]=pts[i]||[.5,.5],X=28+(x-.05)/.66*296,Y=30+y*250,inj=p.sak>0;
-    return `<g><circle cx="${X}" cy="${Y+1.5}" r="15.5" fill="#0006"/><circle cx="${X}" cy="${Y}" r="15" fill="${k[0]}" stroke="${k[1]==='#ffffff'?'#fff':k[1]}" stroke-width="2"/>${face(p,28,k).replace('<svg viewBox="0 0 64 64"',`<svg x="${X-14}" y="${Y-14}" viewBox="0 0 64 64"`)}
-    <rect x="${X+7}" y="${Y-18}" width="17" height="12" rx="3" fill="${p.ovr>=G.squad.reduce((a,q)=>Math.max(a,q.ovr),0)-2?'#f2c14e':'#1a120c'}" stroke="#f2c14e" stroke-width=".8"/><text x="${X+15.5}" y="${Y-9}" text-anchor="middle" font-family="Oswald" font-size="9" fill="${p.ovr>=G.squad.reduce((a,q)=>Math.max(a,q.ovr),0)-2?'#1a120c':'#f2c14e'}">${p.ovr}</text>
-    <rect x="${X-27}" y="${Y+16}" width="54" height="12" rx="6" fill="#0b0f18d9"/><text x="${X}" y="${Y+25}" text-anchor="middle" font-family="Manrope" font-weight="700" font-size="8.2" fill="${inj?'#ff7a66':'#fff'}">${esc((p.ad||'').split(' ').slice(-1)[0].slice(0,11))}</text></g>`}).join('')}</svg>`}
+  const order=[...byPos.KL,...byPos.DF,...byPos.OS,...byPos.FV],k=me().k,top=G.squad.reduce((a,q)=>Math.max(a,q.ovr),0)-2,sl=k[1]==='#ffffff'?'#fff':k[1];
+  return `<svg viewBox="0 0 360 480" class="stad lnp v2"><defs><pattern id="lmw" width="360" height="48" patternUnits="userSpaceOnUse"><rect width="360" height="24" fill="#1d7c49"/><rect y="24" width="360" height="24" fill="#228650"/></pattern><radialGradient id="llt" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#fff6d0" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs>
+  <rect width="360" height="480" rx="16" fill="url(#lmw)"/><rect width="360" height="480" rx="16" fill="url(#llt)"/>
+  <g stroke="#ffffffb0" fill="none" stroke-width="1.4"><rect x="14" y="14" width="332" height="452" rx="2"/><path d="M14 240h332"/><circle cx="180" cy="240" r="40"/><rect x="95" y="14" width="170" height="64"/><rect x="140" y="14" width="80" height="24"/><rect x="95" y="402" width="170" height="64"/><rect x="140" y="442" width="80" height="24"/><path d="M146 78a36 36 0 0 0 68 0M146 402a36 36 0 0 1 68 0"/></g>
+  ${order.map((p,i)=>{const[x,y]=pts[i]||[.5,.5],Y=436-(x-.05)/.61*362,X=34+y*292,inj=p.sak>0,best=p.ovr>=top,nm=esc((p.ad||'').split(' ').slice(-1)[0].slice(0,12));
+    return `<g class="lt"><ellipse cx="${X}" cy="${Y+21}" rx="17" ry="4" fill="#0007"/><circle cx="${X}" cy="${Y}" r="21" fill="${k[0]}" stroke="${sl}" stroke-width="2.5"/>${face(p,38,k).replace('<svg viewBox="0 0 64 64"',`<svg x="${X-19}" y="${Y-19}" viewBox="0 0 64 64"`)}
+    <rect x="${X+11}" y="${Y-25}" width="22" height="15" rx="4" fill="${best?'#f2c14e':'#120c08'}" stroke="#f2c14e" stroke-width="1"/><text x="${X+22}" y="${Y-13.5}" text-anchor="middle" font-family="Oswald" font-size="11.5" fill="${best?'#120c08':'#f2c14e'}">${p.ovr}</text>
+    <rect x="${X-34}" y="${Y+23}" width="68" height="17" rx="8.5" fill="#080b12e6"/><text x="${X}" y="${Y+35.5}" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="11" fill="${inj?'#ff7a66':'#fff'}">${nm}</text></g>`}).join('')}</svg>`}
 function kadroRules(){const R=rules(),yab=G.squad.filter(isYab),out=[];
   if(R.maxYab!=null){const young=yab.filter(p=>p.yas<=G.y0+G.season-1-2003).length;out.push(`Yabancı: <b>${yab.length}/${R.maxYab}</b>${R.young?` · 2003 sonrası doğumlu yabancı: <b>${young}/${R.young}</b>${young<R.young&&yab.length>=R.maxYab-1?' <em>eksik</em>':''}`:''}${yab.length>R.maxYab?` <em>Fazla ${yab.length-R.maxYab} yabancı maçlarda oynayamaz.</em>`:''}`)}
   if(R.minYerli!=null){const y=G.squad.length-yab.length;out.push(`Yerli oyuncu: <b>${y}</b> (en az ${R.minYerli})${y<R.minYerli?' <em>eksik: takım gücü düşer</em>':''}`)}
@@ -2314,7 +2326,8 @@ function startMatch(){
   const ab3=s=>s.replace(/^(FC|SC|AFC|CD|UD|US|AS|SV|1\. FC) /,'').slice(0,3).toLocaleUpperCase('tr-TR');G.cur.hc=hc;G.cur.ac=ac;G.cur.gm=[];
   $('#sb').innerHTML=`<div class="bug"><div class="bt" style="--tc:${hc}">${crest(H,26,30)}<b>${esc(ab3(H.ad))}</b></div><div class="bsc"><span id="sc">0 - 0</span></div><div class="bt r" style="--tc:${ac}"><b>${esc(ab3(A.ad))}</b>${crest(A,26,30)}</div></div><div class="bmeta"><span class="live"><i></i>CANLI</span><span id="mn">0'</span><span class="bl">${esc(lgName(me()))}</span><button class="sesb" aria-label="Ses" onclick="sesToggle()">${sesIk()}</button></div><div class="bnames"><span>${esc(H.ad)}</span><span>${esc(A.ad)}</span></div>`;
   FORM=formPts(diz());const hs=H.k[1]&&H.k[1]!==hc?H.k[1]:'#fff',as_=A.k[0]===ac?(A.k[1]||'#111'):A.k[0];
-  $('#dots').innerHTML=FORM.map((_,k)=>`<circle id="h${k}" r="${k?5.8:5.4}" fill="${k?hc:'#e9c43a'}" stroke="${k?hs:'#111'}" stroke-width="1.6"/>`).join('')+FORM.map((_,k)=>`<circle id="a${k}" r="${k?5.8:5.4}" fill="${k?ac:'#58c4ff'}" stroke="${k?(as_===ac?'#111':as_):'#111'}" stroke-width="1.6"/>`).join('');
+  const tc=c=>{const h=(c||'#000').replace('#','');const n=parseInt(h.length===3?h.split('').map(x=>x+x).join(''):h,16);return((n>>16)*299+((n>>8)&255)*587+(n&255)*114)/1000>150?'#111':'#fff'};
+  $('#dots').innerHTML=FORM.map((_,k)=>`<g id="h${k}"><circle r="7.4" fill="${k?hc:'#e9c43a'}" stroke="${k?hs:'#111'}" stroke-width="1.6"/><text y="2.6" text-anchor="middle" font-family="Oswald" font-size="7.2" fill="${k?tc(hc):'#111'}">${k+1}</text></g>`).join('')+FORM.map((_,k)=>`<g id="a${k}"><circle r="7.4" fill="${k?ac:'#58c4ff'}" stroke="${k?(as_===ac?'#111':as_):'#111'}" stroke-width="1.6"/><text y="2.6" text-anchor="middle" font-family="Oswald" font-size="7.2" fill="${k?tc(ac):'#111'}">${k+1}</text></g>`).join('');
   {const cr=$('#crowd');if(cr){let d='';const hc2=H.k[1]==='#ffffff'?'#eee':H.k[1];for(const [y0,hm] of [[0,.8],[193,.65]])for(let i=0;i<150;i++){const x=6+Math.random()*378,y=y0+1+Math.random()*5.5,q=Math.random();d+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="1.1" fill="${q<hm*.6?hc:q<hm?hc2:q<hm+.2?ac:'#d8d0c0'}"/>`}cr.innerHTML=d;if(isDerbi(H.id,A.id))tifo(cr,(H.ad.split(' ')[0]+' · BU ŞEHİR BİZİM').toLocaleUpperCase('tr-TR'),hc,hc2)}}
   $('#mom').innerHTML='';$('#mst').innerHTML='';
   sfx('duduk');ambStart();
@@ -2375,7 +2388,7 @@ function frame(now){
       const P=MS.pos[id]||(MS.pos[id]={x:tx,y:ty});P.x+=(tx-P.x)*.08;P.y+=(ty-P.y)*.08;
       const d=Math.hypot(P.x-bx,P.y-by);if(tm===sd&&k>0&&d<nd){nd=d;near=P}}});
   if(near){near.x+=(bx-.012*(sd?-1:1)-near.x)*.25;near.y+=(by-near.y)*.25}
-  for(const id in MS.pos){const c=document.getElementById(id);if(c){c.setAttribute('cx',X(MS.pos[id].x).toFixed(1));c.setAttribute('cy',Y(MS.pos[id].y).toFixed(1))}}
+  for(const id in MS.pos){const c=document.getElementById(id);if(c)c.setAttribute('transform',`translate(${X(MS.pos[id].x).toFixed(1)} ${Y(MS.pos[id].y).toFixed(1)})`)}
   if(MS.t>=90&&E.m>=90&&!MS.pendingO){if(!MS.done){MS.done=1;feed(90,`Maç sona erdi: ${MS.H.ad} ${MS.g[0]}-${MS.g[1]} ${MS.A.ad}.`);$('#skip').hidden=false;$('#spd').hidden=true;talkUI();G.cur.R={gh:E.g[0],ga:E.g[1],st:E.st,goals:MS.goals,xi:MS.xi}}}
   RAF=requestAnimationFrame(frame);
 }
@@ -2742,7 +2755,7 @@ function settleSwap(){const S=G.pendSwap;if(!S)return;const p=G.squad.find(x=>x.
 // ---------------- SCOUT AĞI ----------------
 const SCC=['TR','EN','DE','ES','IT','FR','NL','PT','BR','AR','BE','HR','RS','NG','SN','JP'];
 const scMax=()=>2+stf('scout');
-function scoutHTML2(){const A=(G.scn&&G.scn.s===G.season)?G.scn.c:[];return `<h4 class="ph">Scout ağı</h4><div class="mute">Scout gönderdiğin ülkelerden daha iyi ve %18 daha ucuz oyuncular piyasaya düşer; güçleri kesin bilinir. Ülke başına sezonluk ${money(FX(.25))} · en fazla ${scMax()} ülke (scout şefin geliştikçe artar).</div><div class="chips" data-scn>${SCC.map(k=>`<button data-sck="${k}" class="${A.includes(k)?'on':''}">${esc(natAd(k))}</button>`).join('')}</div>`}
+function scoutHTML2(){const A=(G.scn&&G.scn.s===G.season)?G.scn.c:[];return `<details class="scd"${A.length?'':''}><summary><b>Scout ağı</b><span>${A.length?A.map(natAd).join(', '):'Henüz scout yok · dokun ve ülke seç'}</span></summary><div class="mute">Scout gönderdiğin ülkelerden daha iyi ve %18 daha ucuz oyuncular piyasaya düşer; güçleri kesin bilinir. Ülke başına sezonluk ${money(FX(.25))} · en fazla ${scMax()} ülke (scout şefin geliştikçe artar).</div><div class="chips" data-scn>${SCC.map(k=>`<button data-sck="${k}" class="${A.includes(k)?'on':''}">${esc(natAd(k))}</button>`).join('')}</div></details>`}
 function scoutToggle(k){G.scn=(G.scn&&G.scn.s===G.season)?G.scn:{s:G.season,c:[]};const A=G.scn.c;
   if(A.includes(k))return msg('Scout sahada','Bu sezon için sözleşme imzalandı; ağdan çıkarılamaz.');
   if(A.length>=scMax())return msg('Ağ dolu',`En fazla ${scMax()} ülkeye scout gönderebilirsin. Scout şefini geliştir.`);
