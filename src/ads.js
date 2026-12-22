@@ -1,4 +1,4 @@
-/* Build: 2026-12-22 v5.1 — reklamsız: ücretsiz dene + tek seferlik Tam Sürüm */
+/* Build: 2026-12-22 v5.1.0 (gönderim) — reklamsız: ücretsiz dene + tek seferlik Tam Sürüm */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
