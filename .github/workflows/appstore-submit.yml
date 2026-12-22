@@ -27,6 +27,8 @@ jobs:
       APP_ID: com.serhattutak.mirasfc
       VER: ${{ github.event.inputs.app_version }}
       AUTO_RELEASE: "1"
+      IAP_PRODUCT: com.serhattutak.mirasfc.full
+      IAP_RETIRE: "1"
       MEDIA_DIR: ${{ github.event.inputs.media_dir }}
       TR_NOTES: |
         Maç motoru yenilendi:

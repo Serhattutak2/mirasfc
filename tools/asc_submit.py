@@ -153,8 +153,28 @@ if not has:
 else:
     print("Sürüm zaten gönderimde.")
 
+# Satın alma ürünü (Tam Sürüm) sürümle birlikte incelemeye + eski ürünleri satıştan kaldır
+IAP_PRODUCT = os.environ.get("IAP_PRODUCT", "")
+if IAP_PRODUCT:
+    st, r = api("GET", f"/v1/apps/{app_id}/inAppPurchasesV2?limit=200")
+    for it in r.get("data", []):
+        pid, ist = it["attributes"].get("productId"), it["attributes"].get("state")
+        if pid == IAP_PRODUCT:
+            print("Satın alma ürünü:", pid, ist)
+            if ist in ("READY_TO_SUBMIT", "DEVELOPER_ACTION_NEEDED", "REJECTED"):
+                st2, r2 = api("POST", "/v1/inAppPurchaseSubmissions", {"data": {"type": "inAppPurchaseSubmissions", "relationships": {"inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": it["id"]}}}}})
+                print("  ✓ incelemeye eklendi" if st2 in (200, 201) else "  ✗ eklenemedi: " + errtxt(r2))
+        elif os.environ.get("IAP_RETIRE") == "1":
+            st2, r2 = api("POST", "/v1/inAppPurchaseAvailabilities", {"data": {"type": "inAppPurchaseAvailabilities", "attributes": {"availableInNewTerritories": False},
+                "relationships": {"inAppPurchase": {"data": {"type": "inAppPurchases", "id": it["id"]}}, "availableTerritories": {"data": []}}}})
+            print("  eski ürün satıştan kaldırıldı:" if st2 in (200, 201) else "  ✗ kaldırılamadı:", pid, "" if st2 in (200, 201) else errtxt(r2))
+
 # gönder
-st, r = api("PATCH", f"/v1/reviewSubmissions/{sub_id}",
-            {"data": {"type": "reviewSubmissions", "id": sub_id, "attributes": {"submitted": True}}})
-if st != 200: die("Gönderim onaylanamadı", r)
+for _k in range(20):
+    st, r = api("PATCH", f"/v1/reviewSubmissions/{sub_id}",
+                {"data": {"type": "reviewSubmissions", "id": sub_id, "attributes": {"submitted": True}}})
+    if st == 200: break
+    if "not ready to be submitted yet" in json.dumps(r): print("  sürüm henüz hazır değil, bekleniyor…"); time.sleep(30); continue
+    break
+if st != 200: print("AYRINTI:", json.dumps(r, ensure_ascii=False)[:4000]); die("Gönderim onaylanamadı", r)
 print("GÖNDERİLDİ ✓  Durum:", r["data"]["attributes"].get("state"))
