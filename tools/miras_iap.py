@@ -18,7 +18,7 @@ P8 = "\n".join(l.strip() for l in os.environ.get("P8", "").replace("\r", "").spl
 BASE = "https://api.appstoreconnect.apple.com"
 LOK = {
     "tr": ("Tam Sürüm", "Sınırsız kariyer, kuşaklar boyu miras, tüm özellikler."),
-    "en-US": ("Full Version", "Unlimited career, generational legacy and every feature."),
+    "en-US": ("Full Version", "Unlimited career, family legacy and every feature."),
     "de-DE": ("Vollversion", "Endlose Karriere, Vermächtnis, alle Funktionen."),
     "es-ES": ("Versión completa", "Carrera ilimitada, legado y todo desbloqueado."),
     "zh-Hans": ("完整版", "无限生涯、跨世代传承，解锁全部功能。"),
