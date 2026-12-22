@@ -17,10 +17,10 @@ ISS = "".join(c for c in os.environ.get("ISS", "") if c.isalnum() or c == "-")
 P8 = "\n".join(l.strip() for l in os.environ.get("P8", "").replace("\r", "").split("\n") if l.strip()) + "\n"
 BASE = "https://api.appstoreconnect.apple.com"
 LOK = {
-    "tr": ("Tam Sürüm", "Sınırsız kariyer, kuşaklar boyu miras ve tüm özellikler."),
+    "tr": ("Tam Sürüm", "Sınırsız kariyer, kuşaklar boyu miras, tüm özellikler."),
     "en-US": ("Full Version", "Unlimited career, generational legacy and every feature."),
-    "de-DE": ("Vollversion", "Unbegrenzte Karriere, Vermächtnis über Generationen, alles frei."),
-    "es-ES": ("Versión completa", "Carrera ilimitada, legado entre generaciones y todo desbloqueado."),
+    "de-DE": ("Vollversion", "Endlose Karriere, Vermächtnis, alle Funktionen."),
+    "es-ES": ("Versión completa", "Carrera ilimitada, legado y todo desbloqueado."),
     "zh-Hans": ("完整版", "无限生涯、跨世代传承，解锁全部功能。"),
 }
 NOT = ("Non-consumable purchase that permanently unlocks the full game after the free part "
