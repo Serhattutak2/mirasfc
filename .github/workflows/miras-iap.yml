@@ -25,7 +25,7 @@ jobs:
       - name: Çalıştır
         run: |
           set -o pipefail
-          if [ "${{ github.event.inputs.adim }}" = kontrol ]; then python3 tools/miras_iap_check.py; else python3 tools/miras_iap.py; fi 2>&1 | tee "$RUNNER_TEMP/log.txt"
+          if [ "${{ github.event.inputs.adim }}" = kontrol ]; then python3 tools/miras_iap_check.py; elif [ "${{ github.event.inputs.adim }}" = yeniden ]; then python3 tools/miras_resubmit.py; else python3 tools/miras_iap.py; fi 2>&1 | tee "$RUNNER_TEMP/log.txt"
       - name: Günlüğü yayınla
         if: always()
         env:
