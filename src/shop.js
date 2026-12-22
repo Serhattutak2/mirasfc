@@ -32,7 +32,7 @@ function dailyClaim(dbl) {
 }
 function dailyCard() {
   const A = acct(); if (!A.dailyPending) return '';
-  return `<div class="card q daily"><div class="eyebrow gold">Günlük ödül · ${A.streak}/7. gün</div><div class="dstreak">${DAILY.map((v, i) => `<span class="${i < A.streak ? 'on' : ''}">${v}</span>`).join('')}</div><p class="m">Her gün gir, seri büyüsün. 7. gün büyük ödül!</p><div class="actions"><button class="btn" onclick="dailyClaim(0)">🪙 ${A.dailyPending} al</button><button class="btn ghost" onclick="dailyClaim(1)">📺 İzle, 2 katı al</button></div></div>`;
+  return `<div class="card q daily"><div class="eyebrow gold">Günlük ödül · ${A.streak}/7. gün</div><div class="dstreak">${DAILY.map((v, i) => `<span class="${i < A.streak ? 'on' : ''}">${v}</span>`).join('')}</div><p class="m">Her gün gir, seri büyüsün. 7. gün büyük ödül!</p><div class="actions"><button class="btn" onclick="dailyClaim(0)">🪙 ${A.dailyPending} al</button><button class="btn ghost" onclick="dailyClaim(1)">✨ 2 katı al</button></div></div>`;
 }
 
 /* ---------- Başarımlar (hesap düzeyinde, bir kez) ---------- */

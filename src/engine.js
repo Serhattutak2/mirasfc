@@ -1269,7 +1269,7 @@ function ctlHTML() {
   } else if (s.phase === 'meter') {
     h += `<button class="btn big" onclick="fireTackle()">MÜDAHALE!</button>`;
   } else if (s.phase === 'done') {
-    h += `<button class="btn big" onclick="sceneContinue()">Devam</button>${!s.good && s.mode === 'atk' && !M.adRetry ? `<button class="btn ghost" onclick="adRetry()">📺 Reklam izle, pozisyonu tekrar oyna</button>` : ''}`;
+    h += `<button class="btn big" onclick="sceneContinue()">Devam</button>${!s.good && s.mode === 'atk' && !M.adRetry ? `<button class="btn ghost" onclick="adRetry()">↻ Pozisyonu tekrar oyna</button>` : ''}`;
   }
   return h;
 }

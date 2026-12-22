@@ -1,4 +1,4 @@
-/* Build: 2026-12-11 v5.0.1 App Store — yeni simge: Miras FC kulüp kalkanı */
+/* Build: 2026-12-22 v5.1 — reklamsız: ücretsiz dene + tek seferlik Tam Sürüm */
 /* ============================================================
    MİRAS FC — Reklam: sıklık + Google AdMob (mobil uygulamada)
    - Geçiş reklamı (v4.4): doğal molalarda, en az 4 dk arayla
@@ -26,31 +26,4 @@ if (typeof coachWeekEnd === 'function') { const _cwe = coachWeekEnd; coachWeekEn
 /* hafta/sezon simülasyonu: önce ödüllü reklam, simülasyon sırasında geçiş reklamı bastırılır */
 function adSkipWeeks(n) { if (typeof simWeeks !== 'function') return; const run = () => { AD_SIM = 1; try { simWeeks(n); } finally { AD_SIM = 0; } }; if (typeof adRewarded === 'function') adRewarded('skip', run); else run(); } /* hafta/sezon simülasyonu ödüllü reklamla açılır */
 
-/* ---------- AdMob köprüsü ---------- */
-const ADM = { ok: 0, inter: 0, reward: 0, cb: null };
-function admobPlugin() { try { const C = window.Capacitor; if (!C || !(C.isNativePlatform && C.isNativePlatform())) return null; return C.Plugins && C.Plugins.AdMob ? C.Plugins.AdMob : (C.registerPlugin ? C.registerPlugin('AdMob') : null); } catch (e) { return null; } }
-async function admobInit() {
-  const P = admobPlugin(); if (!P || ADM.ok) return; ADM.ok = 1;
-  try { await P.initialize({ initializeForTesting: ADCFG.test }); } catch (e) { }
-  /* AB/İngiltere kullanıcıları için Google GDPR onay formu (AdMob > Gizlilik ve mesajlaşma) */
-  /* onay bilgisi 6 sn içinde gelmezse beklemeden takip iznine geç (ATT penceresi her durumda sorulsun) */
-  const within = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms))]);
-  try { const ci = await within(P.requestConsentInfo(), 6000); if (ci && ci.isConsentFormAvailable && ci.status === 'REQUIRED') await P.showConsentForm(); } catch (e) { }
-  try { await P.requestTrackingAuthorization(); } catch (e) { }
-  admobLoad();
-}
-function admobLoad() {
-  const P = admobPlugin(); if (!P) return;
-  if (!ADM.inter) P.prepareInterstitial({ adId: ADCFG.ios.inter, isTesting: ADCFG.test }).then(() => { ADM.inter = 1; }).catch(() => { ADM.inter = 0; });
-  if (!ADM.reward) P.prepareRewardVideoAd({ adId: ADCFG.ios.reward, isTesting: ADCFG.test }).then(() => { ADM.reward = 1; }).catch(() => { ADM.reward = 0; });
-}
-if (admobPlugin()) {
-  window.MirasNative = Object.assign(window.MirasNative || {}, {
-    showInterstitial() { const P = admobPlugin(); if (!P || !ADM.inter) { admobLoad(); return; } ADM.inter = 0; P.showInterstitial().catch(() => { }).finally(() => setTimeout(admobLoad, 1000)); },
-    showRewarded(kind, cb) {
-      const P = admobPlugin(); if (!P || !ADM.reward) { admobLoad(); toast('Reklam hazırlanıyor, birazdan tekrar dene'); return; }
-      ADM.reward = 0; P.showRewardVideoAd().then(r => cb(true)).catch(() => cb(false)).finally(() => setTimeout(admobLoad, 1000));
-    },
-  });
-  if (document.addEventListener) ['touchend', 'click'].forEach(ev => document.addEventListener(ev, () => { admobInit(); }, { once: true, capture: true }));
-}
+/* v5.1: reklam yok — AdMob köprüsü kaldırıldı (Tam Sürüm modeli, bkz. full19.js) */

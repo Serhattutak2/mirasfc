@@ -412,7 +412,7 @@ function ctlHTML() {
   if (s.phase !== 'done') h += `<div class="hint">${esc(s.msg || s.hint || '')}</div>`;
   if (s.phase === 'draw') h += `<div class="v5leg"><span>👟 arkadaşa çek = pas</span><span>🎯 kaleye çek = şut</span><span>💨 kısa çek = sür</span><span>📏 uzun = sert</span><span>⚠️ = kesilir</span></div><button class="btn ghost sm" onclick="autoMove()">⚡ Otomatik hamle</button>`;
   else if (s.phase === 'meter') h += `<button class="btn big" onclick="fireTackle()">MÜDAHALE!</button>`;
-  else if (s.phase === 'done') h += `<button class="btn big" onclick="sceneContinue()">Devam ▶</button>${!s.good && s.mode === 'atk' && !M.adRetry ? `<button class="btn ghost" onclick="adRetry()">📺 Reklam izle, pozisyonu tekrar oyna</button>` : ''}`;
+  else if (s.phase === 'done') h += `<button class="btn big" onclick="sceneContinue()">Devam ▶</button>${!s.good && s.mode === 'atk' && !M.adRetry ? `<button class="btn ghost" onclick="adRetry()">↻ Pozisyonu tekrar oyna</button>` : ''}`;
   return h;
 }
 /* tek dokunuşla akıllı hamle (yardım; test botu da bunu kullanır) */

@@ -1,0 +1,162 @@
+Kayıt yuvası: yeni bir futbol hayatı burada başlar. “Yeni hayat”a bas; kayıtlı hayatına buradan devam edersin. ⇒ Save slot: a new football life starts here. Tap “New life”; you continue a saved life from here too.
+Tam Sürüm: ilk 2 profesyonel sezon ücretsiz. Beğenirsen tek seferlik satın alırsın; reklam ve abonelik yok. ⇒ Full Version: your first 2 pro seasons are free. If you like it, buy once; no ads, no subscription.
+Miras Jetonu: günlük ödül, başarımlar ve sezon ödülleriyle kazanılır. Kararı geri almak, enerji ve tedavi gibi işlere harcanır. ⇒ Legacy Coins: earned from daily rewards, achievements and season rewards. Spend them on undoing a decision, energy, treatment and more.
+Senaryo Modu: hazır hikâyelerle (sakat yıldız, son dans…) hızlıca başla. ⇒ Scenario Mode: jump in with ready-made stories (injured star, last dance…).
+Miras Salonu: bitirdiğin hayatların ve efsanelerin burada saklanır. ⇒ Hall of Legacy: your finished lives and legends are kept here.
+Ayarlar: ses, oyun hızı, maç zorluğu, dil ve satın alımları geri yükleme. ⇒ Settings: sound, game speed, match difficulty, language and restoring purchases.
+Kimlik: adını yaz, doğduğun ülkeyi ve şehrini seç. Kökenin sana ikinci bir milli takım hakkı verebilir. ⇒ Identity: type your name, pick your country and city. Your heritage may give you a second national team option.
+Futbolcu: mevkin, oyun tarzın, vücut yapın ve kullandığın ayak. Tarzın, hangi özelliklerinin daha hızlı gelişeceğini belirler. ⇒ Footballer: your position, playing style, build and stronger foot. Your style decides which attributes grow faster.
+Hayat: ailenin durumu ve hayalin. Yoksul aile zor başlar ama hikâyesi güçlüdür; varlıklı aile kolay başlar. ⇒ Life: your family's situation and your dream. A poor family starts hard but has a strong story; a wealthy one starts easy.
+Hazırsan buradan hayatına başla. ⇒ When you're ready, start your life here.
+Hikâyen: çocukluğun yıl yıl yazılır. “Bir yıl yaşa” ile ilerlersin; 5, 9, 12 ve 15 yaşında büyük kararlar gelir. ⇒ Your story: your childhood is written year by year. Move on with “Live a year”; big decisions come at ages 5, 9, 12 and 15.
+Karar anı: seçeneklerin altında ne kazandırıp ne götürdüğü yazar. Seçimin karakterini ve yeteneğini şekillendirir. ⇒ Decision time: under each option you see what it gives and what it costs. Your choice shapes your character and talent.
+Üst çubuk: yaşın, paran ve jetonların. ☰ ile ana menüye dönersin; oyun her adımda kendini kaydeder. ⇒ Top bar: your age, money and coins. ☰ takes you to the main menu; the game saves itself at every step.
+Alt menü: Ev (hikâyen), Hayat (ailen ve arkadaşların), Miras (geride bıraktıkların). ⇒ Bottom menu: Home (your story), Life (family and friends), Legacy (what you leave behind).
+Hayatından bir an: kararların kariyerini ve ilişkilerini etkiler. Seçenek altındaki etkileri oku. ⇒ A moment from your life: your decisions affect your career and relationships. Read the effects under each option.
+Bu hafta: maçların ve enerjin. “Haftayı başlat” ile hafta oynanır; maçta kritik anlarda topu sen yönetirsin. ⇒ This week: your matches and energy. “Start the week” plays the week; in matches you control the ball in the key moments.
+Hızlı ilerle: 4 haftayı ya da bütün sezonu otomatik oynatır (Tam Sürüm). ⇒ Fast forward: auto-plays 4 weeks or the whole season (Full Version).
+Günün Pozisyonu: her gün yeni bir pozisyon, herkese ücretsiz. Başarırsan jeton kazanırsın. ⇒ Chance of the Day: a new chance every day, free for everyone. Succeed and earn coins.
+Form, kondisyon ve moral: hocanın seni ilk 11’e koyup koymayacağını bunlar belirler. ⇒ Form, fitness and morale: these decide whether the coach puts you in the starting XI.
+Üst çubuk: yaşın, kulübün, genel gücün, enerjin ve paran. Enerjiye basınca harcama ekranı açılır. ⇒ Top bar: your age, club, overall, energy and money. Tap energy to open the spending screen.
+Alt menü: Antrenman, Fikstür, Kariyer, Hayat, Para ve Miras. Her sekmeye ilk girdiğinde orayı da tek tek anlatacağım. ⇒ Bottom menu: Training, Fixtures, Career, Life, Money and Legacy. The first time you open each tab, I'll explain it step by step.
+Bu haftaki enerjin: aşağıdaki işlere sen harcarsın. Harcamadığın enerji dinlenmeye döner. ⇒ Your energy this week: you spend it on the activities below. Unspent energy turns into rest.
+Antrenman: özelliklerini geliştirir ama kondisyonunu düşürür. ⇒ Training: improves your attributes but lowers your fitness.
+Toparlanma: dinlenme ve bakım. Sakatlık riskini azaltır, kondisyonu yükseltir. ⇒ Recovery: rest and care. Lowers injury risk and raises fitness.
+Yaşam: ailen, partnerin ve arkadaşlarınla vakit. Mutluluğunu ve ilişkilerini güçlendirir. ⇒ Life: time with family, partner and friends. Strengthens your happiness and relationships.
+İş: futbol dışı gelir ve fırsatlar. ⇒ Business: income and opportunities outside football.
+Medya: ünün ve taraftar sevgisi. Dikkat, yanlış bir söz krize dönüşebilir. ⇒ Media: your fame and the fans' love. Careful, one wrong word can turn into a crisis.
+Özel yetenekler: belirli seviyelere ulaşınca açılan özel hareketlerin. ⇒ Special skills: special moves that unlock as you reach certain levels.
+Özellikler: şut, pas, hız, teknik, fizik… Hepsi birlikte genel gücünü oluşturur. ⇒ Attributes: shooting, passing, pace, technique, physique… Together they make your overall rating.
+Sezon takvimi: lig, kupa, Avrupa ve milli maçların. Üstteki düğmelerle lig tablosuna ve kupaya bakabilirsin. ⇒ Season calendar: league, cup, European and international matches. Use the buttons on top to see the table and the cup.
+Kulübün: sözleşmen, rolün ve maaşın. Rolün (as, rotasyon, yedek) ne kadar oynayacağını belirler. ⇒ Your club: contract, role and salary. Your role (starter, rotation, bench) decides how much you play.
+Menajer: transfer ve sözleşme pazarlığında yanında olur; karşılığında komisyon alır. ⇒ Agent: stands by you in transfers and contract talks, for a commission.
+Kariyer: kupaların, ödüllerin ve sezon sezon istatistiklerin. ⇒ Career: your trophies, awards and season-by-season stats.
+Milli takım: formunu korursan çağrılırsın; büyük turnuvalar burada. ⇒ National team: keep your form and you'll be called up; the big tournaments are here.
+Yaşayan rakip: seninle aynı kuşaktan bir yıldız. Kariyerin boyunca seninle yarışır. ⇒ Living rival: a star from your generation who competes with you all career long.
+Ailen: anne, baba ve kardeşlerinle ilişkin. Onlara zaman ayırmak mutluluğunu artırır. ⇒ Your family: your bond with your parents and siblings. Spending time with them makes you happier.
+Partner ve çocuklar: evlenirsen ve çocuğun olursa mirasın onlara geçer. ⇒ Partner and children: if you marry and have children, your legacy passes to them.
+Arkadaşların: zor günlerinde destek olurlar. ⇒ Your friends: they support you on hard days.
+Net servet: bütün paran, yatırımların ve mülklerin. ⇒ Net worth: all your money, investments and property.
+Bu yıl: gelirlerin ve giderlerin. ⇒ This year: your income and expenses.
+Gider kalemleri: ev, araba ve yaşam tarzı. Yüksek giderler serveti eritir. ⇒ Expenses: house, car and lifestyle. High spending melts your fortune.
+Miras Puanı: kariyerinle ve hayatınla geride bıraktığın iz. ⇒ Legacy Score: the mark your career and life leave behind.
+Mirası devret: emekli olunca oyuna çocuğunla devam edebilirsin. ⇒ Pass on the legacy: after you retire you can continue with your child.
+Miras Defteri: hayatının dönüm noktaları burada yazılı kalır. ⇒ Legacy Book: the turning points of your life are written here.
+Kulübün sahibi sensin: bütçe, kadro ve tesis kararları burada. ⇒ You own the club: budget, squad and facility decisions are here.
+Teknik direktörlük: kadronu kur, taktiğini seç, maçları kenardan yönet. ⇒ Management: build your squad, pick your tactics, run matches from the touchline.
+Teklifler: kulüpler seni istiyor. Rol (as, rotasyon, yedek), maaş ve süreye bak. ⇒ Offers: clubs want you. Check the role (starter, rotation, bench), salary and length.
+Her kartta “İmzala” teklifi hemen kabul eder; “Pazarlık” seni masaya oturtur. ⇒ On each card, “Sign” accepts the offer right away; “Negotiate” takes you to the table.
+Hiçbirini beğenmezsen reddedebilirsin; sonra yeni teklifler gelebilir. ⇒ If you like none of them, you can decline; new offers may come later.
+Masadaki hava: sakin → kopma noktası. Sabır biterse kulüp masadan kalkar. ⇒ Mood at the table: calm → breaking point. If patience runs out, the club walks away.
+Talepler: maaşı, süreyi ve maddeleri − / + ile ayarla. ⇒ Demands: adjust salary, length and clauses with − / +.
+Teklifini ver ve sportif direktörün sözlerini oku. Anlaşma olunca “İmzala” çıkar. ⇒ Make your offer and read the sporting director's words. When you agree, “Sign” appears.
+Forma numaranı seç. Koyu numaralar dolu; istersen sahibinden isteyebilirsin. ⇒ Pick your shirt number. Dark numbers are taken; you can ask the owner for it.
+Sezon sonu: sıralaman, golün, ortalaman ve sezon ödülün. ⇒ Season end: your position, goals, average rating and season reward.
+“Devam” ile yaz dönemine ve yeni sezona geçersin. ⇒ “Continue” takes you to the summer and the new season.
+Mağaza sekmeleri: Jeton, Bilet, Harca, Görünüm, Paketler ve Başarımlar. ⇒ Shop tabs: Coins, Pass, Spend, Looks, Packs and Achievements.
+Tam Sürüm: tek seferlik satın alma. Jeton paketi ya da abonelik yok. ⇒ Full Version: a one-time purchase. No coin packs, no subscription.
+Jetonu günlük ödül, başarımlar ve sezon ödülleriyle kazanırsın ⇒ You earn coins from daily rewards, achievements and season rewards
+🛒 App Store açılıyor… ⇒ 🛒 Opening the App Store…
+Geri yükleme yalnızca App Store uygulamasında çalışır ⇒ Restore only works in the App Store app
+Satın alımların kontrol ediliyor… ⇒ Checking your purchases…
+Tam Sürüm zaten açık ✔ ⇒ Full Version is already unlocked ✔
+Geri yükleme şu an yapılamadı, birazdan tekrar dene ⇒ Couldn't restore right now, try again shortly
+Bu Apple hesabında Tam Sürüm satın alımı bulunamadı ⇒ No Full Version purchase found on this Apple account
+Çocukluğun geçti: artık 16 yaşındasın ⇒ Childhood skipped: you're 16 now
+Rehberi Ayarlar’dan tekrar açabilirsin ⇒ You can turn the guide back on in Settings
+Rehber açıldı: her ekranı yeniden tek tek anlatacağım ⇒ Guide on: I'll explain every screen step by step again
+Bu web deneme sürümünde gerçek ödeme yok. Tam Sürüm test için açılsın mı? (Ücret alınmaz.) ⇒ There is no real payment in this web test version. Unlock the Full Version for testing? (No charge.)
+3 kayıt yuvası ⇒ 3 save slots
+300 jeton hoş geldin hediyesi ⇒ 300-coin welcome gift
+Bir kereye mahsus ⇒ One time only
+4 hafta ya da bütün sezon tek dokunuşla ⇒ 4 weeks or a whole season in one tap
+4 haftayı ya da bütün sezonu tek dokunuşla oynat. ⇒ Play 4 weeks or the whole season in one tap.
+Altın Bilet her ay dahil ⇒ Gold Pass included every month
+Aynı anda üç ayrı hayat ⇒ Three separate lives at once
+Ayrıca ekstra enerji, hızlı tedavi, 2 kat ödüller ⇒ Plus extra energy, faster treatment, double rewards
+Aç ⇒ Open
+Bu özellik Tam Sürüm’de ⇒ This feature is in the Full Version
+Çocukluk; ailen, ilk topun, mahalle maçları ve altyapı seçmeleriyle geçer. İstersen bu yılları kendin yaşarsın, istersen direkt 16 yaşına, ilk profesyonel tekliflere geçeriz. ⇒ Childhood is your family, your first ball, street games and academy trials. You can live these years yourself, or we can jump straight to age 16 and your first pro offers.
+Deneme sürümünde 1 kayıt yuvası var. Tam Sürüm’de 3 ayrı hayat yaşayabilirsin. ⇒ The trial has 1 save slot. With the Full Version you can live 3 separate lives.
+Ek kayıt yuvaları Tam Sürüm’de ⇒ Extra save slots are in the Full Version
+Geri yükle ⇒ Restore
+Her ekranı tek tek yeniden anlat ⇒ Explain every screen again, step by step
+Her maçta 1 pozisyon tekrarı ⇒ 1 chance replay every match
+Her yılı ve dönüm noktalarını kendin seçersin ⇒ You choose every year and every turning point
+Hızlı simülasyon ⇒ Fast simulation
+Hızlı simülasyon Tam Sürüm’de ⇒ Fast simulation is in the Full Version
+Jeton paketleri yok, abonelik yok. Tek seferlik al, her şey açılsın. ⇒ No coin packs, no subscription. Buy once and unlock everything.
+Kararlar senin için verilir; ilk sözleşme tekliflerinle başlarsın ⇒ Decisions are made for you; you start with your first contract offers
+Kariyer Biletinin altın ödülleri ⇒ The Career Pass gold rewards
+Kariyerine kesintisiz devam edebilmen için 7 gün boyunca Tam Sürüm ücretsiz açık. Beğenirsen tek seferlik satın alabilirsin. ⇒ So you can keep your career going, the Full Version is free for 7 days. If you like it, you can buy it once.
+Kuşaklar boyu Miras ⇒ Legacy across generations
+Kuşaklar boyu Miras Tam Sürüm’de ⇒ Legacy across generations is in the Full Version
+Miras FC Tam Sürüm ⇒ Miras FC Full Version
+Neler açılır? ⇒ What unlocks?
+Pozisyon tekrarı Tam Sürüm’de ⇒ Chance replay is in the Full Version
+Rehber ⇒ Guide
+Satın Alımları Geri Yükle ⇒ Restore Purchases
+Satın alma ⇒ Purchases
+Sınırsız kariyer ⇒ Unlimited career
+Tam Sürüm ⇒ Full Version
+Tam Sürümü Al ⇒ Get Full Version
+Tam Sürüm’de her maçta bir pozisyonu yeniden oynayabilirsin. ⇒ With the Full Version you can replay one chance every match.
+Tek seferlik satın al; reklam yok, abonelik yok. ⇒ Buy once; no ads, no subscription.
+Tek seferlik ödeme · Bütün kayıtların için geçerli ⇒ One-time payment · Valid for all your saves
+Teknik direktörlük ve kulüp sahipliği ⇒ Management and club ownership
+Futbol bitince hayat devam eder ⇒ Life goes on after football
+Telefon değiştirdiysen ya da uygulamayı silip yüklediysen ⇒ If you changed phones or reinstalled the app
+Transfer dönemi açılıyor; büyük kulüpler seni izliyor. Hikâyen burada bitmesin: kariyerin kaldığı yerden devam etsin. ⇒ The transfer window is opening; big clubs are watching you. Don't let your story end here: carry on your career from where you left off.
+Transferler, Avrupa kupaları, milli takım, emeklilik ⇒ Transfers, European cups, national team, retirement
+Çocukluğunu yaşamak ister misin? ⇒ Do you want to live your childhood?
+Çocuğunla ve torununla devam et ⇒ Continue with your child and grandchild
+Çocuğunla, torununla devam et; soyun efsaneye dönüşsün. ⇒ Continue with your child and grandchild; let your bloodline become legend.
+İki profesyonel sezonun bitti! ⇒ Your two pro seasons are done!
+İlk 2 profesyonel sezon ücretsiz ⇒ First 2 pro seasons free
+İlk 2 profesyonel sezon ücretsiz. Beğenirsen tek seferlik satın al: sınırsız kariyer, kuşaklar boyu Miras, reklam yok. ⇒ Your first 2 pro seasons are free. If you like it, buy once: unlimited career, legacy across generations, no ads.
+⏩ Direkt geçelim ⇒ ⏩ Skip it
+🧒 Evet, çocukluğumu yaşayayım ⇒ 🧒 Yes, let me live my childhood
+✨ 2 katı al ⇒ ✨ Take double
+✨ 2 katı ⇒ ✨ Double
+⭐ Miras FC Tam Sürüm ⇒ ⭐ Miras FC Full Version
+⭐ Tam Sürüm ⇒ ⭐ Full Version
+🎁 Miras FC artık reklamsız ⇒ 🎁 Miras FC is now ad-free
+🎁 Teşekkürler! ⇒ 🎁 Thank you!
+Miras FC artık reklamsız. Daha önce destek olduğun için Tam Sürüm sana hediye. ⇒ Miras FC is now ad-free. Because you supported us before, the Full Version is our gift to you.
+Harika ⇒ Great
+💾 Kayıtların korunur ⇒ 💾 Your saves are kept
+📘 Rehber ⇒ 📘 Guide
+🔁 Abonelik yok ⇒ 🔁 No subscription
+🔒 Tam Sürüm ⇒ 🔒 Full Version
+🚫 Reklam yok ⇒ 🚫 No ads
+🧭 Rehber ⇒ 🧭 Guide
+Rehberi kapat ⇒ Close guide
+İleri → ⇒ Next →
+Anladım ✓ ⇒ Got it ✓
+Şimdilik değil ⇒ Not now
+Devam ⚽ ⇒ Continue ⚽
+Tam Sürüm açıldı! ⇒ Full Version unlocked!
+Tam Sürüm senin, hediyemiz! ⇒ The Full Version is yours, on us!
+Daha önce Miras FC’ye destek olduğun için Tam Sürüm ücretsiz açıldı. Teşekkürler! ⇒ Because you supported Miras FC before, the Full Version is unlocked for free. Thank you!
+Desteğin için teşekkürler. Artık bütün kariyer, kuşaklar ve özellikler açık. ⇒ Thanks for your support. The whole career, generations and every feature are now unlocked.
+Bütün özellikler açık · reklam yok ⇒ Everything unlocked · no ads
+Açık · teşekkürler! ⇒ Unlocked · thank you!
+Ücretsiz deneme sürüyor ⇒ Free trial running
+Ücretsiz denemenin bitmesine ⇒ Free trial ends in
+gün var. ⇒ days.
+Ücretsiz Tam Sürüm denemen sürüyor: ⇒ Your free Full Version trial is running:
+gün kaldı. Sonra satın alarak devam edebilirsin. ⇒ days left. After that you can buy it to continue.
+🔒 Ücretsiz bölüm tamamlandı ⇒ 🔒 Free part completed
+İlk 2 profesyonel sezonunu oynadın. Kariyerine devam etmek için Tam Sürüm gerekir; kaydın burada seni bekler. ⇒ You've played your first 2 pro seasons. To continue your career you need the Full Version; your save waits for you here.
+Miras Paketi ⇒ Legacy Pack
+Tam Sürüm’e dahil: bütün kuşaklarla devam edebilirsin. ✨ ⇒ Included in the Full Version: continue through every generation. ✨
+Kuşaklar boyu devam Tam Sürüm’e dahildir. ⇒ Continuing across generations is included in the Full Version.
+Altın Bilet Tam Sürüm’e dahil ⇒ Gold Pass included in Full Version
+Ekran rehberi ⇒ Screen guide
+Baştan göster ⇒ Show again
+⏩ 4 hafta simüle et ⇒ ⏩ Simulate 4 weeks
+⏩ Sezonu simüle et ⇒ ⏩ Simulate season
+✨ Tedaviyi hızlandır ⇒ ✨ Speed up treatment
+✨ Ekstra enerji +25⚡ ⇒ ✨ Extra energy +25⚡
+✨ Menajerin son kez arasın ⇒ ✨ Your agent makes one last call
+↻ Pozisyonu tekrar oyna ⇒ ↻ Replay the chance
