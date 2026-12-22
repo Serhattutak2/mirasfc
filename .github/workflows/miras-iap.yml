@@ -2,7 +2,11 @@
 # Günlük: Releases > ci-logs > miras-iap.txt
 name: Miras IAP
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      adim:
+        description: kur / kontrol
+        default: kur
 permissions:
   contents: write
 jobs:
@@ -21,7 +25,7 @@ jobs:
       - name: Çalıştır
         run: |
           set -o pipefail
-          python3 tools/miras_iap.py 2>&1 | tee "$RUNNER_TEMP/log.txt"
+          if [ "${{ github.event.inputs.adim }}" = kontrol ]; then python3 tools/miras_iap_check.py; else python3 tools/miras_iap.py; fi 2>&1 | tee "$RUNNER_TEMP/log.txt"
       - name: Günlüğü yayınla
         if: always()
         env:
