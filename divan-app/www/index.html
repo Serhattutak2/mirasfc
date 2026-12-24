@@ -638,6 +638,41 @@ p.mute>b{color:#0b6a3b!important}
 .kcs{font:700 17px Oswald,sans-serif;text-align:center;margin-top:8px}.kcs.w{color:#0b6a3b}.kcs.l{color:#a8261a}
 
 #playSlot #play:disabled{pointer-events:none;background:#ffffff26!important;background-image:none!important;color:#fff!important;box-shadow:none!important;filter:none!important;opacity:1}
+
+/* ================= 1. DALGA ================= */
+/* oyuncu kartları */
+#v-kad.kvcards .prow{display:none!important}
+.kvt{display:flex;justify-content:flex-end;margin:10px 0 6px}.seg.sm{display:inline-flex;padding:3px;border-radius:12px}.seg.sm button{padding:7px 14px;font-size:13px}
+.antb{padding:12px 14px;border-radius:16px;background:#fff;border:1px solid var(--line);margin-bottom:10px}.antb b{display:block;font:600 15px Oswald,sans-serif;color:var(--ink);margin-bottom:6px}.antb small{display:block;margin-top:6px;color:var(--mute);font-size:12.5px}
+.pcg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.pcard{position:relative;display:grid;justify-items:center;gap:2px;padding:8px 6px 10px;border-radius:14px 14px 18px 18px;border:0;color:#1b1206;box-shadow:0 6px 14px #0b142226;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%)}
+.pcard.au{background:linear-gradient(160deg,#fbe7a1,#e0b44c 55%,#b8862a)}.pcard.ag{background:linear-gradient(160deg,#f2f4f7,#c4ccd6 55%,#9aa5b3)}.pcard.br{background:linear-gradient(160deg,#f0d2b4,#c98d5b 55%,#9c6236)}
+.pcard::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#ffffff66 50%,transparent 65%);transform:translateX(-120%);transition:transform .6s}.pcard:active::after{transform:translateX(120%)}
+.pct{position:absolute;top:6px;left:8px;display:grid;justify-items:center;line-height:1}.pct b{font:700 24px Oswald,sans-serif}.pct span{font:700 11px Manrope,sans-serif}.pct .kapB{margin-top:3px}
+.pcf{width:62px;height:62px;margin-top:6px}.pcf svg{width:62px;height:62px}
+.pcn{font:700 13.5px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.3px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1px solid #0000002a;padding-top:3px;width:90%;text-align:center}
+.pcs{display:flex;gap:8px;font:700 11px Manrope,sans-serif;opacity:.85}.pck{display:block;width:70%;height:4px;border-radius:4px;background:#00000026;overflow:hidden;margin-top:3px}.pck u{display:block;height:100%}
+.pcx{position:absolute;top:6px;right:6px;font-style:normal;font:800 10px Manrope,sans-serif;background:#fff;border-radius:99px;padding:2px 6px;color:#a8261a}
+/* gol kutlaması */
+.golfx{position:fixed;inset:0;z-index:70;pointer-events:none;display:none}.golfx.on{display:block}.golfx canvas{position:absolute;inset:0}
+.golfx .gt{position:absolute;left:0;right:0;top:34%;display:grid;justify-items:center;animation:golIn .5s cubic-bezier(.2,1.6,.3,1)}
+.golfx b{font:700 96px Oswald,sans-serif;color:#fff;letter-spacing:4px;text-shadow:0 0 30px var(--c1),0 6px 0 var(--c1),0 10px 30px #000a;transform:skewX(-8deg)}
+.golfx span{margin-top:6px;font:700 18px Manrope,sans-serif;color:#fff;background:var(--c1);padding:6px 16px;border-radius:99px;box-shadow:0 6px 20px #0008}
+@keyframes golIn{0%{transform:scale(2.4);opacity:0}100%{transform:scale(1);opacity:1}}
+/* lig bölgeleri */
+#v-lig tr.z1 td:first-child{box-shadow:inset 4px 0 #e2a73a}#v-lig tr.zeu td:first-child{box-shadow:inset 4px 0 #2a6fdb}#v-lig tr.zrel td:first-child{box-shadow:inset 4px 0 #d23a24}
+.zleg{display:flex;gap:12px;margin:8px 2px 0;font-size:12px;color:var(--mute)}.zleg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}.zleg .z1::before{background:#e2a73a}.zleg .zeu::before{background:#2a6fdb}.zleg .zrel::before{background:#d23a24}
+/* pazarlık karakteri */
+.spk{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;margin:-2px 0 12px;padding:10px;border-radius:16px;background:#ffffff90;border:1px solid #e4d9c4}
+.spa{width:56px;height:56px;border-radius:16px;overflow:hidden;background:#eef1f5}.spk small{display:block;font:800 11px Manrope,sans-serif!important;letter-spacing:.6px;text-transform:uppercase;color:#8a5a00!important}.spk b{display:block;font:700 16px Oswald,sans-serif}.spk i{display:block;font-size:13.5px;color:#54442f;margin-top:2px}
+/* gündem */
+.trend{margin:0 0 10px;padding:12px;border-radius:14px;background:#fff;border:1px solid var(--line);display:grid;gap:4px}.trend b{font:600 14px Oswald,sans-serif;color:var(--ink)}.trend span{display:flex;justify-content:space-between;font:700 13.5px Manrope,sans-serif;color:#1d5fbf}.trend i{font-style:normal;font-weight:500;font-size:12px;color:var(--mute)}
+/* günlük hediye */
+.gift{text-align:center}.gbox{font-size:64px;animation:gpop .7s cubic-bezier(.2,1.6,.3,1)}@keyframes gpop{0%{transform:scale(.2) rotate(-20deg)}100%{transform:none}}
+.gift small{display:block;font:800 11.5px Manrope,sans-serif!important;letter-spacing:.6px;text-transform:uppercase;color:#8a5a00!important}.gift .gv{display:block;margin:8px 0;font:700 20px Oswald,sans-serif;color:#0b6a3b}
+.gdays{display:flex;justify-content:center;gap:6px;margin:10px 0}.gdays i{font-style:normal;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#e9e2d4;font:700 14px Oswald,sans-serif;color:#6a5640}.gdays i.on{background:#e2b24a;color:#1b1206}
+.gift h3{text-align:center;padding:0!important;margin:4px 0!important}
+.doc::before{display:none!important}
 </style></head>
 <body data-v="ofis" data-s="splash">
 <div id="bgfx" aria-hidden="true"><div class="l ofis"></div><div class="l kad"></div><div class="l tra"></div><div class="l kul"></div><div class="l lig"></div><div class="glow"></div><div class="glow2"></div><div class="sweep"></div><div class="bk"><i style="left:8%;top:30%;width:18px;height:18px;animation-duration:16s;animation-delay:0s"></i><i style="left:22%;top:62%;width:10px;height:10px;animation-duration:12s;animation-delay:3s"></i><i style="left:35%;top:18%;width:26px;height:26px;animation-duration:19s;animation-delay:6s"></i><i style="left:48%;top:74%;width:14px;height:14px;animation-duration:15s;animation-delay:1s"></i><i style="left:60%;top:40%;width:20px;height:20px;animation-duration:18s;animation-delay:8s"></i><i style="left:72%;top:22%;width:12px;height:12px;animation-duration:13s;animation-delay:4s"></i><i style="left:84%;top:58%;width:24px;height:24px;animation-duration:21s;animation-delay:2s"></i><i style="left:92%;top:34%;width:10px;height:10px;animation-duration:14s;animation-delay:7s"></i><i style="left:15%;top:84%;width:16px;height:16px;animation-duration:17s;animation-delay:5s"></i><i style="left:55%;top:90%;width:12px;height:12px;animation-duration:16s;animation-delay:9s"></i><i style="left:78%;top:80%;width:18px;height:18px;animation-duration:20s;animation-delay:10s"></i><i style="left:40%;top:48%;width:8px;height:8px;animation-duration:11s;animation-delay:2s"></i></div><div class="noise"></div><div class="vig"></div></div>
@@ -3524,6 +3559,265 @@ function kongreCount(kg,pct,rvAd,win,note){const N=rint(1800,3200),me_=Math.roun
     $('#kc1').textContent=a;$('#kc2').textContent=b;$('#kcbar').style.width=p+'%';$('#kcp1').textContent='Sen %'+p;$('#kcp2').textContent='%'+(100-p);$('#kcs').textContent=k<steps?`${k+1}. sandık açılıyor… (${Math.round(f*100)}% sayıldı)`:(win?'Kongreyi kazandın. Koltuk senin!':'Kongreyi kaybettin. Karşı aday başkan seçildi.');
     if(k>=steps){clearInterval(iv);$('#kcs').classList.add(win?'w':'l');sfx&&sfx(win?'gol':'uzgun')}},260)}
 try{window.BD&&Object.defineProperty(window.BD,'kc',{value:kongreCount})}catch(e){}
+
+// =====================================================================
+// Başkanlık Divanı · 1. DALGA: oyunun hissi
+// oyuncu kartları, gol kutlaması, canlı lig tablosu, pazarlık karakterleri,
+// yeni olay havuzu, hafızalı karakterler, kart zincirleri, ezeli rakip,
+// sosyal medya gündemi, günlük hediye, antrenman odağı
+// =====================================================================
+
+// ---------------- KALICI KARAKTERLER (hafızalı) ----------------
+const CAST={gaz:'Spor yazarı',men:'Süper menajer',bel:'Belediye başkanı',efs:'Kulüp efsanesi',hak:'MHK başkanı'};
+function cast(k){G.cast=G.cast||{};if(!G.cast[k]||G.cast[k].club!==G.me)G.cast[k]={club:G.me,ad:pname(natStyle(me().c)),rel:50,n:0};return G.cast[k]}
+const cNm=k=>`${CAST[k]} ${cast(k).ad}`;
+const rel=(k,d)=>{const c=cast(k);c.rel=clamp(c.rel+d);c.n++};
+// ezeli rakip
+function rivalId(){if(G.rivId&&G.tab&&G.tab[G.rivId])return G.rivId;const ids=Object.keys(G.tab||{}).map(Number).filter(i=>i!==G.me);if(!ids.length)return null;
+  const d=ids.filter(i=>{try{return isDerbi(G.me,i)}catch(e){return false}});G.rivId=(d.length?d:ids).sort((a,b)=>Math.abs(CL(a).ovr-me().ovr)-Math.abs(CL(b).ovr-me().ovr))[0];G.rivR=G.rivR||40;return G.rivId}
+const rivNm=()=>{const r=rivalId();return r?`${CL(r).ad} Başkanı ${presName(r)}`:'Rakip başkan'};
+const rivAd=()=>{const r=rivalId();return r?CL(r).ad:'rakip'};
+// kart zincirleri: belli hafta sonra açılacak kart
+function fqLater(id,w){G.fqL=G.fqL||[];G.fqL.push({id,at:G.season*100+G.week+w})}
+const rp=()=>pick(G.squad.filter(p=>!p.kir))||G.squad[0];
+
+// ---------------- YENİ OLAYLAR (karakterli ve zincirli) ----------------
+const EVX=[
+ // spor yazarı (hafızalı)
+ {id:'gaz1',o:'gazete',c:()=>cast('gaz').n<1,kim:()=>cNm('gaz'),t:'Köşe yazarı röportaj istiyor',x:()=>`${cast('gaz').ad}, ülkenin en çok okunan spor köşesinin sahibi. "Başkan, okurlar sizi tanımak istiyor. Bir saatinizi ayırır mısınız?"`,ch:[
+  {b:'Uzun bir röportaj ver',s:'İlişki güçlenir; samimi bir başkan imajı.',run:()=>rel('gaz',15),fx:{taraftar:3}},
+  {b:'Kısa bir yazılı açıklama gönder',s:'Mesafeli ama güvenli.',run:()=>rel('gaz',2)},
+  {b:'"Gazetecilerle işim olmaz"',s:'Tribün sever; yazar unutmaz.',run:()=>{rel('gaz',-25);fqLater('gaz_kin',4)},fx:{taraftar:2}}]},
+ {id:'gaz_kin',o:'gazete',c:g=>fqOk('gaz_kin')(g),kim:()=>cNm('gaz'),t:'Köşe yazarı kampanya başlattı',x:()=>`${cast('gaz').ad} bir aydır her gün aleyhine yazıyor: "Kulübü şirket gibi değil, kahvehane gibi yönetiyor." Haftalık yazı dizisi başladı.`,ch:[
+  {b:'Özür dileyip kahveye davet et',s:'Gururun incinir; savaş biter.',run:()=>rel('gaz',30),fx:{divan:2,taraftar:-1}},
+  {b:'Hukuki yollara başvur',s:'Uzun ve pahalı; yazar susar ya da büyür.',fx:{kasa:-2},run:()=>{if(Math.random()<.5){rel('gaz',-10);fqLater('gaz_kin2',5)}else rel('gaz',10)}},
+  {b:'Görmezden gel',s:'Divan rahatsız.',fx:{divan:-4}}]},
+ {id:'gaz_kin2',o:'gazete',c:g=>fqOk('gaz_kin2')(g),kim:()=>cNm('gaz'),t:'Dava geri tepti',x:()=>`Mahkeme yazarın lehine karar verdi. ${cast('gaz').ad}: "Basın özgürlüğü kazandı." Tüm televizyonlar bunu konuşuyor.`,ch:[{b:'Kararı kabul et',s:'Bir dönem kapanır.',fx:{divan:-5,taraftar:-2},run:()=>rel('gaz',5)}]},
+ {id:'gaz_dost',o:'gazete',c:()=>cast('gaz').rel>=70,kim:()=>cNm('gaz'),t:'Dost kalemden kritik bilgi',x:()=>`${cast('gaz').ad} özelden aradı: "Size bir şey söyleyeceğim, kimden duyduğunuzu söylemeyin. Rakip kulüp, yıldızınız için menajerle gizli görüşüyor."`,ch:[
+  {b:'Oyuncuyla hemen konuş',s:'Krizi baştan önlersin.',fx:{guc:2},run:()=>{const p=bestOf();if(p)p.mutsuz=0}},
+  {b:'Bilgiyi rakibe karşı kullan',s:'Basına sızdır; rakip zor durumda kalır.',fx:{taraftar:3,divan:-1}}]},
+ // süper menajer
+ {id:'men1',o:'telefon',c:()=>cast('men').n<1,kim:()=>cNm('men'),t:'Süper menajer kapında',x:()=>`${cast('men').ad}, Avrupa'da 40 oyuncuyu temsil ediyor. "Sizinle uzun vadeli çalışmak istiyorum başkan. Oyuncularımı size öncelikli öneririm; tek şartım komisyonlarda cömert olmanız."`,ch:[
+  {b:'Anlaş: öncelikli ortak',s:'Ucuz ve iyi oyuncular gelir; komisyonlar artar.',run:()=>{rel('men',25);G.menOrt=1},fx:{guc:2}},
+  {b:'Kibarca reddet',s:'Bağımsızlık.',run:()=>rel('men',-5)},
+  {b:'"Menajer mafyasıyla işim yok"',s:'Tribün alkışlar; menajer bunu unutmaz.',run:()=>{rel('men',-30);fqLater('men_kin',5)},fx:{taraftar:4}}]},
+ {id:'men_kin',o:'telefon',c:g=>fqOk('men_kin')(g),kim:()=>cNm('men'),t:'Menajer intikam peşinde',x:()=>{const p=bestOf();G.tmp={pid:p.id};return `${cast('men').ad}, ${p.ad}'ı başka bir kulübe götürmeye çalışıyor ve oyuncunun kafasını karıştırıyor.`},ch:[
+  {b:'Oyuncuya yeni sözleşme sun',s:'Maaş artar, oyuncu kalır.',run:()=>{const p=G.squad.find(x=>x.id===G.tmp.pid);if(p){p.ucret=r3(p.ucret*1.3);p.soz=Math.max(p.soz,4)}}},
+  {b:'Menajerle barış yap',s:'Ağır komisyon; ilişki düzelir.',fx:{kasa:-3},run:()=>rel('men',35)},
+  {b:'Diren',s:'Oyuncu mutsuz olur.',run:()=>{const p=G.squad.find(x=>x.id===G.tmp.pid);if(p)p.mutsuz=1},fx:{guc:-2}}]},
+ {id:'men_dost',o:'telefon',c:()=>cast('men').rel>=70&&!!window_(),kim:()=>cNm('men'),t:'Menajerden fırsat oyuncusu',x:()=>`${cast('men').ad}: "Sana özel bir oyuncum var. Kulübünde forma bulamıyor, yarı fiyata getiririm."`,ch:[
+  {b:'Getir',s:'Kadroya güçlü bir oyuncu katılır.',fx:{kasa:-4},run:()=>{const p=newP(pick(['OS','FV','DF']),me().ovr+rint(1,4),rint(23,28),pick(FOR));p.ucret=r3(wageFor(p.ovr,p.yas));p.soz=3;p.uyum=4;G.squad.push(p);G.news.push(`Menajer bağlantısıyla ${p.ad} transfer edildi.`)},fx2:{}},
+  {b:'Şimdilik gerek yok',s:'İlişki bozulmaz.',fx:{}}]},
+ // belediye başkanı
+ {id:'bel1',o:'cerceve',c:()=>cast('bel').n<1,kim:()=>cNm('bel'),t:'Belediyeden stat teklifi',x:()=>`${cast('bel').ad}: "Şehrimize yakışır yeni bir stat için arsa tahsis edebiliriz. Karşılığında kulübün belediyeye destek vermesini bekleriz."`,ch:[
+  {b:'İş birliği yap',s:'Ucuz arsa; siyasete bulaşırsın.',run:()=>{rel('bel',20);G.belArsa=1},fx:{divan:-2,taraftar:3}},
+  {b:'Siyasetten uzak dur',s:'Tarafsızlık.',run:()=>rel('bel',-5),fx:{divan:2}},
+  {b:'Kamuoyuna açıkla: "Kulüp satılık değil"',s:'Belediye başkanı köpürür.',run:()=>{rel('bel',-25);fqLater('bel_kin',6)},fx:{taraftar:4}}]},
+ {id:'bel_kin',o:'cerceve',c:g=>fqOk('bel_kin')(g),kim:()=>cNm('bel'),t:'Belediye ayar veriyor',x:()=>`Belediye, stat çevresindeki otoparkı "imar sorunu" gerekçesiyle kapattı. Maç günleri trafik felç; bilet gelirleri düşebilir.`,ch:[
+  {b:'Belediye başkanıyla görüş',s:'Gururunu yut.',run:()=>rel('bel',25),fx:{divan:-1}},
+  {b:'Mahkemeye git',s:'Aylar sürer.',fx:{kasa:-2,divan:1}},
+  {b:'Taraftarı sokağa çağır',s:'Büyük gösteri; çok riskli.',risk:.55,ok:{fx:{taraftar:8,divan:2},m:'Belediye geri adım attı.',run:()=>rel('bel',10)},no:{fx:{taraftar:-4,divan:-6},m:'Olaylar çıktı; kulüp ceza aldı.'}}]},
+ {id:'bel_dost',o:'cerceve',c:()=>cast('bel').rel>=70,kim:()=>cNm('bel'),t:'Belediyeden müjde',x:()=>`${cast('bel').ad}: "Kulübümüzün antrenman tesisi için yol ve altyapıyı biz yapıyoruz."`,ch:[{b:'Teşekkür et ve törene katıl',s:'Tesisler gelişir.',run:()=>{G.fac.ant=Math.min(5,(G.fac.ant||1)+1);G.news.push('Belediye desteğiyle antrenman tesisi bir seviye arttı.')},fx:{taraftar:2}}]},
+ // kulüp efsanesi
+ {id:'efs1',o:'telefon',c:()=>cast('efs').n<1,kim:()=>cNm('efs'),t:'Efsane kaptan kulübe dönmek istiyor',x:()=>`Kulübün 90'lardaki efsane kaptanı ${cast('efs').ad} aradı: "Bu kulübe borcum var başkan. Bir görev verin, maaş istemem."`,ch:[
+  {b:'Altyapı koordinatörü yap',s:'Gençler gelişir; taraftar sever.',run:()=>{rel('efs',25);G.efsGorev=1},fx:{taraftar:5}},
+  {b:'Kulüp elçisi yap',s:'Sponsor görüşmelerinde yardımcı olur.',run:()=>rel('efs',15),fx:{kasa:2,taraftar:3}},
+  {b:'Şu an uygun görev yok',s:'Efsane kırılır; tribün duyar.',run:()=>{rel('efs',-30);fqLater('efs_kin',3)}}]},
+ {id:'efs_kin',o:'gazete',c:g=>fqOk('efs_kin')(g),kim:()=>cNm('efs'),t:'Efsane konuştu',x:()=>`${cast('efs').ad} televizyonda: "Bu yönetim kulübün değerlerini bilmiyor." Klip sosyal medyada milyon izlendi.`,ch:[
+  {b:'Kendisini ziyaret et, gönlünü al',s:'Geç de olsa.',run:()=>rel('efs',30),fx:{taraftar:2}},
+  {b:'Cevap ver: "Geçmişte yaşıyor"',s:'Taraftar ikiye bölünür.',fx:{taraftar:-6,divan:2}}]},
+ // MHK / hakemler
+ {id:'hak1',o:'telefon',c:()=>G.week>4,kim:()=>cNm('hak'),t:'Hakem atamaları',x:()=>`Son maçta lehinize verilmeyen bir penaltı tartışılıyor. ${CAST.hak} ${cast('hak').ad} toplantı istedi.`,ch:[
+  {b:'Yapıcı bir görüşme yap',s:'Saygı kazanırsın.',run:()=>rel('hak',15),fx:{divan:2}},
+  {b:'Basına sert açıklama yap',s:'Tribün coşar; hakemler seni not eder.',run:()=>{rel('hak',-20);G.hakK=(G.hakK||0)+1},fx:{taraftar:5,divan:-2}},
+  {b:'Hiç cevap verme',s:'Sessizlik.',fx:{}}]},
+ {id:'hak_kin',o:'gazete',c:()=>cast('hak').rel<25&&G.week>6,kim:'Spor Manşet',t:'"Kara listeye mi alındık?"',x:()=>`Üst üste üç maçta aleyhinize tartışmalı kararlar. Yorumcular: "Federasyonla kavgalı olmanın bedeli."`,ch:[
+  {b:'Federasyonla barış',s:'Geri adım; kararlar normale döner.',run:()=>rel('hak',30),fx:{divan:2,taraftar:-2}},
+  {b:'Yabancı hakem talep et',s:'Masraflı; çözüm getirebilir.',fx:{kasa:-2,taraftar:3}}]},
+ // ezeli rakip başkan
+ {id:'rak1',o:'gazete',c:()=>!!rivalId(),kim:()=>rivNm(),t:'Ezeli rakipten laf sokma',x:()=>`${rivNm()} canlı yayında: "Onların başkanı futboldan anlamaz. Bu sezon da bizim gölgemizde kalacaklar."`,ch:[
+  {b:'Sert cevap ver',s:'Tribün coşar; rekabet kızışır.',run:()=>{G.rivR=clamp((G.rivR||40)-10)},fx:{taraftar:5,divan:-1}},
+  {b:'Esprili cevap ver',s:'Sosyal medyada viral olur.',fx:{taraftar:4,divan:1}},
+  {b:'Cevap vermeye değmez',s:'Olgun duruş.',fx:{divan:3,taraftar:-2}}]},
+ {id:'rak2',o:'telefon',c:()=>!!rivalId()&&!!window_(),kim:()=>'Sportif direktör',t:'Rakip başkan hedef oyuncumuzu kapıyor',x:()=>`${rivNm()}, scout raporlarımızda ilk sıradaki genç yetenek için resmi teklif yapmış. Onlardan önce davranmazsak kaybedeceğiz.`,ch:[
+  {b:'Teklifi ikiye katla, oyuncuyu kap',s:'Pahalı; rakibe büyük darbe.',fx:{kasa:-5,taraftar:4},run:()=>{const p=newP(pick(['OS','FV']),me().ovr-4,19,me().c,Math.min(92,me().ovr+8));p.ucret=r3(wageFor(p.ovr,p.yas));p.soz=4;p.yeni=1;G.squad.push(p);G.rivR=clamp((G.rivR||40)-8);G.news.push(`${p.ad}, ${rivAd()}'ın elinden alındı!`)}},
+  {b:'Bırak, alsınlar',s:'Para kasada kalır; rakip güçlenir.',run:()=>{const r=rivalId();if(r)CL(r).ovr=Math.min(94,CL(r).ovr+1)},fx:{taraftar:-3}}]},
+ {id:'rak3',o:'cerceve',c:()=>{const r=rivalId();try{return r&&oppOf().id===r}catch(e){return false}},kim:()=>rivNm(),t:'Ezeli rakiple maç haftası',x:()=>`Bu hafta ${rivAd()} ile karşılaşıyorsun. ${presName(rivalId())} iddiaya girmek istiyor: "Kaybeden başkan maçtan sonra rakip formasıyla fotoğraf verir!"`,ch:[
+  {b:'İddiaya gir',s:'Kazanırsan efsane olursun; kaybedersen rezil.',run:()=>{G.rivBet=G.season*100+G.week},fx:{taraftar:4,guc:3}},
+  {b:'"Ciddi kulüpler iddiaya girmez"',s:'Kurul memnun.',fx:{divan:3}}]},
+ // oyuncu hayatı ve kulüp içi
+ {id:'dg1',o:'telefon',c:()=>G.squad.length>5,kim:()=>'Takım kaptanı',t:'Takımda doğum günü',x:()=>{const p=rp();G.tmp={pid:p.id};return `${p.ad} bu hafta ${p.yas} yaşına giriyor. Takım sürpriz parti düzenlemek istiyor.`},ch:[
+  {b:'Kulüp tesislerinde kutlama yap',s:'Moral yükselir.',fx:{guc:2,kasa:-1}},
+  {b:'Başkan olarak hediye gönder',s:'Oyuncu bunu unutmaz.',run:()=>{const p=G.squad.find(x=>x.id===G.tmp.pid);if(p)p.mutsuz=0},fx:{guc:1}},
+  {b:'Maç haftası, parti yok',s:'Disiplin.',fx:{divan:1,guc:-1}}]},
+ {id:'sak1',o:'dosya',c:()=>G.squad.some(p=>p.sak>0&&p.ovr>=me().ovr),kim:'Sağlık heyeti',t:'Yıldız sakatlıktan erken dönmek istiyor',x:()=>{const p=G.squad.filter(x=>x.sak>0).sort((a,b)=>b.ovr-a.ovr)[0];G.tmp={pid:p.id};return `${p.ad} iyileştiğini, derbide oynamak istediğini söylüyor. Doktorlar bir hafta daha dinlenmesini öneriyor.`},ch:[
+  {b:'Oynasın',s:'Takım güçlenir; sakatlık nüksedebilir.',risk:.65,ok:{fx:{guc:3},m:'Yıldız sahada fark yarattı.',run:()=>{const p=G.squad.find(x=>x.id===G.tmp.pid);if(p)p.sak=0}},no:{fx:{guc:-2},m:'Sakatlık nüksetti; 6 hafta yok.',run:()=>{const p=G.squad.find(x=>x.id===G.tmp.pid);if(p)p.sak=6}}},
+  {b:'Doktorları dinle',s:'Güvenli.',fx:{divan:1}}]},
+ {id:'evl1',o:'gazete',c:()=>G.squad.length>5,kim:'Magazin basını',t:'Takımda düğün var',x:()=>{const p=rp();return `${p.ad} sezon ortasında evleniyor ve düğüne tüm takımı davet etti. Magazin basını kapıda.`},ch:[
+  {b:'Kulüp olarak düğünü üstlen',s:'Pahalı ama takım birleşir.',fx:{kasa:-1,guc:3,taraftar:2}},
+  {b:'Takım katılsın ama gece yarısından önce dönsün',s:'Orta yol.',fx:{guc:1}}]},
+ {id:'emk1',o:'cerceve',c:()=>G.squad.some(p=>p.yas>=34),kim:()=>'Teknik heyet',t:'Kıdemli oyuncu veda etmek istiyor',x:()=>{const p=G.squad.filter(x=>x.yas>=34).sort((a,b)=>b.yas-a.yas)[0];G.tmp={pid:p.id};return `${p.ad} sezon sonunda futbolu bırakacağını açıkladı. Kulüpte görev istiyor.`},ch:[
+  {b:'Jübile maçı ve antrenör kadrosu',s:'Taraftar duygulanır; yardımcı hoca olur.',fx:{taraftar:5,guc:1}},
+  {b:'Teşekkür et, yollar ayrılsın',s:'Sade veda.',fx:{divan:1}}]},
+ // tribün / şehir
+ {id:'tr1',o:'pencere',kim:()=>ult().lid,t:'Tribün lideri deplasman otobüsü istiyor',x:()=>`${ult().lid}: "Başkanım, deplasmanda takımımızı yalnız bırakmayacağız. 10 otobüs lazım."`,ch:[
+  {b:'Otobüsleri kulüp karşılasın',s:'Taraftar grubu minnettar.',fx:{kasa:-1,taraftar:3},run:()=>{ult().rel=clamp(ult().rel+8)}},
+  {b:'Yarısını karşıla',s:'Orta yol.',run:()=>{ult().rel=clamp(ult().rel+3)}},
+  {b:'Bütçe yok',s:'Grup kırılır.',run:()=>{ult().rel=clamp(ult().rel-8)},fx:{divan:1}}]},
+ {id:'tr2',o:'pencere',kim:'Kulüp güvenlik amiri',t:'Tribünde yasaklı pankart',x:()=>`Geçen maçta açılan siyasi bir pankart nedeniyle federasyon inceleme başlattı.`,ch:[
+  {b:'Sorumluları tespit et, kombinelerini iptal et',s:'Kural uygulanır; grup öfkeli.',fx:{divan:3},run:()=>{ult().rel=clamp(ult().rel-10)}},
+  {b:'Grubu uyar, ceza ödensin',s:'Para cezası.',fx:{kasa:-1}}]},
+ {id:'tr3',o:'pencere',c:()=>G.S.taraftar>=70,kim:'Taraftar dernekleri',t:'Kulübe bağış kampanyası',x:()=>`Taraftarlar "Kulübüme omuz ver" kampanyası başlattı. SMS ile bağış toplanacak.`,ch:[
+  {b:'Kampanyayı resmîleştir',s:'Kasaya ciddi para girer.',raw:()=>({kasa:r1(G.R*.015)}),fx:{taraftar:3}},
+  {b:'"Taraftardan para almayız"',s:'Gurur; tribün takdir eder.',fx:{taraftar:5}}]},
+ {id:'tr4',o:'pencere',kim:'Kulüp sosyal medya ekibi',t:'Viral olan küçük taraftar',x:()=>`8 yaşındaki bir çocuğun "Kaptanımla tanışmak istiyorum" videosu milyonlarca izlendi.`,ch:[
+  {b:'Çocuğu antrenmana davet et',s:'Herkesin kalbini kazanırsın.',fx:{taraftar:6,guc:1}},
+  {b:'Maçta onu sahaya çıkar',s:'Unutulmaz bir an.',fx:{taraftar:5}}]},
+ {id:'tr5',o:'pencere',c:()=>G.S.taraftar<45,kim:'Tribün',t:'Boş koltuklar',x:()=>`Son iç saha maçında stadın yarısı boştu. Televizyonlar bunu uzun uzun gösterdi.`,ch:[
+  {b:'Bir maçlık bilet indirimi',s:'Doluluk artar.',run:()=>{G.set.bilet=0},fx:{taraftar:4}},
+  {b:'Okullara ücretsiz bilet',s:'Gelecek nesil taraftar.',fx:{taraftar:3,divan:1}}]},
+ // finans ve ticari
+ {id:'fn1',o:'dosya',kim:'Pazarlama direktörü',t:'Yeni forma lansmanı',x:()=>`Gelecek sezonun forması hazır. Lansman için iki fikir var: büyük bir stat şovu ya da sosyal medya kampanyası.`,ch:[
+  {b:'Stat şovu',s:'Pahalı; satışlar patlar.',fx:{kasa:-2,taraftar:4},run:()=>{G.S.kasa=r1(G.S.kasa+G.R*.012)}},
+  {b:'Sosyal medya kampanyası',s:'Ucuz ve etkili.',raw:()=>({kasa:r1(G.R*.006)}),fx:{taraftar:2}}]},
+ {id:'fn2',o:'dosya',kim:'Mali işler',t:'Kripto para sponsorluğu',x:()=>`Yeni bir kripto para şirketi forma kolu için piyasanın iki katı ödemek istiyor.`,ch:[
+  {b:'Kabul et',s:'Büyük para; şirket batarsa itibar zedelenir.',risk:.6,ok:{raw:()=>({kasa:r1(G.R*.03)}),fx:{},m:'Ödemeler zamanında geldi.'},no:{raw:()=>({kasa:r1(G.R*.008)}),fx:{divan:-6,taraftar:-3},m:'Şirket battı, skandal manşetlerde.'}},
+  {b:'Reddet',s:'Temkin.',fx:{divan:3}}]},
+ {id:'fn3',o:'dosya',kim:'Kulüp mağazası',t:'Retro forma çılgınlığı',x:()=>`Kulübün 80'ler forması sosyal medyada trend oldu. Taraftarlar yeniden üretilmesini istiyor.`,ch:[
+  {b:'Sınırlı sayıda üret',s:'Hızlı gelir.',raw:()=>({kasa:r1(G.R*.008)}),fx:{taraftar:3}},
+  {b:'Bir maçta takım retro formayla çıksın',s:'Duygusal bir gece.',fx:{taraftar:5,guc:1}}]},
+ {id:'fn4',o:'dosya',c:()=>G.S.kasa<0,kim:'Muhasebe',t:'Maaşlar gecikiyor',x:()=>`Kasada para yok; bu ay maaşlar 10 gün gecikecek. Oyuncular huzursuz.`,ch:[
+  {b:'Kendi cebinden öde',s:'Servetin azalır; takım sana borçlu.',cost:3,fx:{guc:4,divan:3}},
+  {b:'Kısa vadeli kredi çek',s:'Borç artar.',raw:()=>({borc:r1(G.R*.03),kasa:r1(G.R*.03)}),fx:{divan:-1}},
+  {b:'Oyunculardan sabır iste',s:'Moral düşer.',fx:{guc:-5}}]},
+ {id:'fn5',o:'telefon',kim:'Yayıncı kuruluş',t:'Belgesel teklifi',x:()=>`Ünlü bir dijital platform, kulübün bir sezonunu kamera arkasından çekmek istiyor.`,ch:[
+  {b:'Kabul et',s:'Para ve şöhret; soyunma odası rahatsız.',raw:()=>({kasa:r1(G.R*.012)}),fx:{taraftar:4,guc:-2}},
+  {b:'Sadece maç günleri çeksinler',s:'Orta yol.',raw:()=>({kasa:r1(G.R*.005)}),fx:{taraftar:2}},
+  {b:'Reddet',s:'Gizlilik.',fx:{guc:1}}]},
+ // spor
+ {id:'sp1',o:'dosya',kim:'Teknik direktör',t:'Hoca kamp istiyor',x:()=>`${G.coach.ad}: "Takımın kondisyonu düşük. Bir haftalık yüksek irtifa kampı şart."`,ch:[
+  {b:'Kampa gönder',s:'Kondisyon ve moral artar.',fx:{kasa:-2,guc:4},run:()=>G.squad.forEach(p=>p.kon=Math.min(100,(p.kon||80)+10))},
+  {b:'Tesislerde çalışsınlar',s:'Ücretsiz.',fx:{guc:1}}]},
+ {id:'sp2',o:'telefon',kim:'Scout şefi',t:'Gizli yetenek raporu',x:()=>`Scout şefin, alt ligde forma giyen ve hiçbir kulübün fark etmediği bir oyuncu buldu: "Bu çocuk 2 yıl içinde milli olur."`,ch:[
+  {b:'Hemen al',s:'Ucuz; potansiyel yüksek.',fx:{kasa:-1},run:()=>{const p=newP(pick(['DF','OS','FV']),me().ovr-6,19,me().c,Math.min(92,me().ovr+rint(4,10)));p.ucret=r3(wageFor(p.ovr,p.yas)*.6);p.soz=4;p.cev=1;G.squad.push(p);G.news.push(`Scout keşfi ${p.ad} kadroya katıldı.`)}},
+  {b:'İzlemeye devam',s:'Belki başkası kapar.',fx:{}}]},
+ {id:'sp3',o:'dosya',c:()=>G.form&&G.form.slice(-3).every(r=>r==='l'),kim:'Teknik heyet',t:'Kötü seri: üç maçtır kaybediyoruz',x:()=>`Takım üç maçtır puan alamıyor. Basın "kriz" diyor.`,ch:[
+  {b:'Hocaya tam destek açıkla',s:'Takım sakinleşir.',fx:{guc:3,divan:-2}},
+  {b:'Kapalı kapılar ardında sert toplantı',s:'Oyuncular silkinir.',risk:.6,ok:{fx:{guc:5},m:'Mesaj alındı.'},no:{fx:{guc:-3},m:'Soyunma odası gerildi.'}},
+  {b:'Kamp ve dinlenme',s:'Kafaları boşaltın.',fx:{kasa:-1,guc:3}}]},
+ {id:'sp4',o:'gazete',c:()=>G.streak>=4,kim:'Spor Manşet',t:'Seri bozulmuyor!',x:()=>`Takım ${G.streak} maçtır yenilmiyor. Şehir futbolla yatıp kalkıyor.`,ch:[
+  {b:'Oyunculara seri primi',s:'Motivasyon zirvede.',fx:{kasa:-2,guc:4}},
+  {b:'Ayaklar yere bassın',s:'Temkin.',fx:{divan:2,guc:1}}]},
+ {id:'sp5',o:'telefon',c:()=>G.squad.some(p=>p.yas<=20&&p.ovr>=me().ovr-3),kim:'Milli takım teknik direktörü',t:'Gencine milli davet',x:()=>{const p=G.squad.filter(x=>x.yas<=20).sort((a,b)=>b.ovr-a.ovr)[0];return `${p.ad} milli takıma çağrıldı! Kulübün altyapısı ilk kez bu kadar konuşuluyor.`},ch:[
+  {b:'Tebrik et, kulüp sitesinde manşet',s:'Altyapı itibarı artar.',fx:{taraftar:4,divan:2}},
+  {b:'Yorgunluk riski: federasyondan izin iste',s:'Oyuncu kırılabilir.',fx:{guc:1,taraftar:-2}}]},
+ {id:'sp6',o:'dosya',kim:'Analiz departmanı',t:'Rakibin zayıf noktası bulundu',x:()=>{let o;try{o=CL(oppOf().id).ad}catch(e){o='rakip'}return `Analistler ${o}'ın son 5 maçta duran toplardan 6 gol yediğini buldu.`},ch:[
+  {b:'Haftayı duran topa ayır',s:'Bu maça özel avantaj.',run:()=>{G.antB=1.2},fx:{guc:1}},
+  {b:'Normal hazırlık',s:'Plan bozulmasın.',fx:{}}]},
+ {id:'sp7',o:'telefon',kim:'Takım doktoru',t:'Grip salgını',x:()=>`Soyunma odasında grip salgını var; dört oyuncu ateşli.`,ch:[
+  {b:'Hastaları izole et, aşı yaptır',s:'Masraf; salgın durur.',fx:{kasa:-1}},
+  {b:'Hafif antrenmanla devam',s:'Risk.',risk:.6,ok:{fx:{},m:'Salgın yayılmadı.'},no:{fx:{guc:-4},m:'Yarım takım hasta.'}}]},
+ // kurul ve yönetim
+ {id:'yk1',o:'cerceve',kim:()=>{const m=kurul().m[0];return `Yönetici ${m.ad}`},t:'Yöneticinin oğlu altyapıda',x:()=>`Bir yöneticinin oğlu altyapıda ve A takıma alınmasını istiyor. Oysa scout raporları zayıf.`,ch:[
+  {b:'Hayır: liyakat esastır',s:'Yönetici küser.',run:()=>{const m=kurul().m[0];m.v=clamp(m.v-15)},fx:{divan:-1,taraftar:2}},
+  {b:'Bir maçlık şans ver',s:'Yönetici sevinir; tribün dalga geçer.',run:()=>{const m=kurul().m[0];m.v=clamp(m.v+15)},fx:{taraftar:-3}}]},
+ {id:'yk2',o:'cerceve',kim:'Divan Kurulu',t:'Tüzük değişikliği önerisi',x:()=>`Divan, başkanlık süresini 2 dönemle sınırlamak için tüzük değişikliği önerdi.`,ch:[
+  {b:'Destekle: demokrasi',s:'Divan sever; ileride zorlanırsın.',fx:{divan:6}},
+  {b:'Karşı çık',s:'Divan bölünür.',risk:.5,ok:{fx:{divan:2},m:'Öneri reddedildi.'},no:{fx:{divan:-6},m:'Öneri kabul edildi; otoriten sarsıldı.'}}]},
+ {id:'yk3',o:'cerceve',kim:'Muhasebe denetçisi',t:'Bağımsız denetim raporu',x:()=>`Denetim raporunda bazı yönetici harcamaları "açıklanamaz" bulundu.`,ch:[
+  {b:'Raporu tamamen yayınla',s:'Şeffaflık; bazı yöneticiler istifa eder.',fx:{divan:5,taraftar:3}},
+  {b:'İç işlem: harcamaları geri iste',s:'Sessiz çözüm.',raw:()=>({kasa:r1(G.R*.004)}),fx:{divan:1}}]},
+ // dünya
+ {id:'dn1',o:'gazete',kim:'Dış haberler',t:'Avrupa devi kulübü ziyaret ediyor',x:()=>`Avrupa'nın büyük kulüplerinden bir heyet, iş birliği için tesislerinizi gezmek istiyor.`,ch:[
+  {b:'Kardeş kulüp anlaşması imzala',s:'Kiralık genç ve tecrübe aktarımı.',fx:{taraftar:3},run:()=>{G.fac.alt=Math.min(5,(G.fac.alt||1)+(Math.random()<.5?1:0))}},
+  {b:'Hazırlık maçı organize et',s:'Bilet ve yayın geliri.',raw:()=>({kasa:r1(G.R*.01)}),fx:{taraftar:4}}]},
+ {id:'dn2',o:'gazete',c:()=>G.week>8,kim:'Ekonomi servisi',t:'Döviz kuru sıçradı',x:()=>`Kur bir gecede %15 arttı. Yabancı oyuncu maaşları kasayı zorlayacak.`,ch:[
+  {b:'Maaşları yerel paraya çevirmeyi teklif et',s:'Bazı yabancılar mutsuz olur.',fx:{guc:-2,divan:3}},
+  {b:'Kur farkını kulüp karşılasın',s:'Kasa zorlanır.',fx:{kasa:-3,guc:1}}]},
+ {id:'dn3',o:'telefon',kim:'Rakip lig ekibi',t:'Yaz turnuvası daveti',x:()=>`Yurt dışında düzenlenen prestijli bir yaz turnuvasına davet edildiniz.`,ch:[
+  {b:'Katıl',s:'Para ve uluslararası tanınırlık; yorgunluk.',raw:()=>({kasa:r1(G.R*.01)}),fx:{taraftar:3,guc:-1}},
+  {b:'Hazırlığı bozmasın, katılma',s:'Takım dinlenir.',fx:{guc:2}}]},
+ {id:'dn4',o:'gazete',kim:'Spor Manşet',t:'Efsanevi gece: 100. yıl kutlaması',c:()=>me().yil&&((2026+G.season-1)-me().yil)%25===0,x:()=>`Kulübün kuruluşunun ${(2026+G.season-1)-me().yil}. yılı. Şehir kutlamaya hazırlanıyor.`,ch:[
+  {b:'Büyük stat gösterisi',s:'Unutulmaz bir gece.',fx:{kasa:-2,taraftar:8,divan:3}},
+  {b:'Sade bir tören',s:'Saygılı ve ölçülü.',fx:{taraftar:3}}]},
+ // nadir efsanevi kartlar
+ {id:'nd1',o:'telefon',c:()=>Math.random()<.18,kim:'Bilinmeyen numara',t:'★ Nadir: yıldız oyuncu bedavaya gelmek istiyor',x:()=>{G.tmp={ad:pname(natStyle(pick(FOR)))};return `Avrupa'da kariyerini tamamlamış ${G.tmp.ad} arıyor: "Kariyerimi bu kulüpte bitirmek istiyorum. Bonservis yok, mütevazı bir maaş yeter."`},ch:[
+  {b:'Hemen imzala!',s:'Kadroya yıldız katılır; tribün ayağa kalkar.',run:()=>{const p=newP(pick(['OS','FV']),me().ovr+rint(5,9),33,pick(FOR));p.ad=G.tmp.ad;p.ucret=r3(wageFor(me().ovr,30));p.soz=1;p.uyum=2;G.squad.push(p);G.news.push(`★ ${p.ad} kariyerini burada bitirecek!`);addXP(80,'Nadir kart: yıldız transferi')},fx:{taraftar:8,guc:3}},
+  {b:'Yaşlı, gerek yok',s:'Kasa korunur.',fx:{divan:1}}]},
+ {id:'nd2',o:'dosya',c:()=>Math.random()<.15,kim:'Noter',t:'★ Nadir: gizemli bağışçı',x:()=>`Adını vermek istemeyen bir iş insanı, kulübe vasiyetle büyük bir bağış bıraktı. Tek şartı: altyapıya yatırım.`,ch:[{b:'Bağışı kabul et',s:'Kasa ve akademi birden güçlenir.',raw:()=>({kasa:r1(G.R*.05)}),run:()=>{G.fac.alt=Math.min(5,(G.fac.alt||1)+1);addXP(80,'Nadir kart: gizemli bağış')},fx:{taraftar:4,divan:4}}]},
+ {id:'nd3',o:'gazete',c:()=>Math.random()<.15,kim:'Dünya basını',t:'★ Nadir: Hollywood yıldızı kulübü seçti',x:()=>`Ünlü bir film yıldızı, kulübün taraftarı olduğunu açıkladı ve formanızla fotoğraf paylaştı. Forma satışları rekor kırıyor.`,ch:[{b:'Onursal üye yap ve maça davet et',s:'Dünya çapında tanınırlık.',raw:()=>({kasa:r1(G.R*.02)}),run:()=>addXP(60,'Nadir kart: dünya yıldızı'),fx:{taraftar:6}}]}
+];
+EV.push(...EVX);
+
+// ---------------- ZİNCİR VE HAFIZA DÖNGÜSÜ ----------------
+const _newWeek4=newWeek;newWeek=function(){_newWeek4();
+  try{const now=G.season*100+G.week;(G.fqL||[]).filter(q=>q.at<=now).forEach(q=>fq(q.id));G.fqL=(G.fqL||[]).filter(q=>q.at>now);
+    if(G.fq&&G.fq.length){const rest=[];for(const id of G.fq){const e=evById(id);if(!e||(e.c&&!e.c(G))||Object.values(G.pending).includes(id))continue;if(G.pending[e.o]){rest.push(id);continue}G.pending[e.o]=id;G.cool[e.id]=nowS()}G.fq=rest}
+    rivalId();render()}catch(e){console.error(e)}};
+
+// ---------------- GOL KUTLAMASI ----------------
+function golFx(ad){let el=$('#golfx');if(!el){el=document.createElement('div');el.id='golfx';el.innerHTML='<canvas></canvas><div class="gt"><b>GOL!</b><span></span></div>';document.body.appendChild(el)}
+  el.style.setProperty('--c1',me().k[0]);el.style.setProperty('--c2',me().k[1]||'#fff');el.querySelector('span').textContent=ad||'';el.className='golfx on';
+  try{navigator.vibrate&&navigator.vibrate([90,50,140])}catch(e){}
+  const cv=el.querySelector('canvas'),W=cv.width=innerWidth,H=cv.height=innerHeight,c=cv.getContext('2d'),cols=[me().k[0],me().k[1]||'#fff','#f3cf72','#ffffff'];
+  const P=Array.from({length:140},()=>({x:W/2+(Math.random()-.5)*60,y:H*.42,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,r:Math.random()*6+3,c:cols[Math.floor(Math.random()*cols.length)],a:Math.random()*6}));
+  let t0=performance.now();const step=t=>{const dt=Math.min(40,t-t0)/16;t0=t;c.clearRect(0,0,W,H);P.forEach(p=>{p.vy+=.35*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.a+=.2*dt;c.save();c.translate(p.x,p.y);c.rotate(p.a);c.fillStyle=p.c;c.fillRect(-p.r,-p.r/2,p.r*2,p.r);c.restore()});if(el.classList.contains('on'))requestAnimationFrame(step)};requestAnimationFrame(step);
+  clearTimeout(el._t);el._t=setTimeout(()=>{el.className='golfx'},1700)}
+const _minuteEvents4=minuteEvents;minuteEvents=function(o){_minuteEvents4(o);
+  try{if(!MS||!G.cur||G.cur.fast||MS.t-o.m>2)return;const E=G.cur.E;const g=o.ev.find(e=>e.t==='g'&&e.s===E.mine);if(g){const L=MS.goals&&MS.goals[MS.goals.length-1];golFx(L&&(L.ad||L.p)?`${L.ad||L.p} · ${o.m}'`:`${o.m}'`)}}catch(e){}};
+
+// ---------------- ANTRENMAN ODAĞI ----------------
+const ANT=[['den','Dengeli','Standart hafta.'],['huc','Hücum','Daha çok gol atarsın, savunma açılır.'],['sav','Savunma','Az gol yersin, hücum körelir.'],['kon','Kondisyon','Takım maç sonuna kadar diri kalır.'],['dur','Duran top','Korner ve serbest vuruşlardan gol tehdidi.']];
+const _startMatch4=startMatch;startMatch=function(){_startMatch4();
+  try{const E=G.cur.E,m=E.mine;if(m<0)return;const k=G.set.ant||'den';const mineK=m===0?'sh':'sa',oppK=m===0?'sa':'sh';
+    if(k==='huc'){E[mineK]+=.9;E[oppK]+=.5}else if(k==='sav'){E[mineK]-=.3;E[oppK]-=1}else if(k==='kon'){E.kon=Math.min(100,(E.kon||80)+12)}else if(k==='dur'){E[mineK]+=.5}
+    if(G.antB){E[mineK]+=G.antB;G.antB=0}}catch(e){console.error(e)}};
+
+// ---------------- KADRO: FIFA TARZI KARTLAR + ANTRENMAN ----------------
+function pTier(p){const d=p.ovr-me().ovr;return d>=3?'au':d>=-3?'ag':'br'}
+function cardsHTML(){const ord={KL:0,DF:1,OS:2,FV:3};const L=[...G.squad].sort((a,b)=>ord[a.pos]-ord[b.pos]||b.ovr-a.ovr);
+  return `<div class="pcg">${L.map(p=>{const kon=Math.round(p.kon==null?100:p.kon),t=pTier(p),k=me().k;return `<button class="pcard ${t}" data-pc="${p.id}"><div class="pct"><b>${p.ovr}</b><span>${p.pos}</span>${G.kapId===p.id?'<i class="kapB">C</i>':''}</div><div class="pcf">${face(p,62,k)}</div><div class="pcn">${esc((p.ad||'').split(' ').slice(-1)[0])}</div><div class="pcs"><span>${p.yas}</span><span>${esc(p.uy||'')}</span><span>${p.pot>p.ovr+3?'▲':p.yas>31?'▼':'•'}</span></div><i class="pck"><u style="width:${kon}%;background:${kon<60?'#d23a24':kon<80?'#e2a73a':'#1d9a5a'}"></u></i>${p.sak>0?'<em class="pcx">🩹 '+p.sak+' hf</em>':p.mutsuz?'<em class="pcx">😠</em>':''}</button>`}).join('')}</div>`}
+const _renderKadro4=renderKadro;renderKadro=function(){_renderKadro4();
+  try{const v=$('#v-kad');const kv=G.set.kv||'kart';
+    const bar=`<div class="kvt"><div class="seg sm"><button data-kv="kart" class="${kv==='kart'?'on':''}">Kartlar</button><button data-kv="liste" class="${kv==='liste'?'on':''}">Liste</button></div></div>
+    <div class="antb"><b>Bu haftanın antrenmanı</b><div class="chips" data-antc>${ANT.map(([k,l])=>`<button data-ant="${k}" class="${(G.set.ant||'den')===k?'on':''}">${l}</button>`).join('')}</div><small>${esc((ANT.find(a=>a[0]===(G.set.ant||'den'))||ANT[0])[2])}</small></div>`;
+    const lnp=v.querySelector('.lnp');(lnp||v.firstElementChild).insertAdjacentHTML(lnp?'afterend':'afterbegin',bar+(kv==='kart'?cardsHTML():''));
+    v.classList.toggle('kvcards',kv==='kart');
+    const h=v.onclick;v.onclick=e=>{const a=e.target.closest('[data-kv]');if(a){G.set.kv=a.dataset.kv;save();return renderKadro()}const t=e.target.closest('[data-ant]');if(t){G.set.ant=t.dataset.ant;save();return renderKadro()}const c=e.target.closest('[data-pc]');if(c)return playerCard(+c.dataset.pc);h&&h(e)}}catch(e){console.error(e)}};
+
+// ---------------- LİG TABLOSU: bölgeler + kayan satırlar ----------------
+const _renderLig4=renderLig;renderLig=function(){const old={};document.querySelectorAll('#v-lig tr[data-cid]').forEach(r=>old[r.dataset.cid]=r.getBoundingClientRect().top);
+  _renderLig4();
+  try{const rows=[...document.querySelectorAll('#v-lig table')].find(t=>t.querySelector('tr.me'));if(!rows)return;const R=[...rows.querySelectorAll('tbody tr[data-cid]')],n=R.length;
+    R.forEach((r,i)=>{r.classList.add(i===0?'z1':i<=3?'zeu':i>=n-3?'zrel':'zmid');const o=old[r.dataset.cid];if(o!=null){const d=o-r.getBoundingClientRect().top;if(Math.abs(d)>2){r.style.transform=`translateY(${d}px)`;r.style.transition='none';requestAnimationFrame(()=>{r.style.transition='transform .7s cubic-bezier(.2,.8,.2,1)';r.style.transform=''})}}});
+    if(!rows.nextElementSibling||!rows.nextElementSibling.classList.contains('zleg'))rows.insertAdjacentHTML('afterend','<div class="zleg"><span class="z1">Şampiyon</span><span class="zeu">Avrupa</span><span class="zrel">Küme düşme</span></div>')}catch(e){}};
+
+// ---------------- PAZARLIK KARAKTERLERİ ----------------
+let BFP=null;function addSpk(){
+  try{const p=BFP;if(!p)return;const d=$('#doc'),h3=d.querySelector('h3');if(!h3||d.querySelector('.spk'))return;const T=h3.textContent;let who=null;
+    if(T.includes('maaş görüşmesi'))who={r:'Oyuncunun menajeri',ad:cast('men').ad,q:'"Müvekkilim bu kulübe gelmek istiyor ama rakamlar önemli başkan."'};
+    else if(T==='Karşı teklif'||T===p.ad)who={r:p.from!=null?CL(p.from).ad+' Başkanı':'Oyuncunun temsilcisi',ad:p.from!=null?presName(p.from):'Menajer',q:p.from!=null?'"Oyuncumuz satılık değil ama doğru teklife kapımız açık."':'"Serbest oyuncu, karar onun."'};
+    else if(T.includes('Sözleşme maddeleri'))who={r:'Kulüp avukatı',ad:(G.avk=G.avk||pname(natStyle(me().c))),q:'"Ödeme planını ve özel maddeleri birlikte yazalım."'};
+    else if(T.includes('Menajer devrede'))who={r:'Menajer',ad:cast('men').ad,q:''};
+    if(who){h3.insertAdjacentHTML(T===p.ad?'afterend':'beforebegin',`<div class="spk"><div class="spa">${face(charOf(who.ad,'bf'),56,['#e9edf2','#c8d0da'])}</div><div><small>${esc(who.r)}</small><b>${esc(who.ad)}</b>${who.q?`<i>${esc(who.q)}</i>`:''}</div></div>`)}}catch(e){}};
+new MutationObserver(()=>addSpk()).observe($('#doc'),{childList:true});
+const _buyFlow=buyFlow;buyFlow=function(id){BFP=(G.market||[]).find(x=>x.id===id)||null;_buyFlow(id)};
+
+// ---------------- SOSYAL MEDYA GÜNDEMİ ----------------
+const _socialHTML=socialHTML;socialHTML=function(res,drb,op,my,th,motm){let h=_socialHTML(res,drb,op,my,th,motm);
+  try{const tag=s=>'#'+s.replace(/[^A-Za-zÇĞİÖŞÜçğıöşü0-9]/g,''),M=me().ad.split(' ')[0],tags=[];
+    if(res==='w')tags.push(tag(M+'Kazanır'));if(res==='l')tags.push(tag('Yönetim'+(G.S.divan<40?'İstifa':'HesapVer')));if(drb&&res==='w')tags.push(tag('ŞehirBizim'));
+    if((G.streak||0)>=3)tags.push(tag('SeriDevam'));if(rank()===1)tags.push(tag('ŞampiyonGeliyor'));if(G.S.taraftar<35)tags.push(tag('BoşTribün'));if(!tags.length)tags.push(tag(M+'Ailesi'));
+    const tw=G.S.taraftar>=60?'Taraftar mutlu':'Tribün huzursuz';h=`<div class="trend"><b>Gündem · ${tw}</b>${tags.map((t,i)=>`<span>${i+1}. ${esc(t)}<i>${(rint(8,90)/10).toFixed(1).replace('.',',')}B gönderi</i></span>`).join('')}</div>`+h}catch(e){}return h};
+
+// ---------------- GÜNLÜK HEDİYE ----------------
+const GIFTS=[{t:'Kasa takviyesi',d:'Bir sponsordan sürpriz ödeme.',f:()=>{const v=r1(G.R*.004);G.S.kasa=r1(G.S.kasa+v);return money(v)}},{t:'Takım morali',d:'Oyuncular sana teşekkür kartı yazdı.',f:()=>{G.moral=clamp((G.moral||60)+4);return '+4 moral'}},{t:'Taraftar sevgisi',d:'Taraftar grubundan pankart.',f:()=>{G.S.taraftar=clamp(G.S.taraftar+2);return '+2 taraftar'}},{t:'Başkan deneyimi',d:'Yönetim kitabı okudun.',f:()=>{addXP(40,'Günlük hediye');return '+40 XP'}},{t:'Kurul desteği',d:'Bir yönetici seni övdü.',f:()=>{G.S.divan=clamp(G.S.divan+2);return '+2 divan'}}];
+function dailyGift(){try{if(!G||!G.squad||document.body.dataset.s!=='game'||!document.querySelector('#home .nm')||$('#ov').classList.contains('on')||$('#deck'))return;const today=new Date().toISOString().slice(0,10);let last=localStorage.getItem('bd_gun'),seri=+(localStorage.getItem('bd_seri')||0);if(last===today)return;
+  const y=new Date(Date.now()-864e5).toISOString().slice(0,10);seri=last===y?seri+1:1;localStorage.setItem('bd_gun',today);localStorage.setItem('bd_seri',seri);
+  const big=seri%7===0,g=pick(GIFTS);let txt=g.f();if(big){const v=r1(G.R*.02);G.S.kasa=r1(G.S.kasa+v);addXP(200,'7 günlük seri ödülü');txt+=` · BÜYÜK ÖDÜL: ${money(v)} + 200 XP`}save();
+  openDoc(`<div class="gift"><div class="gbox">${big?'🏆':'🎁'}</div><small>Günlük hediye · ${seri}. gün${big?' · 7 GÜN SERİSİ!':''}</small><h3>${esc(big?'Haftalık büyük ödül':g.t)}</h3><p>${esc(g.d)}</p><b class="gv">${esc(txt)}</b><div class="gdays">${[1,2,3,4,5,6,7].map(i=>`<i class="${i<=((seri-1)%7)+1?'on':''}">${i===7?'🏆':i}</i>`).join('')}</div><p class="mute">Her gün gir; 7. gün büyük ödül seni bekliyor.</p></div><button class="btn" id="gok">Teşekkürler</button>`);
+  $('#gok').onclick=()=>{closeDoc();render()}}catch(e){}}
+const _render4=render;render=function(prev){_render4(prev);clearTimeout(window.__dg);window.__dg=setTimeout(dailyGift,900)};
 
 }
 </script>
