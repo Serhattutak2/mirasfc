@@ -673,6 +673,59 @@ p.mute>b{color:#0b6a3b!important}
 .gdays{display:flex;justify-content:center;gap:6px;margin:10px 0}.gdays i{font-style:normal;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#e9e2d4;font:700 14px Oswald,sans-serif;color:#6a5640}.gdays i.on{background:#e2b24a;color:#1b1206}
 .gift h3{text-align:center;padding:0!important;margin:4px 0!important}
 .doc::before{display:none!important}
+
+/* ================= 2. DALGA ================= */
+#toasts{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 10px);z-index:90;display:grid;gap:8px;pointer-events:none}
+.tst{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:16px;background:#142134;color:#fff;box-shadow:0 10px 30px #0b142255;animation:tIn .35s cubic-bezier(.2,1.4,.3,1);transition:opacity .4s,transform .4s}
+.tst.out{opacity:0;transform:translateY(-12px)}.tst i{font-style:normal;font-size:24px}.tst b{display:block;font:600 15px Oswald,sans-serif}.tst small{display:block;font-size:12px;color:#c7d2e0}
+@keyframes tIn{0%{transform:translateY(-30px);opacity:0}}
+/* kulüp seçimi */
+.crow.v2{position:relative;border-left:0!important;padding-left:16px!important;overflow:hidden}
+.crow.v2::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(var(--k1) 50%,var(--k2) 50%)}
+.cst{margin-left:4px;color:#9a6a00;letter-spacing:1px}.cst u{text-decoration:none;color:#cfd6df}
+.cbig{display:inline-block;margin-top:3px;font-style:normal;font:800 10.5px Manrope,sans-serif;letter-spacing:.4px;text-transform:uppercase;color:#fff;background:#142134;border-radius:6px;padding:2px 7px}
+/* federasyon */
+.fedc{display:grid;gap:10px;padding:14px;border-radius:16px;background:#fff;border:1px solid var(--line);margin:10px 0}
+.fedc small{display:block;font:800 11px Manrope,sans-serif;letter-spacing:.5px;text-transform:uppercase;color:var(--mute)}.fedc b{display:block;font:600 16px Oswald,sans-serif;color:var(--ink)}.fedc i{display:block;font-style:normal;font-size:13px;color:#3c4a5e;margin-top:2px}
+.fedm{position:relative;height:22px;border-radius:99px;background:#e6eaf0;overflow:hidden}.fedm u{position:absolute;left:0;top:0;bottom:0;border-radius:99px}.fedm span{position:relative;display:block;text-align:center;font:800 12px/22px Manrope,sans-serif;color:#142134}
+/* TV */
+.tvs{margin:0 0 10px;padding:12px;border-radius:14px;background:#142134;color:#fff;display:grid;gap:10px}.tvh{display:flex;justify-content:space-between;align-items:baseline}.tvh b{font:600 16px Oswald,sans-serif}.tvh small{color:#b8c4d4;font-size:12px}
+.tvp{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center}.tva{width:44px;height:44px;border-radius:12px;overflow:hidden;background:#e9edf2}.tvp small{display:block;font:700 11.5px Manrope,sans-serif;color:#f3cf72}.tvp i{display:block;font-size:13.5px;line-height:1.35;color:#eef2f7}
+/* efsanevi kart */
+.dcard.legc{background:linear-gradient(160deg,#fff7da,#f6e2a4)!important;box-shadow:0 0 0 3px #e2b24a,0 18px 40px #b8862a55!important}
+.dcard.legc::after{content:"EFSANEVİ";position:absolute;top:12px;right:14px;font:800 10.5px Manrope,sans-serif;letter-spacing:1px;color:#fff;background:linear-gradient(90deg,#b8862a,#e2b24a);padding:3px 8px;border-radius:6px}
+/* ana sayfa */
+.h5{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 10px}
+.thb,.ptb{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:#fff;border:1px solid var(--line);min-width:0}
+.thb i,.ptb i{font-style:normal;font-size:24px}.thb small,.ptb small{display:block;font:800 10.5px Manrope,sans-serif;letter-spacing:.4px;text-transform:uppercase;color:var(--mute)}.thb b,.ptb b{display:block;font:600 14.5px/1.15 Oswald,sans-serif;color:var(--ink)}
+.wch{display:flex;gap:12px;align-items:center;margin:10px 0;padding:12px 14px;border-radius:16px;background:linear-gradient(120deg,#fff4e0,#ffe7c2);border:1px solid #f0c98a}
+.wch i{font-style:normal;font-size:26px}.wch small{display:block;font:800 11px Manrope,sans-serif;letter-spacing:.4px;text-transform:uppercase;color:#8a5200}.wch b{display:block;font:600 17px Oswald,sans-serif;color:#2a1a04}.wch span{display:block;font-size:13px;color:#5a4320}
+.wch.ok{background:linear-gradient(120deg,#e6f7ee,#cdeedb);border-color:#8fd0aa}.wch.ok i{color:#0b6a3b;font-weight:800}.wch.ok small{color:#0b6a3b}
+.thpop{text-align:center}.thpop>div{font-size:58px}.thpop small{display:block;font:800 11.5px Manrope,sans-serif!important;letter-spacing:.5px;text-transform:uppercase;color:#8a5a00!important}.thpop h3{text-align:center;padding:0!important}
+/* kupa töreni */
+#cer{position:fixed;inset:0;z-index:80;display:none;background:radial-gradient(circle at 50% 35%,#3a2a0c,#0b1422 70%)}#cer.on{display:block}#cer canvas{position:absolute;inset:0;pointer-events:none}
+.cerin{position:relative;height:100%;display:grid;align-content:center;justify-items:center;text-align:center;padding:24px;color:#fff;gap:6px}
+.cerin>small{font:800 12px Manrope,sans-serif;letter-spacing:1px;color:#f3cf72;text-transform:uppercase}.cert{animation:trUp 1.1s cubic-bezier(.2,1.3,.3,1);filter:drop-shadow(0 0 30px #f3cf7299)}
+@keyframes trUp{0%{transform:translateY(80px) scale(.6);opacity:0}}
+.cerin h2{font:700 54px Oswald,sans-serif;letter-spacing:3px;color:#f3cf72;margin:4px 0 0}.cerin h3{font:600 22px Oswald,sans-serif;margin:0}.cerin p{color:#d8e0ea;max-width:320px}.cerin .act{display:grid;gap:8px;width:100%;max-width:340px;margin-top:10px}
+.cerin .btn.ghost{background:transparent!important;color:#fff!important;border:1px solid #ffffff55!important}
+.poster{width:100%;max-width:340px;padding:22px 18px 16px;border-radius:20px;background:linear-gradient(170deg,var(--k1) 0 58%,#0b1422 58%);box-shadow:0 20px 60px #000a;display:grid;justify-items:center;gap:4px;position:relative;overflow:hidden}
+.poster small{font:800 12px Manrope,sans-serif;letter-spacing:1px;color:#fff;text-shadow:0 1px 3px #0008}.poster h2{font:700 30px/1 Oswald,sans-serif;color:#fff;margin:6px 0 0;text-shadow:0 2px 8px #0008}.poster>b{font:700 22px Oswald,sans-serif;color:#f3cf72;letter-spacing:4px}
+.poster h3{font:600 20px Oswald,sans-serif;color:#fff;margin:6px 0}.pstr{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;font-size:11.5px;color:#b8c4d4}.pstr b{font:600 13px Oswald,sans-serif;color:#fff}.pstf{font-style:normal;font:700 11px Manrope,sans-serif;letter-spacing:2px;color:#f3cf72;margin-top:8px;text-transform:uppercase}
+/* stadyum aşamaları */
+.yss{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:-4px 0 12px;padding:12px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.yss div{display:grid;justify-items:center;gap:4px;text-align:center}.yss i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#e6eaf0;color:#56657a;font:800 12px Manrope,sans-serif}
+.yss .ok i{background:#1d9a5a;color:#fff}.yss .cur i{background:#e2a73a;color:#1b1206;box-shadow:0 0 0 4px #e2a73a44}.yss span{font-size:10.5px;line-height:1.15;color:#3c4a5e;font-weight:700}
+/* karne ve albüm */
+.karne{margin:10px 0;padding:14px;border-radius:18px;background:linear-gradient(140deg,#142134,#24395a);color:#fff;display:grid;gap:12px}
+.kt{display:flex;gap:12px;align-items:center}.kt i{font-style:normal;font-size:34px}.kt small{display:block;font:800 11px Manrope,sans-serif;letter-spacing:.5px;text-transform:uppercase;color:#f3cf72}.kt b{font:600 20px Oswald,sans-serif}.kt span{margin-left:auto;font:700 12px Manrope,sans-serif;background:#ffffff22;padding:4px 10px;border-radius:99px}
+.kg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.kg div{background:#ffffff14;border-radius:12px;padding:8px 4px;text-align:center}.kg b{display:block;font:600 22px Oswald,sans-serif}.kg small{font-size:11px;color:#c7d2e0}
+.albh{display:grid;grid-template-columns:1fr auto;gap:6px;margin:14px 0 0}.albh b{font:600 18px Oswald,sans-serif;color:var(--ink)}.albh span{font:800 14px Manrope,sans-serif;color:#80590c}.albh i{grid-column:1/-1;height:8px;border-radius:99px;background:#e6eaf0;overflow:hidden}.albh u{display:block;height:100%;background:linear-gradient(90deg,#e2a73a,#c98d0a)}
+.albg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.albs{display:grid;justify-items:center;gap:4px;padding:10px 4px;border-radius:14px;background:#e9edf2;border:1px dashed #b9c3d0;text-align:center}
+.albs i{font-style:normal;font-size:26px;color:#6b7889;font-weight:800}.albs small{font-size:10.5px;line-height:1.15;color:#56657a;font-weight:700}
+.albs.on{background:linear-gradient(160deg,#fff,#fff3d6);border:1px solid #e2b24a;box-shadow:0 4px 12px #b8862a22}.albs.on small{color:#142134}
+.cerin .act .btn{width:100%!important}.albg .albs{min-height:74px}
+.cerin .act{display:grid!important;grid-template-columns:1fr 1fr}.cerin .act:has(#cerx2){grid-template-columns:1fr}
 </style></head>
 <body data-v="ofis" data-s="splash">
 <div id="bgfx" aria-hidden="true"><div class="l ofis"></div><div class="l kad"></div><div class="l tra"></div><div class="l kul"></div><div class="l lig"></div><div class="glow"></div><div class="glow2"></div><div class="sweep"></div><div class="bk"><i style="left:8%;top:30%;width:18px;height:18px;animation-duration:16s;animation-delay:0s"></i><i style="left:22%;top:62%;width:10px;height:10px;animation-duration:12s;animation-delay:3s"></i><i style="left:35%;top:18%;width:26px;height:26px;animation-duration:19s;animation-delay:6s"></i><i style="left:48%;top:74%;width:14px;height:14px;animation-duration:15s;animation-delay:1s"></i><i style="left:60%;top:40%;width:20px;height:20px;animation-duration:18s;animation-delay:8s"></i><i style="left:72%;top:22%;width:12px;height:12px;animation-duration:13s;animation-delay:4s"></i><i style="left:84%;top:58%;width:24px;height:24px;animation-duration:21s;animation-delay:2s"></i><i style="left:92%;top:34%;width:10px;height:10px;animation-duration:14s;animation-delay:7s"></i><i style="left:15%;top:84%;width:16px;height:16px;animation-duration:17s;animation-delay:5s"></i><i style="left:55%;top:90%;width:12px;height:12px;animation-duration:16s;animation-delay:9s"></i><i style="left:78%;top:80%;width:18px;height:18px;animation-duration:20s;animation-delay:10s"></i><i style="left:40%;top:48%;width:8px;height:8px;animation-duration:11s;animation-delay:2s"></i></div><div class="noise"></div><div class="vig"></div></div>
@@ -3818,6 +3871,170 @@ function dailyGift(){try{if(!G||!G.squad||document.body.dataset.s!=='game'||!doc
   openDoc(`<div class="gift"><div class="gbox">${big?'🏆':'🎁'}</div><small>Günlük hediye · ${seri}. gün${big?' · 7 GÜN SERİSİ!':''}</small><h3>${esc(big?'Haftalık büyük ödül':g.t)}</h3><p>${esc(g.d)}</p><b class="gv">${esc(txt)}</b><div class="gdays">${[1,2,3,4,5,6,7].map(i=>`<i class="${i<=((seri-1)%7)+1?'on':''}">${i===7?'🏆':i}</i>`).join('')}</div><p class="mute">Her gün gir; 7. gün büyük ödül seni bekliyor.</p></div><button class="btn" id="gok">Teşekkürler</button>`);
   $('#gok').onclick=()=>{closeDoc();render()}}catch(e){}}
 const _render4=render;render=function(prev){_render4(prev);clearTimeout(window.__dg);window.__dg=setTimeout(dailyGift,900)};
+
+// =====================================================================
+// Başkanlık Divanı · 2. DALGA: dram ve kariyer
+// kulüp seçimi görselleri, kupa töreni ve posteri, efsanevi kartlar,
+// TV yorumcuları, federasyon ilişkisi, sezon temaları, başkan karnesi,
+// başkan kişiliği unvanı, haftalık meydan okuma, koleksiyon albümü,
+// stadyum inşaat aşamaları
+// =====================================================================
+
+// ---------------- KÜÇÜK BİLDİRİM ----------------
+function toast4(ic,t,s){let w=$('#toasts');if(!w){w=document.createElement('div');w.id='toasts';document.body.appendChild(w)}
+  const d=document.createElement('div');d.className='tst';d.innerHTML=`<i>${ic}</i><div><b>${esc(t)}</b>${s?`<small>${esc(s)}</small>`:''}</div>`;w.appendChild(d);
+  setTimeout(()=>d.classList.add('out'),2600);setTimeout(()=>d.remove(),3100)}
+
+// ---------------- KULÜP SEÇİMİ GÖRSELLERİ ----------------
+const _clubRow5=clubRow;clubRow=function(c){let h=_clubRow5(c);try{
+  const st=Math.max(1,Math.min(5,Math.round((c.ovr-48)/8))),k=c.k||['#888','#fff'];
+  const big=(c.h&&(c.h.l||0)>=5)?'<em class="cbig">Büyük kulüp</em>':'';
+  h=h.replace('<button class="crow"',`<button class="crow v2" style="--k1:${k[0]};--k2:${k[1]||'#fff'}"`)
+     .replace(/<small>([^<]*)Güç (\d+)<\/small>/,(m,a,o)=>`<small>${a}<span class="cst">${'★'.repeat(st)}<u>${'★'.repeat(5-st)}</u></span></small>${big}`)}catch(e){}return h};
+
+// ---------------- SEZON TEMALARI ----------------
+const THEMES={
+ kriz:{ic:'📉',t:'Ekonomik kriz yılı',d:'Sponsorlar temkinli, kasa her hafta biraz eriyor. Mali disiplin bu sezon çok daha değerli.'},
+ derbi:{ic:'🔥',t:'Derbi yılı',d:'Şehir derbilere kilitlendi. Derbi galibiyetleri taraftarı iki kat coşturur.'},
+ altin:{ic:'🌱',t:'Altın nesil',d:'Altyapıda olağanüstü bir jenerasyon var. Gençler bu sezon daha hızlı gelişir.'},
+ yayin:{ic:'📺',t:'Yayın ihalesi yılı',d:'Yeni yayın anlaşması imzalandı. Sezon başında kasaya ek TV geliri girer.'},
+ secim:{ic:'🗳️',t:'Seçim yılı',d:'Kulüpte seçim havası var. Divan güveni bu sezon her zamankinden önemli.'},
+ yildiz:{ic:'⭐',t:'Yıldız avı',d:'Avrupa\'dan büyük isimler süper lige göz kırpıyor. Nadir kart çıkma şansı arttı.'}};
+function themeTick(){if(G.thS===G.season)return;G.thS=G.season;const ks=Object.keys(THEMES).filter(k=>k!==G.th);G.th=pick(ks);G.thSeen=G.thSeen||{};G.thSeen[G.th]=1;
+  if(G.th==='yayin')G.S.kasa=r1(G.S.kasa+G.R*.02);if(G.th==='secim')G.S.divan=clamp(G.S.divan-5);if(G.th==='yildiz')fqLater('nd1',6);
+  tl('tema',`Sezonun teması: ${THEMES[G.th].t}`);G.thShow=1}
+function themeWeek(){const t=G.th;if(t==='kriz')G.S.kasa=r1(G.S.kasa-G.R*.0012);if(t==='altin')G.squad.forEach(p=>{if(p.yas<=21&&p.ovr<p.pot&&Math.random()<.06)p.ovr++})}
+
+// ---------------- FEDERASYON / HAKEM İLİŞKİSİ ----------------
+const fedRel=()=>cast('hak').rel;
+const fedLbl=v=>v>=75?'Çok iyi':v>=55?'İyi':v>=35?'Gergin':'Kötü';
+const _startMatch5=startMatch;startMatch=function(){_startMatch5();try{const E=G.cur.E,m=E.mine;if(m<0)return;const mk=m===0?'sh':'sa',ok=m===0?'sa':'sh',r=fedRel();
+  if(r<25)E[ok]+=.25;else if(r>=75)E[mk]+=.12;
+  if(G.th==='derbi'){try{if(isDerbi(G.me,oppOf().id))E[mk]+=.2}catch(e){}}}catch(e){}};
+const _kurulHTML5=kurulHTML;kurulHTML=function(){let h=_kurulHTML5();try{const r=fedRel();
+  h=`<div class="fedc"><div><small>Federasyon ve hakem kurulu</small><b>${esc(cNm('hak'))}</b><i>${r<25?'Kararlar aleyhine dönüyor: rakipler sahada küçük bir avantaj kazanıyor.':r>=75?'Saygın bir başkansın: tartışmalı kararlar artık daha adil.':'İlişki dengede. Basına sert çıkışlar ilişkiyi bozar.'}</i></div><div class="fedm"><u style="width:${r}%;background:${r<35?'#d23a24':r<55?'#e2a73a':'#1d9a5a'}"></u><span>${fedLbl(r)} · ${r}</span></div></div>`+h}catch(e){}return h};
+
+// ---------------- TV YORUMCULARI ----------------
+const PUND=[['Eski hakem','hk'],['Eski milli futbolcu','fb'],['Ekonomi yazarı','ek']];
+function pund(){G.pund=G.pund||PUND.map(([r,k])=>({r,k,ad:pname(natStyle(me().c)),rel:45+rint(-10,10)}));return G.pund}
+function pundLine(p,res,drb){const kasa=G.S.kasa<0,rk=rank(),fr=p.rel>=60,en=p.rel<35;
+  if(p.k==='hk')return res==='l'?(fedRel()<35?'"Hakem bugün belirleyici değildi. Federasyonla kavga eden kulüp sonucuna katlanır."':'"Hakem kararlarında sorun yok, mağlubiyet sahada geldi."'):res==='w'?'"Temiz bir maç. Başkanın hakem açıklaması yapmaması takdire şayan."':'"Beraberlik adil."';
+  if(p.k==='fb')return res==='w'?(drb?'"Bu derbiyi kazanmak bir sezonu kurtarır, kutluyorum!"':fr?'"Bu takımda bir ruh var, başkan doğru işler yapıyor."':'"Kazandılar ama oyun hâlâ ikna edici değil."'):res==='l'?(en?'"Bu kadro bu ligde zorlanır, yönetim yanlış oyuncuları aldı."':'"Kötü bir gün, ama hoca ve oyuncular toparlanır."'):'"Bir puan iyidir ama daha fazlası lazım."';
+  return kasa?'"Kasa ekside. Skor ne olursa olsun bu tablo sürdürülemez."':rk<=3?'"Sportif başarı ve mali denge aynı anda: nadir görülen bir yönetim."':'"Mali tablo derli toplu. Ama taraftar sabırsızlanıyor."'}
+const _socialHTML5=socialHTML;socialHTML=function(res,drb,op,my,th,motm){let h=_socialHTML5(res,drb,op,my,th,motm);
+  try{const P=pund();P.forEach(p=>{if(res==='w')p.rel=clamp(p.rel+2);if(res==='l')p.rel=clamp(p.rel-2)});
+    h=`<div class="tvs"><div class="tvh"><b>📺 Futbol Masası</b><small>Maç sonu yorumları</small></div>${P.map(p=>`<div class="tvp"><div class="tva">${face(charOf(p.ad,'tv'),44,['#e9edf2','#c8d0da'])}</div><div><small>${esc(p.r)} · ${esc(p.ad)}</small><i>${esc(pundLine(p,res,drb))}</i></div></div>`).join('')}</div>`+h}catch(e){}return h};
+EV.push(
+ {id:'tv1',o:'telefon',kim:()=>{const p=pund()[1];return `${p.r} ${p.ad}`},t:'Futbol Masası\'na davet',x:()=>`Haftanın en çok izlenen futbol programı seni canlı yayına çağırıyor. Yorumcular sert sorular soracak.`,ch:[
+  {b:'Katıl ve vizyonunu anlat',s:'İyi geçerse herkes seni konuşur.',risk:.65,ok:{fx:{taraftar:5,divan:2},m:'Yayın çok konuşuldu; yorumcular bile alkışladı.',run:()=>pund().forEach(p=>p.rel=clamp(p.rel+12))},no:{fx:{taraftar:-3,divan:-2},m:'Canlı yayında gerildin; kesit viral oldu.',run:()=>pund().forEach(p=>p.rel=clamp(p.rel-10))}},
+  {b:'Kulüp sözcüsünü gönder',s:'Güvenli.',fx:{divan:1}},
+  {b:'Programı boykot et',s:'Yorumcular küser.',run:()=>pund().forEach(p=>p.rel=clamp(p.rel-15)),fx:{taraftar:2}}]},
+ {id:'tv2',o:'gazete',c:()=>pund().some(p=>p.rel<30),kim:()=>{const p=pund().sort((a,b)=>a.rel-b.rel)[0];return `${p.r} ${p.ad}`},t:'Yorumcu hedef aldı',x:()=>{const p=pund().sort((a,b)=>a.rel-b.rel)[0];return `${p.ad} her hafta yönetimi topa tutuyor: "Bu başkan kulübü uçuruma sürüklüyor."`},ch:[
+  {b:'Yemeğe davet et, konuş',s:'Belki fikri değişir.',run:()=>{const p=pund().sort((a,b)=>a.rel-b.rel)[0];p.rel=clamp(p.rel+25)}},
+  {b:'Kanala şikâyet et',s:'Yorumcu programdan alınabilir.',risk:.4,ok:{fx:{divan:2},m:'Yorumcu programdan alındı.',run:()=>{const P=pund(),i=P.indexOf(P.sort((a,b)=>a.rel-b.rel)[0]);P[i]={...P[i],ad:pname(natStyle(me().c)),rel:50}}},no:{fx:{taraftar:-3},m:'Şikâyet basına sızdı; "sansürcü başkan" manşetleri.'}}]}
+);
+
+// ---------------- DAHA FAZLA EFSANEVİ KART ----------------
+EV.push(
+ {id:'nd4',o:'telefon',c:()=>Math.random()<.12,kim:'Milli takım teknik direktörü',t:'★ Nadir: dünya kupası kahramanı hoca olmak istiyor',x:()=>`Dünya kupasında takımını yarı finale taşıyan efsane çalıştırıcı, kulüp projesine inandığını söylüyor.`,ch:[
+  {b:'Teknik direktör yap',s:'Hoca güçlenir; taraftar çılgına döner.',run:()=>{G.coach.r=Math.min(95,(G.coach.r||60)+8);G.coach.ad=pname(natStyle(pick(FOR)));G.news.push(`★ ${G.coach.ad} teknik direktörlüğe getirildi.`);addXP(80,'Nadir kart: efsane hoca')},fx:{taraftar:6,guc:3}},
+  {b:'Mevcut hocaya sadık kal',s:'Hoca sana minnettar.',fx:{guc:2}}]},
+ {id:'nd5',o:'dosya',c:()=>Math.random()<.12,kim:'Kulüp arşivcisi',t:'★ Nadir: kayıp kupa bulundu',x:()=>`Eski tesisin bodrumunda kulübün 1950'lerde kazandığı ve kaybolduğu sanılan kupa bulundu.`,ch:[{b:'Müzede sergile',s:'Kulüp tarihi canlanır.',run:()=>{G.cups.push({ad:'Kayıp kupa (1950\'ler)',s:'Arşiv',c:'#c9a24a'});addXP(60,'Nadir kart: kayıp kupa')},fx:{taraftar:6,divan:3}}]},
+ {id:'nd6',o:'telefon',c:()=>Math.random()<.1&&G.squad.length>5,kim:'Avrupa devinin sportif direktörü',t:'★ Nadir: rekor transfer teklifi',x:()=>{const p=bestOf();G.tmp={pid:p.id};return `Avrupa'nın en zengin kulübü ${p.ad} için piyasa değerinin üç katını teklif ediyor.`},ch:[
+  {b:'Rekor bedelle sat',s:'Kasaya servet girer; tribün üzülür.',run:()=>{const p=G.squad.find(x=>x.id===G.tmp.pid);if(p){const v=r1(pval(p)*3);G.S.kasa=r1(G.S.kasa+v);G.squad=G.squad.filter(x=>x!==p);G.news.push(`★ ${p.ad} rekor bedelle satıldı: ${money(v)}.`);addXP(80,'Nadir kart: rekor satış')}},fx:{taraftar:-4}},
+  {b:'"Yıldızımız satılık değil"',s:'Tribün seni omuzlarda taşır.',fx:{taraftar:7,guc:2}}]}
+);
+// efsanevi kartları destede altın çerçeveyle göster
+new MutationObserver(()=>{document.querySelectorAll('.dcard:not(.legc)').forEach(c=>{if(/★/.test(c.textContent))c.classList.add('legc')})}).observe(document.body,{childList:true,subtree:true});
+
+// ---------------- HAFTALIK MEYDAN OKUMA ----------------
+const WCH=[['g3','Gol yağmuru','Bu hafta en az 3 gol at.',c=>c.my>=3],['cs','Kale kilit','Bu hafta gol yeme.',c=>c.th===0],['dep','Deplasman fethi','Deplasmanda kazan (iç sahadaysan farklı kazan).',c=>c.res==='w'&&(!c.home||c.my-c.th>=2)],
+ ['fark','Ezici galibiyet','2 farkla kazan.',c=>c.res==='w'&&c.my-c.th>=2],['tar','Tribün dolu','Haftayı taraftar desteği %60 üstünde bitir.',c=>G.S.taraftar>=60],['kasa','Artı bakiye','Haftayı kasayı büyüterek bitir.',c=>c.dk>0],['geri','Yenilmezlik','Bu hafta kaybetme.',c=>c.res!=='l']];
+function wch(){const k=G.season*100+G.week;if(!G.wch||G.wch.k!==k){const o=pick(WCH.filter(w=>!G.wch||w[0]!==G.wch.id));G.wch={k,id:o[0],done:0}}return G.wch}
+const _finishWeek5=finishWeek;finishWeek=function(){const pre={kasa:G.S.kasa};const W0=wch();_finishWeek5();
+  try{const{op,R}=G.cur||{};if(!R||W0.done)return;const my=op.home?R.gh:R.ga,th=op.home?R.ga:R.gh,res=my>th?'w':my<th?'l':'d';const o=WCH.find(w=>w[0]===W0.id);
+    if(o&&o[3]({my,th,res,home:op.home,dk:G.S.kasa-pre.kasa})){W0.done=1;G.wchN=(G.wchN||0)+1;const v=r1(G.R*.003);G.S.kasa=r1(G.S.kasa+v);addXP(60,'Haftanın meydan okuması');G.news.push(`🔥 Haftanın meydan okuması tamamlandı: ${o[1]} (+${money(v)}, +60 XP)`)}
+    if(G.th==='derbi'&&res==='w'){try{if(isDerbi(G.me,op.id||oppOf().id))G.S.taraftar=clamp(G.S.taraftar+3)}catch(e){}}
+    if(G.rivBet&&res&&op&&(op.id===G.rivId)){G.rivBet=0;if(res==='w'){G.S.taraftar=clamp(G.S.taraftar+6);G.news.push(`Ezeli rakibin başkanı ${presName(G.rivId)} iddiayı kaybetti ve senin formanla poz verdi!`);G.alb=G.alb||{};G.alb.rivbet=1}else if(res==='l'){G.S.divan=clamp(G.S.divan-5);G.news.push('İddiayı kaybettin: rakip formasıyla fotoğrafın tüm gazetelerde.')}}
+  }catch(e){console.error(e)}};
+
+// ---------------- BAŞKAN KİŞİLİĞİ ----------------
+const _buyFlow5=buyFlow;buyFlow=function(id){G.st5=G.st5||{};G.st5.buyTry=(G.st5.buyTry||0)+1;_buyFlow5(id)};
+const _akaKeep5=akaKeep;akaKeep=function(...a){const n0=G.squad.length;const r=_akaKeep5(...a);G.st5=G.st5||{};G.st5.youth=(G.st5.youth||0)+Math.max(0,G.squad.length-n0);return r};
+function persona(){const S=G.st5||{},L=[];
+  if(G.cups.filter(c=>c.s!=='Arşiv').length>=3)L.push(['🏆','Kupa Avcısı',4]);
+  if((S.youth||0)>=6)L.push(['🌱','Altyapı Babası',3]);
+  if((S.buyTry||0)>=12)L.push(['💼','Transfer Kralı',2]);
+  if(G.S.taraftar>=75)L.push(['📣','Halkın Başkanı',3]);
+  if(G.S.kasa>0&&G.S.borc<G.R*.1&&G.season>1)L.push(['📊','Mali Disiplin Ustası',2]);
+  if((G.rivR||40)<=20)L.push(['🥊','Kavgacı Başkan',2]);
+  if(fedRel()>=75)L.push(['🤝','Diplomat Başkan',1]);
+  if(G.S.divan>=75)L.push(['🏛️','Divanın Gözdesi',1]);
+  L.sort((a,b)=>b[2]-a[2]);const p=L[0]||['🧭','Yeni Başkan',0];G.ttlSeen=G.ttlSeen||{};if(L[0]&&!G.ttlSeen[p[1]]){G.ttlSeen[p[1]]=1;setTimeout(()=>toast4(p[0],'Yeni unvan: '+p[1],'Basın sana bu lakabı taktı.'),300)}return p}
+
+// ---------------- KUPA TÖRENİ VE POSTER ----------------
+function cupCheck(){try{if(!G||!G.cups)return;const real=G.cups.filter(c=>c.s!=='Arşiv');if(G.cupSeen==null){G.cupSeen=real.length;return}if(real.length>G.cupSeen){const c=real[real.length-1];G.cupSeen=real.length;save();ceremony(c)}}catch(e){console.error("cupCheck",e)}}
+function trophySVG(col){col=col||'#e8c25a';return `<svg viewBox="0 0 120 150" width="150" height="188"><defs><linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#fff6d0"/><stop offset=".35" stop-color="${col}"/><stop offset=".7" stop-color="#9a7322"/><stop offset="1" stop-color="${col}"/></linearGradient></defs>
+  <path d="M30 14h60l-4 42c-2 20-50 20-52 0z" fill="url(#tg)"/><path d="M30 22H14c0 18 8 28 20 30M90 22h16c0 18-8 28-20 30" fill="none" stroke="url(#tg)" stroke-width="7"/>
+  <rect x="54" y="70" width="12" height="26" fill="url(#tg)"/><path d="M38 96h44l6 20H32z" fill="url(#tg)"/><rect x="26" y="116" width="68" height="18" rx="3" fill="#3a2a12"/><rect x="40" y="121" width="40" height="8" rx="2" fill="${col}" opacity=".8"/>
+  <path d="M44 22c2 14 4 22 10 30" stroke="#fff" stroke-width="4" opacity=".5" fill="none" stroke-linecap="round"/></svg>`}
+function ceremony(c){let el=$('#cer');if(!el){el=document.createElement('div');el.id='cer';document.body.appendChild(el)}
+  const k=me().k,col=c.c||'#e8c25a';G.alb=G.alb||{};G.alb['cup_'+(/Avrupa|Şampiyonlar|UEFA|Konferans/i.test(c.ad)?'avr':/[Kk]upa/.test(c.ad)?'kupa':'lig')]=1;
+  el.style.setProperty('--k1',k[0]);el.style.setProperty('--k2',k[1]||'#fff');
+  el.innerHTML=`<canvas></canvas><div class="cerin"><small>${esc(c.s)}</small><div class="cert">${trophySVG(col)}</div><h2>ŞAMPİYON!</h2><h3>${esc(c.ad)}</h3><p>${esc(me().ad)} kupayı kaldırıyor. Şehir sokaklara döküldü.</p><div class="act"><button class="btn" id="cerp">Posteri gör</button><button class="btn ghost" id="cerx">Kutlamaya devam</button></div></div>`;
+  el.className='on';try{navigator.vibrate&&navigator.vibrate([120,60,120,60,260])}catch(e){}
+  const cv=el.querySelector('canvas'),W=cv.width=innerWidth,H=cv.height=innerHeight,x=cv.getContext('2d'),cols=[k[0],k[1]||'#fff','#f3cf72','#fff'];
+  const P=Array.from({length:200},()=>({x:Math.random()*W,y:-Math.random()*H,v:2+Math.random()*3,s:Math.random()*6+3,a:Math.random()*6,c:cols[Math.floor(Math.random()*4)]}));
+  const st=()=>{if(!el.classList.contains('on'))return;x.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.a+=.08;if(p.y>H)p.y=-10;x.save();x.translate(p.x+Math.sin(p.a)*8,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.s,-p.s/2,p.s*2,p.s);x.restore()});requestAnimationFrame(st)};st();
+  $('#cerx').onclick=()=>{el.className=''};
+  $('#cerp').onclick=()=>{const ts=G.lastAwards&&G.lastAwards.gol||'';el.querySelector('.cerin').innerHTML=`<div class="poster"><div class="pst1">${crest(me(),86,96)}</div><small>${esc(c.s)}</small><h2>${esc(c.ad).toUpperCase()}</h2><b>ŞAMPİYONU</b><h3>${esc(me().ad)}</h3>
+    <div class="pstr"><span>Başkan<br><b>${esc(persona()[1])}</b></span><span>Teknik direktör<br><b>${esc(G.coach.ad)}</b></span>${ts?`<span>Gol kralı<br><b>${esc(ts)}</b></span>`:''}</div><i class="pstf">Başkanlık Divanı</i></div><div class="act"><button class="btn" id="cerx2">Kapat</button></div>`;$('#cerx2').onclick=()=>{el.className=''}}}
+const _seasonEnd5=seasonEnd;seasonEnd=function(...a){const r=_seasonEnd5(...a);setTimeout(cupCheck,700);return r};
+const _finishWeek5b=finishWeek;finishWeek=function(){_finishWeek5b();setTimeout(cupCheck,400)};
+
+// ---------------- STADYUM İNŞAAT AŞAMALARI ----------------
+const YST=[['Temel atma',0],['Kaba inşaat',20],['Tribünler',45],['Çatı',65],['Çim ve ışıklar',85],['Açılış',100]];
+const ysStage=()=>{const Y=G.ys;if(!Y)return G.std&&G.std.ek?5:-1;const pc=(Y.top-Y.k)/Y.top*100;let s=0;YST.forEach(([n,p],i)=>{if(pc>=p)s=i});return Math.min(s,4)};
+const _projeHTML5=projeHTML;projeHTML=function(){let h=_projeHTML5();try{const s=ysStage();if(s<0)return h;
+  h+=`<div class="yss">${YST.map(([n],i)=>`<div class="${i<s?'ok':i===s?'cur':''}"><i>${i<s?'✓':i+1}</i><span>${n}</span></div>`).join('')}</div>`}catch(e){}return h};
+EV.push(
+ {id:'ys_t',o:'cerceve',c:()=>G.ysEv==='ys_t',kim:'Proje müdürü',t:'Temel atma töreni',x:()=>`Yeni stadyumun temeli atılıyor. Törene kimleri çağıralım?`,ch:[{b:'Taraftarlar ve efsaneler',s:'Duygusal bir gün.',fx:{taraftar:4}},{b:'Protokol ve sponsorlar',s:'Ticari fırsatlar.',raw:()=>({kasa:r1(G.R*.004)}),fx:{divan:2}}]},
+ {id:'ys_k',o:'cerceve',c:()=>G.ysEv==='ys_k',kim:'Proje müdürü',t:'İnşaatta kritik viraj',x:()=>`Kaba inşaat ilerliyor ama müteahhit çelik fiyatlarının arttığını söylüyor.`,ch:[{b:'Farkı öde, iş aksamasın',s:'Masraf.',fx:{kasa:-2}},{b:'Malzemeyi ucuzlat',s:'Risk: gecikme.',risk:.6,ok:{fx:{},m:'Sorun çıkmadı.'},no:{fx:{divan:-3},m:'Denetimden kalındı, iki hafta gecikme.',run:()=>{if(G.ys)G.ys.k+=2}}}]},
+ {id:'ys_tr',o:'pencere',c:()=>G.ysEv==='ys_tr',kim:'Taraftar dernekleri',t:'Tribüne isim önerisi',x:()=>`Tribünler yükseliyor. Taraftarlar kale arkasındaki tribüne kulüp efsanesinin adının verilmesini istiyor.`,ch:[{b:'Efsanenin adını ver',s:'Tribün coşar.',fx:{taraftar:5}},{b:'İsim hakkını sponsora sat',s:'Para; taraftar kırılır.',raw:()=>({kasa:r1(G.R*.012)}),fx:{taraftar:-3}}]},
+ {id:'ys_c',o:'cerceve',c:()=>G.ysEv==='ys_c',kim:'Mimar',t:'Çatı tasarımı',x:()=>`Çatı aşamasına gelindi. Kapalı çatı pahalı ama atmosferi ikiye katlar.`,ch:[{b:'Tam kapalı çatı',s:'Masraf; seyirci gürültüsü efsane olur.',fx:{kasa:-3,taraftar:4}},{b:'Standart çatı',s:'Bütçe korunur.',fx:{}}]},
+ {id:'ys_i',o:'dosya',c:()=>G.ysEv==='ys_i',kim:'Proje müdürü',t:'Açılış maçı planı',x:()=>`Stat neredeyse hazır. Açılış için Avrupa'dan bir dev kulüple gösteri maçı yapılabilir.`,ch:[{b:'Dev kulübü davet et',s:'Bilet ve yayın geliri.',raw:()=>({kasa:r1(G.R*.015)}),fx:{taraftar:5}},{b:'Taraftara ücretsiz açılış günü',s:'Unutulmaz bir bayram.',fx:{taraftar:8}}]}
+);
+function ysTick(){const s=ysStage();if(s<0)return;if(G.ysSt==null){G.ysSt=s;return}if(s>G.ysSt){G.ysSt=s;G.alb=G.alb||{};G.alb['ys'+s]=1;const id=['ys_t','ys_k','ys_tr','ys_c','ys_i'][s]||null;if(id){G.ysEv=id;fq(id)}if(s<5)G.news.push(`Stadyum inşaatı: ${YST[s][0]} aşamasına geçildi.`)}}
+
+// ---------------- KOLEKSİYON ALBÜMÜ ----------------
+const ALB=[
+ ['Karakterler',[['c_gaz','📰','Spor yazarı',()=>cast('gaz').n>0],['c_men','💼','Süper menajer',()=>cast('men').n>0],['c_bel','🏙️','Belediye başkanı',()=>cast('bel').n>0],['c_efs','👑','Kulüp efsanesi',()=>cast('efs').n>0],['c_hak','🟨','MHK başkanı',()=>cast('hak').n>0],['c_tv','📺','Futbol Masası',()=>!!(G.cool||{}).tv1],['c_riv','🥊','Ezeli rakip',()=>!!(G.cool||{}).rak1],['rivbet','📸','Kazanılan iddia',()=>!!(G.alb||{}).rivbet]]],
+ ['Efsanevi kartlar',[1,2,3,4,5,6].map(i=>['nd'+i,'★',['Yıldız bedavaya','Gizemli bağış','Dünya yıldızı','Efsane hoca','Kayıp kupa','Rekor teklif'][i-1],()=>!!(G.cool||{})['nd'+i]])],
+ ['Kupalar',[['cup_lig','🏆','Lig şampiyonluğu',()=>!!(G.alb||{}).cup_lig],['cup_kupa','🥇','Kupa zaferi',()=>!!(G.alb||{}).cup_kupa],['cup_avr','🌍','Avrupa kupası',()=>!!(G.alb||{}).cup_avr],['cup3','🏆','3 kupa',()=>G.cups.filter(c=>c.s!=='Arşiv').length>=3]]],
+ ['Sezon temaları',Object.entries(THEMES).map(([k,t])=>['th_'+k,t.ic,t.t,()=>!!(G.thSeen||{})[k]])],
+ ['Stadyum',YST.slice(1).map(([n],i)=>['ys'+(i+1),'🏗️',n,()=>!!(G.alb||{})['ys'+(i+1)]])],
+ ['Unvanlar',['Kupa Avcısı','Altyapı Babası','Transfer Kralı','Halkın Başkanı','Mali Disiplin Ustası','Kavgacı Başkan','Diplomat Başkan','Divanın Gözdesi'].map(t=>['tt_'+t,'🎖️',t,()=>!!(G.ttlSeen||{})[t]])]];
+const albAll=()=>ALB.flatMap(g=>g[1]);
+function albCheck(){G.albGot=G.albGot||{};let n=0;albAll().forEach(([id,ic,t,f])=>{let ok=0;try{ok=f()}catch(e){}if(ok&&!G.albGot[id]){G.albGot[id]=1;n++;if(G.albInit)setTimeout(()=>toast4(ic,'Albüme yeni çıkartma: '+t,'+25 XP'),200+n*400);if(G.albInit)addXP(25,'Albüm: '+t)}});G.albInit=1}
+function albumHTML(){const got=G.albGot||{},A=albAll(),c=A.filter(a=>got[a[0]]).length;
+  return `<div class="albh"><b>Koleksiyon albümü</b><span>${c}/${A.length}</span><i><u style="width:${Math.round(c/A.length*100)}%"></u></i></div>${ALB.map(([g,L])=>`<h4 class="ph">${g}</h4><div class="albg">${L.map(([id,ic,t])=>`<div class="albs ${got[id]?'on':''}"><i>${got[id]?ic:'?'}</i><small>${got[id]?esc(t):'Kilitli'}</small></div>`).join('')}</div>`).join('')}`}
+
+// ---------------- BAŞKAN KARNESİ (Müze) ----------------
+function karneHTML(){const p=persona(),H=G.hist||[],best=H.length?Math.min(...H.map(h=>h.r)):rank(),cups=G.cups.filter(c=>c.s!=='Arşiv').length,C=car();
+  return `<div class="karne"><div class="kt"><i>${p[0]}</i><div><small>Başkan unvanı</small><b>${esc(p[1])}</b></div><span>Seviye ${C.lv}</span></div>
+  <div class="kg"><div><b>${G.season}</b><small>Sezon</small></div><div><b>${cups}</b><small>Kupa</small></div><div><b>${best}.</b><small>En iyi sıra</small></div><div><b>${G.wchN||0}</b><small>Meydan okuma</small></div></div></div>`}
+const _renderKulup5=renderKulup;renderKulup=function(){_renderKulup5();try{if(SEG.kulup==='muz'){const s=$('#v-kul .seg');s&&s.insertAdjacentHTML('afterend',karneHTML()+albumHTML())}}catch(e){console.error(e)}};
+
+// ---------------- ANA SAYFA EKLERİ ----------------
+const _render5=render;render=function(prev){_render5(prev);try{if(!G||!G.squad)return;themeTick();albCheck();cupCheck();const home=$('#home');if(!home)return;
+  const nm=home.querySelector('.nm');if(nm&&!home.querySelector('.h5')){const p=persona(),T=THEMES[G.th],W=wch(),o=WCH.find(w=>w[0]===W.id);
+    nm.insertAdjacentHTML('beforebegin',`<div class="h5">${T?`<div class="thb"><i>${T.ic}</i><div><small>Sezonun teması</small><b>${esc(T.t)}</b></div></div>`:''}<div class="ptb"><i>${p[0]}</i><div><small>Unvanın</small><b>${esc(p[1])}</b></div></div></div>`);
+    nm.insertAdjacentHTML('afterend',`<div class="wch ${W.done?'ok':''}"><i>${W.done?'✓':'🔥'}</i><div><small>Haftanın meydan okuması · +60 XP</small><b>${esc(o[1])}</b><span>${esc(o[2])}</span></div></div>`)}
+  if(G.thShow&&T5ok()){G.thShow=0;const T=THEMES[G.th];setTimeout(()=>{if($('#ov').classList.contains('on'))return;openDoc(`<div class="thpop"><div>${T.ic}</div><small>${seasonLbl()} sezonunun teması</small><h3>${esc(T.t)}</h3><p>${esc(T.d)}</p></div><button class="btn" id="tk">Hazırım</button>`);$('#tk').onclick=()=>{closeDoc();render()}},500)}
+}catch(e){console.error(e)}};
+const T5ok=()=>document.body.dataset.s==='game'&&!!document.querySelector('#home .nm');
+const _newWeek5=newWeek;newWeek=function(){_newWeek5();try{themeWeek();ysTick();wch()}catch(e){console.error(e)}};
+try{window.BD&&(BD.cer=ceremony,BD.cc=cupCheck)}catch(e){}
 
 }
 </script>
