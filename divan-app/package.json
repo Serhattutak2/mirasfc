@@ -7,7 +7,8 @@
     "@capacitor/cli": "8.5.3",
     "@capacitor/core": "8.5.3",
     "@capacitor/ios": "8.5.3",
-    "@capgo/native-purchases": "8.9.6"
+    "@capgo/native-purchases": "8.9.6",
+    "@capacitor/haptics": "8.0.3"
   },
-  "surum":"1.5"
+  "surum": "1.5"
 }
