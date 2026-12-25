@@ -185,8 +185,11 @@ st, r = api("GET", f"/v1/appStoreVersions/{ver_id}/appStoreVersionLocalizations?
 vl = {l["attributes"]["locale"]: l for l in r.get("data", [])}
 for loc, m in meta.items():
     at = {"description": m["description"], "keywords": m["keywords"], "promotionalText": m["promotionalText"], "supportUrl": SITE, "marketingUrl": SITE}
+    if m.get("whatsNew"): at["whatsNew"] = m["whatsNew"]
     if loc in vl:
         st, r = api("PATCH", f"/v1/appStoreVersionLocalizations/{vl[loc]['id']}", {"data": {"type": "appStoreVersionLocalizations", "id": vl[loc]["id"], "attributes": at}})
+        if st != 200 and "whatsNew" in at and "whatsnew" in json.dumps(r).lower():
+            at.pop("whatsNew"); st, r = api("PATCH", f"/v1/appStoreVersionLocalizations/{vl[loc]['id']}", {"data": {"type": "appStoreVersionLocalizations", "id": vl[loc]["id"], "attributes": at}})
     else:
         at["locale"] = loc
         st, r = api("POST", "/v1/appStoreVersionLocalizations", {"data": {"type": "appStoreVersionLocalizations", "attributes": at, "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": ver_id}}}}})

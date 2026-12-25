@@ -285,6 +285,34 @@
   body.uc-aktif #giris .hikaye { text-shadow:0 2px 8px rgba(0,0,0,.8); }
   body.uc-aktif .yuva { -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); background:rgba(10,18,34,.5); }
   body.uc-aktif #son-ekran { background:radial-gradient(ellipse at 50% 30%, rgba(6,10,20,.35), rgba(6,10,20,.92)); }
+  /* ---------- 2.0 */
+  #sayfa details.kilitli-grup { margin-top:12px; border:1px dashed #B49A6E; border-radius:12px; padding:8px 12px; background:rgba(255,255,255,.25); }
+  #sayfa details.kilitli-grup summary { cursor:pointer; font-family:var(--ui); font-size:13px; color:#6B5A44; list-style:none; }
+  #sayfa details.kilitli-grup summary::-webkit-details-marker { display:none; }
+  #sayfa .kilitli-baslik { margin-top:12px; font-family:var(--ui); font-size:13px; color:#6B5A44; }
+  #sayfa .kilitli-eylem { padding:7px 0; border-bottom:1px solid rgba(0,0,0,.07); font-family:var(--ui); font-size:13px; color:#7a6a55; display:flex; flex-direction:column; gap:2px; }
+  #sayfa .kilitli-eylem:last-child { border-bottom:0; }
+  #sayfa .kilitli-eylem em { font-style:normal; font-size:12px; color:#8A3A2E; }
+  .rapor-ust { font-family:var(--ui); font-size:13px; color:#4A3F31; margin:4px 0 10px; }
+  .rapor-kutu { background:rgba(255,255,255,.55); border:1px solid rgba(139,106,66,.3); border-radius:12px; padding:8px 12px; margin-bottom:8px; }
+  .rapor-bas { font-family:var(--ui); font-weight:700; font-size:13px; margin-bottom:4px; color:#2B241B; }
+  .rapor-satir { display:flex; justify-content:space-between; font-family:var(--ui); font-size:14px; padding:3px 0; color:#2B241B; }
+  .rapor-satir.kotu b { color:#B03A2E; }
+  .rapor-oneri { background:#2B241B; color:#F1ECE0; border-radius:12px; padding:10px 12px; font-family:var(--ui); font-size:14px; line-height:1.4; margin:4px 0 6px; }
+  .odul-satir { text-align:center; font-family:var(--ui); font-weight:700; font-size:15px; margin:10px 0; color:#2B241B; }
+  .hafta-panel { margin:14px 0 8px; padding:12px; border-radius:14px; border:1px solid rgba(160,120,60,.35); background:rgba(242,180,95,.12); }
+  .hafta-baslik { font-weight:700; margin-bottom:6px; display:flex; justify-content:space-between; align-items:center; } .hafta-baslik small { font-family:var(--ui); font-weight:400; font-size:12px; opacity:.75; }
+  .hafta-hedef { font-family:var(--ui); font-size:14px; padding:5px 0; display:grid; grid-template-columns:1fr auto; gap:2px 8px; }
+  .hafta-hedef.bitti span { text-decoration:line-through; opacity:.6; }
+  .hafta-cubuk { grid-column:1 / -1; height:6px; border-radius:4px; background:rgba(0,0,0,.1); overflow:hidden; } .hafta-cubuk i { display:block; height:100%; background:linear-gradient(90deg,#c98a2e,#F2B45F); }
+  .agac { display:grid; gap:8px; margin:10px 0; }
+  .agac-dal { border:1px solid rgba(139,106,66,.35); border-radius:12px; padding:9px 11px; background:rgba(255,255,255,.5); font-family:var(--ui); font-size:13px; color:#2B241B; }
+  .agac-dal.var { background:rgba(242,180,95,.22); border-color:#c98a2e; }
+  .agac-dal b { font-size:14px; } .agac-dal small { display:block; opacity:.75; margin-top:2px; }
+  .sinyal { font-family:'Courier New', monospace; background:#101a12; color:#9cf0a8; border-radius:10px; padding:10px 12px; margin:8px 0; font-size:14px; letter-spacing:.5px; line-height:1.5; }
+  .mektup-kagit { background:#fbf6ea; border:1px solid #d9c9a6; border-radius:6px; padding:12px 14px; margin:8px 0; font-style:italic; line-height:1.55; color:#2B241B; box-shadow:0 2px 6px rgba(0,0,0,.08); }
+  .miras-sec { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin:10px 0; }
+
 </style>
 </head>
 <body>
@@ -334,7 +362,7 @@
     <button id="bDevam" class="gizli" data-t="devam"></button>
     <button id="bGirisAyar" data-t="ayarlar"></button>
     <div class="girisSonlar" id="girisSonlar"></div>
-    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">1.6 · Serhat Tutak</div>
+    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">2.0 · Serhat Tutak</div>
   </div>
   <div id="zorlukSec" class="gizli" style="width:100%;display:flex;flex-direction:column;align-items:center">
     <h2 style="font-family:var(--baslik);font-size:32px;letter-spacing:2px;margin-bottom:4px" data-t="zorluk"></h2>
@@ -8956,7 +8984,7 @@ function ayarAc() {
     <div class="ipucu">${L('Sesler ilk dokunuşta başlar. Hepsi kodla üretilir, internet gerekmez.','Sound starts on your first tap. Everything is generated in code; no internet needed.', 'El sonido empieza con tu primer toque. Todo se genera con código; no hace falta internet.')}</div>
     ${S && !S.bitti && S.sonsuz ? `<button class="eylem" onclick="sonsuzBitir()"><span>🏮 ${L('Bekçiliği bırak ve hikâyeyi bitir','Retire and end the story', 'Jubilarse y terminar la historia')}</span></button>` : ''}
     ${S && !S.bitti ? `<button class="kapat tehlike" onclick="if(window.__sor){kayitSil();location.reload();}else{window.__sor=1;this.textContent='${L('Emin misin? Tekrar dokun','Sure? Tap again', '¿Seguro? Toca otra vez')}';}">${L('Oyunu sıfırla','Reset game', 'Reiniciar partida')}</button>` : ''}
-    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 1.6<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
+    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 2.0<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
     ${kapatBtn()}`);
 }
 function ayarDegis(k, v, sessiz) {
@@ -10080,6 +10108,481 @@ ayarAc = function () {
   const yaz = () => { n.textContent = tamSurum() ? '🏮 ' + L('Tam sürüm', 'Full version', 'Versión completa') : L('İlk 2 bölüm ücretsiz', 'First 2 chapters free', 'Los 2 primeros capítulos gratis'); }; yaz(); setInterval(yaz, 2500); })();
 
 setTimeout(() => { tamFiyat(); tamDenetle(false); }, 2000);
+
+
+// ==== 20_akis.js
+// ============================================================
+// 2.0 — OYUN AKIŞI
+//  • Sade eylem listesi: şu an yapılamayanlar tek bir katlanır bölümde
+//  • Sabah raporu: dün gece, stoklar, hava ve bugünün önerisi tek kartta
+//  • Haftalık hedefler (Günün görevleri sayfasında, büyük ödül)
+//  • İlk gece: fırtınada ilk kılavuzluk (kolay, öğretici)
+//  • Ücretsiz kısım uzadı: Bölüm 2 bitince ve en az 10. gün, ya da 21. gün
+// ============================================================
+
+// ---------------------------------------------------------------- sade eylem listesi
+const _eylemHtml20 = eylemHtml;
+eylemHtml = function (liste) {
+  EYL = liste;
+  const acik = [], kapali = [];
+  liste.forEach((e, i) => {
+    if (e.bilgi) { acik.push(`<div class="bilgi">${e.bilgi}</div>`); return; }
+    const ok = e.kosul === undefined || e.kosul;
+    const ust = `${e.dk ? sureStr(e.dk) : ''}${e.en ? (e.dk ? ' · ' : '') + '⚡' + e.en : ''}`;
+    if (ok) acik.push(`<button class="eylem${e.ana ? ' ana' : ''}" onclick="eylem(${i})"><span>${e.ad}</span>${ust ? `<small>${ust}</small>` : ''}</button>`);
+    else kapali.push(`<div class="kilitli-eylem"><span>${e.ad}</span><em>${e.neden || ''}</em></div>`);
+  });
+  if (!kapali.length) return acik.join('');
+  if (!acik.some(x => x.startsWith('<button'))) return acik.join('') + `<div class="kilitli-baslik">🔒 ${L('Şu an yapılamıyor', 'Not possible right now', 'No es posible ahora')}</div>` + kapali.join('');
+  return acik.join('') + `<details class="kilitli-grup"><summary>🔒 ${L(`Şu an yapılamayanlar (${kapali.length})`, `Not available yet (${kapali.length})`, `Aún no disponibles (${kapali.length})`)}</summary>${kapali.join('')}</details>`;
+};
+
+// ---------------------------------------------------------------- sabah raporu
+if (AYAR.rapor === undefined) AYAR.rapor = true;
+function yemekSay() { return Object.keys(S.canta).filter(id => K[id] && K[id].yemek && !K[id].hatira).reduce((a, id) => a + S.canta[id], 0); }
+const HAVA_IK = { acik:'☀️', bulutlu:'⛅', yagmur:'🌧️', firtina:'⛈️', sis:'🌫️' };
+const HAVA_AD = { acik:['Açık', 'Clear', 'Despejado'], bulutlu:['Bulutlu', 'Cloudy', 'Nublado'], yagmur:['Yağmurlu', 'Rainy', 'Lluvioso'], firtina:['Fırtına', 'Storm', 'Tormenta'], sis:['Sisli', 'Foggy', 'Niebla'] };
+const _sabah20 = sabah;
+sabah = function () {
+  const once = { seyir:S.seyir.length, puan:S.puan, gece:S.gece ? S.gece.yanan : 0, mor:S.g.mor };
+  const r = _sabah20.apply(this, arguments);
+  try { if (AYAR.rapor && !window.TANITIM && !S.bitti) sabahRaporu(once); } catch (e) {}
+  return r;
+};
+function sabahRaporu(once) {
+  const yandi = Math.round((once.gece || 0) / 60), gemi = S.seyir.length - once.seyir, yakit = (S.lamba.yakit || 0) + (S.canta.gaz || 0) * 10;
+  const yemek = yemekSay(), su = S.canta.tsu || 0, odun = S.canta.odun || 0;
+  const satir = (ik, ad, deger, kotu) => `<div class="rapor-satir${kotu ? ' kotu' : ''}"><span>${ik} ${ad}</span><b>${deger}</b></div>`;
+  const oneri = yakit < 10 ? L('⛽ Yakıt bu gece yetmez! Batık gemide ya da koyda gaz yağı ara.', '⛽ Not enough fuel for tonight! Look for kerosene in the wreck or the cove.', '⛽ ¡No hay combustible para esta noche! Busca queroseno en el naufragio o en la cala.')
+    : su < 2 ? L('💧 Suyun azaldı. Zeytinlikteki kaynaktan su doldur.', '💧 You\'re low on water. Fill up at the spring in the olive grove.', '💧 Te queda poca agua. Llena botellas en el manantial del olivar.')
+    : yemek < 3 ? L('🍽️ Yiyecek az. Koyda balık tut ya da kıyıyı tara.', '🍽️ Food is low. Fish in the cove or comb the shore.', '🍽️ Queda poca comida. Pesca en la cala o recorre la orilla.')
+    : S.yarin === 'firtina' ? L('⛈️ Yarın fırtına var. Bugün odun ve yakıt topla, tekneyi bağla.', '⛈️ A storm is coming tomorrow. Gather wood and fuel today.', '⛈️ Mañana hay tormenta. Hoy reúne leña y combustible.')
+    : odun < 3 && mevsimId() === 'kis' ? L('🪵 Kışta odunsuz kalma. Zeytinlikten odun topla.', '🪵 Don\'t run out of wood in winter. Gather it in the olive grove.', '🪵 No te quedes sin leña en invierno. Recógela en el olivar.')
+    : L('🗺️ Hazırlıkların tamam. Bugün keşfe çık ya da evini geliştir.', '🗺️ You\'re well stocked. Explore today or improve your home.', '🗺️ Estás bien abastecido. Explora hoy o mejora tu casa.');
+  sirayaAl(`<h3><span>🌅</span>${L(`Gün ${S.gun} · Sabah raporu`, `Day ${S.gun} · Morning report`, `Día ${S.gun} · Informe de la mañana`)}</h3>
+    <div class="rapor-ust">${M().ik} ${N(M().ad)} · ${HAVA_IK[S.hava] || ''} ${N(HAVA_AD[S.hava] || ['', ''])} → ${L('yarın', 'tomorrow', 'mañana')} ${HAVA_IK[S.yarin] || ''}</div>
+    <div class="rapor-kutu"><div class="rapor-bas">🏮 ${L('Dün gece', 'Last night', 'Anoche')}</div>
+      ${satir('🔥', L('Fener yandı', 'Light burned', 'La luz ardió'), yandi + ' ' + L('saat', 'h', 'h'), yandi < 9)}
+      ${satir('🚢', L('Işığını gören gemi', 'Ships that saw your light', 'Barcos que vieron tu luz'), gemi)}
+      ${satir('⭐', L('Puan', 'Score', 'Puntos'), (S.puan - once.puan >= 0 ? '+' : '') + (S.puan - once.puan))}</div>
+    <div class="rapor-kutu"><div class="rapor-bas">🎒 ${L('Stoklar', 'Supplies', 'Provisiones')}</div>
+      ${satir('⛽', L('Yakıt', 'Fuel', 'Combustible'), yakit + ' ' + L('saat', 'h', 'h'), yakit < 10)}
+      ${satir('🍽️', L('Yiyecek', 'Food', 'Comida'), yemek, yemek < 3)}
+      ${satir('💧', L('İçme suyu', 'Drinking water', 'Agua potable'), su, su < 2)}
+      ${satir('🪵', L('Odun', 'Wood', 'Leña'), odun, odun < 2)}</div>
+    <div class="rapor-oneri">${oneri}</div>
+    <button class="eylem ana" onclick="kapat()"><span>${L('Güne başla', 'Start the day', 'Empezar el día')}</span></button>
+    <button class="kapat" onclick="AYAR.rapor=false;ayarKaydet();kapat();toast(L('Sabah raporu kapatıldı (Ayarlar\\'dan açabilirsin).','Morning report off (turn it on in Settings).','Informe desactivado (actívalo en Ajustes).'))">${L('Bir daha gösterme', 'Don\'t show again', 'No mostrar más')}</button>`);
+}
+
+// ---------------------------------------------------------------- haftalık hedefler
+const HAFTA_TIP = {
+  gemi:   { ik:'🚢', n:[4, 6], ad:n => [`${n} gemi ışığını görsün`, `${n} ships see your light`, `Que ${n} barcos vean tu luz`], deger:() => S.seyir.length },
+  tam:    { ik:'🔥', n:[5, 6], ad:n => [`Feneri ${n} gece sabaha kadar yak`, `Keep the light burning all night ${n} times`, `Mantén la luz toda la noche ${n} veces`], deger:() => S.ist.tamGece || 0 },
+  kilavuz:{ ik:'🔦', n:[1, 2], ad:n => [`${n} gemiye fırtınada yol göster`, `Guide ${n} ship(s) through a storm`, `Guía ${n} barco(s) en la tormenta`], deger:() => S.kilavuz || 0, kosul:() => S.gun > 3 },
+  sefer:  { ik:'⛵', n:[1, 1], ad:n => [`${n} kez denize açıl (sefer)`, `Make ${n} sea voyage`, `Haz ${n} travesía`], deger:() => S.ist.sefer || 0, kosul:() => (S.ist.sefer || 0) > 0 },
+  puan:   { ik:'⭐', n:[20, 30], ad:n => [`${n} puan kazan`, `Earn ${n} points`, `Gana ${n} puntos`], deger:() => S.puan },
+  gorev:  { ik:'📋', n:[10, 14], ad:n => [`${n} günlük görev bitir`, `Finish ${n} daily tasks`, `Completa ${n} tareas diarias`], deger:() => S.haftaGorev || 0 },
+};
+function haftaKur() {
+  const no = Math.floor((S.gun - 1) / 7);
+  if (S.hafta && S.hafta.no === no) return S.hafta;
+  const havuz = Object.keys(HAFTA_TIP).filter(k => !HAFTA_TIP[k].kosul || HAFTA_TIP[k].kosul()).sort(() => Math.random() - .5).slice(0, 3);
+  S.hafta = { no, alindi:false, hedef:havuz.map(t => { const d = HAFTA_TIP[t]; return { tip:t, n:rnd(d.n[0], d.n[1]), bas:d.deger() }; }) };
+  return S.hafta;
+}
+function haftaDurum() { const h = haftaKur(); return h.hedef.map(g => ({ ...g, ilerleme:Math.max(0, HAFTA_TIP[g.tip].deger() - g.bas) })); }
+function haftaKontrol() {
+  if (!S || S.bitti) return; const h = haftaKur(); if (h.alindi) return;
+  if (haftaDurum().every(g => g.ilerleme >= g.n)) {
+    h.alindi = true; S.tuccar.kredi += 20; S.g.mor = kis(S.g.mor + 20);
+    const od = { gaz:2, konserve:2, ilac:1 }; for (const [k, n] of Object.entries(od)) if (K[k]) ekle(k, n);
+    S.haftaSeri = (S.haftaSeri || 0) + 1;
+    sirayaAl(`<h3><span>🏆</span>${L('Haftalık hedef tamam!', 'Weekly goal complete!', '¡Objetivo semanal cumplido!')}</h3><div class="aciklama">${L('Liman İdaresi bu haftaki çalışmanı duydu ve erzak teknesiyle ödül gönderdi.', 'The Harbour Office heard about your week and sent a reward with the supply boat.', 'La Capitanía se enteró de tu semana y envió una recompensa con la barca.')}</div>
+      <div class="odul-satir">💰 +20 · ⛽ +2 · 🥫 +2 · 💊 +1 · 🙂 +20</div><button class="eylem ana" onclick="kapat()"><span>${L('Harika', 'Great', 'Genial')}</span></button>`);
+    try { basarimKontrol(); } catch (e) {}
+  }
+}
+// günlük görev sayacı (haftalık "görev" hedefi için)
+if (typeof ggKontrol === 'function') {
+  const _ggK20 = ggKontrol;
+  ggKontrol = function () {
+    const once = S && S.gg ? S.gg.gorev.filter(g => g.ok).length : 0;
+    const r = _ggK20.apply(this, arguments);
+    const sonra = S && S.gg ? S.gg.gorev.filter(g => g.ok).length : 0;
+    if (sonra > once) S.haftaGorev = (S.haftaGorev || 0) + (sonra - once);
+    return r;
+  };
+}
+const _ggAc20 = ggAc;
+ggAc = function () {
+  _ggAc20.apply(this, arguments);
+  const s = $('sayfa'); if (!s) return;
+  const h = haftaKur(), d = haftaDurum(), kalan = 7 - ((S.gun - 1) % 7);
+  const div = document.createElement('div'); div.className = 'hafta-panel';
+  div.innerHTML = `<div class="hafta-baslik">🏆 ${L('Haftalık hedef', 'Weekly goal', 'Objetivo semanal')} <small>${h.alindi ? '✅' : L(`${kalan} gün kaldı`, `${kalan} days left`, `quedan ${kalan} días`)}</small></div>` +
+    d.map(g => { const t = HAFTA_TIP[g.tip], y = Math.min(100, Math.round(g.ilerleme / g.n * 100)); return `<div class="hafta-hedef${g.ilerleme >= g.n ? ' bitti' : ''}"><span>${t.ik} ${N(t.ad(g.n))}</span><small>${Math.min(g.ilerleme, g.n)}/${g.n}</small><div class="hafta-cubuk"><i style="width:${y}%"></i></div></div>`; }).join('') +
+    `<div class="ipucu">${L('Üçü de bitince: 💰 20 lira, ⛽ 2 gaz, 🥫 2 konserve, 💊 ilaç ve büyük moral.', 'Finish all three: 💰 20 lira, ⛽ 2 kerosene, 🥫 2 tins, 💊 medicine and a big morale boost.', 'Completa los tres: 💰 20 liras, ⛽ 2 de queroseno, 🥫 2 latas, 💊 medicina y mucha moral.')}</div>`;
+  const k = s.querySelector('button.kapat'); if (k) k.before(div); else s.appendChild(div);
+};
+setInterval(() => { try { if (S && $('giris').classList.contains('gizli')) haftaKontrol(); } catch (e) {} }, 2500);
+
+// ---------------------------------------------------------------- ilk gece: öğretici kılavuzluk
+if (typeof geceOlayi === 'function' && typeof kilavuzBaslat === 'function') {
+  const _geceOlayi20 = geceOlayi;
+  geceOlayi = function () {
+    if (!S.ilkKilavuz && S.gun <= 2 && S.lamba.acik && !window.TANITIM) {
+      S.ilkKilavuz = true; S.ilkKilavuzAktif = true; S.kilavuzGun = S.gun;
+      S.kilavuzGemi = ['Küçük Ayşe', 'Little Ayşe', 'Pequeña Ayşe'];
+      return 'ilkkilavuz';
+    }
+    return _geceOlayi20.apply(this, arguments);
+  };
+  Object.assign(OLAYLAR, {
+    ilkkilavuz: { ik:'🌊', baslik:['İlk gece: ışıktaki tekne', 'First night: a boat in the light', 'Primera noche: un barco en la luz'],
+      metin:()=>['Feneri yaktığın ilk gece, rüzgâr birden sertleşiyor. Karanlıkta küçük bir balıkçı teknesinin feneri sallanıyor: Küçük Ayşe. Koyun yerini bilmiyorlar; kayalara gidiyorlar! Bekçinin asıl işi budur: huzmeyi onlara çevir, koya kadar yol göster.',
+                 'On your first night with the lamp lit, the wind suddenly rises. In the dark a small fishing boat\'s lantern sways: the Little Ayşe. They don\'t know where the cove is and they\'re heading for the rocks! This is the keeper\'s real job: turn the beam on them and guide them into the cove.',
+                 'En tu primera noche con la lámpara encendida, el viento arrecia de golpe. En la oscuridad se balancea el farol de un pequeño pesquero: el Pequeña Ayşe. No saben dónde está la cala y van hacia las rocas. Este es el verdadero trabajo del farero: dirige el haz hacia ellos y guíalos hasta la cala.'],
+      secenek:()=>[{ ad:['Huzmeyi çevir (öğretici)', 'Turn the beam (tutorial)', 'Girar el haz (tutorial)'], fn:()=>{ setTimeout(() => kilavuzBaslat(), 350); return null; } }] },
+  });
+  const _klvB20 = kilavuzBaslat;
+  kilavuzBaslat = function () {
+    const r = _klvB20.apply(this, arguments);
+    if (S.ilkKilavuzAktif && typeof KLV !== 'undefined' && KLV) { KLV.zor = .5; KLV.sure = 60; KLV.firt = false; S.ilkKilavuzAktif = false; }
+    return r;
+  };
+}
+
+// ---------------------------------------------------------------- ücretsiz kısım uzadı
+if (typeof tamGerekli === 'function') {
+  tamGerekli = function () {
+    if (!S || S.bitti || window.TANITIM || tamSurum()) return false;
+    return ((S.bolum || 0) >= 2 && S.gun >= 10) || S.gun >= 21;
+  };
+}
+
+// ---------------------------------------------------------------- ayarlar: sabah raporu düğmesi
+const _ayarAc20 = ayarAc;
+ayarAc = function () {
+  _ayarAc20.apply(this, arguments);
+  const s = $('sayfa'); const ilk = s.querySelector('button.eylem'); if (!ilk) return;
+  const b = document.createElement('button'); b.className = 'eylem';
+  b.innerHTML = `<span>🌅 ${L('Sabah raporu', 'Morning report', 'Informe de la mañana')}</span><small>${AYAR.rapor ? L('Açık', 'On', 'Activado') : L('Kapalı', 'Off', 'Desactivado')}</small>`;
+  b.onclick = () => { AYAR.rapor = !AYAR.rapor; ayarKaydet(); kapat(); setTimeout(ayarAc, 320); };
+  ilk.before(b);
+};
+
+// ---------------------------------------------------------------- performans: günlük sınırlı (kayıt küçük kalsın, oyun donmasın)
+const GUNLUK_SINIR = 100;
+function gunlukKirp() { try { if (S && S.gunluk && S.gunluk.length > GUNLUK_SINIR) S.gunluk.splice(0, S.gunluk.length - GUNLUK_SINIR); } catch (e) {} }
+const _sabahK20 = sabah;
+sabah = function () { const r = _sabahK20.apply(this, arguments); gunlukKirp(); return r; };
+setInterval(gunlukKirp, 5000);
+
+// ==== 21_sis.js
+// ============================================================
+// 2.0 — SİSİN İÇİNDEKİ IŞIK (yeni hikâye zinciri) ve SİS ADASI
+//  8. günden sonra, fener yanarken bazı gecelerde sisin içinden Mors ışığı görünür.
+//  Üç gecede gelen işaretler seni haritada olmayan Sis Adası'na götürür.
+//  Adada yaşlı bir bekçi, Yorgos: kendi yaptığı küçük fenerle 10 yıldır gemileri uyarıyor.
+//  Üç ziyaretlik hikâye, kalıcı ödül (Venedik aynası: fener verimi +6), başarım.
+// ============================================================
+
+const SIS_ADA = { id:'sisadasi', ad:['Sis Adası', 'Fog Island', 'Isla de la Niebla'], ik:'🌫️',
+  acik:['Haritalarda yok. Kuzeybatıda, sisin hep oturduğu sığlıklarda küçük, kayalık bir ada.', 'It isn\'t on any chart. A small rocky island in the north-west shallows, where the fog always sits.', 'No aparece en ninguna carta. Una pequeña isla rocosa en los bajíos del noroeste, donde la niebla nunca se va.'],
+  ganimet:[['kabuk', 2]] };
+function sisAdaKaydet() { if (S && S.sis && S.sis.ada && !ISSIZ_ADALAR.some(a => a.id === 'sisadasi')) ISSIZ_ADALAR.push(SIS_ADA); }
+function sisDurum() { if (!S.sis) S.sis = { asama:0, gun:0, ada:false, ziyaret:0 }; return S.sis; }
+
+// ---------------------------------------------------------------- gece işaretleri
+const _geceOlayi21 = geceOlayi;
+geceOlayi = function () {
+  const r = _geceOlayi21.apply(this, arguments); if (r) return r;
+  if (window.TANITIM || !S.lamba.acik) return null;
+  const d = sisDurum();
+  if (d.asama < 3 && S.gun >= 8 && S.gun - d.gun >= 2 && S.kilavuzGun !== S.gun && (S.geceHava === 'sis' ? sans(.8) : sans(.22))) {
+    d.gun = S.gun; return 'sinyal' + (d.asama + 1);
+  }
+  return null;
+};
+const MORS21 = { K:'−·−', U:'··−', M:'−−', C:'−·−·', G:'−−·', E:'·', L:'·−··', N:'−·', B:'−···', A:'·−', T:'−', I:'··', S:'···', O:'−−−', R:'·−·', Y:'−·−−', Z:'−−··' };
+const morsYaz = (k) => k.split('').map(h => h === ' ' ? ' / ' : (MORS21[h] || '')).join(' ');
+Object.assign(OLAYLAR, {
+  sinyal1: { ik:'✨', baslik:['Sisin içinde bir ışık', 'A light in the fog', 'Una luz en la niebla'],
+    metin:()=>[`Gece yarısına doğru kuzeybatıda, denizin ortasında küçük bir ışık yanıp sönüyor. Gemi değil; çok küçük ve hiç kıpırdamıyor. Defterine kısa ve uzun parlamaları yazıyorsun:<div class="sinyal">${morsYaz('KUMCUK')}</div>K-U-M-C-U-K. Biri, karanlıkta, senin adanın adını yazıyor.`,
+               `Near midnight, a small light blinks out in the middle of the sea to the north-west. It isn't a ship: it's tiny and doesn't move. You write down the short and long flashes:<div class="sinyal">${morsYaz('KUMCUK')}</div>K-U-M-C-U-K. Someone out in the dark is spelling the name of your island.`,
+               `Cerca de medianoche, al noroeste, una lucecita parpadea en medio del mar. No es un barco: es diminuta y no se mueve. Apuntas los destellos cortos y largos:<div class="sinyal">${morsYaz('KUMCUK')}</div>K-U-M-C-U-K. Alguien, en la oscuridad, está deletreando el nombre de tu isla.`],
+    secenek:()=>[
+      { ad:['Perdeyle cevap ver: "KİM?"', 'Answer with the shutter: "WHO?"', 'Responder con la pantalla: «¿QUIÉN?»'], fn:()=>{ const d = sisDurum(); d.asama = 1; S.g.mor = kis(S.g.mor + 4);
+        gunlukYaz('Gece sisin içinden biri Mors ile "KUMCUK" yazdı. Lambanın perdesiyle "KİM?" diye sordum. Işık söndü.', 'In the night someone in the fog spelled "KUMCUK" in Morse. I asked "WHO?" with the lamp shutter. The light went out.', 'De noche alguien en la niebla deletreó «KUMCUK» en Morse. Pregunté «¿QUIÉN?» con la pantalla de la lámpara. La luz se apagó.');
+        return ['Perdeyi açıp kapıyorsun: K-İ-M? Uzun bir sessizlik… sonra uzaktaki ışık söner. Ama biri seni gördü, bundan eminsin.', 'You open and close the shutter: W-H-O? A long silence… then the distant light goes out. But someone saw you, you\'re sure of it.', 'Abres y cierras la pantalla: ¿Q-U-I-É-N? Un largo silencio… y la luz lejana se apaga. Pero alguien te vio, estás seguro.']; } },
+      { ad:['Sadece izle ve not al', 'Just watch and take notes', 'Solo observar y anotar'], fn:()=>{ sisDurum().asama = 1; gunlukYaz('Sisin içinde Mors ile "KUMCUK" yazan bir ışık gördüm.', 'I saw a light in the fog spelling "KUMCUK" in Morse.', 'Vi una luz en la niebla que deletreaba «KUMCUK» en Morse.'); return null; } },
+    ] },
+  sinyal2: { ik:'✨', baslik:['Işık yine orada', 'The light is back', 'La luz ha vuelto'],
+    metin:()=>[`Aynı yerde, aynı saatte yine o ışık. Bu kez mesaj daha uzun:<div class="sinyal">${morsYaz('KAYALAR BATI')} … ${morsYaz('ISIK YAK')}</div>"Kayalar batıda… ışık yak." Bu, gemileri uyaran birinin dili. Bir bekçinin dili.`,
+               `Same place, same hour, the light again. This time the message is longer:<div class="sinyal">${morsYaz('KAYALAR BATI')} … ${morsYaz('ISIK YAK')}</div>"Rocks to the west… keep the light." It's the language of someone who warns ships. A keeper's language.`,
+               `Mismo lugar, misma hora, otra vez la luz. Esta vez el mensaje es más largo:<div class="sinyal">${morsYaz('KAYALAR BATI')} … ${morsYaz('ISIK YAK')}</div>«Rocas al oeste… mantén la luz». Es el lenguaje de alguien que avisa a los barcos. El lenguaje de un farero.`],
+    secenek:()=>[{ ad:['Yönünü pusulayla işaretle', 'Mark its bearing with the compass', 'Marcar el rumbo con la brújula'], fn:()=>{ sisDurum().asama = 2; S.puan += 2;
+      gunlukYaz('Işık yine geldi: "Kayalar batıda, ışık yak." Kerterizini aldım: kuzeybatı, üç mil kadar. Orada haritada hiçbir şey yok.', 'The light came again: "Rocks to the west, keep the light." I took a bearing: north-west, about three miles. There is nothing on the chart there.', 'La luz volvió: «Rocas al oeste, mantén la luz». Tomé la marcación: noroeste, unas tres millas. Allí no hay nada en la carta.');
+      return ['Kerterizi aldın: kuzeybatı, üç mil. Haritada orada sadece boş deniz var. Ama ışık her gece aynı noktadan geliyor.', 'You took the bearing: north-west, three miles. The chart shows only empty sea there. Yet the light comes from the same spot every night.', 'Tomaste la marcación: noroeste, tres millas. La carta solo muestra mar abierto. Pero la luz sale del mismo punto cada noche.']; } }] },
+  sinyal3: { ik:'🌫️', baslik:['"GEL"', '"COME"', '«VEN»'],
+    metin:()=>[`Bu gece ışık yalnızca tek bir kelime yazıyor, defalarca, sabırla:<div class="sinyal">${morsYaz('GEL')} · ${morsYaz('GEL')} · ${morsYaz('GEL')}</div>Kuzeybatıdaki o noktayı deniz haritana işliyorsun: <b>Sis Adası</b>.`,
+               `Tonight the light spells only one word, again and again, patiently:<div class="sinyal">${morsYaz('GEL')} · ${morsYaz('GEL')} · ${morsYaz('GEL')}</div>"GEL" — come. You mark that point in the north-west on your sea chart: <b>Fog Island</b>.`,
+               `Esta noche la luz deletrea una sola palabra, una y otra vez, con paciencia:<div class="sinyal">${morsYaz('GEL')} · ${morsYaz('GEL')} · ${morsYaz('GEL')}</div>«GEL»: ven. Marcas ese punto del noroeste en tu carta náutica: <b>Isla de la Niebla</b>.`],
+    secenek:()=>[{ ad:['Haritaya işle', 'Mark it on the chart', 'Marcarla en la carta'], fn:()=>{ const d = sisDurum(); d.asama = 3; d.ada = true; sisAdaKaydet(); if (!S.adalar.includes('sisadasi')) S.adalar.push('sisadasi');
+      gunlukYaz('Işık "GEL" dedi. Sis Adası\'nı haritama işledim. Tekneyle bir gün sürer.', 'The light said "COME". I marked Fog Island on my chart. It is a day\'s sail.', 'La luz dijo «VEN». Marqué la Isla de la Niebla en mi carta. Es un día de navegación.');
+      return ['🗺️ Sis Adası deniz haritana eklendi. Koydaki tekneyle sefere çıkabilirsin (sisli ya da sakin bir günde).', '🗺️ Fog Island has been added to your sea chart. Sail there with the boat from the cove (on a calm or foggy day).', '🗺️ La Isla de la Niebla se ha añadido a tu carta. Navega hasta allí con la barca de la cala (en un día tranquilo o con niebla).']; } }] },
+});
+
+// ---------------------------------------------------------------- keşif seferi Sis Adası'nı rastgele bulmasın
+const _seferBasla21 = seferBasla;
+seferBasla = function (hedef) {
+  if (hedef === 'kesif') { const i = ISSIZ_ADALAR.findIndex(a => a.id === 'sisadasi'); if (i >= 0 && !(S.sis && S.sis.ada)) ISSIZ_ADALAR.splice(i, 1); }
+  return _seferBasla21.apply(this, arguments);
+};
+
+// ---------------------------------------------------------------- adada: Yorgos
+const SIS_ZIYARET = [
+  { tr:'Sisten çıkan kayalık adaya çıkıyorsun. Tepede, taş ve tahta parçalarından yapılmış bir kulübe ve tepesinde bir petrol lambasıyla büyük bir ayna duruyor. Kapıda beyaz sakallı, çok yaşlı bir adam: "Geldin demek. Ben Yorgos. On yıldır bu kayadan gemilere ışık tutuyorum. Kumcuk Feneri karanlıkken bütün yük bendeydi."',
+    en:'You land on the rocky island that rises from the fog. On the top stands a hut of stone and driftwood, with an oil lamp and a big mirror on its roof. At the door, a very old man with a white beard: "So you came. I am Yorgos. For ten years I have shown ships a light from this rock. While Kumcuk Light was dark, the whole burden was mine."',
+    es:'Desembarcas en la isla rocosa que surge de la niebla. En lo alto hay una cabaña de piedra y madera de deriva, con un candil y un gran espejo en el tejado. En la puerta, un anciano de barba blanca: «Así que has venido. Soy Yorgos. Hace diez años que doy luz a los barcos desde esta roca. Mientras el faro de Kumcuk estaba apagado, toda la carga era mía».',
+    ver:{ kabuk:2, lif:2 }, mor:10 },
+  { tr:'Yorgos sana kulübesinin içini gösteriyor: duvarlarda yüzlerce çentik, her biri uyardığı bir gemi. "Oğlum Dimitri 1943\'te batı kayalarında boğuldu. O gece Kumcuk\'un ışığı yanmıyordu. O günden beri hiçbir gece ışığımı söndürmedim." Ayrılırken eline eski bir Venedik aynası tutuşturuyor: "Al. Benim gözlerim artık görmüyor; senin ışığın benimkinden uzağa gitmeli."',
+    en:'Yorgos shows you inside his hut: hundreds of notches on the walls, each one a ship he warned. "My son Dimitri drowned on the western rocks in 1943. That night Kumcuk\'s light was dark. Since then I have not let my light go out a single night." As you leave, he presses an old Venetian mirror into your hands: "Take it. My eyes no longer see; your light must reach further than mine."',
+    es:'Yorgos te enseña el interior de su cabaña: cientos de muescas en las paredes, cada una un barco al que avisó. «Mi hijo Dimitri se ahogó en las rocas del oeste en 1943. Esa noche la luz de Kumcuk estaba apagada. Desde entonces no he dejado que mi luz se apague ni una sola noche». Al despedirte, te pone en las manos un viejo espejo veneciano: «Tómalo. Mis ojos ya no ven; tu luz debe llegar más lejos que la mía».',
+    ver:{ kristal:1 }, mor:12, venedik:true },
+  { tr:'Bu kez kulübenin lambası sönük. Yorgos yatağında, ateşler içinde. "Işığı… yaktın mı dün gece?" diye fısıldıyor. Başında oturup sabaha kadar onunla konuşuyorsun.',
+    en:'This time the hut\'s lamp is dark. Yorgos is in bed, burning with fever. "The light… did you keep it last night?" he whispers. You sit by him and talk with him until morning.',
+    es:'Esta vez el candil de la cabaña está apagado. Yorgos está en la cama, ardiendo de fiebre. «La luz… ¿la mantuviste anoche?», susurra. Te sientas a su lado y hablas con él hasta el amanecer.',
+    son:true },
+];
+const _varisAc21 = varisAc;
+varisAc = function (hedef, kayit) {
+  if (hedef !== 'ada:sisadasi') return _varisAc21.apply(this, arguments);
+  S.varis = hedef;
+  const d = sisDurum(), z = SIS_ZIYARET[Math.min(d.ziyaret, SIS_ZIYARET.length - 1)], L_ = [];
+  let metin = `<div class="mektup-kagit">${dilNo() === 2 ? z.es : dilNo() === 1 ? z.en : z.tr}</div>`;
+  if (d.bitti) metin = `<div class="aciklama">${L('Kulübe sessiz. Tepede, Yorgos\'un taşlarla işaretli mezarının başında küçük lamba hâlâ duruyor. Ona bir dua okuyup lambayı yakıyorsun.', 'The hut is silent. On the hilltop, by Yorgos\'s grave marked with stones, the little lamp still stands. You say a prayer for him and light it.', 'La cabaña está en silencio. En la cima, junto a la tumba de Yorgos marcada con piedras, sigue el pequeño candil. Rezas por él y lo enciendes.')}</div>`;
+  if (!d.bitti && !S.varisKesif) {
+    if (!z.son) L_.push({ ad:L('Yorgos\'la konuş', 'Talk with Yorgos', 'Hablar con Yorgos'), dk:0, en:0, ana:true, ozel:()=>{ S.varisKesif = true; d.ziyaret++;
+        for (const [k, n] of Object.entries(z.ver || {})) if (K[k]) ekle(k, n);
+        S.g.mor = kis(S.g.mor + (z.mor || 0));
+        if (z.venedik) { S.lamba.venedik = true; kayit.push(['🪞 Venedik aynası: fenerin verimi kalıcı olarak +6.', '🪞 Venetian mirror: your light\'s efficiency is permanently +6.', '🪞 Espejo veneciano: la eficiencia de tu faro sube +6 para siempre.']); }
+        gunlukYaz('Sis Adası: ' + z.tr.slice(0, 140) + '…', 'Fog Island: ' + z.en.slice(0, 140) + '…', 'Isla de la Niebla: ' + z.es.slice(0, 140) + '…');
+        kayit.push([`🌫️ Sis Adası'nda Yorgos'la konuştun.`, '🌫️ You talked with Yorgos on Fog Island.', '🌫️ Hablaste con Yorgos en la Isla de la Niebla.']); varisAc(hedef, kayit); } });
+    else {
+      L_.push({ ad:L('İlaç ver (💊 1)', 'Give him medicine (💊 1)', 'Darle medicina (💊 1)'), dk:0, en:0, ana:true, kosul:var_('ilac'), neden:L('İlacın yok.', 'You have no medicine.', 'No tienes medicina.'), ozel:()=>sisSon(true, kayit) });
+      L_.push({ ad:L('Yanında kal, elini tut', 'Stay with him, hold his hand', 'Quedarte con él, cogerle la mano'), dk:0, en:0, ozel:()=>sisSon(false, kayit) });
+    }
+  }
+  L_.push({ ad:L('⛵ Eve dön', '⛵ Sail home', '⛵ Volver a casa'), dk:0, en:0, ana:!!S.varisKesif || !!d.bitti, ozel:()=>{ S.varis = null; S.varisKesif = false; donusAc(kayit, .5); } });
+  sayfaAc(`<h3><span>🌫️</span>${N(SIS_ADA.ad)}</h3>${metin}${kayit.length ? `<div class="sefer-kayit">${kayit.map(k => `<div>${N(k)}</div>`).join('')}</div>` : ''}${eylemHtml(L_)}`);
+};
+function sisSon(ilac, kayit) {
+  const d = sisDurum(); d.bitti = true; d.ziyaret = 3; S.varisKesif = true; S.g.mor = kis(S.g.mor + 15); S.puan += 10;
+  if (ilac) { ekle('ilac', -1); d.yasadi = true; ekle('hazine'); ekle('kristal', 2);
+    kayit.push(['💊 Ateşi sabaha doğru düştü. Yorgos, Kumcuk\'un ışığı yandıkça kendi lambasını artık rahatça söndürebileceğini söyledi ve sana defterini, bir kese altın ile iki kristal verdi.', '💊 His fever broke towards morning. Yorgos said that as long as Kumcuk\'s light burns he can finally let his own lamp rest, and gave you his logbook, a purse of gold and two crystals.', '💊 La fiebre bajó al amanecer. Yorgos dijo que, mientras arda la luz de Kumcuk, por fin puede dejar descansar su candil, y te dio su cuaderno, una bolsa de oro y dos cristales.']);
+    gunlukYaz('Yorgos iyileşti. Artık iki bekçi var bu sularda.', 'Yorgos recovered. There are two keepers in these waters now.', 'Yorgos se recuperó. Ahora hay dos fareros en estas aguas.');
+  } else { ekle('kristal', 2);
+    kayit.push(['🕯️ Yorgos şafakta, gülümseyerek gözlerini kapadı. Onu tepeye, lambasının yanına gömdün. Defterinin son sayfasına bir not yazmıştı: "Kumcuk\'un yeni bekçisine — artık ışık sende."', '🕯️ Yorgos closed his eyes at dawn, smiling. You buried him on the hilltop beside his lamp. On the last page of his logbook he had written: "To Kumcuk\'s new keeper — the light is yours now."', '🕯️ Yorgos cerró los ojos al amanecer, sonriendo. Lo enterraste en la cima, junto a su candil. En la última página de su cuaderno había escrito: «Al nuevo farero de Kumcuk: ahora la luz es tuya».']);
+    gunlukYaz('Yorgos öldü. Onu kendi lambasının yanına gömdüm. "Artık ışık sende" yazmış.', 'Yorgos died. I buried him beside his own lamp. "The light is yours now," he wrote.', 'Yorgos murió. Lo enterré junto a su propio candil. «Ahora la luz es tuya», escribió.'); }
+  try { basarimKontrol(); } catch (e) {}
+  varisAc('ada:sisadasi', kayit);
+}
+// Venedik aynası: fener verimi +6
+const _lambaVerim21 = lambaVerim;
+lambaVerim = function () { return Math.min(100, _lambaVerim21() + (S.lamba && S.lamba.venedik ? 6 : 0)); };
+
+BASARIMLAR.push(
+  { id:'sinyal', ik:'✨', ad:['Sisteki Işık', 'The Light in the Fog', 'La luz en la niebla'], acik:['Sisin içinden gelen işareti çöz ve Sis Adası\'nı haritaya işle.', 'Decode the signal from the fog and chart Fog Island.', 'Descifra la señal de la niebla y marca la Isla de la Niebla.'], ok:()=>!!(S.sis && S.sis.ada) },
+  { id:'yorgos', ik:'🌫️', ad:['İki Bekçi', 'Two Keepers', 'Dos fareros'], acik:['Yorgos\'un hikâyesini sonuna kadar dinle.', 'Hear Yorgos\'s story to the end.', 'Escucha la historia de Yorgos hasta el final.'], ok:()=>!!(S.sis && S.sis.bitti) },
+);
+// kayıt yüklenince ada listesine ekle
+setInterval(() => { try { if (S) sisAdaKaydet(); } catch (e) {} }, 2000);
+
+// ==== 22_gelisim.js
+// ============================================================
+// 2.0 — FENER GELİŞTİRME AĞACI ve MEKTUPLAŞMA
+//  • Lamba kartından "Fener atölyesi": 5 kalıcı geliştirme (sis düdüğü, saat mekanizması,
+//    gümüş reflektör, paratoner, balkon ve boya). Her biri gerçek bir etki yapar.
+//  • Fener kartından "Mektup yaz": 4 mektup arkadaşı, 3'er mektupluk küçük hikâyeler,
+//    cevaplar 3 gün sonra erzak teknesiyle gelir (hediyeli).
+// ============================================================
+
+const ATOLYE = [
+  { id:'duduk', ik:'📯', ad:['Sis düdüğü', 'Foghorn', 'Sirena de niebla'], ist:{ demir:2, bakirtel:1 }, sure:120,
+    etki:['Sisli ve fırtınalı gecelerde gemi gördüğünde +2 puan; "düdük çal" seçeneği iki kat işe yarar.', 'On foggy and stormy nights, +2 points for each ship that sees you; "sound the horn" works twice as well.', 'En noches de niebla y tormenta, +2 puntos por cada barco; «tocar la sirena» funciona el doble.'] },
+  { id:'saat', ik:'⚙️', ad:['Saat mekanizması', 'Clockwork drive', 'Mecanismo de relojería'], ist:{ demir:3, civi:2, yag:1 }, sure:150,
+    etki:['Mercek kendi kendine döner: bütün gece yanan her sabah depoya 2 saatlik yakıt geri kazanırsın.', 'The lens turns by itself: every morning after a full night you recover 2 hours of fuel.', 'La lente gira sola: cada mañana tras una noche completa recuperas 2 horas de combustible.'] },
+  { id:'reflektor', ik:'🔆', ad:['Gümüş reflektör', 'Silvered reflector', 'Reflector plateado'], ist:{ ayna:3, pcam:1, recine:1 }, sure:120,
+    etki:['Fenerin verimi kalıcı olarak +8. Mercek tuzlansa bile ışık gemilere ulaşır.', 'Light efficiency permanently +8. Even with a salty lens, the light reaches the ships.', 'Eficiencia de la luz +8 para siempre. Aunque la lente tenga sal, la luz llega a los barcos.'] },
+  { id:'paratoner', ik:'⚡', ad:['Paratoner', 'Lightning rod', 'Pararrayos'], ist:{ bakirtel:3, demir:1 }, sure:90,
+    etki:['Fırtınalı gecelerden sonra mercek daha az kirlenir ve yıldırım korkusu biter (+moral).', 'After stormy nights the lens gets less dirty and the fear of lightning is gone (+morale).', 'Tras noches de tormenta la lente se ensucia menos y desaparece el miedo a los rayos (+moral).'] },
+  { id:'balkon', ik:'🎨', ad:['Balkon ve kule boyası', 'Gallery and paint', 'Balcón y pintura'], ist:{ kereste:4, kirec:2, civi:2 }, sure:180,
+    etki:['Kule uzaktan görünür: gemilerin geçme ihtimali artar, her sabah +2 moral.', 'The tower can be seen from afar: more ships pass by, +2 morale every morning.', 'La torre se ve desde lejos: pasan más barcos, +2 de moral cada mañana.'] },
+];
+const atolyeVar = (id) => !!(S.atolye && S.atolye[id]);
+function atolyeAc() {
+  S.atolye = S.atolye || {};
+  const L_ = [];
+  const dal = ATOLYE.map(a => `<div class="agac-dal${atolyeVar(a.id) ? ' var' : ''}"><b>${a.ik} ${N(a.ad)} ${atolyeVar(a.id) ? '✅' : ''}</b><small>${N(a.etki)}</small>${atolyeVar(a.id) ? '' : `<small>${L('Gerekli', 'Needs', 'Necesita')}: ${Object.entries(a.ist).map(([k, n]) => `${K[k].ik}${n} (${S.canta[k] || 0})`).join(' · ')}</small>`}</div>`).join('');
+  for (const a of ATOLYE) if (!atolyeVar(a.id)) {
+    const tamam = Object.entries(a.ist).every(([k, n]) => (S.canta[k] || 0) >= n);
+    L_.push({ ad:L(`Yap: ${a.ik} ${a.ad[0]}`, `Build: ${a.ik} ${a.ad[1]}`, `Construir: ${a.ik} ${a.ad[2]}`), dk:a.sure, en:10, kosul:tamam && !gece(),
+      neden: gece() ? L('Gece kulede çalışılmaz.', 'You can\'t work on the tower at night.', 'De noche no se trabaja en la torre.') : L('Malzeme eksik.', 'Missing materials.', 'Faltan materiales.'),
+      fn:()=>{ for (const [k, n] of Object.entries(a.ist)) ekle(k, -n); S.atolye[a.id] = S.gun; S.puan += 3; S.g.mor = kis(S.g.mor + 8);
+        gunlukYaz(`Fenere ${a.ad[0].toLowerCase()} yaptım.`, `I built a ${a.ad[1].toLowerCase()} for the lighthouse.`, `Construí ${a.ad[2].toLowerCase()} para el faro.`);
+        try { basarimKontrol(); } catch (e) {}
+        return [`${a.ik} ${a.ad[0]} hazır! ${a.etki[0]}`, `${a.ik} ${a.ad[1]} is ready! ${a.etki[1]}`, `¡${a.ik} ${a.ad[2]} listo! ${a.etki[2]}`]; } });
+  }
+  sayfaAc(`<h3><span>🛠️</span>${L('Fener atölyesi', 'Lighthouse workshop', 'Taller del faro')}</h3><div class="aciklama">${L('Kalıcı geliştirmeler. Malzemeleri batıkta, mağarada, pazarda ve kıyıda bulursun.', 'Permanent upgrades. Find materials in the wreck, the cave, the market and on the shore.', 'Mejoras permanentes. Encuentras materiales en el naufragio, la cueva, el mercado y la orilla.')} (${ATOLYE.filter(a => atolyeVar(a.id)).length}/${ATOLYE.length})</div><div class="agac">${dal}</div>${eylemHtml(L_)}${kapatBtn()}`);
+}
+const _lambaVerim22 = lambaVerim;
+lambaVerim = function () { return Math.min(100, _lambaVerim22() + (atolyeVar('reflektor') ? 8 : 0)); };
+const _sabah22 = sabah;
+sabah = function () {
+  const once = { seyir:S.seyir.length, firt:S.geceHava === 'firtina', sis:S.geceHava === 'sis', yanan:S.gece ? S.gece.yanan : 0, merc:S.lamba.mercek };
+  const r = _sabah22.apply(this, arguments);
+  try {
+    const gemi = S.seyir.length > once.seyir;
+    if (atolyeVar('duduk') && gemi && (once.firt || once.sis)) S.puan += 2;
+    if (atolyeVar('saat') && once.yanan >= 540) S.lamba.yakit = (S.lamba.yakit || 0) + 2;
+    if (atolyeVar('paratoner') && once.firt) { S.lamba.mercek = Math.min(100, S.lamba.mercek + 12); S.g.mor = kis(S.g.mor + 3); }
+    if (atolyeVar('balkon')) { S.g.mor = kis(S.g.mor + 2); if (!S.gemiGecer && sans(.15)) S.gemiGecer = true; }
+  } catch (e) {}
+  return r;
+};
+if (typeof kilavuzSonuc === 'function') {
+  const _ks22 = kilavuzSonuc;
+  kilavuzSonuc = function (ok, duduk) { if (duduk && !ok && atolyeVar('duduk') && sans(.35)) ok = true; return _ks22.call(this, ok, duduk); };
+}
+
+// ---------------------------------------------------------------- mektuplaşma
+const MEKTUP_DOST = {
+  hasan:  { ik:'⚓', ad:['Hasan Reis (İzmir Liman Reisliği)', 'Hasan Reis (İzmir Harbour Office)', 'Hasan Reis (Capitanía de Esmirna)'], hediye:[{ gaz:2 }, { konserve:3 }, { gaz:2, ilac:1 }],
+    cevap:[['"Mektubun elime geçti bekçi. Kumcuk\'un ışığını kaptanlar konuşuyor. Teknenin ambarına iki teneke gaz koydurdum."', '"Your letter reached me, keeper. The captains are talking about Kumcuk\'s light. I had two cans of kerosene put in the boat."', '«Tu carta me llegó, farero. Los capitanes hablan de la luz de Kumcuk. He mandado poner dos latas de queroseno en la barca».'],
+           ['"Liman\'da senin adını anan çok. Yalnızlığa dayan; konserveler benden."', '"Many in the harbour speak your name. Hold out against the loneliness; the tins are on me."', '«En el puerto muchos hablan de ti. Aguanta la soledad; las latas corren de mi cuenta».'],
+           ['"Bu son mektubum olabilir; emekli oluyorum. Ama şunu bil: bu kıyıda en iyi bekçi sendin."', '"This may be my last letter; I\'m retiring. But know this: you were the best keeper on this coast."', '«Puede que sea mi última carta; me jubilo. Pero que sepas esto: has sido el mejor farero de esta costa».']] },
+  nermin: { ik:'📚', ad:['Nermin Hanım (İzmir\'de öğretmen)', 'Nermin Hanım (a teacher in İzmir)', 'Nermin Hanım (maestra en Esmirna)'], hediye:[{ kitap:1 }, { kahve:2 }, { kitap:1, tohum:1 }],
+    cevap:[['"Öğrencilerime senin adanı anlattım; haritada bulmaya çalıştılar. Sana bir kitap yolluyorum, akşamları oku."', '"I told my pupils about your island; they tried to find it on the map. I\'m sending you a book for the evenings."', '«Les hablé a mis alumnos de tu isla; intentaron encontrarla en el mapa. Te envío un libro para las noches».'],
+           ['"Çocuklar sana resim yaptı: kırmızı beyaz bir kule ve bir sürü gemi. Kahve de koydum, Kemeraltı\'ndan."', '"The children drew you pictures: a red and white tower and lots of ships. I added some coffee from Kemeraltı."', '«Los niños te han hecho dibujos: una torre roja y blanca y muchos barcos. Añadí café de Kemeraltı».'],
+           ['"Bahar gelince sınıfça adana gelmek istiyoruz. Bu tohumları ek; geldiğimizde çiçek açsınlar."', '"When spring comes, the whole class wants to visit your island. Plant these seeds so they bloom when we arrive."', '«Cuando llegue la primavera, toda la clase quiere visitar tu isla. Planta estas semillas para que florezcan cuando lleguemos».']] },
+  mehmet: { ik:'🗼', ad:['Mehmet (Bozcaada Feneri bekçisi)', 'Mehmet (keeper of Bozcaada Light)', 'Mehmet (farero de Bozcaada)'], hediye:[{ bez:2 }, { gaz:1, civi:2 }, { bakirtel:1, demir:1 }],
+    cevap:[['"Meslektaş! Merceği sirkeli bezle sil, tuz tutmaz. Birkaç bez yolluyorum."', '"Colleague! Wipe the lens with a vinegar cloth and the salt won\'t stick. I\'m sending you some cloths."', '«¡Colega! Limpia la lente con un trapo con vinagre y no se le pegará la sal. Te mando unos trapos».'],
+           ['"Geçen hafta fırtınada bir gemiyi kayalardan çevirdim. İkimizin ışığı bu denizde birbirine bakıyor."', '"Last week I turned a ship from the rocks in a storm. Our two lights look at each other across this sea."', '«La semana pasada aparté un barco de las rocas en plena tormenta. Nuestras dos luces se miran a través de este mar».'],
+           ['"Sana bakır tel ve demir yolluyorum; telsizini ya da atölyeni onar. Işığın hiç sönmesin."', '"I\'m sending you copper wire and iron; fix your radio or your workshop. May your light never go out."', '«Te envío alambre de cobre y hierro; arregla tu radio o tu taller. Que tu luz no se apague nunca».']] },
+  rifat:  { ik:'💰', ad:['Rıfat Efendi (Midilli\'de tüccar)', 'Rıfat Efendi (a merchant in Lesbos)', 'Rıfat Efendi (comerciante en Lesbos)'], hediye:[{ lira:6 }, { lira:8 }, { lira:12 }],
+    cevap:[['"Zeytinyağın Midilli\'de çok beğenildi. Payını gönderiyorum: 6 lira."', '"Your olive oil was much admired in Lesbos. Here is your share: 6 lira."', '«Tu aceite gustó mucho en Lesbos. Te envío tu parte: 6 liras».'],
+           ['"Bir İstanbul tüccarı adanın balını sordu. Şimdilik 8 lira avans."', '"A merchant from Istanbul asked about your island\'s honey. For now, an 8-lira advance."', '«Un comerciante de Estambul preguntó por la miel de tu isla. De momento, un adelanto de 8 liras».'],
+           ['"Ortaklığımız bereketli oldu. 12 lira ve bir dua: Allah ışığını eksik etmesin."', '"Our partnership has prospered. 12 lira and a prayer: may God never dim your light."', '«Nuestra sociedad ha prosperado. 12 liras y una oración: que Dios nunca apague tu luz».']] },
+};
+function mektupAc() {
+  S.mektuplar = S.mektuplar || { yolda:[], say:{}, son:0 };
+  const m = S.mektuplar, L_ = [];
+  const bekle = m.son && S.gun - m.son < 2;
+  for (const [id, d] of Object.entries(MEKTUP_DOST)) {
+    const n = m.say[id] || 0, yolda = m.yolda.some(x => x.id === id);
+    if (n >= 3) { L_.push({ bilgi:`${d.ik} ${N(d.ad)} — ${L('mektuplaşma tamamlandı ✅', 'correspondence complete ✅', 'correspondencia completa ✅')}` }); continue; }
+    L_.push({ ad:`${d.ik} ${N(d.ad)} (${n}/3)`, dk:40, en:2, kosul:!yolda && !bekle && !gece(),
+      neden: yolda ? L('Cevabı bekleniyor (3 gün).', 'Waiting for the reply (3 days).', 'Esperando la respuesta (3 días).') : bekle ? L('Bugün yeterince yazdın; iki günde bir mektup.', 'You\'ve written enough today; one letter every two days.', 'Ya has escrito bastante hoy; una carta cada dos días.') : L('Gece lamba başındasın.', 'At night you\'re at the lamp.', 'De noche estás junto a la lámpara.'),
+      fn:()=>{ m.yolda.push({ id, gun:S.gun + 3 }); m.son = S.gun; S.g.mor = kis(S.g.mor + 6);
+        gunlukYaz(`${d.ad[0]} için bir mektup yazdım. Erzak teknesiyle gidecek.`, `I wrote a letter to ${d.ad[1]}. It will go with the supply boat.`, `Escribí una carta a ${d.ad[2]}. Irá con la barca de provisiones.`);
+        return tr2('Mektubu yazıp mumla mühürledin. Erzak teknesi götürecek; cevabı üç gün sonra gelir. (+6 moral)', 'You wrote the letter and sealed it with wax. The supply boat will take it; the reply comes in three days. (+6 morale)', 'Escribiste la carta y la sellaste con cera. La barca la llevará; la respuesta llega en tres días. (+6 de moral)'); } });
+  }
+  sayfaAc(`<h3><span>✉️</span>${L('Mektup yaz', 'Write a letter', 'Escribir una carta')}</h3><div class="aciklama">${L('Yalnızlığa iyi gelir. Her cevap küçük bir hediyeyle gelir.', 'It helps with the loneliness. Every reply comes with a small gift.', 'Ayuda con la soledad. Cada respuesta llega con un pequeño regalo.')}</div>${eylemHtml(L_)}${kapatBtn()}`);
+}
+const _dunyaSabah22 = dunyaSabah;
+dunyaSabah = function () {
+  const r = _dunyaSabah22.apply(this, arguments).slice(); if (r[2] == null) r[2] = r[1];
+  const m = S.mektuplar;
+  if (m && m.yolda.length) {
+    const gelen = m.yolda.filter(x => x.gun <= S.gun && S.hava !== 'firtina');
+    m.yolda = m.yolda.filter(x => !gelen.includes(x));
+    for (const g of gelen) {
+      const d = MEKTUP_DOST[g.id], n = m.say[g.id] || 0; m.say[g.id] = n + 1;
+      const hd = d.hediye[Math.min(n, 2)], c = d.cevap[Math.min(n, 2)];
+      for (const [k, v] of Object.entries(hd)) { if (k === 'lira') S.tuccar.kredi += v; else if (K[k]) ekle(k, v); }
+      S.g.mor = kis(S.g.mor + 10);
+      const od = Object.entries(hd).map(([k, v]) => k === 'lira' ? '💰' + v : (K[k] ? K[k].ik + v : '')).join(' ');
+      sirayaAl(`<h3><span>${d.ik}</span>${L('Mektup geldi!', 'A letter arrived!', '¡Ha llegado una carta!')}</h3><div class="aciklama">${N(d.ad)}</div><div class="mektup-kagit">${N(c)}</div><div class="odul-satir">${od} · 🙂 +10</div><button class="eylem ana" onclick="kapat()"><span>${L('Mektubu sakla', 'Keep the letter', 'Guardar la carta')}</span></button>`);
+      gunlukYaz(`${d.ad[0]}'dan mektup: ${c[0]}`, `Letter from ${d.ad[1]}: ${c[1]}`, `Carta de ${d.ad[2]}: ${c[2]}`);
+    }
+  }
+  return r;
+};
+
+// ---------------------------------------------------------------- kartlara düğmeler
+const _ekYer22 = ekYerEylemleri;
+ekYerEylemleri = function (id, e) {
+  _ekYer22(id, e);
+  if (id === 'lamba') e.push({ ad:L(`🛠️ Fener atölyesi (${ATOLYE.filter(a => atolyeVar(a.id)).length}/${ATOLYE.length})`, `🛠️ Lighthouse workshop (${ATOLYE.filter(a => atolyeVar(a.id)).length}/${ATOLYE.length})`, `🛠️ Taller del faro (${ATOLYE.filter(a => atolyeVar(a.id)).length}/${ATOLYE.length})`), dk:0, en:0, ozel:()=>{ kapat(); setTimeout(atolyeAc, 320); } });
+  if (id === 'yatak' || id === 'masa') e.push({ ad:L('✉️ Mektup yaz', '✉️ Write a letter', '✉️ Escribir una carta'), dk:0, en:0, ozel:()=>{ kapat(); setTimeout(mektupAc, 320); } });
+};
+
+BASARIMLAR.push(
+  { id:'atolye', ik:'🛠️', ad:['Usta Bekçi', 'Master Keeper', 'Farero maestro'], acik:['Fener atölyesindeki 5 geliştirmenin hepsini yap.', 'Build all 5 upgrades in the lighthouse workshop.', 'Construye las 5 mejoras del taller del faro.'], ok:()=>ATOLYE.every(a => atolyeVar(a.id)) },
+  { id:'mektup', ik:'✉️', ad:['Kalem Dostları', 'Pen Friends', 'Amigos por carta'], acik:['Dört mektup arkadaşınla da mektuplaşmayı tamamla.', 'Complete your correspondence with all four pen friends.', 'Completa la correspondencia con tus cuatro amigos.'], ok:()=>!!(S.mektuplar && Object.keys(MEKTUP_DOST).every(k => (S.mektuplar.say[k] || 0) >= 3)) },
+);
+
+// ==== 23_miras.js
+// ============================================================
+// 2.0 — BEKÇİ MİRASI
+//  Oyun bitince bir sonraki bekçiye bir emanet bırakırsın. Yeni oyun o emanetle,
+//  önceki bekçinin notuyla başlar. Her bitirilen oyun "miras" sayısını artırır;
+//  3 ve 6 mirasta ek başlangıç bonusu.
+// ============================================================
+const MIRAS_SEC = [
+  { id:'yakit',   ik:'⛽', ad:['Yakıt deposu', 'Fuel store', 'Depósito de combustible'], ver:{ gaz:3 }, not:['Depoya birkaç teneke gaz bıraktım. İlk geceler en zorudur.', 'I left a few cans of kerosene in the store. The first nights are the hardest.', 'Dejé unas latas de queroseno en el depósito. Las primeras noches son las más duras.'] },
+  { id:'erzak',   ik:'🥫', ad:['Erzak sandığı', 'Supply chest', 'Baúl de provisiones'], ver:{ konserve:4, tsu:3 }, not:['Merdiven altına bir sandık konserve ve su sakladım.', 'I hid a chest of tins and water under the stairs.', 'Escondí un baúl con latas y agua bajo la escalera.'] },
+  { id:'ilac',    ik:'💊', ad:['İlaç çantası', 'Medicine bag', 'Botiquín'], ver:{ ilac:2, bez:2 }, not:['Ateşlenirsen dolaptaki çantaya bak.', 'If you get a fever, look in the bag in the cupboard.', 'Si te da fiebre, mira la bolsa del armario.'] },
+  { id:'alet',    ik:'🧰', ad:['Alet kutusu', 'Toolbox', 'Caja de herramientas'], ver:{ civi:4, demir:2, bakirtel:1 }, not:['Atölye için ne lazımsa kutuda.', 'Whatever the workshop needs is in the box.', 'Todo lo que necesita el taller está en la caja.'] },
+];
+function mirasDurum() { AYAR.miras = AYAR.miras || { say:0, bekleyen:null }; return AYAR.miras; }
+const _bitir23 = bitir;
+bitir = function (son) {
+  const r = _bitir23.apply(this, arguments);
+  try {
+    if (window.TANITIM) return r;
+    const m = mirasDurum(); m.say = (m.say || 0) + 1; ayarKaydet();
+    const el = $('sonMetin'); if (!el) return r;
+    const kim = (KARAKTERLER[S.karakter || 'halil'] || KARAKTERLER.halil).ad, gun = S.gun;
+    const d = document.createElement('div'); d.className = 'karne';
+    d.innerHTML = `<div class="karne-baslik">🗝️ ${L('Bekçi mirası', 'The keeper\'s legacy', 'El legado del farero')}</div>
+      <div style="font-size:13px;opacity:.85;margin-bottom:6px">${L('Bir sonraki bekçiye bir emanet bırak. Yeni oyunun bununla başlayacak.', 'Leave something for the next keeper. Your next game starts with it.', 'Deja algo para el próximo farero. Tu próxima partida empezará con ello.')}</div>
+      <div class="miras-sec">${MIRAS_SEC.map(x => `<button class="eylem" onclick="mirasBirak('${x.id}','${kim}',${gun})"><span>${x.ik} ${N(x.ad)}</span></button>`).join('')}</div>`;
+    el.after(d);
+  } catch (e) {}
+  return r;
+};
+function mirasBirak(id, kim, gun) {
+  const m = mirasDurum(); m.bekleyen = { id, kim, gun }; ayarKaydet();
+  document.querySelectorAll('.miras-sec button').forEach(b => { b.disabled = true; });
+  toast(L('Emanet bırakıldı. Bir sonraki bekçi onu bulacak.', 'Legacy left. The next keeper will find it.', 'Legado dejado. El próximo farero lo encontrará.'));
+}
+const _yeniOyun23 = yeniOyun;
+yeniOyun = function () {
+  const r = _yeniOyun23.apply(this, arguments);
+  try {
+    if (window.TANITIM) return r;
+    const m = mirasDurum();
+    if (m.bekleyen) {
+      const x = MIRAS_SEC.find(a => a.id === m.bekleyen.id);
+      if (x) {
+        for (const [k, n] of Object.entries(x.ver)) if (K[k]) ekle(k, n);
+        const kim = m.bekleyen.kim, gun = m.bekleyen.gun;
+        gunlukYaz(`Kulede bir not buldum: "${x.not[0]}" — ${kim}, ${gun} gün bekçi.`, `I found a note in the tower: "${x.not[1]}" — ${kim}, keeper for ${gun} days.`, `Encontré una nota en la torre: «${x.not[2]}» — ${kim}, farero durante ${gun} días.`);
+        S.mirasNot = [`🗝️ Önceki bekçiden emanet: ${x.ik} ${x.ad[0]}. "${x.not[0]}" — ${kim}`, `🗝️ A legacy from the previous keeper: ${x.ik} ${x.ad[1]}. "${x.not[1]}" — ${kim}`, `🗝️ Legado del farero anterior: ${x.ik} ${x.ad[2]}. «${x.not[2]}» — ${kim}`];
+      }
+      m.bekleyen = null; ayarKaydet();
+    }
+    if (m.say >= 3) { ekle('kibrit', 3); ekle('bez', 1); }
+    if (m.say >= 6) { ekle('gaz', 1); S.g.mor = kis(S.g.mor + 10); }
+  } catch (e) {}
+  return r;
+};
+// emanet notunu ilk fırsatta göster
+setInterval(() => { try { if (S && S.mirasNot && $('giris').classList.contains('gizli') && !sayfaAcikMi() && !KUYRUK.length) { const n = S.mirasNot; S.mirasNot = null; sirayaAl(`<h3><span>🗝️</span>${L('Bir emanet', 'A legacy', 'Un legado')}</h3><div class="mektup-kagit">${N(n)}</div><button class="eylem ana" onclick="kapat()"><span>${L('Teşekkürler, bekçi', 'Thank you, keeper', 'Gracias, farero')}</span></button>`); } } catch (e) {} }, 2000);
+BASARIMLAR.push({ id:'miras3', ik:'🗝️', ad:['Bekçiler Zinciri', 'A Chain of Keepers', 'Una cadena de fareros'], acik:['Üç oyunu bitir; her birinde bir emanet bırak.', 'Finish three games, leaving a legacy each time.', 'Termina tres partidas dejando un legado cada vez.'], ok:()=>(AYAR.miras && AYAR.miras.say >= 3) });
 
 </script>
 </body>
