@@ -1,13 +1,14 @@
 {
   "name": "fener-son-bekci-mobile",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "Fener: Son Bekçi iOS sarmalayıcı (Capacitor)",
   "dependencies": {
     "@capacitor/cli": "8.5.3",
     "@capacitor/core": "8.5.3",
     "@capacitor/ios": "8.5.3",
-    "@capgo/native-purchases": "8.9.6"
+    "@capgo/native-purchases": "8.9.6",
+    "@capacitor/local-notifications": "8.3.2"
   },
-  "surum": "2.0"
+  "surum": "2.1"
 }

@@ -354,6 +354,13 @@ def iap_gonder():
         return True
     return False
 
+# App Store etkinliği (taslak hazırsa) sürümle birlikte incelemeye
+st, r = api("GET", f"/v1/apps/{app_id}/appEvents?limit=20")
+for e in r.get("data", []):
+    if e["attributes"].get("eventState") in ("DRAFT", "READY_FOR_REVIEW", "REJECTED"):
+        st2, r2 = api("POST", "/v1/reviewSubmissionItems", {"data": {"type": "reviewSubmissionItems", "relationships": {
+            "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sid}}, "appEvent": {"data": {"type": "appEvents", "id": e["id"]}}}}})
+        print("  ", ("✓ etkinlik eklendi: " if st2 in (200, 201) else "✗ etkinlik eklenemedi: " + err(r2) + " — "), e["attributes"].get("referenceName"))
 iap_tamam = iap_gonder()
 for k in range(20):
     st, r = api("PATCH", f"/v1/reviewSubmissions/{sid}", {"data": {"type": "reviewSubmissions", "id": sid, "attributes": {"submitted": True}}})

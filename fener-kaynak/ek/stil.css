@@ -52,3 +52,28 @@
   body .alt button, body.uc-aktif .alt button { border:0; background:transparent; box-shadow:none; border-radius:14px; }
   body .alt button .aik { font-size:21px; }
   body .alt button:active { background:rgba(242,198,109,.18); }
+  /* ---------- 2.1 */
+  #sinema { position:fixed; inset:0; z-index:99999; background:#050a14; transition:opacity .6s; }
+  #sinema.kapan { opacity:0; }
+  #sinema canvas { position:absolute; inset:0; }
+  #sinemaYazi { position:absolute; left:8%; right:8%; top:18%; text-align:center; color:#F4ECDC; font-family:var(--yazi, Georgia, serif); font-size:22px; line-height:1.45; text-shadow:0 2px 12px rgba(0,0,0,.8); opacity:0; transform:translateY(8px); transition:opacity 1s, transform 1s; }
+  #sinemaYazi.gor { opacity:1; transform:none; }
+  #sinemaAtla { position:absolute; top:calc(14px + env(safe-area-inset-top)); right:14px; background:rgba(255,255,255,.12); color:#F4ECDC; border:1px solid rgba(255,255,255,.25); border-radius:18px; padding:6px 14px; font-size:14px; }
+  #sinemaBasla { position:absolute; left:50%; bottom:calc(60px + env(safe-area-inset-bottom)); transform:translateX(-50%); background:linear-gradient(180deg,#F2C66D,#C9973F); color:#1b1408; border:0; border-radius:26px; padding:14px 30px; font-size:18px; font-weight:700; box-shadow:0 6px 24px rgba(242,198,109,.45); animation:sinemaNabiz 1.6s infinite; }
+  @keyframes sinemaNabiz { 50% { box-shadow:0 6px 34px rgba(242,198,109,.85); } }
+  .rehber-parla { position:relative; z-index:2; animation:rehberParla 1.3s ease-in-out infinite; }
+  @keyframes rehberParla { 0%,100% { box-shadow:0 0 0 0 rgba(242,198,109,.0), 0 3px 0 rgba(0,0,0,.22); } 50% { box-shadow:0 0 0 4px rgba(242,198,109,.95), 0 0 22px 6px rgba(242,198,109,.55); } }
+  #karKatman { position:fixed; inset:0; pointer-events:none; z-index:4; overflow:hidden; }
+  #karKatman i { position:absolute; top:-20px; color:rgba(255,255,255,.85); font-style:normal; animation-name:karDus; animation-timing-function:linear; animation-iteration-count:infinite; will-change:transform; }
+  @keyframes karDus { to { transform:translate3d(-30px, 110vh, 0) rotate(240deg); } }
+  body.fotomod #oyun > :not(#sahne), body.fotomod #sahne > *, body.fotomod .toast, body.fotomod .ust, body.fotomod .alt, body.fotomod #tanitimBant { visibility:hidden !important; }
+  #fotoPanel { position:fixed; left:0; right:0; bottom:0; z-index:9000; padding:12px 14px calc(env(safe-area-inset-bottom) + 14px); background:linear-gradient(transparent, rgba(5,10,20,.85)); display:flex; flex-direction:column; gap:12px; }
+  .foto-saat { display:flex; justify-content:center; gap:10px; }
+  .foto-saat button { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); color:#fff; border-radius:14px; padding:8px 10px; font-size:20px; display:flex; flex-direction:column; align-items:center; gap:2px; }
+  .foto-saat small { font-size:11px; }
+  .foto-alt { display:flex; justify-content:space-between; align-items:center; }
+  .foto-alt button { background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.3); color:#fff; border-radius:50%; width:46px; height:46px; font-size:18px; }
+  .foto-alt .foto-cek { width:72px; height:72px; font-size:30px; background:#F4ECDC; color:#000; border:4px solid rgba(255,255,255,.5); }
+  .foto-alt span { width:46px; }
+  .foto-flas { position:fixed; inset:0; background:#fff; z-index:99998; animation:flas .4s forwards; pointer-events:none; } @keyframes flas { to { opacity:0; } }
+  .foto-sonuc { width:100%; border-radius:12px; border:2px solid var(--pirinc); margin:8px 0; }

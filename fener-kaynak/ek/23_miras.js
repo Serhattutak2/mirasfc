@@ -36,7 +36,7 @@ const _yeniOyun23 = yeniOyun;
 yeniOyun = function () {
   const r = _yeniOyun23.apply(this, arguments);
   try {
-    if (window.TANITIM) return r;
+    if (window.TANITIM || window.MEYDAN) return r;
     const m = mirasDurum();
     if (m.bekleyen) {
       const x = MIRAS_SEC.find(a => a.id === m.bekleyen.id);

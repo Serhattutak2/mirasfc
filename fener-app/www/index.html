@@ -339,6 +339,31 @@
   body .alt button, body.uc-aktif .alt button { border:0; background:transparent; box-shadow:none; border-radius:14px; }
   body .alt button .aik { font-size:21px; }
   body .alt button:active { background:rgba(242,198,109,.18); }
+  /* ---------- 2.1 */
+  #sinema { position:fixed; inset:0; z-index:99999; background:#050a14; transition:opacity .6s; }
+  #sinema.kapan { opacity:0; }
+  #sinema canvas { position:absolute; inset:0; }
+  #sinemaYazi { position:absolute; left:8%; right:8%; top:18%; text-align:center; color:#F4ECDC; font-family:var(--yazi, Georgia, serif); font-size:22px; line-height:1.45; text-shadow:0 2px 12px rgba(0,0,0,.8); opacity:0; transform:translateY(8px); transition:opacity 1s, transform 1s; }
+  #sinemaYazi.gor { opacity:1; transform:none; }
+  #sinemaAtla { position:absolute; top:calc(14px + env(safe-area-inset-top)); right:14px; background:rgba(255,255,255,.12); color:#F4ECDC; border:1px solid rgba(255,255,255,.25); border-radius:18px; padding:6px 14px; font-size:14px; }
+  #sinemaBasla { position:absolute; left:50%; bottom:calc(60px + env(safe-area-inset-bottom)); transform:translateX(-50%); background:linear-gradient(180deg,#F2C66D,#C9973F); color:#1b1408; border:0; border-radius:26px; padding:14px 30px; font-size:18px; font-weight:700; box-shadow:0 6px 24px rgba(242,198,109,.45); animation:sinemaNabiz 1.6s infinite; }
+  @keyframes sinemaNabiz { 50% { box-shadow:0 6px 34px rgba(242,198,109,.85); } }
+  .rehber-parla { position:relative; z-index:2; animation:rehberParla 1.3s ease-in-out infinite; }
+  @keyframes rehberParla { 0%,100% { box-shadow:0 0 0 0 rgba(242,198,109,.0), 0 3px 0 rgba(0,0,0,.22); } 50% { box-shadow:0 0 0 4px rgba(242,198,109,.95), 0 0 22px 6px rgba(242,198,109,.55); } }
+  #karKatman { position:fixed; inset:0; pointer-events:none; z-index:4; overflow:hidden; }
+  #karKatman i { position:absolute; top:-20px; color:rgba(255,255,255,.85); font-style:normal; animation-name:karDus; animation-timing-function:linear; animation-iteration-count:infinite; will-change:transform; }
+  @keyframes karDus { to { transform:translate3d(-30px, 110vh, 0) rotate(240deg); } }
+  body.fotomod #oyun > :not(#sahne), body.fotomod #sahne > *, body.fotomod .toast, body.fotomod .ust, body.fotomod .alt, body.fotomod #tanitimBant { visibility:hidden !important; }
+  #fotoPanel { position:fixed; left:0; right:0; bottom:0; z-index:9000; padding:12px 14px calc(env(safe-area-inset-bottom) + 14px); background:linear-gradient(transparent, rgba(5,10,20,.85)); display:flex; flex-direction:column; gap:12px; }
+  .foto-saat { display:flex; justify-content:center; gap:10px; }
+  .foto-saat button { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); color:#fff; border-radius:14px; padding:8px 10px; font-size:20px; display:flex; flex-direction:column; align-items:center; gap:2px; }
+  .foto-saat small { font-size:11px; }
+  .foto-alt { display:flex; justify-content:space-between; align-items:center; }
+  .foto-alt button { background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.3); color:#fff; border-radius:50%; width:46px; height:46px; font-size:18px; }
+  .foto-alt .foto-cek { width:72px; height:72px; font-size:30px; background:#F4ECDC; color:#000; border:4px solid rgba(255,255,255,.5); }
+  .foto-alt span { width:46px; }
+  .foto-flas { position:fixed; inset:0; background:#fff; z-index:99998; animation:flas .4s forwards; pointer-events:none; } @keyframes flas { to { opacity:0; } }
+  .foto-sonuc { width:100%; border-radius:12px; border:2px solid var(--pirinc); margin:8px 0; }
 
 </style>
 </head>
@@ -389,7 +414,7 @@
     <button id="bDevam" class="gizli" data-t="devam"></button>
     <button id="bGirisAyar" data-t="ayarlar"></button>
     <div class="girisSonlar" id="girisSonlar"></div>
-    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">2.0 · Serhat Tutak</div>
+    <div style="font-size:12px;opacity:.5;margin-top:14px;font-family:system-ui">2.1 · Serhat Tutak</div>
   </div>
   <div id="zorlukSec" class="gizli" style="width:100%;display:flex;flex-direction:column;align-items:center">
     <h2 style="font-family:var(--baslik);font-size:32px;letter-spacing:2px;margin-bottom:4px" data-t="zorluk"></h2>
@@ -9011,7 +9036,7 @@ function ayarAc() {
     <div class="ipucu">${L('Sesler ilk dokunuşta başlar. Hepsi kodla üretilir, internet gerekmez.','Sound starts on your first tap. Everything is generated in code; no internet needed.', 'El sonido empieza con tu primer toque. Todo se genera con código; no hace falta internet.')}</div>
     ${S && !S.bitti && S.sonsuz ? `<button class="eylem" onclick="sonsuzBitir()"><span>🏮 ${L('Bekçiliği bırak ve hikâyeyi bitir','Retire and end the story', 'Jubilarse y terminar la historia')}</span></button>` : ''}
     ${S && !S.bitti ? `<button class="kapat tehlike" onclick="if(window.__sor){kayitSil();location.reload();}else{window.__sor=1;this.textContent='${L('Emin misin? Tekrar dokun','Sure? Tap again', '¿Seguro? Toca otra vez')}';}">${L('Oyunu sıfırla','Reset game', 'Reiniciar partida')}</button>` : ''}
-    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 2.0<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
+    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 2.1<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
     ${kapatBtn()}`);
 }
 function ayarDegis(k, v, sessiz) {
@@ -10590,7 +10615,7 @@ const _yeniOyun23 = yeniOyun;
 yeniOyun = function () {
   const r = _yeniOyun23.apply(this, arguments);
   try {
-    if (window.TANITIM) return r;
+    if (window.TANITIM || window.MEYDAN) return r;
     const m = mirasDurum();
     if (m.bekleyen) {
       const x = MIRAS_SEC.find(a => a.id === m.bekleyen.id);
@@ -10610,6 +10635,519 @@ yeniOyun = function () {
 // emanet notunu ilk fırsatta göster
 setInterval(() => { try { if (S && S.mirasNot && $('giris').classList.contains('gizli') && !sayfaAcikMi() && !KUYRUK.length) { const n = S.mirasNot; S.mirasNot = null; sirayaAl(`<h3><span>🗝️</span>${L('Bir emanet', 'A legacy', 'Un legado')}</h3><div class="mektup-kagit">${N(n)}</div><button class="eylem ana" onclick="kapat()"><span>${L('Teşekkürler, bekçi', 'Thank you, keeper', 'Gracias, farero')}</span></button>`); } } catch (e) {} }, 2000);
 BASARIMLAR.push({ id:'miras3', ik:'🗝️', ad:['Bekçiler Zinciri', 'A Chain of Keepers', 'Una cadena de fareros'], acik:['Üç oyunu bitir; her birinde bir emanet bırak.', 'Finish three games, leaving a legacy each time.', 'Termina tres partidas dejando un legado cada vez.'], ok:()=>(AYAR.miras && AYAR.miras.say >= 3) });
+
+// ==== 24_ilkdakika.js
+// ============================================================
+// 2.1 — İLK DAKİKALAR
+//  • Sinematik açılış (ilk yeni oyunda, atlanabilir)
+//  • Rehber ipucunun gösterdiği kartı / düğmeyi parlatma
+//  • İlk 10 dakikada üç kolay rozet
+// ============================================================
+
+// ---------------------------------------------------------------- sinematik açılış
+const SINEMA_YAZI = [
+  [0.6, ['Ege, sonbahar 1953.', 'The Aegean, autumn 1953.', 'El Egeo, otoño de 1953.']],
+  [3.4, ['Bir fırtına gecesi, küçük bir kayıkla Kumcuk Adası\'na vurdun.', 'On a stormy night, a small boat carried you to Kumcuk Island.', 'Una noche de tormenta, una barca pequeña te dejó en la isla de Kumcuk.']],
+  [7.0, ['Adanın feneri yıllardır karanlık.', 'The island\'s lighthouse has been dark for years.', 'El faro de la isla lleva años apagado.']],
+  [10.2, ['Ve bu gece, kayalara doğru giden gemiler var…', 'And tonight there are ships heading for the rocks…', 'Y esta noche hay barcos que van hacia las rocas…']],
+  [13.4, ['Işığı yak. Hayatta kal.', 'Light the lamp. Stay alive.', 'Enciende la luz. Sobrevive.']],
+];
+function sinemaAc(bitince) {
+  const d = document.createElement('div'); d.id = 'sinema';
+  d.innerHTML = `<canvas id="sinemaTuval"></canvas><div id="sinemaYazi"></div><button id="sinemaAtla">${L('Atla', 'Skip', 'Saltar')} ›</button>`;
+  document.body.appendChild(d);
+  const cv = $('sinemaTuval'), ctx = cv.getContext && cv.getContext('2d');
+  let bitti = false, onceki = null, t = 0, son = -1;
+  const kapa = () => { if (bitti) return; bitti = true; AYAR.sinemaGordu = true; ayarKaydet(); d.classList.add('kapan'); setTimeout(() => { d.remove(); if (bitince) bitince(); }, 600); };
+  $('sinemaAtla').onclick = kapa;
+  if (!ctx) { kapa(); return; }
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const boy = () => { cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; cv.style.width = innerWidth + 'px'; cv.style.height = innerHeight + 'px'; };
+  boy();
+  const yag = Array.from({ length:120 }, () => [Math.random(), Math.random()]);
+  let simsek = 0;
+  const kare = (now) => {
+    if (bitti) return;
+    t += onceki === null ? 0 : Math.min(.1, Math.max(0, (now - onceki) / 1000)); onceki = now;
+    const W = cv.width, H = cv.height;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#060b16'); g.addColorStop(.6, '#101d33'); g.addColorStop(1, '#050a14');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    if (t < 12 && Math.random() < .012) simsek = 1;
+    // ada ve fener
+    const ax = W * .66, ay = H * .62;
+    ctx.fillStyle = '#04070d'; ctx.beginPath(); ctx.moveTo(W * .42, ay + H * .04); ctx.quadraticCurveTo(ax, ay - H * .08, W * 1.05, ay + H * .02); ctx.lineTo(W * 1.05, H); ctx.lineTo(W * .42, H); ctx.fill();
+    const fx = ax + W * .04, fy = ay - H * .2, fw = W * .028;
+    ctx.fillStyle = '#c9c2b2'; ctx.beginPath(); ctx.moveTo(fx - fw, ay - H * .04); ctx.lineTo(fx - fw * .65, fy); ctx.lineTo(fx + fw * .65, fy); ctx.lineTo(fx + fw, ay - H * .04); ctx.fill();
+    ctx.fillStyle = '#8f2a22'; for (let i = 0; i < 3; i++) { const y0 = fy + (ay - H * .04 - fy) * (i * 2 + 1) / 6, y1 = y0 + (ay - H * .04 - fy) / 6; ctx.fillRect(fx - fw, y0, fw * 2, y1 - y0); }
+    const isik = Math.max(0, Math.min(1, (t - 12.6) / 1.2));
+    ctx.fillStyle = isik ? `rgba(255,224,150,${.4 + isik * .6})` : '#222'; ctx.fillRect(fx - fw * .6, fy - H * .03, fw * 1.2, H * .03);
+    if (isik) {
+      const a = (t - 12.6) * .9 - .6, u = W * 1.6;
+      ctx.save(); ctx.globalCompositeOperation = 'lighter';
+      for (const yon of [a, a + Math.PI]) {
+        const gr = ctx.createRadialGradient(fx, fy - H * .015, 2, fx, fy - H * .015, u); gr.addColorStop(0, `rgba(255,225,150,${.5 * isik})`); gr.addColorStop(1, 'rgba(255,225,150,0)');
+        ctx.fillStyle = gr; ctx.beginPath(); ctx.moveTo(fx, fy - H * .015); ctx.lineTo(fx + Math.cos(yon - .12) * u, fy - H * .015 + Math.sin(yon - .12) * u * .1); ctx.lineTo(fx + Math.cos(yon + .12) * u, fy - H * .015 + Math.sin(yon + .12) * u * .1); ctx.fill();
+      }
+      const hl = ctx.createRadialGradient(fx, fy - H * .015, 0, fx, fy - H * .015, W * .12); hl.addColorStop(0, `rgba(255,236,180,${.8 * isik})`); hl.addColorStop(1, 'rgba(255,236,180,0)');
+      ctx.fillStyle = hl; ctx.beginPath(); ctx.arc(fx, fy - H * .015, W * .12, 0, 7); ctx.fill(); ctx.restore();
+    }
+    // kayık
+    const kx = W * (-.1 + Math.min(1, t / 11) * .6), ky = H * .7 + Math.sin(t * 2.2) * H * .01;
+    ctx.save(); ctx.translate(kx, ky); ctx.rotate(Math.sin(t * 2) * .12);
+    ctx.fillStyle = '#2b1d12'; ctx.beginPath(); ctx.moveTo(-W * .06, 0); ctx.lineTo(W * .06, 0); ctx.lineTo(W * .045, H * .018); ctx.lineTo(-W * .045, H * .018); ctx.fill();
+    ctx.fillStyle = '#ffd890'; ctx.beginPath(); ctx.arc(-W * .02, -H * .008, W * .006, 0, 7); ctx.fill(); ctx.restore();
+    // dalgalar
+    for (let k = 0; k < 4; k++) {
+      ctx.fillStyle = `rgba(${12 + k * 6},${26 + k * 8},${48 + k * 10},.9)`; ctx.beginPath(); ctx.moveTo(0, H);
+      const yk = H * (.7 + k * .075);
+      for (let x = 0; x <= W; x += W / 40) ctx.lineTo(x, yk + Math.sin(x / W * (8 + k * 3) + t * (1.6 + k * .4)) * H * (.012 + k * .004));
+      ctx.lineTo(W, H); ctx.fill();
+    }
+    // yağmur ve şimşek
+    ctx.strokeStyle = 'rgba(190,205,230,.35)'; ctx.lineWidth = dpr; ctx.beginPath();
+    for (const p of yag) { p[1] = (p[1] + .022) % 1; p[0] = (p[0] - .004 + 1) % 1; const x = p[0] * W, y = p[1] * H; ctx.moveTo(x, y); ctx.lineTo(x - W * .008, y + H * .03); }
+    ctx.stroke();
+    if (simsek > 0) { ctx.fillStyle = `rgba(220,228,255,${simsek * .5})`; ctx.fillRect(0, 0, W, H); simsek -= .07; }
+    // yazı
+    let i = -1; SINEMA_YAZI.forEach((y, j) => { if (t >= y[0]) i = j; });
+    if (i !== son) { son = i; const y = $('sinemaYazi'); if (y && i >= 0) { y.classList.remove('gor'); void y.offsetWidth; y.textContent = N(SINEMA_YAZI[i][1]); y.classList.add('gor'); } }
+    if (t > 16.2 && !$('sinemaBasla')) { const b = document.createElement('button'); b.id = 'sinemaBasla'; b.textContent = '🏮 ' + L('Feneri yak', 'Light the lamp', 'Encender el faro'); b.onclick = kapa; d.appendChild(b); }
+    requestAnimationFrame(kare);
+  };
+  requestAnimationFrame(kare);
+}
+const _basla24 = basla;
+basla = function () {
+  const r = _basla24.apply(this, arguments);
+  try { if (!AYAR.sinemaGordu && !window.TANITIM && !window.MEYDAN) sinemaAc(); } catch (e) {}
+  return r;
+};
+
+// ---------------------------------------------------------------- rehber hedefini parlat
+const REHBER_HEDEF = [
+  [/lamba|lamp|lámpara|feneri yak|light the lamp|enciende/i, '[onclick="yerKart(\'lamba\')"]'],
+  [/ocak|hearth|hogar/i, '[onclick="yerKart(\'ocak\')"]'],
+  [/“Git”|"Go"|“Go”|«Ir»|“Ir”|Git” ile|Use “Go”/i, '#bHarita'],
+  [/Üret|Craft|Fabrica/i, '#bUret'],
+  [/“Ev”|Home|Casa/i, '#bEv'],
+];
+setInterval(() => {
+  try {
+    if (!S || !$('giris').classList.contains('gizli')) return;
+    document.querySelectorAll('.rehber-parla').forEach(e => e.classList.remove('rehber-parla'));
+    if (S.gun > 4 || sayfaAcikMi()) return;
+    const ip = ipucuBul(); if (!ip) return;
+    const m = REHBER_HEDEF.find(x => x[0].test(N(ip)));
+    if (m) { const el = document.querySelector(m[1]); if (el) el.classList.add('rehber-parla'); }
+  } catch (e) {}
+}, 900);
+
+// ---------------------------------------------------------------- ilk rozetler
+BASARIMLAR.unshift(
+  { id:'ilkadim', ik:'🛢️', ad:['İlk Adım', 'First Step', 'Primer paso'], acik:['Fenerin lambasına ilk kez yakıt koy.', 'Fuel the lamp for the first time.', 'Echa combustible a la lámpara por primera vez.'], ok:()=>(S.ist.yakit || 0) > 0 },
+  { id:'ilkates', ik:'🔥', ad:['Sıcak Bir Köşe', 'A Warm Corner', 'Un rincón cálido'], acik:['Ocağı yak.', 'Light the hearth.', 'Enciende el hogar.'], ok:()=>(S.ates || 0) > 0 },
+  { id:'ilksabah', ik:'🌅', ad:['İlk Sabah', 'First Morning', 'Primera mañana'], acik:['Adadaki ilk geceyi atlat.', 'Survive your first night on the island.', 'Sobrevive a tu primera noche en la isla.'], ok:()=>S.gun >= 2 },
+);
+setInterval(() => { try { if (S && !S.bitti && !window.TANITIM && $('giris').classList.contains('gizli')) basarimKontrol(); } catch (e) {} }, 4000);
+
+// ==== 25_icerik.js
+// ============================================================
+// 2.1 — YENİ İÇERİK
+//  • Dalış mini oyunu (Batık Gemi): nefesini tut, sandıkları topla, köpekbalığından kaç
+//  • Işıkla gece balıkçılığı (Fener lambası kartı, gece)
+//  • Kaçakçı gecesi: 3 farklı yol, 3 farklı son
+//  • Büyük Fırtına Haftası: 3 gün fırtına, kule hasarı, onarım yarışı
+//  • Kumcuk Şenliği (bahar/yaz): yarışmalar ve pazar
+// ============================================================
+
+// ---------------------------------------------------------------- dalış
+Object.assign(YERKART, {
+  dalis: { ad:['Dalış noktası', 'Dive spot', 'Punto de buceo'], ik:'🤿', acik:['Batığın deniz altındaki ambarı. Nefesini tutup sandıklara inebilirsin.', 'The wreck\'s flooded hold. Hold your breath and dive for the crates.', 'La bodega inundada del naufragio. Contén la respiración y bucea hasta las cajas.'] },
+  hasar:  { ad:['Kule hasarı', 'Tower damage', 'Daños en la torre'], ik:'🧱', acik:['Fırtına kuleyi dövüyor. Çatlaklar büyümeden onar.', 'The storm is battering the tower. Repair the cracks before they grow.', 'La tormenta golpea la torre. Repara las grietas antes de que crezcan.'] },
+});
+const DALIS_ODUL = [['gaz', 2, 14], ['konserve', 2, 16], ['demir', 2, 14], ['civi', 3, 14], ['bakirtel', 1, 12], ['ayna', 1, 8], ['inci', 1, 8], ['ilac', 1, 8], ['hazine', 1, 3]];
+function dalisOdul() { let t = DALIS_ODUL.reduce((a, x) => a + x[2], 0) * Math.random(); for (const x of DALIS_ODUL) { t -= x[2]; if (t <= 0 && K[x[0]]) return [x[0], x[1]]; } return ['civi', 2]; }
+let DLS = null;
+function dalisBaslat() {
+  if (!AYAR.mini) { const n = sans(.7) ? rnd(1, 3) : 0; return dlsBitir(n, n === 0); }
+  sayfaAc(`<h3><span>🤿</span>${L('Batığa dalış', 'Dive into the wreck', 'Buceo en el naufragio')}</h3>
+    <div class="aciklama">${L('Parmağını sürükle: dalgıç oraya yüzer. Sandıklara dokun, köpekbalığından uzak dur ve <b>hava bitmeden</b> yüzeye çık!', 'Drag your finger: the diver swims there. Touch the crates, keep away from the shark and surface <b>before your air runs out</b>!', 'Arrastra el dedo: el buzo nada hacia allí. Toca las cajas, aléjate del tiburón y sube <b>antes de quedarte sin aire</b>.')}</div>
+    <canvas id="dlsTuval" class="klv-tuval"></canvas><div class="klv-alt"><span id="dlsHava"></span><button class="kapat" onclick="dalisSon(true)">${L('Yüzeye çık', 'Surface', 'Subir')}</button></div>`);
+  const cv = $('dlsTuval'), ctx = cv && cv.getContext && cv.getContext('2d');
+  if (!ctx) return dlsBitir(sans(.6) ? 2 : 0, false);
+  const W = Math.min(340, (cv.parentElement.clientWidth || 340) - 8), H = Math.round(W * 1.2), dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.scale(dpr, dpr); cv.style.touchAction = 'none';
+  const sandik = Array.from({ length:3 }, (_, i) => ({ x:W * (.18 + i * .32) + (Math.random() - .5) * 30, y:H * (.72 + Math.random() * .18), al:false }));
+  DLS = { W, H, ctx, sandik, d:{ x:W * .5, y:24 }, hedef:null, hava:(var_('gozluk') ? 24 : 16), maks:(var_('gozluk') ? 24 : 16), kop:{ x:0, y:H * .5, v:1 }, son:performance.now(), t0:performance.now(), bitti:false, alinan:0, vur:0 };
+  const nokta = (ev) => { const b = cv.getBoundingClientRect(); DLS.hedef = { x:(ev.clientX - b.left) * W / b.width, y:(ev.clientY - b.top) * H / b.height }; };
+  cv.addEventListener('pointerdown', (ev) => { ev.preventDefault(); nokta(ev); });
+  cv.addEventListener('pointermove', (ev) => { if (ev.buttons || ev.pointerType === 'touch') nokta(ev); });
+  requestAnimationFrame(dalisKare);
+}
+function dalisKare(now) {
+  const k = DLS; if (!k || k.bitti) return;
+  if (!$('dlsTuval')) { dalisSon(true); return; }
+  const dt = Math.min(.05, (now - k.son) / 1000); k.son = now; const t = (now - k.t0) / 1000;
+  const d = k.d;
+  if (k.hedef) { const dx = k.hedef.x - d.x, dy = k.hedef.y - d.y, u = Math.hypot(dx, dy); if (u > 2) { const v = Math.min(u, 95 * dt); d.x += dx / u * v; d.y += dy / u * v; } }
+  d.y = Math.max(14, Math.min(k.H - 10, d.y)); d.x = Math.max(10, Math.min(k.W - 10, d.x));
+  k.hava -= dt * (d.y > 30 ? 1 : -4); k.hava = Math.min(k.maks, k.hava);
+  // köpekbalığı
+  const kb = k.kop; kb.x += kb.v * (62 + t * 2) * dt; if (kb.x > k.W + 30) kb.v = -1; if (kb.x < -30) kb.v = 1; kb.y = k.H * .5 + Math.sin(t * .8) * k.H * .14;
+  if (k.vur <= 0 && Math.hypot(d.x - kb.x, d.y - kb.y) < 24) { k.hava -= 6; k.vur = 1.2; d.y = Math.max(14, d.y - 40); sesEfekt && sesEfekt('hata'); }
+  k.vur -= dt;
+  for (const s of k.sandik) if (!s.al && Math.hypot(d.x - s.x, d.y - s.y) < 20) { s.al = true; k.alinan++; }
+  if (k.hava <= 0) return dalisSon(false);
+  if (d.y <= 16 && k.alinan > 0 && t > 2) return dalisSon(true);
+  dalisCiz(t);
+  const h = $('dlsHava'); if (h) h.textContent = `🫧 ${Math.max(0, Math.ceil(k.hava))} · 📦 ${k.alinan}/3`;
+  requestAnimationFrame(dalisKare);
+}
+function dalisCiz(t) {
+  const { ctx, W, H, d, kop, sandik } = DLS;
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#2d6f8f'); g.addColorStop(.35, '#164a66'); g.addColorStop(1, '#06192a');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = 'rgba(255,255,255,.25)'; ctx.fillRect(0, 0, W, 12);
+  for (let i = 0; i < 5; i++) { ctx.fillStyle = 'rgba(200,235,255,.05)'; ctx.beginPath(); ctx.moveTo(W * (.1 + i * .2) + Math.sin(t + i) * 10, 0); ctx.lineTo(W * (.15 + i * .2), H); ctx.lineTo(W * (.05 + i * .2), H); ctx.fill(); }
+  // batık gövde
+  ctx.fillStyle = '#1f2a2e'; ctx.beginPath(); ctx.moveTo(0, H * .8); ctx.lineTo(W * .7, H * .66); ctx.lineTo(W, H * .74); ctx.lineTo(W, H); ctx.lineTo(0, H); ctx.fill();
+  ctx.fillStyle = '#3a2c1c'; ctx.fillRect(0, H - 10, W, 10);
+  for (const s of sandik) if (!s.al) { ctx.fillStyle = '#8a5a2b'; ctx.fillRect(s.x - 10, s.y - 8, 20, 16); ctx.strokeStyle = '#d9a441'; ctx.strokeRect(s.x - 10, s.y - 8, 20, 16); }
+  // köpekbalığı
+  ctx.save(); ctx.translate(kop.x, kop.y); ctx.scale(kop.v, 1);
+  ctx.fillStyle = '#7d8b96'; ctx.beginPath(); ctx.ellipse(0, 0, 22, 8, 0, 0, 7); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(-18, 0); ctx.lineTo(-30, -8); ctx.lineTo(-30, 8); ctx.fill(); ctx.beginPath(); ctx.moveTo(0, -6); ctx.lineTo(6, -16); ctx.lineTo(10, -6); ctx.fill(); ctx.restore();
+  // dalgıç
+  ctx.fillStyle = DLS.vur > 0 && Math.floor(t * 10) % 2 ? '#ff8a7a' : '#f2c66d'; ctx.beginPath(); ctx.arc(d.x, d.y, 7, 0, 7); ctx.fill();
+  ctx.fillStyle = '#e9dfc9'; ctx.fillRect(d.x - 3, d.y + 6, 6, 10);
+  if (Math.random() < .3) { ctx.fillStyle = 'rgba(255,255,255,.6)'; ctx.beginPath(); ctx.arc(d.x + 4, d.y - 10 - Math.random() * 8, 2, 0, 7); ctx.fill(); }
+  // hava çubuğu
+  ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(W - 14, 20, 8, H * .5); ctx.fillStyle = DLS.hava < 6 ? '#ff6b5b' : '#9fe3ff';
+  const o = Math.max(0, DLS.hava / DLS.maks); ctx.fillRect(W - 14, 20 + H * .5 * (1 - o), 8, H * .5 * o);
+}
+function dalisSon(cikti) { const k = DLS; if (!k || k.bitti) return; k.bitti = true; DLS = null; dlsBitir(k.alinan, !cikti); }
+function dlsBitir(n, bogulma) {
+  S.dalisGun = S.gun; S.g.en = Math.max(0, S.g.en - 12); S.g.isi = Math.max(0, S.g.isi - 12);
+  const odul = []; if (!bogulma) for (let i = 0; i < n; i++) { const [id, a] = dalisOdul(); ekle(id, a); odul.push(K[id].ik + a); }
+  if (bogulma) { S.g.sag = Math.max(5, S.g.sag - 15); n = 0; }
+  S.ist.dalis = (S.ist.dalis || 0) + (bogulma ? 0 : n);
+  try { kapat(); } catch (e) {}
+  const m = bogulma ? L('Ciğerlerin yanarak yüzeye fırladın; elindekileri bırakmak zorunda kaldın. (−15 sağlık)', 'You burst to the surface with burning lungs and had to let go of everything. (−15 health)', 'Saliste a la superficie con los pulmones ardiendo y tuviste que soltarlo todo. (−15 de salud)')
+    : n ? L(`Yüzeye çıktın! Sandıklardan çıkanlar: ${odul.join(' ')}`, `You surfaced! From the crates: ${odul.join(' ')}`, `¡Has salido! De las cajas: ${odul.join(' ')}`) : L('Eli boş çıktın.', 'You came up empty-handed.', 'Saliste con las manos vacías.');
+  setTimeout(() => { sirayaAl(`<h3><span>🤿</span>${L('Dalış', 'Dive', 'Buceo')}</h3><div class="aciklama">${m}</div><button class="eylem ana" onclick="kapat()"><span>${L('Devam', 'Continue', 'Continuar')}</span></button>`); ciz(); kaydet(); try { basarimKontrol(); } catch (e) {} }, 320);
+}
+
+// ---------------------------------------------------------------- kaçakçı gecesi
+Object.assign(OLAYLAR, {
+  kacakci: { ik:'🚤', baslik:['Kaçakçı gecesi', 'Smugglers\' night', 'Noche de contrabandistas'],
+    metin:()=>['Gece yarısı koydan ışıksız bir motorun sesi geliyor. Feneri görüp yanaşan kaba saçlı bir adam kapını çalıyor: "Bekçi, bu gece bizi görmedin. Karşılığında hakkını veririz." Arkadaki teknede yük sandıklarının yanında… battaniyelere sarılmış çocuklar var.',
+               'At midnight you hear an unlit motor in the cove. A rough-haired man who saw your light knocks on your door: "Keeper, you didn\'t see us tonight. We\'ll make it worth your while." In the boat behind him, beside the cargo crates… there are children wrapped in blankets.',
+               'A medianoche se oye un motor sin luces en la cala. Un hombre de pelo hirsuto que vio tu faro llama a tu puerta: «Farero, esta noche no nos has visto. Te compensaremos». En la barca, junto a las cajas de carga… hay niños envueltos en mantas.'],
+    secenek:()=>[
+      { ad:['Jandarmaya haber ver', 'Report them to the gendarmerie', 'Avisar a la gendarmería'], fn:()=>{ S.kacak = 'ihbar'; S.kacakGun = S.gun + 3; S.puan += 5;
+        gunlukYaz('Kaçakçıları jandarmaya bildirdim. Çocukları düşünmeden edemiyorum.', 'I reported the smugglers. I can\'t stop thinking about the children.', 'Denuncié a los contrabandistas. No dejo de pensar en los niños.');
+        return ['Telsizden ve erzak teknesiyle haber yolladın. Adam küfrederek teknesine koştu. Birkaç gün içinde ne olduğunu öğreneceksin.', 'You sent word by radio and with the supply boat. The man ran to his boat, cursing. You\'ll learn what happened in a few days.', 'Avisaste por radio y con la barca. El hombre corrió a su barca maldiciendo. En unos días sabrás qué pasó.']; } },
+      { ad:['Sus ve parayı al (💰 +25)', 'Keep quiet and take the money (💰 +25)', 'Callar y aceptar el dinero (💰 +25)'], fn:()=>{ S.kacak = 'rusvet'; S.tuccar.kredi += 25; S.g.mor = kis(S.g.mor - 12); S.mufPuan = (S.mufPuan || 0) - 5;
+        gunlukYaz('Kaçakçılardan para aldım. Fenerin ışığı bu gece bana ağır geldi.', 'I took the smugglers\' money. Tonight the light felt heavy on me.', 'Acepté el dinero de los contrabandistas. Esta noche la luz me pesó.');
+        return ['Adam bir deste banknotu masana bıraktı ve karanlığa karıştı. 25 lira… ama o çocukların yüzleri aklından çıkmıyor. (−12 moral)', 'The man left a wad of notes on your table and vanished into the dark. 25 lira… but you can\'t forget those children\'s faces. (−12 morale)', 'El hombre dejó un fajo de billetes en tu mesa y desapareció en la oscuridad. 25 liras… pero no olvidas las caras de esos niños. (−12 de moral)']; } },
+      { ad:['Çocuklara yardım et (🥫2 💧2)', 'Help the children (🥫2 💧2)', 'Ayudar a los niños (🥫2 💧2)'], kosul:(S.canta.konserve || 0) >= 2 && (S.canta.tsu || 0) >= 2, neden:['2 konserve ve 2 su gerekli.', 'You need 2 tins and 2 water.', 'Necesitas 2 latas y 2 de agua.'],
+        fn:()=>{ ekle('konserve', -2); ekle('tsu', -2); S.kacak = 'yardim'; S.kacakGun = S.gun + 4; S.g.mor = kis(S.g.mor + 20);
+        gunlukYaz('Teknedeki çocuklara yiyecek ve su verdim. Kaçakçı bakışlarını kaçırdı; anneleri elimi öptü.', 'I gave food and water to the children in the boat. The smuggler looked away; their mother kissed my hand.', 'Di comida y agua a los niños de la barca. El contrabandista apartó la mirada; su madre me besó la mano.');
+        return ['Battaniyeleri açtığında çocukların aç olduğunu görüyorsun. Konserveleri ve suyu dağıtıyorsun. Kadınlardan biri elini öpüp "Midilli\'ye, akrabalara gidiyoruz" diye fısıldıyor. (+20 moral)', 'Opening the blankets, you see the children are starving. You hand out tins and water. One of the women kisses your hand and whispers, "We\'re going to family in Lesbos." (+20 morale)', 'Al abrir las mantas ves que los niños tienen hambre. Repartes latas y agua. Una de las mujeres te besa la mano y susurra: «Vamos con la familia a Lesbos». (+20 de moral)']; } },
+    ] },
+});
+const _geceOlayi25 = geceOlayi;
+geceOlayi = function () {
+  const r = _geceOlayi25.apply(this, arguments); if (r) return r;
+  if (!S.kacak && S.gun >= 12 && S.lamba.acik && !window.TANITIM && S.geceHava !== 'firtina' && sans(.12)) return 'kacakci';
+  return null;
+};
+
+// ---------------------------------------------------------------- büyük fırtına haftası ve şenlik
+Object.assign(OLAYLAR, {
+  firtinahaftasi: { ik:'🌀', baslik:['Büyük Fırtına geliyor', 'The Great Storm is coming', 'Llega la Gran Tormenta'],
+    metin:()=>['📻 "Meteoroloji uyarıyor: Kuzey Ege\'de üç gün sürecek, yılın en şiddetli fırtınası!" Gökyüzü daha şimdiden bakır renginde. Kule bu üç günü atlatmalı; her gece hasar alacak. Yakıtı, odunu ve onarım malzemesini (kereste, çivi) şimdiden topla.',
+               '📻 "Met office warning: the year\'s most violent storm, lasting three days, is hitting the North Aegean!" The sky is already copper-coloured. The tower must survive these three days; it will take damage every night. Gather fuel, wood and repair materials (timber, nails) now.',
+               '📻 «Aviso meteorológico: ¡la tormenta más violenta del año, de tres días, llega al norte del Egeo!». El cielo ya tiene color cobre. La torre debe aguantar estos tres días; cada noche sufrirá daños. Reúne ya combustible, leña y material de reparación (madera, clavos).'],
+    secenek:()=>[{ ad:['Hazırlığa başla', 'Start preparing', 'Empezar a prepararse'], fn:()=>{ S.fh = { kalan:3, hasar:0, max:0 }; return null; } }] },
+  senlik: { ik:'🎉', baslik:['Kumcuk Şenliği', 'The Kumcuk Festival', 'La fiesta de Kumcuk'],
+    metin:()=>['Sabah koya renkli kayıklar yanaşıyor: komşu adaların köylüleri her yıl yaptıkları şenlik için bu kez Kumcuk\'u seçmiş! "Fenerin yeniden yandığını duyduk" diyorlar. Kıyıya tezgâhlar kuruluyor, bir kemençe çalmaya başlıyor. Bir yarışmaya katılabilirsin.',
+               'In the morning colourful boats come into the cove: the villagers of the nearby islands have chosen Kumcuk for their yearly festival! "We heard the light was burning again," they say. Stalls go up on the shore and a fiddle starts to play. You can enter one contest.',
+               'Por la mañana llegan a la cala barcas de colores: ¡los aldeanos de las islas vecinas han elegido Kumcuk para su fiesta anual! «Supimos que el faro volvía a arder», dicen. Montan puestos en la orilla y empieza a sonar un violín. Puedes participar en un concurso.'],
+    secenek:()=>[
+      { ad:['Kayık yarışı (⚡ enerji)', 'Rowing race (⚡ energy)', 'Regata de remo (⚡ energía)'], fn:()=>senlikSonuc('kurek', S.g.en >= 50 ? .75 : .35) },
+      { ad:['Balık tutma yarışı (🎣)', 'Fishing contest (🎣)', 'Concurso de pesca (🎣)'], kosul:var_('olta'), neden:['Olta gerekli.', 'You need a fishing rod.', 'Necesitas una caña.'], fn:()=>senlikSonuc('olta', .65) },
+      { ad:['Fener hikâyeleri anlat', 'Tell lighthouse stories', 'Contar historias del faro'], fn:()=>senlikSonuc('hikaye', .55 + Math.min(.3, S.seyir.length / 60)) },
+    ] },
+});
+function senlikSonuc(tur, p) {
+  S.senlik = S.gun; const kaz = sans(p);
+  S.g.mor = kis(S.g.mor + (kaz ? 25 : 12)); S.tuccar.kredi += kaz ? 15 : 3; ekle('konserve', 2); if (kaz) { ekle('kahve', 2); ekle('ilac', 1); }
+  gunlukYaz(`Kumcuk Şenliği! ${kaz ? 'Yarışmayı kazandım.' : 'Kazanamadım ama çok güldüm.'}`, `The Kumcuk Festival! ${kaz ? 'I won the contest.' : 'I didn\'t win, but I laughed a lot.'}`, `¡La fiesta de Kumcuk! ${kaz ? 'Gané el concurso.' : 'No gané, pero me reí mucho.'}`);
+  try { basarimKontrol(); } catch (e) {}
+  return kaz ? ['🏆 Kazandın! Köylüler seni omuzlarında taşıdı; ödül olarak 15 lira, kahve, ilaç ve konserve verdiler. Şenlik sabaha kadar sürdü. (+25 moral)', '🏆 You won! The villagers carried you on their shoulders and gave you 15 lira, coffee, medicine and tins. The festival went on till dawn. (+25 morale)', '🏆 ¡Ganaste! Los aldeanos te llevaron a hombros y te dieron 15 liras, café, medicina y latas. La fiesta duró hasta el amanecer. (+25 de moral)']
+    : ['Kıl payı kaybettin ama herkes alkışladı. Teselli olarak 3 lira ve iki konserve verdiler; gece boyunca horon tepildi. (+12 moral)', 'You lost by a whisker, but everyone cheered. They gave you 3 lira and two tins as consolation; people danced all night. (+12 morale)', 'Perdiste por poco, pero todos aplaudieron. Te dieron 3 liras y dos latas de consuelo; se bailó toda la noche. (+12 de moral)'];
+}
+EK_OLAYLAR.unshift(() => {
+  if (window.TANITIM) return null;
+  if (!S.fh && S.gun >= 25 && mevsimId() !== 'yaz' && sans(.2)) return 'firtinahaftasi';
+  if (!S.senlik && S.gun >= 65 && (mevsimId() === 'ilkbahar' || mevsimId() === 'yaz') && S.hava !== 'firtina' && sans(.25)) return 'senlik';
+  return null;
+});
+const _sabah25 = sabah;
+sabah = function () {
+  const fh = S.fh && S.fh.kalan > 0 ? S.fh : null;
+  if (fh) S.yarin = 'firtina';
+  const r = _sabah25.apply(this, arguments);
+  try {
+    if (fh) {
+      fh.kalan--; fh.hasar++; fh.max = Math.max(fh.max, fh.hasar); S.lamba.mercek = Math.max(10, S.lamba.mercek - 10);
+      if (fh.kalan > 0) S.yarin = 'firtina';
+      else if (!fh.bitti) {
+        fh.bitti = true;
+        const iyi = fh.hasar <= 1;
+        if (iyi) { S.tuccar.kredi += 15; S.mufPuan = (S.mufPuan || 0) + 10; S.g.mor = kis(S.g.mor + 20); ekle('gaz', 2); }
+        else S.g.mor = kis(S.g.mor - 8);
+        sirayaAl(`<h3><span>🌈</span>${L('Büyük Fırtına dindi', 'The Great Storm is over', 'La Gran Tormenta ha pasado')}</h3><div class="aciklama">${iyi ? L('Kule dimdik ayakta! Liman İdaresi, fırtına boyunca ışığın hiç sönmediğini duyup ödül gönderdi: 💰15, ⛽2, +10 hizmet puanı.', 'The tower stands tall! The Harbour Office heard your light never went out and sent a reward: 💰15, ⛽2, +10 service points.', '¡La torre sigue en pie! La Capitanía supo que tu luz nunca se apagó y envió una recompensa: 💰15, ⛽2, +10 puntos de servicio.') : L('Fırtına geçti ama kule yaralı. Kalan çatlakları zamanla onarmalısın.', 'The storm has passed, but the tower is scarred. You\'ll have to repair the remaining cracks over time.', 'La tormenta pasó, pero la torre está herida. Tendrás que reparar las grietas que quedan.')}</div><button class="eylem ana" onclick="kapat()"><span>${L('Devam', 'Continue', 'Continuar')}</span></button>`);
+        try { basarimKontrol(); } catch (e) {}
+      }
+    }
+  } catch (e) {}
+  return r;
+};
+
+// ---------------------------------------------------------------- kartlar ve eylemler
+const _dunyaKartlari25 = dunyaKartlari;
+dunyaKartlari = function (y) {
+  const l = _dunyaKartlari25(y);
+  if (y === 'gemi') l.push('dalis');
+  if (y === 'fener' && S.fh && S.fh.hasar > 0) l.push('hasar');
+  return l;
+};
+const _ekYer25 = ekYerEylemleri;
+ekYerEylemleri = function (id, e) {
+  _ekYer25(id, e);
+  if (id === 'dalis') {
+    e.push({ bilgi:L(`Hava: ${var_('gozluk') ? '24 sn (dalış gözlüğüyle)' : '16 sn'} · Günde bir dalış`, `Air: ${var_('gozluk') ? '24 s (with goggles)' : '16 s'} · One dive a day`, `Aire: ${var_('gozluk') ? '24 s (con gafas)' : '16 s'} · Una inmersión al día`) });
+    e.push({ ad:L('🤿 Dal', '🤿 Dive', '🤿 Bucear'), dk:45, en:12, ana:true, kosul:!gece() && S.hava !== 'firtina' && S.dalisGun !== S.gun && S.g.en >= 15,
+      neden: gece() ? L('Gece dalınmaz.', 'You can\'t dive at night.', 'De noche no se bucea.') : S.hava === 'firtina' ? L('Fırtınada dalmak ölüm demek.', 'Diving in a storm means death.', 'Bucear con tormenta es la muerte.') : S.dalisGun === S.gun ? L('Bugün yeterince daldın.', 'You\'ve dived enough today.', 'Ya has buceado bastante hoy.') : L('Çok yorgunsun.', 'You\'re too tired.', 'Estás demasiado cansado.'),
+      ozel:()=>{ kapat(); setTimeout(dalisBaslat, 320); } });
+  }
+  if (id === 'hasar' && S.fh) {
+    e.push({ bilgi:L(`Hasar: ${'🧱'.repeat(S.fh.hasar)} (${S.fh.hasar})`, `Damage: ${'🧱'.repeat(S.fh.hasar)} (${S.fh.hasar})`, `Daños: ${'🧱'.repeat(S.fh.hasar)} (${S.fh.hasar})`) });
+    e.push({ ad:L('Çatlağı onar (🪵 kereste 1, 🔩 çivi 2)', 'Repair a crack (🪵 1 timber, 🔩 2 nails)', 'Reparar una grieta (🪵 1 madera, 🔩 2 clavos)'), dk:90, en:12, ana:true,
+      kosul:(S.canta.kereste || 0) >= 1 && (S.canta.civi || 0) >= 2, neden:L('Kereste ve çivi gerekli (gemi, zeytinlik).', 'You need timber and nails (wreck, olive grove).', 'Necesitas madera y clavos (naufragio, olivar).'),
+      fn:()=>{ ekle('kereste', -1); ekle('civi', -2); S.fh.hasar = Math.max(0, S.fh.hasar - 1); S.puan += 2; return tr2('Çatlağı kireçli harç ve tahtayla kapattın.', 'You sealed the crack with lime mortar and planks.', 'Sellaste la grieta con mortero de cal y tablas.'); } });
+  }
+  if (id === 'lamba' && gece() && S.lamba.acik) {
+    e.push({ ad:L('🎣 Işığı denize çevir, balık çek', '🎣 Shine the light on the water and fish', '🎣 Apuntar la luz al mar y pescar'), dk:60, en:8,
+      kosul:var_('olta') && S.isikBalik !== S.gun, neden: !var_('olta') ? L('Olta gerekli.', 'You need a fishing rod.', 'Necesitas una caña.') : L('Bu gece zaten tuttun.', 'You already fished tonight.', 'Ya pescaste esta noche.'),
+      fn:()=>{ S.isikBalik = S.gun; const n = rnd(2, 3); ekle('balik', n); const nadir = sans(.3); if (nadir) ekle('ahtapot', 1);
+        return tr2(`Işığa toplanan balıklar oltaya hücum etti: 🐟${n}${nadir ? ' ve bir 🐙 ahtapot!' : ''}`, `Fish drawn to the light swarmed your line: 🐟${n}${nadir ? ' and an 🐙 octopus!' : ''}`, `Los peces atraídos por la luz atacaron el anzuelo: 🐟${n}${nadir ? ' ¡y un 🐙 pulpo!' : ''}`); } });
+  }
+};
+// kaçakçı sonuçları
+const _dunyaSabah25 = dunyaSabah;
+dunyaSabah = function () {
+  const r = _dunyaSabah25.apply(this, arguments);
+  try {
+    if (S.kacakGun && S.gun >= S.kacakGun) {
+      S.kacakGun = 0;
+      if (S.kacak === 'ihbar') { S.tuccar.kredi += 15; S.mufPuan = (S.mufPuan || 0) + 8;
+        sirayaAl(`<h3><span>🚓</span>${L('Jandarmadan haber', 'News from the gendarmerie', 'Noticias de la gendarmería')}</h3><div class="mektup-kagit">${L('"Kaçakçılar Çandarlı açıklarında yakalandı. Teknedeki aileler güvende, Midilli\'deki akrabalarına teslim edilecek. Bekçiye teşekkürle 15 lira ödül." — Dikili Jandarma Karakolu', '"The smugglers were caught off Çandarlı. The families on board are safe and will be handed over to their relatives in Lesbos. A reward of 15 lira, with thanks to the keeper." — Dikili Gendarmerie', '«Los contrabandistas fueron capturados frente a Çandarlı. Las familias a bordo están a salvo y serán entregadas a sus familiares en Lesbos. Recompensa de 15 liras, con gratitud al farero». — Gendarmería de Dikili')}</div><button class="eylem ana" onclick="kapat()"><span>${L('İçim rahatladı', 'What a relief', 'Qué alivio')}</span></button>`); }
+      if (S.kacak === 'yardim') { ekle('battaniye', 1); ekle('inci', 2); S.g.mor = kis(S.g.mor + 10);
+        sirayaAl(`<h3><span>💌</span>${L('Midilli\'den bir paket', 'A parcel from Lesbos', 'Un paquete de Lesbos')}</h3><div class="mektup-kagit">${L('Erzak teknesi bir paket getirdi: el örgüsü bir battaniye, iki inci ve çocuk eliyle yazılmış bir not: "Feneri yakan amcaya. Biz geldik. Teşekkürler."', 'The supply boat brought a parcel: a hand-knitted blanket, two pearls and a note in a child\'s hand: "To the man who lights the lamp. We made it. Thank you."', 'La barca trajo un paquete: una manta tejida a mano, dos perlas y una nota con letra infantil: «Para el señor que enciende el faro. Llegamos. Gracias».')}</div><button class="eylem ana" onclick="kapat()"><span>${L('Notu sakla', 'Keep the note', 'Guardar la nota')}</span></button>`); }
+    }
+  } catch (e) {}
+  return r;
+};
+BASARIMLAR.push(
+  { id:'dalgic', ik:'🤿', ad:['Dalgıç', 'Diver', 'Buceador'], acik:['Batıktan 10 sandık çıkar.', 'Bring up 10 crates from the wreck.', 'Saca 10 cajas del naufragio.'], ok:()=>(S.ist.dalis || 0) >= 10 },
+  { id:'kacakci', ik:'🚤', ad:['Vicdan', 'Conscience', 'Conciencia'], acik:['Kaçakçı gecesinde teknedeki çocuklara yardım et.', 'Help the children on the smugglers\' boat.', 'Ayuda a los niños de la barca de los contrabandistas.'], ok:()=>S.kacak === 'yardim' },
+  { id:'buyukfirtina', ik:'🌀', ad:['Kule Ayakta', 'The Tower Stands', 'La torre en pie'], acik:['Büyük Fırtına\'yı en fazla bir hasarla atlat.', 'Survive the Great Storm with at most one damage.', 'Supera la Gran Tormenta con como mucho un daño.'], ok:()=>!!(S.fh && S.fh.bitti && S.fh.hasar <= 1) },
+  { id:'senlik', ik:'🎉', ad:['Şenlik', 'Festival', 'Fiesta'], acik:['Kumcuk Şenliği\'ne katıl.', 'Take part in the Kumcuk Festival.', 'Participa en la fiesta de Kumcuk.'], ok:()=>!!S.senlik },
+);
+
+// ==== 26_tekrar.js
+// ============================================================
+// 2.1 — TEKRAR OYNATAN SİSTEMLER
+//  • Günün Denemesi: her gün herkes için aynı ada, 3 gece hayatta kal, skorunu geç
+//  • Kış etkinliği (15 Aralık – 15 Ocak, gerçek tarih): kar, yılbaşı çamı, günlük kış hediyesi
+//  • Fotoğraf modu: arayüzü gizle, saati seç, fotoğrafı kaydet/paylaş
+//  • Hatırlatma bildirimleri (izin verilirse; uygulama kapalıyken)
+// ============================================================
+
+// ---------------------------------------------------------------- Günün Denemesi
+window.MEYDAN = false;
+function meydanTohum() { const d = new Date(); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); }
+function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function meydanKayit() { AYAR.meydan = AYAR.meydan || {}; return AYAR.meydan; }
+function meydanBasla() {
+  const tohum = meydanTohum();
+  window.MEYDAN = true; KAYIT = 'fener-meydan';
+  Math.random = mulberry(tohum);
+  const kar = Object.keys(KARAKTERLER); const k = kar[tohum % kar.length];
+  yeniOyun('normal', k); ESKI = null;
+  $('giris').classList.add('gizli'); $('son-ekran').classList.add('gizli');
+  KUYRUK.length = 0; try { _kapat16(); } catch (e) {}
+  SAHNE_ANAHTAR = ''; ciz();
+  const b = document.createElement('div'); b.id = 'tanitimBant';
+  b.innerHTML = `<span>🎯 ${L('Günün Denemesi', 'Daily Challenge', 'Reto diario')} · ${L('3 gece hayatta kal', 'survive 3 nights', 'sobrevive 3 noches')}</span><button onclick="meydanBitir(false)">${L('Bitir', 'End', 'Terminar')}</button>`;
+  document.body.appendChild(b);
+  setTimeout(() => sirayaAl(`<h3><span>🎯</span>${L('Günün Denemesi', 'Daily Challenge', 'Reto diario')}</h3><div class="aciklama">${L('Bugün herkes aynı adada, aynı havayla ve aynı şansla oynuyor. 3 geceyi atlat: her gemi, her tam gece ve sabaha kalan sağlığın puan getirir. Skorunu paylaş, yarın yeni ada!', 'Today everyone plays the same island, with the same weather and the same luck. Survive 3 nights: every ship, every full night and the health you have left score points. Share your score, new island tomorrow!', 'Hoy todos juegan la misma isla, con el mismo tiempo y la misma suerte. Sobrevive 3 noches: cada barco, cada noche completa y la salud que te quede dan puntos. ¡Comparte tu puntuación; mañana, isla nueva!')}</div><div class="odul-satir">🏅 ${L('En iyi skorun', 'Your best', 'Tu mejor')}: ${meydanKayit()[tohum] || 0}</div><button class="eylem ana" onclick="kapat()"><span>${L('Başla', 'Start', 'Empezar')}</span></button>`), 400);
+}
+function meydanSkor() { return Math.max(0, Math.round(S.puan + S.seyir.length * 10 + (S.ist.tamGece || 0) * 15 + (S.bitti ? 0 : S.g.sag / 2) + (S.kilavuz || 0) * 20)); }
+function meydanBitir(sag) {
+  if (!window.MEYDAN || window.MEYDAN_SON) return; window.MEYDAN_SON = true;
+  const tohum = meydanTohum(), skor = sag ? meydanSkor() : Math.round(meydanSkor() / 2), m = meydanKayit(), eniyi = Math.max(m[tohum] || 0, skor);
+  m[tohum] = eniyi; if (sag) m.basari = true; m.seri = (m.son === tohum - 1 || m.son === tohum) ? (m.seri || 0) + (m.son === tohum ? 0 : 1) : 1; m.son = tohum; ayarKaydet();
+  try { localStorage.removeItem('fener-meydan'); } catch (e) {}
+  const metin = `🎯 ${L('Fener — Günün Denemesi', 'Fener — Daily Challenge', 'Fener — Reto diario')} ${String(tohum).slice(6)}.${String(tohum).slice(4, 6)}\n🏮 ${L('Skor', 'Score', 'Puntos')}: ${skor}\n🚢 ${S.seyir.length} · 🔥 ${S.ist.tamGece || 0} · ❤️ ${Math.round(S.g.sag)}`;
+  window.KARNE = metin;
+  sayfaAc(`<h3><span>${sag ? '🏆' : '🌊'}</span>${sag ? L('3 gece tamam!', '3 nights done!', '¡3 noches superadas!') : L('Deneme bitti', 'Challenge over', 'Reto terminado')}</h3>
+    <div class="rapor-kutu"><div class="rapor-satir"><span>🏮 ${L('Bugünkü skorun', 'Today\'s score', 'Puntuación de hoy')}</span><b>${skor}</b></div><div class="rapor-satir"><span>🏅 ${L('Bugünün en iyisi', 'Today\'s best', 'Mejor de hoy')}</span><b>${eniyi}</b></div><div class="rapor-satir"><span>📆 ${L('Seri', 'Streak', 'Racha')}</span><b>${m.seri} ${L('gün', 'days', 'días')}</b></div></div>
+    <button class="eylem ana" onclick="karnePaylas()"><span>📤 ${L('Skoru paylaş', 'Share your score', 'Compartir puntuación')}</span></button>
+    <button class="eylem" onclick="location.reload()"><span>🏠 ${L('Ana menü', 'Main menu', 'Menú principal')}</span></button>`);
+}
+const _bitir26 = bitir;
+bitir = function () { if (window.MEYDAN) { S.bitti = true; return meydanBitir(false); } return _bitir26.apply(this, arguments); };
+setInterval(() => { try { if (window.MEYDAN && !window.MEYDAN_SON && S && S.gun >= 4 && !sayfaAcikMi()) meydanBitir(true); } catch (e) {} }, 1500);
+// denemede: kayıt yuvaları, günlük hediye, ödeme ekranı ve sinema yok
+if (typeof girisOdulKontrol === 'function') { const _go26 = girisOdulKontrol; girisOdulKontrol = function () { if (window.MEYDAN) return; return _go26.apply(this, arguments); }; }
+if (typeof tamGerekli === 'function') { const _tg26 = tamGerekli; tamGerekli = function () { if (window.MEYDAN) return false; return _tg26.apply(this, arguments); }; }
+// kapat sarmalayıcısı: deneme sonu sayfası açık kalsın
+const _kapat26 = kapat;
+kapat = function () { if (window.MEYDAN_SON) return; return _kapat26.apply(this, arguments); };
+(() => { const a = $('bGirisAyar'); if (!a) return; const b = document.createElement('button'); b.id = 'bMeydan'; b.onclick = meydanBasla; a.before(b);
+  const yaz = () => { const e = meydanKayit()[meydanTohum()]; b.textContent = '🎯 ' + L('Günün Denemesi', 'Daily Challenge', 'Reto diario') + (e ? ` · 🏅${e}` : ''); }; yaz(); setInterval(yaz, 2500); })();
+
+// ---------------------------------------------------------------- kış etkinliği
+function kisEtkinligi() { const d = new Date(), m = d.getMonth() + 1, g = d.getDate(); return (m === 12 && g >= 15) || (m === 1 && g <= 15); }
+function karYag(ac) {
+  let k = $('karKatman');
+  if (!ac) { if (k) k.remove(); return; }
+  if (k) return;
+  k = document.createElement('div'); k.id = 'karKatman';
+  k.innerHTML = Array.from({ length:26 }, (_, i) => `<i style="left:${(i * 37) % 100}%;animation-duration:${7 + (i % 5) * 1.6}s;animation-delay:-${(i * 1.3) % 9}s;font-size:${9 + (i % 4) * 3}px">❄</i>`).join('');
+  document.body.appendChild(k);
+}
+setInterval(() => { try { const ac = kisEtkinligi() && AYAR.kar !== false && !document.body.classList.contains('fotomod'); karYag(ac); } catch (e) {} }, 3000);
+function kisHediye() {
+  if (!kisEtkinligi() || window.TANITIM || window.MEYDAN || document.body.classList.contains('fotomod') || !S || S.bitti || sayfaAcikMi() || KUYRUK.length || !$('giris').classList.contains('gizli')) return;
+  const bugun = bugunStr(); if (AYAR.kisHediye === bugun) return;
+  AYAR.kisHediye = bugun; ayarKaydet();
+  const od = [{ gaz:1, kahve:2 }, { battaniye:1, kibrit:3 }, { konserve:2, ilac:1 }, { gaz:2 }, { kahve:1, inci:1 }][new Date().getDate() % 5];
+  for (const [k, n] of Object.entries(od)) if (K[k]) ekle(k, n);
+  sirayaAl(`<h3><span>🎄</span>${L('Kış hediyesi', 'Winter gift', 'Regalo de invierno')}</h3><div class="aciklama">${L('Kış etkinliği boyunca (15 Aralık – 15 Ocak) her gün kulenin kapısında bir hediye seni bekliyor.', 'During the winter event (15 December – 15 January) a gift waits for you at the tower door every day.', 'Durante el evento de invierno (15 de diciembre – 15 de enero) cada día te espera un regalo en la puerta de la torre.')}</div><div class="odul-satir">${Object.entries(od).filter(([k]) => K[k]).map(([k, n]) => K[k].ik + n).join(' · ')}</div><button class="eylem ana" onclick="kapat();ciz()"><span>${L('Teşekkürler', 'Thanks', 'Gracias')}</span></button>`);
+}
+setInterval(() => { try { kisHediye(); } catch (e) {} }, 3500);
+Object.assign(YERKART, { yilbasi: { ad:['Yılbaşı çamı', 'New Year pine', 'Pino de Año Nuevo'], ik:'🎄', acik:['Kulenin önüne diktiğin küçük bir çam. Süsledikçe içini ısıtıyor.', 'A small pine you set up by the tower. It warms your heart as you decorate it.', 'Un pequeño pino junto a la torre. Te reconforta al decorarlo.'] } });
+const _dunyaKartlari26 = dunyaKartlari;
+dunyaKartlari = function (y) { const l = _dunyaKartlari26(y); if (y === 'fener' && kisEtkinligi()) l.push('yilbasi'); return l; };
+const _ekYer26 = ekYerEylemleri;
+ekYerEylemleri = function (id, e) {
+  _ekYer26(id, e);
+  if (id === 'yilbasi') {
+    S.susle = S.susle || 0;
+    e.push({ bilgi:L(`Süs: ${'✨'.repeat(Math.min(5, S.susle))} (${S.susle}/5)`, `Decorations: ${'✨'.repeat(Math.min(5, S.susle))} (${S.susle}/5)`, `Adornos: ${'✨'.repeat(Math.min(5, S.susle))} (${S.susle}/5)`) });
+    e.push({ ad:L('Çamı süsle (kabuk, kozalak, bez)', 'Decorate the pine (shells, cones, cloth)', 'Decorar el pino (conchas, piñas, trapo)'), dk:30, en:3, ana:true, kosul:S.susGun !== S.gun && S.susle < 5,
+      neden: S.susle >= 5 ? L('Çam tamamen süslendi.', 'The pine is fully decorated.', 'El pino está completamente decorado.') : L('Bugün süsledin.', 'You decorated it today.', 'Ya lo decoraste hoy.'),
+      fn:()=>{ S.susGun = S.gun; S.susle++; S.g.mor = kis(S.g.mor + 8); if (S.susle >= 5) { ekle('kahve', 2); ekle('konserve', 2); }
+        return S.susle >= 5 ? tr2('Çam pırıl pırıl! Yeni yılın ilk ışığı da senin fenerinden. (+8 moral, 🎁 kahve ve konserve)', 'The pine is sparkling! The first light of the new year comes from your lighthouse. (+8 morale, 🎁 coffee and tins)', '¡El pino brilla! La primera luz del año nuevo sale de tu faro. (+8 de moral, 🎁 café y latas)')
+          : tr2('Deniz kabuklarını iplere dizip çama astın. (+8 moral)', 'You strung shells and hung them on the pine. (+8 morale)', 'Ensartaste conchas y las colgaste en el pino. (+8 de moral)'); } });
+  }
+};
+
+// ---------------------------------------------------------------- fotoğraf modu
+function fotoAc() {
+  if (!UC || !UC.r) { toast(L('Fotoğraf modu için 3B grafik açık olmalı (Ayarlar).', 'Photo mode needs 3D graphics turned on (Settings).', 'El modo foto necesita los gráficos 3D activados (Ajustes).')); return; }
+  try { kapat(); } catch (e) {}
+  window.FOTO = { dk:S ? S.dk : 0 };
+  document.body.classList.add('fotomod'); setTimeout(() => { try { ucBoyut(); } catch (e) {} }, 0);
+  const p = document.createElement('div'); p.id = 'fotoPanel';
+  const saat = [[6.5, '🌅', ['Şafak', 'Dawn', 'Alba']], [12, '☀️', ['Öğle', 'Noon', 'Mediodía']], [19.2, '🌇', ['Gün batımı', 'Sunset', 'Atardecer']], [22.5, '🌙', ['Gece', 'Night', 'Noche']]];
+  p.innerHTML = `<div class="foto-saat">${saat.map(s => `<button onclick="fotoSaat(${s[0]})">${s[1]}<small>${N(s[2])}</small></button>`).join('')}</div><div class="foto-alt"><button onclick="fotoKapat()">✕</button><button class="foto-cek" onclick="fotoModCek()">📷</button><span></span></div>`;
+  document.body.appendChild(p);
+}
+function fotoSaat(h) { if (!S) return; const gun = Math.floor(window.FOTO.dk / 1440); S.dk = gun * 1440 + Math.round(h * 60); if (h > 18 || h < 7) { S.lamba.acik = S.lamba.acik || S.lamba.yakit > 0; } SAHNE_ANAHTAR = ''; try { ucGuncelle(); } catch (e) {} }
+function fotoKapat() { document.body.classList.remove('fotomod'); try { ucBoyut(); } catch (e) {} const p = $('fotoPanel'); if (p) p.remove(); if (S && window.FOTO) S.dk = window.FOTO.dk; window.FOTO = null; SAHNE_ANAHTAR = ''; ciz(); }
+function fotoModCek() {
+  try {
+    if (UC.kp) UC.kp.render(0); else UC.r.render(UC.sahne, UC.kam);
+    const url = UC.r.domElement.toDataURL('image/jpeg', .92);
+    const f = document.createElement('div'); f.className = 'foto-flas'; document.body.appendChild(f); setTimeout(() => f.remove(), 400);
+    fotoKapat();
+    setTimeout(() => {
+      sayfaAc(`<h3><span>📷</span>${L('Fotoğraf', 'Photo', 'Foto')}</h3><img class="foto-sonuc" src="${url}" alt=""><div class="ipucu">${L('Kaydetmek için fotoğrafa uzun bas.', 'Long-press the photo to save it.', 'Mantén pulsada la foto para guardarla.')}</div>
+        <button class="eylem ana" onclick="fotoPaylas()"><span>📤 ${L('Paylaş', 'Share', 'Compartir')}</span></button>${kapatBtn()}`);
+      window.FOTO_URL = url;
+    }, 350);
+  } catch (e) { toast(L('Fotoğraf çekilemedi.', 'Could not take the photo.', 'No se pudo hacer la foto.')); fotoKapat(); }
+}
+async function fotoPaylas() {
+  try {
+    const b = await (await fetch(window.FOTO_URL)).blob(); const dosya = new File([b], 'fener.jpg', { type:'image/jpeg' });
+    if (navigator.canShare && navigator.canShare({ files:[dosya] })) { await navigator.share({ files:[dosya], text:L('Kumcuk Feneri — Fener: Ada\'da Hayatta Kal', 'Kumcuk Light — Fener: Island Survival Story', 'Faro de Kumcuk — Fener') }); return; }
+  } catch (e) { return; }
+  toast(L('Kaydetmek için fotoğrafa uzun bas.', 'Long-press the photo to save it.', 'Mantén pulsada la foto para guardarla.'));
+}
+
+// ---------------------------------------------------------------- hatırlatma bildirimleri
+function bildirimEklenti() { try { const C = window.Capacitor; if (!C || !C.isNativePlatform || !C.isNativePlatform()) return null; return (C.Plugins && C.Plugins.LocalNotifications) || (C.registerPlugin ? C.registerPlugin('LocalNotifications') : null); } catch (e) { return null; } }
+async function bildirimIzin() {
+  const P = bildirimEklenti(); if (!P) { toast(L('Bildirimler telefondaki uygulamada çalışır.', 'Notifications work in the phone app.', 'Las notificaciones funcionan en la app del teléfono.')); return false; }
+  try { const r = await P.requestPermissions(); AYAR.bildirim = r && r.display === 'granted'; ayarKaydet(); return AYAR.bildirim; } catch (e) { return false; }
+}
+async function bildirimKur() {
+  const P = bildirimEklenti(); if (!P || !AYAR.bildirim) return;
+  try {
+    await P.cancel({ notifications:[{ id:101 }, { id:102 }, { id:103 }] }).catch(() => {});
+    const simdi = Date.now(), aksam = new Date(); aksam.setHours(19, 30, 0, 0); if (aksam.getTime() - simdi < 3 * 3600e3) aksam.setDate(aksam.getDate() + 1);
+    const n = [
+      { id:101, at:aksam, t:L('🏮 Akşam oluyor bekçi', '🏮 Evening is falling, keeper', '🏮 Cae la tarde, farero'), b:L('Kumcuk Feneri karanlıkta. Gemiler senin ışığını bekliyor.', 'Kumcuk Light is dark. The ships are waiting for your light.', 'El faro de Kumcuk está a oscuras. Los barcos esperan tu luz.') },
+      { id:102, at:new Date(simdi + 3 * 864e5), t:L('🌊 Sisin içinde bir ışık…', '🌊 A light in the fog…', '🌊 Una luz en la niebla…'), b:L('Kumcuk\'ta seni bekleyen bir sır var. Hikâye kaldığın yerde.', 'A secret is waiting for you on Kumcuk. Your story is right where you left it.', 'Un secreto te espera en Kumcuk. Tu historia sigue donde la dejaste.') },
+      { id:103, at:new Date(simdi + 7 * 864e5), t:L('⛈️ Fırtına yaklaşıyor', '⛈️ A storm is coming', '⛈️ Se acerca una tormenta'), b:L('Fener bir haftadır sönük. Kule seni bekliyor.', 'The light has been out for a week. The tower is waiting for you.', 'El faro lleva una semana apagado. La torre te espera.') },
+    ];
+    await P.schedule({ notifications:n.map(x => ({ id:x.id, title:x.t, body:x.b, schedule:{ at:x.at, allowWhileIdle:true } })) });
+  } catch (e) {}
+}
+document.addEventListener('visibilitychange', () => { const P = bildirimEklenti(); if (!P || !AYAR.bildirim) return; if (document.hidden) bildirimKur(); else P.cancel({ notifications:[{ id:101 }, { id:102 }, { id:103 }] }).catch(() => {}); });
+// 2. sabah, bir kez izin iste (önce açıklama)
+setInterval(() => {
+  try {
+    if (AYAR.bildirimSoruldu || document.body.classList.contains('fotomod') || !bildirimEklenti() || !S || S.gun < 2 || window.TANITIM || window.MEYDAN || sayfaAcikMi() || KUYRUK.length || !$('giris').classList.contains('gizli')) return;
+    AYAR.bildirimSoruldu = true; ayarKaydet();
+    sirayaAl(`<h3><span>🔔</span>${L('Hatırlatma ister misin?', 'Want a reminder?', '¿Quieres recordatorios?')}</h3><div class="aciklama">${L('Akşam olduğunda "fener karanlıkta" diye nazikçe hatırlatalım. En fazla günde bir bildirim; Ayarlar\'dan kapatabilirsin.', 'We\'ll gently remind you in the evening that "the light is dark". At most one notification a day; turn it off in Settings.', 'Te recordaremos con suavidad al anochecer que «el faro está a oscuras». Como mucho una notificación al día; desactívalo en Ajustes.')}</div>
+      <button class="eylem ana" onclick="kapat();bildirimIzin()"><span>🔔 ${L('Evet, hatırlat', 'Yes, remind me', 'Sí, recuérdamelo')}</span></button><button class="kapat" onclick="kapat()">${L('Şimdi değil', 'Not now', 'Ahora no')}</button>`);
+  } catch (e) {}
+}, 5000);
+
+// ---------------------------------------------------------------- ayarlar
+const _ayarAc26 = ayarAc;
+ayarAc = function () {
+  _ayarAc26.apply(this, arguments);
+  const s = $('sayfa'); const ilk = s.querySelector('button.eylem'); if (!ilk) return;
+  const kutu = document.createElement('div');
+  kutu.innerHTML = `<button class="eylem" onclick="fotoAc()"><span>📷 ${L('Fotoğraf modu', 'Photo mode', 'Modo foto')}</span><small>${L('Feneri istediğin saatte çek', 'Capture the lighthouse at any hour', 'Fotografía el faro a cualquier hora')}</small></button>` +
+    (bildirimEklenti() ? `<button class="eylem" onclick="(async()=>{ if(AYAR.bildirim){ AYAR.bildirim=false; ayarKaydet(); const P=bildirimEklenti(); P&&P.cancel({notifications:[{id:101},{id:102},{id:103}]}).catch(()=>{}); } else { await bildirimIzin(); } kapat(); setTimeout(ayarAc,320); })()"><span>🔔 ${L('Hatırlatmalar', 'Reminders', 'Recordatorios')}</span><small>${AYAR.bildirim ? L('Açık', 'On', 'Activado') : L('Kapalı', 'Off', 'Desactivado')}</small></button>` : '') +
+    (kisEtkinligi() ? `<button class="eylem" onclick="AYAR.kar=AYAR.kar===false;ayarKaydet();kapat();setTimeout(ayarAc,320)"><span>❄️ ${L('Kar yağışı', 'Snowfall', 'Nieve')}</span><small>${AYAR.kar === false ? L('Kapalı', 'Off', 'Desactivado') : L('Açık', 'On', 'Activado')}</small></button>` : '');
+  ilk.before(kutu);
+};
+BASARIMLAR.push(
+  { id:'meydan', ik:'🎯', ad:['Günün Bekçisi', 'Keeper of the Day', 'Farero del día'], acik:['Bir Günün Denemesi\'nde 3 geceyi atlat.', 'Survive 3 nights in a Daily Challenge.', 'Sobrevive 3 noches en un reto diario.'], ok:()=>!!(AYAR.meydan && AYAR.meydan.basari) },
+  { id:'yilbasi', ik:'🎄', ad:['Yeni Yıl Işığı', 'New Year Light', 'Luz de Año Nuevo'], acik:['Yılbaşı çamını tamamen süsle.', 'Fully decorate the New Year pine.', 'Decora por completo el pino de Año Nuevo.'], ok:()=>(S.susle || 0) >= 5 },
+);
+// fotoğraf modunda kamera tam ekran kadrajı kullanır
+const _ucBoyut26 = ucBoyut;
+ucBoyut = function () {
+  _ucBoyut26.apply(this, arguments);
+  try {
+    if (!UC.r || !document.body.classList.contains('fotomod')) return;
+    const w = window.innerWidth, h = window.innerHeight, k = 1.15, W = w * k, H = h * k;
+    UC.kam.setViewOffset(W, H, (W - w) / 2, H / 2 - h * .42, w, h); UC.kam.updateProjectionMatrix();
+  } catch (e) {}
+};
 
 </script>
 </body>

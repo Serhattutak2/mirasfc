@@ -18,7 +18,7 @@ on:
       adim:
         description: "Adım"
         type: choice
-        options: [hazirlik, testflight, tfgrup, durum, magaza, gonder, cin, not, iap]
+        options: [hazirlik, testflight, tfgrup, durum, magaza, gonder, cin, not, iap, etkinlik]
         default: durum
   push:
     branches: [main]
@@ -57,7 +57,7 @@ jobs:
       - name: Çalıştır
         run: |
           set -o pipefail
-          if [ "$ADIM" = iap ]; then python3 tools/fener_iap.py 2>&1 | tee "$RUNNER_TEMP/log.txt"; elif [ "$ADIM" = not ]; then python3 tools/fener_not.py 2>&1 | tee "$RUNNER_TEMP/log.txt"; elif [ "$ADIM" = cin ]; then python3 tools/fener_cin.py 2>&1 | tee "$RUNNER_TEMP/log.txt"; elif [ "$ADIM" = magaza ] || [ "$ADIM" = gonder ]; then python3 tools/fener_magaza.py "$ADIM" 2>&1 | tee "$RUNNER_TEMP/log.txt"; else python3 tools/fener_asc.py "$ADIM" 2>&1 | tee "$RUNNER_TEMP/log.txt"; fi
+          if [ "$ADIM" = etkinlik ]; then python3 tools/fener_etkinlik.py 2>&1 | tee "$RUNNER_TEMP/log.txt"; elif [ "$ADIM" = iap ]; then python3 tools/fener_iap.py 2>&1 | tee "$RUNNER_TEMP/log.txt"; elif [ "$ADIM" = not ]; then python3 tools/fener_not.py 2>&1 | tee "$RUNNER_TEMP/log.txt"; elif [ "$ADIM" = cin ]; then python3 tools/fener_cin.py 2>&1 | tee "$RUNNER_TEMP/log.txt"; elif [ "$ADIM" = magaza ] || [ "$ADIM" = gonder ]; then python3 tools/fener_magaza.py "$ADIM" 2>&1 | tee "$RUNNER_TEMP/log.txt"; else python3 tools/fener_asc.py "$ADIM" 2>&1 | tee "$RUNNER_TEMP/log.txt"; fi
       - name: Günlüğü yayınla
         if: always()
         env:

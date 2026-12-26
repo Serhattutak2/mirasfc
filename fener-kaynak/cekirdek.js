@@ -4340,7 +4340,7 @@ function ayarAc() {
     <div class="ipucu">${L('Sesler ilk dokunuşta başlar. Hepsi kodla üretilir, internet gerekmez.','Sound starts on your first tap. Everything is generated in code; no internet needed.', 'El sonido empieza con tu primer toque. Todo se genera con código; no hace falta internet.')}</div>
     ${S && !S.bitti && S.sonsuz ? `<button class="eylem" onclick="sonsuzBitir()"><span>🏮 ${L('Bekçiliği bırak ve hikâyeyi bitir','Retire and end the story', 'Jubilarse y terminar la historia')}</span></button>` : ''}
     ${S && !S.bitti ? `<button class="kapat tehlike" onclick="if(window.__sor){kayitSil();location.reload();}else{window.__sor=1;this.textContent='${L('Emin misin? Tekrar dokun','Sure? Tap again', '¿Seguro? Toca otra vez')}';}">${L('Oyunu sıfırla','Reset game', 'Reiniciar partida')}</button>` : ''}
-    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 2.0<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
+    <div class="hakkinda">Fener: Son Bekçi · ${L('Sürüm','Version','Versión')} 2.1<br>${L('Yapımcı','Created by', 'Creado por')}: Serhat Tutak</div>
     ${kapatBtn()}`);
 }
 function ayarDegis(k, v, sessiz) {

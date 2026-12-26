@@ -2,7 +2,7 @@ const {w,ev,hata,bekle}=require('./ortak')();
 const ZOR=process.argv[2]||'hikaye', ADIM=+(process.argv[3]||3000);
 w.requestAnimationFrame=f=>{ if(f.name==="kilavuzKare") return 0; try{ f(Date.now()); }catch(e){} return 0; }; w.eval("requestAnimationFrame=window.requestAnimationFrame");
 (async()=>{
- ev("localStorage.setItem('fener-tam','1'); Math.seedrandom&&0"); ev(`ayarDegis('dil','tr',true); basla('${ZOR}','halil')`); await bekle(300);
+ ev("localStorage.setItem('fener-tam','1'); AYAR.sinemaGordu=true; AYAR.bildirimSoruldu=true;"); ev(`ayarDegis('dil','tr',true); basla('${ZOR}','halil')`); await bekle(300);
  const t0=Date.now(); let yavas=0, enYavas=0;
  for (let i=0;i<ADIM;i++){
   const t=Date.now();
