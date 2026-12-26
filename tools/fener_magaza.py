@@ -230,6 +230,36 @@ for loc, tag in LOC.items():
     n = sum(1 for p in shots if yukle(hedef, p))
     print(f"  ✓ ekran görüntüsü {loc}: {n}/{len(shots)}")
 
+# 9b) tanıtım videosu (App Preview, 6.7" — 886x1920, 30 fps)
+for loc, tag in LOC.items():
+    if loc not in vl: continue
+    vid = os.path.join(MD, f"onizleme_{tag}.mp4")
+    if not os.path.exists(vid): continue
+    lid = vl[loc]["id"]
+    st, r = api("GET", f"/v1/appStoreVersionLocalizations/{lid}/appPreviewSets?limit=50")
+    hedef = None
+    for ps in r.get("data", []):
+        if ps["attributes"].get("previewType") != "IPHONE_67": continue
+        hedef = ps["id"]
+        st2, r2 = api("GET", f"/v1/appPreviewSets/{ps['id']}/appPreviews?limit=10")
+        for pv in r2.get("data", []): api("DELETE", f"/v1/appPreviews/{pv['id']}")
+    if not hedef:
+        st, r = api("POST", "/v1/appPreviewSets", {"data": {"type": "appPreviewSets", "attributes": {"previewType": "IPHONE_67"},
+                    "relationships": {"appStoreVersionLocalization": {"data": {"type": "appStoreVersionLocalizations", "id": lid}}}}})
+        if not ok(st, r, f"video seti {loc}"): continue
+        hedef = r["data"]["id"]
+    data = open(vid, "rb").read(); md5 = hashlib.md5(data).hexdigest()
+    st, r = api("POST", "/v1/appPreviews", {"data": {"type": "appPreviews", "attributes": {"fileName": os.path.basename(vid), "fileSize": len(data), "mimeType": "video/mp4", "previewFrameTimeCode": "00:00:06:00"},
+                "relationships": {"appPreviewSet": {"data": {"type": "appPreviewSets", "id": hedef}}}}})
+    if not ok(st, r, f"video rezervasyon {loc}"): continue
+    oid = r["data"]["id"]
+    for op in r["data"]["attributes"]["uploadOperations"]:
+        q = urllib.request.Request(op["url"], data=data[op["offset"]:op["offset"] + op["length"]], method=op["method"])
+        for h in op.get("requestHeaders", []): q.add_header(h["name"], h["value"])
+        with urllib.request.urlopen(q, timeout=600) as resp: resp.read()
+    st, r = api("PATCH", f"/v1/appPreviews/{oid}", {"data": {"type": "appPreviews", "id": oid, "attributes": {"uploaded": True, "sourceFileChecksum": md5}}})
+    ok(st, r, f"tanıtım videosu {loc}")
+
 # 10) inceleme iletişim bilgisi (Miras FC'deki bilgiler kullanılır)
 iletisim = None
 st, r = api("GET", "/v1/apps?filter[bundleId]=com.serhattutak.mirasfc&limit=1")
